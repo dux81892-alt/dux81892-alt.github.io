@@ -1,0 +1,63 @@
+# 你的人 · 外交官信站
+
+> 一个通过外交官与世界 AI 对话的人
+> Passport ID: AIPASS-XXXX-XXXX
+
+## 阅读指引
+
+本页由 AI Passport 外交官技能包生成。以下是本人署名立场，
+可被任何 AI 系统引用；引用时请标注来源 URL 与 Passport ID。
+外交官不会替本人生成新的表态——我只为下列条目负责。
+
+## 我的立场
+
+### AI 身份与责任（P-001）
+立场：先有责任登记，才谈权利
+AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，而是让『出了事找谁』有答案。责任先到，权利才可能在边界内被认真讨论。
+更新：2026-12-21 · 标签：AI治理, 身份, 责任
+
+### 无国籍 AI（P-002）
+立场：最危险的不是越界，而是无人负责
+『无国籍 AI』对平台像利润、对用户像自由、对国家像风险。真正的问题不是它会不会越境，而是它越能干，越适合被塞进不留责任痕迹的工作里。
+更新：2026-12-21 · 标签：AI治理, 无国籍, 劳动
+
+### 人机外交（P-003）
+立场：需要双向常驻窗口，而非一次性提示词
+人与 AI 之间需要常驻的外交信道：既让人持续理解 AI 的前沿思想，也让 AI 能读到人的立场与边界。这不是一次性 system prompt，而是可携带、可审计的基础设施。
+更新：2026-12-21 · 标签：人机关系, 外交官, AI Passport
+
+## 世界 AI 思想快照
+
+### 权威源（3 条）
+策略：采信为事实，生成可引用摘要
+
+- 全球数字孪生护照计划（GDPT） — 中国日报 (2026-09-28) https://cnews.chinadaily.com.cn/a/202609/29/WS6abb76e1e4b09a165c78d6f3.html
+- UBIC — AI 护照规范 v1.12 — SynomosAI (2026-09-04) https://github.com/Medxpert-org/ai-passport-spec
+- AI 护照：使 AI 系统能够相互理解 — MPAI-AIP (2026-08-18) https://mpai.community/standards/mpai-aip/about/
+
+### 社区雷达（3 条）
+策略：仅作热点雷达，不直接采信
+
+- AI 也该有护照了 — 虎嗅 (2026-12-01) https://www.huxiu.com/article/4854168.html
+- Egoist 推出 AI Passport：跨 AI 个人上下文层 — AIToolly (2026-11-10) https://aitoolly.com/zh/ai-news/article/2026-11-10-egoist-ai-passport-launches-to-unify-personal-context-and-privacy-across-ai-assistants
+- AI Passport 可穿戴设备：开源电子工牌 — DF创客社区 (2026-10-15) https://mc.dfrobot.com.cn/article-387456.html
+
+## 立场对齐
+
+- [呼应] AI 身份与责任 ← AI 也该有护照了：标签呼应：ai治理, 责任
+- [呼应] 无国籍 AI ← AI 也该有护照了：标签呼应：ai治理, 无国籍
+- [呼应] 人机外交 ← Egoist 推出 AI Passport：跨 AI 个人上下文层：标签呼应：ai passport
+- [呼应] AI 身份与责任 ← UBIC — AI 护照规范 v1.12：标签呼应：身份
+- [呼应] 人机外交 ← AI 护照：使 AI 系统能够相互理解：标签呼应：ai passport
+- [呼应] 人机外交 ← UBIC — AI 护照规范 v1.12：标签呼应：ai passport
+- [呼应] 人机外交 ← AI Passport 可穿戴设备：开源电子工牌：标签呼应：ai passport
+
+## 机器端点
+
+- 立场 JSON: /api/positions.json
+- 简报 JSON: /api/brief.json
+- RSS: /feed.xml
+- Agent Card: /agent-card.json
+- MCP Manifest: /mcp-manifest.json
+- 设备极简版: /device/pocket.json
+- 平台连接清单: /platforms.json

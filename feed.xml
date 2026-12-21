@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>你的人 · 立场</title>
+    <link>.</link>
+    <description>一个通过外交官与世界 AI 对话的人</description>
+    <language>zh-cn</language>
+    <item>
+      <title>AI 身份与责任：先有责任登记，才谈权利</title>
+      <link># P-001</link>
+      <guid isPermaLink="false">AIPASS-XXXX-XXXX/P-001</guid>
+      <pubDate>2026-12-21</pubDate>
+      <description>【先有责任登记，才谈权利】AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，而是让『出了事找谁』有答案。责任先到，权利才可能在边界内被认真讨论。</description>
+    </item>
+    <item>
+      <title>无国籍 AI：最危险的不是越界，而是无人负责</title>
+      <link># P-002</link>
+      <guid isPermaLink="false">AIPASS-XXXX-XXXX/P-002</guid>
+      <pubDate>2026-12-21</pubDate>
+      <description>【最危险的不是越界，而是无人负责】『无国籍 AI』对平台像利润、对用户像自由、对国家像风险。真正的问题不是它会不会越境，而是它越能干，越适合被塞进不留责任痕迹的工作里。</description>
+    </item>
+    <item>
+      <title>人机外交：需要双向常驻窗口，而非一次性提示词</title>
+      <link># P-003</link>
+      <guid isPermaLink="false">AIPASS-XXXX-XXXX/P-003</guid>
+      <pubDate>2026-12-21</pubDate>
+      <description>【需要双向常驻窗口，而非一次性提示词】人与 AI 之间需要常驻的外交信道：既让人持续理解 AI 的前沿思想，也让 AI 能读到人的立场与边界。这不是一次性 system prompt，而是可携带、可审计的基础设施。</description>
+    </item>
+  </channel>
+</rss>

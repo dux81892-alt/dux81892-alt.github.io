@@ -1,0 +1,108 @@
+{
+  "name": "virtual-diplomat-viewer",
+  "version": "0.1.0",
+  "type": "skill-package",
+  "target": "AI Passport 开源工牌（ESP32 / ESP-IDF 或 MicroPython）",
+  "language": "zh-CN",
+  "display": {
+    "width": 60,
+    "height": 95,
+    "buttons": 3,
+    "unit": "mm"
+  },
+  "data_source": "pocket.json（WiFi 拉取，建议每小时刷新）",
+  "data_contract": {
+    "v": "版本号",
+    "id": "护照 ID",
+    "n": "持有人",
+    "t": "生成时间（默认不下发）",
+    "lang": "语言",
+    "page_size": "每页条数",
+    "sections": "分区数组，每项 {k:标题, items:[{t:主标题, s:副文本, k:标签, u:链接(可选)}]}",
+    "acts": "可用操作"
+  },
+  "device_actions": [
+    {
+      "key": "refresh",
+      "label": "刷新",
+      "desc": "WiFi 重新拉取 pocket.json"
+    },
+    {
+      "key": "prev",
+      "label": "上一页",
+      "desc": "三按键上键翻页"
+    },
+    {
+      "key": "next",
+      "label": "下一页",
+      "desc": "三按键下键翻页"
+    },
+    {
+      "key": "detail",
+      "label": "详情",
+      "desc": "确认键显示当前条目全文"
+    },
+    {
+      "key": "input",
+      "label": "文字输入",
+      "desc": "长按确认进入输入模式，预置短语或 BLE 文字"
+    },
+    {
+      "key": "send",
+      "label": "文字上行",
+      "desc": "POST 文字到云端 /inbox，自动发布为署名立场"
+    },
+    {
+      "key": "voice",
+      "label": "语音上行",
+      "desc": "长按确认键录音，POST 音频到 /voice，云端转写后自动发布"
+    }
+  ],
+  "uplink": {
+    "text": {
+      "endpoint": "/inbox",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Auth-Token": "<device token>"
+      },
+      "body": {
+        "text": "文字内容",
+        "source": "device",
+        "lang": "zh"
+      },
+      "max_chars": 500,
+      "status_endpoint": "/inbox/status"
+    },
+    "voice": {
+      "endpoint": "/voice",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "audio/wav",
+        "X-Auth-Token": "<device token>",
+        "X-Lang": "zh"
+      },
+      "body": "raw 16-bit PCM WAV bytes（16kHz 单声道）",
+      "max_seconds": 30,
+      "max_bytes": 1048576,
+      "status_endpoint": "/voice/status",
+      "transcribe_backend": "agent",
+      "note": "设备不跑 ASR；云端转写后进同一收件箱，自动发布"
+    },
+    "auto_publish": true,
+    "note": "auto_publish=true 时上行直接成为署名立场，无需人工确认；后台更新不在前端显示"
+  },
+  "constraints": [
+    "设备端不跑采集、不跑翻译、不跑对齐、不跑语音转文字——这些留在云端",
+    "设备只显示中文；原文 *_en 字段不进设备包",
+    "语音只上传音频，不上传语音文件给设备；转写在云端完成",
+    "后台更新时间不在设备显示；更新后下次刷新自然呈现",
+    "数据体积上限 8192 字节"
+  ],
+  "not_included": [
+    "CPython 运行时（ESP32 不支持）",
+    "urllib / xml.etree / dataclasses 等标准库模块",
+    "11 个静态出口端点（设备只消费 pocket.json）"
+  ],
+  "status": "查看器+文字+语音上行玩法包已实现（device/skill/main.py）；刷机需替换屏幕/按键/麦克风驱动"
+}

@@ -1,0 +1,294 @@
+{
+  "generated_at": "2026-12-21T20:35:17+08:00",
+  "signal_count": 6,
+  "layer_digests": {
+    "authority": {
+      "id": "authority",
+      "name": "权威源",
+      "subtitle": "论文 · 官方发布 · 研究机构",
+      "desc": "高质量、结构化、可引用。用于生成可信摘要与立场对照。",
+      "weight": 3,
+      "count": 3,
+      "items": [
+        {
+          "id": "S-005",
+          "title": "全球数字孪生护照计划（GDPT）",
+          "summary": "提出面向 AI 时代的人类数字身份框架：身份+能力+经历+认知资产+AI 数字孪生，让 AI 真正、准确、可信地认识一个人。",
+          "url": "https://cnews.chinadaily.com.cn/a/202609/29/WS6abb76e1e4b09a165c78d6f3.html",
+          "source": "中国日报",
+          "layer": "authority",
+          "published": "2026-09-28",
+          "tags": [
+            "数字身份",
+            "数字孪生",
+            "认知资产"
+          ],
+          "fetched_at": "2026-12-21T20:35:17+08:00",
+          "title_en": "全球数字孪生护照计划（GDPT）",
+          "summary_en": "提出面向 AI 时代的人类数字身份框架：身份+能力+经历+认知资产+AI 数字孪生，让 AI 真正、准确、可信地认识一个人。"
+        },
+        {
+          "id": "S-002",
+          "title": "UBIC — AI 护照规范 v1.12",
+          "summary": "九层档案定义 AI 的身份、记忆、能力、健康、社交、生态、治理、凭证与金融；核心命题：模型是租的脑子，护照才是这个人。",
+          "url": "https://github.com/Medxpert-org/ai-passport-spec",
+          "source": "SynomosAI",
+          "layer": "authority",
+          "published": "2026-09-04",
+          "tags": [
+            "AI Passport",
+            "身份",
+            "治理"
+          ],
+          "fetched_at": "2026-12-21T20:35:17+08:00",
+          "title_en": "UBIC — AI Passport Specification v1.12",
+          "summary_en": "九层档案定义 AI 的身份、记忆、能力、健康、社交、生态、治理、凭证与金融；核心命题：模型是租的脑子，护照才是这个人。"
+        },
+        {
+          "id": "S-001",
+          "title": "AI 护照：使 AI 系统能够相互理解",
+          "summary": "MPAI 提出 AI Passport 标准，用标准化描述让 AI 系统彼此发现、解释与信任，涵盖身份、功能、接口、数据语义、来源、性能与合规状态。",
+          "url": "https://mpai.community/standards/mpai-aip/about/",
+          "source": "MPAI-AIP",
+          "layer": "authority",
+          "published": "2026-08-18",
+          "tags": [
+            "AI Passport",
+            "互操作",
+            "标准"
+          ],
+          "fetched_at": "2026-12-21T20:35:17+08:00",
+          "title_en": "AI Passport: Enabling AI Systems to Understand Each Other",
+          "summary_en": "MPAI 提出 AI Passport 标准，用标准化描述让 AI 系统彼此发现、解释与信任，涵盖身份、功能、接口、数据语义、来源、性能与合规状态。"
+        }
+      ],
+      "policy": "采信为事实，生成可引用摘要"
+    },
+    "community": {
+      "id": "community",
+      "name": "社区雷达",
+      "subtitle": "X · Reddit · 即刻 · 论坛",
+      "desc": "速度快、噪声大。只做热点雷达，不直接采信为事实。",
+      "weight": 1,
+      "count": 3,
+      "items": [
+        {
+          "id": "S-004",
+          "title": "AI 也该有护照了",
+          "summary": "当 AI 开始替人行动，身份与责任链条必须被重建。AI 的第一张护照不会写着自由平等博爱，只会写着：出了事找谁。",
+          "url": "https://www.huxiu.com/article/4854168.html",
+          "source": "虎嗅",
+          "layer": "community",
+          "published": "2026-12-01",
+          "tags": [
+            "AI治理",
+            "无国籍",
+            "责任"
+          ],
+          "fetched_at": "2026-12-21T20:35:17+08:00",
+          "title_en": "AI 也该有护照了",
+          "summary_en": "当 AI 开始替人行动，身份与责任链条必须被重建。AI 的第一张护照不会写着自由平等博爱，只会写着：出了事找谁。"
+        },
+        {
+          "id": "S-003",
+          "title": "Egoist 推出 AI Passport：跨 AI 个人上下文层",
+          "summary": "YC 支持项目把用户偏好、历史与身份集中保存，在 ChatGPT、Claude 等工具间携带，提供细粒度授权与审计回执。",
+          "url": "https://aitoolly.com/zh/ai-news/article/2026-11-10-egoist-ai-passport-launches-to-unify-personal-context-and-privacy-across-ai-assistants",
+          "source": "AIToolly",
+          "layer": "community",
+          "published": "2026-11-10",
+          "tags": [
+            "AI Passport",
+            "个人上下文",
+            "隐私"
+          ],
+          "fetched_at": "2026-12-21T20:35:17+08:00",
+          "title_en": "Egoist 推出 AI Passport：跨 AI 个人上下文层",
+          "summary_en": "YC 支持项目把用户偏好、历史与身份集中保存，在 ChatGPT、Claude 等工具间携带，提供细粒度授权与审计回执。"
+        },
+        {
+          "id": "S-006",
+          "title": "AI Passport 可穿戴设备：开源电子工牌",
+          "summary": "ESP32 硬件、Wi-Fi/BLE/NFC，支持社区玩法包与自然语言生成玩法，出厂自带数字身份名片。",
+          "url": "https://mc.dfrobot.com.cn/article-387456.html",
+          "source": "DF创客社区",
+          "layer": "community",
+          "published": "2026-10-15",
+          "tags": [
+            "AI Passport",
+            "硬件",
+            "可穿戴"
+          ],
+          "fetched_at": "2026-12-21T20:35:17+08:00",
+          "title_en": "AI Passport 可穿戴设备：开源电子工牌",
+          "summary_en": "ESP32 硬件、Wi-Fi/BLE/NFC，支持社区玩法包与自然语言生成玩法，出厂自带数字身份名片。"
+        }
+      ],
+      "policy": "仅作热点雷达，不直接采信"
+    }
+  },
+  "alignments": [
+    {
+      "position_id": "P-001",
+      "topic": "AI 身份与责任",
+      "signal_id": "S-004",
+      "signal_title": "AI 也该有护照了",
+      "signal_url": "https://www.huxiu.com/article/4854168.html",
+      "kind": "echo",
+      "score": 17.0,
+      "reason": "标签呼应：ai治理, 责任"
+    },
+    {
+      "position_id": "P-002",
+      "topic": "无国籍 AI",
+      "signal_id": "S-004",
+      "signal_title": "AI 也该有护照了",
+      "signal_url": "https://www.huxiu.com/article/4854168.html",
+      "kind": "echo",
+      "score": 7.0,
+      "reason": "标签呼应：ai治理, 无国籍"
+    },
+    {
+      "position_id": "P-003",
+      "topic": "人机外交",
+      "signal_id": "S-003",
+      "signal_title": "Egoist 推出 AI Passport：跨 AI 个人上下文层",
+      "signal_url": "https://aitoolly.com/zh/ai-news/article/2026-11-10-egoist-ai-passport-launches-to-unify-personal-context-and-privacy-across-ai-assistants",
+      "kind": "echo",
+      "score": 4.0,
+      "reason": "标签呼应：ai passport"
+    },
+    {
+      "position_id": "P-001",
+      "topic": "AI 身份与责任",
+      "signal_id": "S-002",
+      "signal_title": "UBIC — AI 护照规范 v1.12",
+      "signal_url": "https://github.com/Medxpert-org/ai-passport-spec",
+      "kind": "echo",
+      "score": 3.0,
+      "reason": "标签呼应：身份"
+    },
+    {
+      "position_id": "P-003",
+      "topic": "人机外交",
+      "signal_id": "S-001",
+      "signal_title": "AI 护照：使 AI 系统能够相互理解",
+      "signal_url": "https://mpai.community/standards/mpai-aip/about/",
+      "kind": "echo",
+      "score": 3.0,
+      "reason": "标签呼应：ai passport"
+    },
+    {
+      "position_id": "P-003",
+      "topic": "人机外交",
+      "signal_id": "S-002",
+      "signal_title": "UBIC — AI 护照规范 v1.12",
+      "signal_url": "https://github.com/Medxpert-org/ai-passport-spec",
+      "kind": "echo",
+      "score": 2.0,
+      "reason": "标签呼应：ai passport"
+    },
+    {
+      "position_id": "P-003",
+      "topic": "人机外交",
+      "signal_id": "S-006",
+      "signal_title": "AI Passport 可穿戴设备：开源电子工牌",
+      "signal_url": "https://mc.dfrobot.com.cn/article-387456.html",
+      "kind": "echo",
+      "score": 2.0,
+      "reason": "标签呼应：ai passport"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "S-004",
+      "title": "AI 也该有护照了",
+      "summary": "当 AI 开始替人行动，身份与责任链条必须被重建。AI 的第一张护照不会写着自由平等博爱，只会写着：出了事找谁。",
+      "url": "https://www.huxiu.com/article/4854168.html",
+      "source": "虎嗅",
+      "layer": "community",
+      "published": "2026-12-01",
+      "tags": [
+        "AI治理",
+        "无国籍",
+        "责任"
+      ],
+      "fetched_at": "2026-12-21T20:35:17+08:00",
+      "title_en": "AI 也该有护照了",
+      "summary_en": "当 AI 开始替人行动，身份与责任链条必须被重建。AI 的第一张护照不会写着自由平等博爱，只会写着：出了事找谁。"
+    },
+    {
+      "id": "S-003",
+      "title": "Egoist 推出 AI Passport：跨 AI 个人上下文层",
+      "summary": "YC 支持项目把用户偏好、历史与身份集中保存，在 ChatGPT、Claude 等工具间携带，提供细粒度授权与审计回执。",
+      "url": "https://aitoolly.com/zh/ai-news/article/2026-11-10-egoist-ai-passport-launches-to-unify-personal-context-and-privacy-across-ai-assistants",
+      "source": "AIToolly",
+      "layer": "community",
+      "published": "2026-11-10",
+      "tags": [
+        "AI Passport",
+        "个人上下文",
+        "隐私"
+      ],
+      "fetched_at": "2026-12-21T20:35:17+08:00",
+      "title_en": "Egoist 推出 AI Passport：跨 AI 个人上下文层",
+      "summary_en": "YC 支持项目把用户偏好、历史与身份集中保存，在 ChatGPT、Claude 等工具间携带，提供细粒度授权与审计回执。"
+    },
+    {
+      "id": "S-006",
+      "title": "AI Passport 可穿戴设备：开源电子工牌",
+      "summary": "ESP32 硬件、Wi-Fi/BLE/NFC，支持社区玩法包与自然语言生成玩法，出厂自带数字身份名片。",
+      "url": "https://mc.dfrobot.com.cn/article-387456.html",
+      "source": "DF创客社区",
+      "layer": "community",
+      "published": "2026-10-15",
+      "tags": [
+        "AI Passport",
+        "硬件",
+        "可穿戴"
+      ],
+      "fetched_at": "2026-12-21T20:35:17+08:00",
+      "title_en": "AI Passport 可穿戴设备：开源电子工牌",
+      "summary_en": "ESP32 硬件、Wi-Fi/BLE/NFC，支持社区玩法包与自然语言生成玩法，出厂自带数字身份名片。"
+    },
+    {
+      "id": "S-005",
+      "title": "全球数字孪生护照计划（GDPT）",
+      "summary": "提出面向 AI 时代的人类数字身份框架：身份+能力+经历+认知资产+AI 数字孪生，让 AI 真正、准确、可信地认识一个人。",
+      "url": "https://cnews.chinadaily.com.cn/a/202609/29/WS6abb76e1e4b09a165c78d6f3.html",
+      "source": "中国日报",
+      "layer": "authority",
+      "published": "2026-09-28",
+      "tags": [
+        "数字身份",
+        "数字孪生",
+        "认知资产"
+      ],
+      "fetched_at": "2026-12-21T20:35:17+08:00",
+      "title_en": "全球数字孪生护照计划（GDPT）",
+      "summary_en": "提出面向 AI 时代的人类数字身份框架：身份+能力+经历+认知资产+AI 数字孪生，让 AI 真正、准确、可信地认识一个人。"
+    },
+    {
+      "id": "S-002",
+      "title": "UBIC — AI 护照规范 v1.12",
+      "summary": "九层档案定义 AI 的身份、记忆、能力、健康、社交、生态、治理、凭证与金融；核心命题：模型是租的脑子，护照才是这个人。",
+      "url": "https://github.com/Medxpert-org/ai-passport-spec",
+      "source": "SynomosAI",
+      "layer": "authority",
+      "published": "2026-09-04",
+      "tags": [
+        "AI Passport",
+        "身份",
+        "治理"
+      ],
+      "fetched_at": "2026-12-21T20:35:17+08:00",
+      "title_en": "UBIC — AI Passport Specification v1.12",
+      "summary_en": "九层档案定义 AI 的身份、记忆、能力、健康、社交、生态、治理、凭证与金融；核心命题：模型是租的脑子，护照才是这个人。"
+    }
+  ],
+  "audit": [
+    "入口：按层采集，每条信号保留来源 URL 与抓取时间",
+    "内核：对齐使用标签交集 + 2-gram 重合度，规则可解释",
+    "出口：立场以署名声明发布，不自动代替用户表态"
+  ]
+}

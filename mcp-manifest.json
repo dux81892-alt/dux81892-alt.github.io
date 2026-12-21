@@ -1,0 +1,24 @@
+{
+  "name": "virtual-diplomat",
+  "version": "0.1.0",
+  "description": "读取本人署名立场与外交官消化简报",
+  "transport": "static-http",
+  "tools": [
+    {
+      "name": "get_positions",
+      "description": "列出全部署名立场",
+      "source": "/api/positions.json"
+    },
+    {
+      "name": "get_brief",
+      "description": "获取分层入口与立场对齐简报",
+      "source": "/api/brief.json"
+    },
+    {
+      "name": "get_guide",
+      "description": "获取给 AI 的阅读指引",
+      "source": "/llms.txt"
+    }
+  ],
+  "note": "静态清单：无需在线推理，任何 AI 均可拉取"
+}

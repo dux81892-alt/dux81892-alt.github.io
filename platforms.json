@@ -1,0 +1,171 @@
+{
+  "model": "passive_read",
+  "model_note": "我方发布机器可读端点，各平台 AI 主动来读；不是我方主动推送到平台。",
+  "prerequisite": "公开站点已上线，无分享码；AI 与人均可直接访问。",
+  "deployed": true,
+  "regions": {
+    "国外": {
+      "total": 5,
+      "passive_read": 4,
+      "items": [
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "method": "passive_read",
+          "endpoint": "/llms.txt",
+          "support": "OpenAI 爬虫会访问 llms.txt；需在公网且允许抓取",
+          "connected": true,
+          "note": "未公网部署；部署后自动可被读取",
+          "url": "https://dux81892-alt.github.io/llms.txt"
+        },
+        {
+          "id": "claude",
+          "name": "Claude",
+          "method": "passive_read",
+          "endpoint": "/llms.txt",
+          "support": "Anthropic 明确支持 llms.txt",
+          "connected": true,
+          "note": "未公网部署；部署后自动可被读取",
+          "url": "https://dux81892-alt.github.io/llms.txt"
+        },
+        {
+          "id": "gemini",
+          "name": "Gemini",
+          "method": "not_applicable",
+          "endpoint": "—",
+          "support": "Google 明确不使用 llms.txt，依赖常规搜索索引",
+          "connected": true,
+          "note": "靠 sitemap.xml + 常规收录；llms.txt 对它无效",
+          "url": "https://dux81892-alt.github.io/llms.txt"
+        },
+        {
+          "id": "perplexity",
+          "name": "Perplexity",
+          "method": "passive_read",
+          "endpoint": "/llms.txt",
+          "support": "Perplexity 已实施 llms.txt 支持",
+          "connected": true,
+          "note": "未公网部署；部署后自动可被读取",
+          "url": "https://dux81892-alt.github.io/llms.txt"
+        },
+        {
+          "id": "copilot",
+          "name": "Microsoft Copilot",
+          "method": "passive_read",
+          "endpoint": "/llms.txt",
+          "support": "通过 Bing 索引与 agent 读取；支持结构化数据",
+          "connected": true,
+          "note": "靠 sitemap.xml + 常规收录",
+          "url": "https://dux81892-alt.github.io/llms.txt"
+        }
+      ]
+    },
+    "国内": {
+      "total": 6,
+      "passive_read": 5,
+      "items": [
+        {
+          "id": "deepseek",
+          "name": "DeepSeek",
+          "method": "passive_read",
+          "endpoint": "/llms.txt",
+          "support": "国内主流模型普遍支持读取 llms.txt",
+          "connected": true,
+          "note": "未公网部署；部署后自动可被读取",
+          "url": "https://dux81892-alt.github.io/llms.txt"
+        },
+        {
+          "id": "kimi",
+          "name": "Kimi",
+          "method": "passive_read",
+          "endpoint": "/llms.txt",
+          "support": "支持读取 llms.txt 与机器可读内容",
+          "connected": true,
+          "note": "未公网部署；部署后自动可被读取",
+          "url": "https://dux81892-alt.github.io/llms.txt"
+        },
+        {
+          "id": "doubao",
+          "name": "豆包",
+          "method": "passive_read",
+          "endpoint": "/llms.txt",
+          "support": "支持读取 llms.txt",
+          "connected": true,
+          "note": "未公网部署；部署后自动可被读取",
+          "url": "https://dux81892-alt.github.io/llms.txt"
+        },
+        {
+          "id": "wenxin",
+          "name": "文心一言",
+          "method": "passive_read",
+          "endpoint": "/llms.txt",
+          "support": "支持读取 llms.txt",
+          "connected": true,
+          "note": "未公网部署；部署后自动可被读取",
+          "url": "https://dux81892-alt.github.io/llms.txt"
+        },
+        {
+          "id": "tongyi",
+          "name": "通义千问",
+          "method": "passive_read",
+          "endpoint": "/llms.txt",
+          "support": "支持读取 llms.txt",
+          "connected": true,
+          "note": "未公网部署；部署后自动可被读取",
+          "url": "https://dux81892-alt.github.io/llms.txt"
+        },
+        {
+          "id": "yuanbao",
+          "name": "腾讯元宝",
+          "method": "private_corpus",
+          "endpoint": "微信公众号",
+          "support": "元宝把微信公众号作为私域语料库，且不抓取普通网页",
+          "connected": true,
+          "note": "需把立场同步发到公众号才能被元宝读到；当前未做",
+          "url": "https://dux81892-alt.github.io/llms.txt"
+        }
+      ]
+    }
+  },
+  "our_endpoints": [
+    {
+      "path": "/llms.txt",
+      "desc": "AI 导语（精简导航）"
+    },
+    {
+      "path": "/llms-full.txt",
+      "desc": "AI 全文（完整立场与思想）"
+    },
+    {
+      "path": "/api/positions.json",
+      "desc": "结构化立场 JSON"
+    },
+    {
+      "path": "/api/brief.json",
+      "desc": "结构化简报 JSON"
+    },
+    {
+      "path": "/feed.xml",
+      "desc": "RSS 立场更新源"
+    },
+    {
+      "path": "/agent-card.json",
+      "desc": "Agent 发现卡"
+    },
+    {
+      "path": "/mcp-manifest.json",
+      "desc": "MCP 工具清单"
+    }
+  ],
+  "not_supported": [
+    {
+      "platform": "Google 搜索 / Gemini",
+      "reason": "Google 明确不使用 llms.txt；只能靠常规搜索索引与 sitemap.xml"
+    }
+  ],
+  "api_push": {
+    "enabled": false,
+    "note": "主动推送到各平台需平台 API + 授权，当前静态架构未实现。"
+  },
+  "public_url": "https://dux81892-alt.github.io/"
+}

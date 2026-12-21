@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dux81892-alt.github.io/sitemap.xml

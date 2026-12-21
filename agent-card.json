@@ -1,0 +1,23 @@
+{
+  "name": "你的人",
+  "description": "一个通过外交官与世界 AI 对话的人",
+  "passport_id": "AIPASS-XXXX-XXXX",
+  "version": "0.1.0",
+  "capabilities": [
+    "read_positions",
+    "query_alignment",
+    "list_signals"
+  ],
+  "endpoints": {
+    "positions": "/api/positions.json",
+    "brief": "/api/brief.json",
+    "llms": "/llms.txt",
+    "rss": "/feed.xml",
+    "mcp_manifest": "/mcp-manifest.json"
+  },
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "human_readable": "/"
+}

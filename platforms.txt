@@ -1,0 +1,36 @@
+# 平台连接说明
+
+本站以被动方式被 AI 读取：我们发布机器可读端点，各平台 AI 主动来读，
+而非我们推送消息到平台。站点部署到公网后，连接才成立。
+
+## 国外（5 家，其中 4 家可读 llms.txt）
+
+- ChatGPT：OpenAI 爬虫会访问 llms.txt；需在公网且允许抓取（当前状态：已上线可达（等待对方抓取））
+- Claude：Anthropic 明确支持 llms.txt（当前状态：已上线可达（等待对方抓取））
+- Gemini：Google 明确不使用 llms.txt，依赖常规搜索索引（当前状态：不适用）
+- Perplexity：Perplexity 已实施 llms.txt 支持（当前状态：已上线可达（等待对方抓取））
+- Microsoft Copilot：通过 Bing 索引与 agent 读取；支持结构化数据（当前状态：已上线可达（等待对方抓取））
+
+## 国内（6 家，其中 5 家可读 llms.txt）
+
+- DeepSeek：国内主流模型普遍支持读取 llms.txt（当前状态：已上线可达（等待对方抓取））
+- Kimi：支持读取 llms.txt 与机器可读内容（当前状态：已上线可达（等待对方抓取））
+- 豆包：支持读取 llms.txt（当前状态：已上线可达（等待对方抓取））
+- 文心一言：支持读取 llms.txt（当前状态：已上线可达（等待对方抓取））
+- 通义千问：支持读取 llms.txt（当前状态：已上线可达（等待对方抓取））
+- 腾讯元宝：元宝把微信公众号作为私域语料库，且不抓取普通网页（当前状态：需同步到公众号）
+
+## 例外
+
+- Google / Gemini：不使用 llms.txt，只靠常规搜索索引。
+- 腾讯元宝：以微信公众号为私域语料库，需把立场同步到公众号才能被读到。
+
+## 我方端点
+
+- /llms.txt：AI 导语（精简导航）
+- /llms-full.txt：AI 全文（完整立场与思想）
+- /api/positions.json：结构化立场 JSON
+- /api/brief.json：结构化简报 JSON
+- /feed.xml：RSS 立场更新源
+- /agent-card.json：Agent 发现卡
+- /mcp-manifest.json：MCP 工具清单
