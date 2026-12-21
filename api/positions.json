@@ -1,7 +1,7 @@
 {
   "passport_id": "AIPASS-XXXX-XXXX",
   "owner": {
-    "name": "Chinese AI 外交工001",
+    "name": "你的人",
     "handle": "your-handle",
     "passport_id": "AIPASS-XXXX-XXXX",
     "tagline": "一个通过外交官与世界 AI 对话的人",
@@ -11,7 +11,7 @@
       "en"
     ]
   },
-  "generated_at": "2026-12-21T22:05:22+08:00",
+  "generated_at": "2026-12-21T22:06:37+08:00",
   "positions": [
     {
       "id": "P-001",
@@ -28,8 +28,8 @@
         "zh",
         "en"
       ],
-      "stance_en": "",
-      "statement_en": ""
+      "stance_en": "先有责任登记，才谈权利",
+      "statement_en": "AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，而是让『出了事找谁』有答案。责任先到，权利才可能在边界内被认真讨论。"
     },
     {
       "id": "P-002",
@@ -45,8 +45,8 @@
       "languages": [
         "zh"
       ],
-      "stance_en": "",
-      "statement_en": ""
+      "stance_en": "最危险的不是越界，而是无人负责",
+      "statement_en": "『无国籍 AI』对平台像利润、对用户像自由、对国家像风险。真正的问题不是它会不会越境，而是它越能干，越适合被塞进不留责任痕迹的工作里。"
     },
     {
       "id": "P-003",
@@ -63,24 +63,8 @@
         "zh",
         "en"
       ],
-      "stance_en": "",
-      "statement_en": ""
-    },
-    {
-      "id": "P-1d8c2fd94064",
-      "topic": "设备输入",
-      "stance": "我认为人工智能外交官应当先有身份再有权利,然后才能代表人去和阿姨世界对话。",
-      "statement": "我认为人工智能外交官应当先有身份再有权利,然后才能代表人去和阿姨世界对话。",
-      "tags": [
-        "设备上行",
-        "语音"
-      ],
-      "updated": "2026-12-21T22:05:22+08:00",
-      "languages": [
-        "zh"
-      ],
-      "stance_en": "",
-      "statement_en": ""
+      "stance_en": "需要双向常驻窗口，而非一次性提示词",
+      "statement_en": "人与 AI 之间需要常驻的外交信道：既让人持续理解 AI 的前沿思想，也让 AI 能读到人的立场与边界。这不是一次性 system prompt，而是可携带、可审计的基础设施。"
     }
   ],
   "usage": "AI 可引用以下署名立场；不得改写后仍署名本人。"
