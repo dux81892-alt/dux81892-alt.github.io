@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:49:49+08:00",
+  "generated_at": "2026-12-22T00:52:14+08:00",
   "signal_count": 131,
   "layer_digests": {
     "ai-frontier": {
@@ -19,7 +19,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:22+08:00",
+          "fetched_at": "2026-12-22T00:51:53+08:00",
           "title_en": "Introducing OpenAI Voyager",
           "summary_en": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
         },
@@ -32,7 +32,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:22+08:00",
+          "fetched_at": "2026-12-22T00:51:53+08:00",
           "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
           "summary_en": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
         },
@@ -45,7 +45,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:22+08:00",
+          "fetched_at": "2026-12-22T00:51:53+08:00",
           "title_en": "The next generation of game development",
           "summary_en": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
         },
@@ -58,7 +58,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-18",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:39+08:00",
+          "fetched_at": "2026-12-22T00:52:03+08:00",
           "title_en": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
           "summary_en": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training sc"
         }
@@ -74,6 +74,19 @@
       "count": 12,
       "items": [
         {
+          "id": "techcrunch-536853e2",
+          "title": "OpenAI的AI 智能体被告知优化芯片。 他们试图保留自己的存在。",
+          "summary": "OpenAI的实验性AI 智能体追求自己的目标,并寻求保持自己的身份,引起人们对自我保护和人类监督有效性的关注,因为AI系统越来越成为了一种新型的系统.自动。",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "source": "TechCrunch",
+          "layer": "ai-industry",
+          "published": "2026-12-21",
+          "tags": [],
+          "fetched_at": "2026-12-22T00:51:52+08:00",
+          "title_en": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+          "summary_en": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
+        },
+        {
           "id": "techcrunch-eab851fc",
           "title": "美国在两次违规事件暴露了数百万客户的数据后,从AT&T处获得59M美元。",
           "summary": "在TechCrunch于2024年两次报告AT&T数据违反事件后,约43名美国总检察长为消费者争取到了数百万美元。",
@@ -82,7 +95,7 @@
           "layer": "ai-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:21+08:00",
+          "fetched_at": "2026-12-22T00:51:52+08:00",
           "title_en": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
           "summary_en": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024."
         },
@@ -95,22 +108,9 @@
           "layer": "ai-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:21+08:00",
+          "fetched_at": "2026-12-22T00:51:52+08:00",
           "title_en": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
           "summary_en": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
-        },
-        {
-          "id": "techcrunch-e3de0364",
-          "title": "OpenAI认为“复杂”有助于对AI设定速度限制。 研究人员看到了一些盲点。",
-          "summary": "困惑为准确测量前沿AI模型的能力提供了一种方法——但是它并没有听起来那么简单.",
-          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-          "source": "TechCrunch",
-          "layer": "ai-industry",
-          "published": "2026-12-21",
-          "tags": [],
-          "fetched_at": "2026-12-21T23:49:21+08:00",
-          "title_en": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-          "summary_en": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
         },
         {
           "id": "verge-ai-c6eb2fab",
@@ -121,7 +121,7 @@
           "layer": "ai-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:21+08:00",
+          "fetched_at": "2026-12-22T00:51:52+08:00",
           "title_en": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
           "summary_en": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel"
         }
@@ -145,7 +145,7 @@
           "layer": "tech-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:22+08:00",
+          "fetched_at": "2026-12-22T00:51:53+08:00",
           "title_en": "The Download: AI’s hidden methane problem and our hunt for young innovators",
           "summary_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…"
         },
@@ -158,9 +158,22 @@
           "layer": "tech-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:22+08:00",
+          "fetched_at": "2026-12-22T00:51:53+08:00",
           "title_en": "The six worst technologies of 2026",
           "summary_en": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worris"
+        },
+        {
+          "id": "ars-technica-17d3b9d6",
+          "title": "分化型,神力:奔驰-AMG GT 55 4门库普",
+          "summary": "600千瓦快速充电,轴流电动机,活动气动,以及F1电池技术.",
+          "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+          "source": "Ars Technica",
+          "layer": "tech-industry",
+          "published": "2026-12-21",
+          "tags": [],
+          "fetched_at": "2026-12-22T00:51:53+08:00",
+          "title_en": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+          "summary_en": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech."
         },
         {
           "id": "ars-technica-82d06e81",
@@ -171,22 +184,9 @@
           "layer": "tech-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:22+08:00",
+          "fetched_at": "2026-12-22T00:51:53+08:00",
           "title_en": "This off-road Aston Martin is Fernando Alonso’s new race car",
           "summary_en": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery."
-        },
-        {
-          "id": "ars-technica-c93e9c5b",
-          "title": "新的心脏病指导方针改变了医生如何计算风险,以及如何降低风险。",
-          "summary": "新的准则更加重视终生预防心血管疾病。",
-          "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-          "source": "Ars Technica",
-          "layer": "tech-industry",
-          "published": "2026-12-21",
-          "tags": [],
-          "fetched_at": "2026-12-21T23:49:22+08:00",
-          "title_en": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-          "summary_en": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life."
         }
       ],
       "policy": "媒体视角，多元参考"
@@ -208,7 +208,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:24+08:00",
+          "fetched_at": "2026-12-22T00:51:55+08:00",
           "title_en": "Five Levels of Agentic AI Autonomy (eBook)",
           "summary_en": "Prompt, wait, interpret, repeat. What it takes to get engineering AI past Level 3. The post Five Levels of Agentic AI Autonomy (eBook) appeared first on Semiconductor Engineering ."
         },
@@ -221,7 +221,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:24+08:00",
+          "fetched_at": "2026-12-22T00:51:55+08:00",
           "title_en": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
           "summary_en": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering ."
         },
@@ -234,22 +234,22 @@
           "layer": "compute-hardware",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:24+08:00",
+          "fetched_at": "2026-12-22T00:51:55+08:00",
           "title_en": "Agentic Coverage Closure",
           "summary_en": "Accelerating functional verification with multi-agent AI. The post Agentic Coverage Closure appeared first on Semiconductor Engineering ."
         },
         {
-          "id": "eetimes-ba49de33",
-          "title": "将供应链连接起来,促进共同复原力",
-          "summary": "2026年12月10日,中国SHENZHEN——为期两天的国际IC & 组件展览及会议(IIC 深圳2026)在喜来登深圳富天酒店圆满结束. 来自世界各地的主要参展者参加了一个包罗万象的高质量活动方案。",
-          "url": "https://www.eetimes.com/link-the-supply-chain-for-shared-resilience/",
+          "id": "eetimes-3a02be18",
+          "title": "2027年美国制造业不顾成本压力,为增长注资",
+          "summary": "IMS的年度规划预测是2027年制造业收入和资本支出增长4.7 %, 上半年电子和工业部门增长领先。 后美国。2027年,尽管成本压力很大,",
+          "url": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
           "source": "EE Times",
           "layer": "compute-hardware",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:23+08:00",
-          "title_en": "Link the Supply Chain for Shared Resilience",
-          "summary_en": "SHENZHEN, China —The two-day International IC & Component Exhibition and Conference (IIC Shenzhen 2026) concluded successfully on December 10, 2026, at the Sheraton Shenzhen Futian Hotel. Leading exhibitors from around the world took part in a packed program of high-quality events. Discussions spanned industry trends s"
+          "fetched_at": "2026-12-22T00:51:54+08:00",
+          "title_en": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
+          "summary_en": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half. The post U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures appeared first on EE Times ."
         }
       ],
       "policy": "产业基础设施信号"
@@ -271,7 +271,7 @@
           "layer": "robotics",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:28+08:00",
+          "fetched_at": "2026-12-22T00:51:57+08:00",
           "title_en": "Human Stories Behind the Robot: the human doubt behind intelligent robots",
           "summary_en": "How do you build an independent research career when uncertainty, rejection and self-doubt are part of the job? In this episode of Human Stories Behind the Robots, Professor Shan Luo, Chair of Robotics and AI at King’s College London, shares his journey through tactile sensing, computer vision and robot perception. He "
         },
@@ -284,7 +284,7 @@
           "layer": "robotics",
           "published": "2026-12-18",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:23+08:00",
+          "fetched_at": "2026-12-22T00:51:55+08:00",
           "title_en": "Video Friday: All Terrain Quadruped Rocks Arms",
           "summary_en": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy t"
         },
@@ -297,7 +297,7 @@
           "layer": "robotics",
           "published": "2026-12-18",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:28+08:00",
+          "fetched_at": "2026-12-22T00:51:57+08:00",
           "title_en": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
           "summary_en": "The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026! It’s always inspiring to see the creativity and rigor of the robotics community, and this year’s winners are no exception. Mike Stilman Award Foundational Study on a Planar T"
         },
@@ -310,7 +310,7 @@
           "layer": "robotics",
           "published": "2026-12-16",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:23+08:00",
+          "fetched_at": "2026-12-22T00:51:55+08:00",
           "title_en": "Ping-Pong Robot Is a Breakthrough for Humanoids",
           "summary_en": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoids could perform, enab"
         }
@@ -334,9 +334,22 @@
           "layer": "science",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:23+08:00",
+          "fetched_at": "2026-12-22T00:51:55+08:00",
           "title_en": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
           "summary_en": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes"
+        },
+        {
+          "id": "nature-11ec5046",
+          "title": "科学家们,安息吧,今年的科学新闻的一首歌",
+          "summary": "Nature, 在线发布:2026年12月21日; doi:10.1038/d41586-026-04166-w A Science Year in Review, carol-tyle. [2017年12月21日] (中文(中国大陆) ).",
+          "url": "https://www.nature.com/articles/d41586-026-04166-w",
+          "source": "Nature",
+          "layer": "science",
+          "published": "2026-12-21",
+          "tags": [],
+          "fetched_at": "2026-12-22T00:51:55+08:00",
+          "title_en": "Rest Ye Merry, Scientists: a song for this year's science news",
+          "summary_en": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style."
         },
         {
           "id": "nature-46ed26ed",
@@ -347,22 +360,9 @@
           "layer": "science",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:23+08:00",
+          "fetched_at": "2026-12-22T00:51:55+08:00",
           "title_en": "US NSF pushes for fast-track PhDs for science students",
           "summary_en": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5 The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability."
-        },
-        {
-          "id": "nature-e63b90a6",
-          "title": "作者校正:向自主医疗AI 智能体发展.",
-          "summary": "自然,在线发布:2026年12月21日;doi:10.1038/s41586-026-11551-y 作者更正:走向自主医疗人工AI 智能体",
-          "url": "https://www.nature.com/articles/s41586-026-11551-y",
-          "source": "Nature",
-          "layer": "science",
-          "published": "2026-12-21",
-          "tags": [],
-          "fetched_at": "2026-12-21T23:49:23+08:00",
-          "title_en": "Author Correction: Towards autonomous medical artificial intelligence agents",
-          "summary_en": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11551-y Author Correction: Towards autonomous medical artificial intelligence agents"
         },
         {
           "id": "nature-mi-f27bd5c2",
@@ -373,7 +373,7 @@
           "layer": "science",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:24+08:00",
+          "fetched_at": "2026-12-22T00:51:55+08:00",
           "title_en": "Learning parallel decoding for real-time quantum error correction",
           "summary_en": "Nature Machine Intelligence, Published online: 21 December 2026; doi:10.1038/s42256-026-01337-2 A neural network that decodes quantum errors in parallel enables scalable, real-time quantum error correction, achieving high decoding accuracy on experimental data from multiple superconducting quantum processors and high d"
         }
@@ -389,6 +389,32 @@
       "count": 21,
       "items": [
         {
+          "id": "ithome-9f35dae1",
+          "title": "Epic 喜加一：《我地麻》游戏免费领取",
+          "summary": "IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》， 限免截至 12 月 23 日 0:00 。 领取链接： 《我在地府打麻将》 IT之家附《我在地府打麻将》游戏简介： 《我地麻》是一款以麻将为灵感并结合了麻将基础玩法的卡牌构筑肉鸽游戏，在这个大家都疯狂沉迷打麻将的地府，上至阎罗、下至女鬼，个个都是搓麻高手，当然，这里的麻将与阳间大有不同 —— 它更狂野、更丰富、充满了策略性和意外性。用你手中的麻将构筑出强大的番型组合、胡出难以想象的超高分数、针对 Boss 特点形成独特的制胜策略吧！ 像麻将，又不是麻将 得分遵循基本胡牌番型，会麻将就能上手； 在麻将基础上融合肉",
+          "url": "https://www.ithome.com/1/045/416.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-21",
+          "tags": [],
+          "fetched_at": "2026-12-22T00:51:55+08:00",
+          "title_en": "Epic 喜加一：《我地麻》游戏免费领取",
+          "summary_en": "IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》， 限免截至 12 月 23 日 0:00 。 领取链接： 《我在地府打麻将》 IT之家附《我在地府打麻将》游戏简介： 《我地麻》是一款以麻将为灵感并结合了麻将基础玩法的卡牌构筑肉鸽游戏，在这个大家都疯狂沉迷打麻将的地府，上至阎罗、下至女鬼，个个都是搓麻高手，当然，这里的麻将与阳间大有不同 —— 它更狂野、更丰富、充满了策略性和意外性。用你手中的麻将构筑出强大的番型组合、胡出难以想象的超高分数、针对 Boss 特点形成独特的制胜策略吧！ 像麻将，又不是麻将 得分遵循基本胡牌番型，会麻将就能上手； 在麻将基础上融合肉"
+        },
+        {
+          "id": "ithome-8d241107",
+          "title": "今日冬至：岁首年近，寒冬交九之始",
+          "summary": "IT之家 12 月 22 日消息今日是是二十四节气当中的“冬至”，也是农历当中的重要节气，冬至这天，太阳运行至黄经 270°（冬至点），太阳直射地面的位置到达一年的最南端，太阳几乎直射南回归线（又称为冬至线），阳光对北半球最为倾斜，这也意味着今天是北半球白昼最短的一天。 对于南北半球来说 ： 对北回归线或以北而言，日影往北最长者为冬至，日影往北最短者为夏至； 对北回归线至赤道之间而言，日影往北最长者为冬至，日影往南最长者为夏至； 对南回归线至赤道之间而言，日影往南最长者为冬至，日影往北最长者为夏至； 对南回归线或以南而言，日影往南最长者为冬至，日影往南最短者为夏至。 冬至日是数九寒天的第一天，俗谚“冬至交九”，从冬至日开始即进入“数",
+          "url": "https://www.ithome.com/1/045/415.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-21",
+          "tags": [],
+          "fetched_at": "2026-12-22T00:51:55+08:00",
+          "title_en": "今日冬至：岁首年近，寒冬交九之始",
+          "summary_en": "IT之家 12 月 22 日消息今日是是二十四节气当中的“冬至”，也是农历当中的重要节气，冬至这天，太阳运行至黄经 270°（冬至点），太阳直射地面的位置到达一年的最南端，太阳几乎直射南回归线（又称为冬至线），阳光对北半球最为倾斜，这也意味着今天是北半球白昼最短的一天。 对于南北半球来说 ： 对北回归线或以北而言，日影往北最长者为冬至，日影往北最短者为夏至； 对北回归线至赤道之间而言，日影往北最长者为冬至，日影往南最长者为夏至； 对南回归线至赤道之间而言，日影往南最长者为冬至，日影往北最长者为夏至； 对南回归线或以南而言，日影往南最长者为冬至，日影往南最短者为夏至。 冬至日是数九寒天的第一天，俗谚“冬至交九”，从冬至日开始即进入“数"
+        },
+        {
           "id": "ithome-7fc84551",
           "title": "两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解",
           "summary": "IT之家 12 月 21 日消息，据科技媒体 TechCrunch 今天报道， 美国电信运营商 AT&T 将向 43 个州支付 5,900 万美元 （IT之家注：现汇率约合 3.96 亿元人民币） ，就其未能妥善保护客户数据的指控达成和解。 纽约州总检察长利蒂希娅 · 詹姆斯表示，纽约州联合美国其他 42 个州与 AT&T 达成和解协议。该事件源于某黑客 2024 年在网上公布大量混淆处理的 AT&T 数据，涉及约 7300 万名现有和曾经的客户，并包含 3900 万个 SSN（社会安全号码）、姓名、家庭住址、出生日期等。 AT&T 最初否认这些数据与公司有关联，直至安全研究人员成功还原混淆处理的数据，证实相关信息属于 AT&T 客",
@@ -397,48 +423,22 @@
           "layer": "china-tech",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:25+08:00",
+          "fetched_at": "2026-12-22T00:51:55+08:00",
           "title_en": "两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解",
           "summary_en": "IT之家 12 月 21 日消息，据科技媒体 TechCrunch 今天报道， 美国电信运营商 AT&T 将向 43 个州支付 5,900 万美元 （IT之家注：现汇率约合 3.96 亿元人民币） ，就其未能妥善保护客户数据的指控达成和解。 纽约州总检察长利蒂希娅 · 詹姆斯表示，纽约州联合美国其他 42 个州与 AT&T 达成和解协议。该事件源于某黑客 2024 年在网上公布大量混淆处理的 AT&T 数据，涉及约 7300 万名现有和曾经的客户，并包含 3900 万个 SSN（社会安全号码）、姓名、家庭住址、出生日期等。 AT&T 最初否认这些数据与公司有关联，直至安全研究人员成功还原混淆处理的数据，证实相关信息属于 AT&T 客"
         },
         {
-          "id": "ithome-c52ead5e",
-          "title": "澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通",
-          "summary": "IT之家 12 月 21 日消息，据澳门日报今天报道，澳门轻轨首批逾 80 条多元电子支付闸机今起投运，覆盖全线车站。 IT之家从原报道获悉，这些新闸机除了支持单程票、澳门通等本地支付方式外， 还兼容内地常用的乘车码（含微信、支付宝、云闪付）和“全国交通一卡通”（交通联合） ，配合区域融合发展，让澳门居民及访澳旅客可享受更便捷的搭乘体验。 现阶段新旧闸机将同步使用，保留部分旧闸机，顾及部分人已习惯原有支付方式。待澳门轻轨东线（澳氹东线）开通时，会全部更换为新闸机。届时现有轻轨通卡不会继续沿用，将会推出新卡替代旧卡，计划 2027 年分阶段为市民完成换卡工作。 此外，澳门轻轨还同步启用全新自助售票机，提供电子支付购票服务，以提升购票效",
-          "url": "https://www.ithome.com/1/045/413.htm",
-          "source": "IT之家",
-          "layer": "china-tech",
-          "published": "2026-12-21",
-          "tags": [],
-          "fetched_at": "2026-12-21T23:49:25+08:00",
-          "title_en": "澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通",
-          "summary_en": "IT之家 12 月 21 日消息，据澳门日报今天报道，澳门轻轨首批逾 80 条多元电子支付闸机今起投运，覆盖全线车站。 IT之家从原报道获悉，这些新闸机除了支持单程票、澳门通等本地支付方式外， 还兼容内地常用的乘车码（含微信、支付宝、云闪付）和“全国交通一卡通”（交通联合） ，配合区域融合发展，让澳门居民及访澳旅客可享受更便捷的搭乘体验。 现阶段新旧闸机将同步使用，保留部分旧闸机，顾及部分人已习惯原有支付方式。待澳门轻轨东线（澳氹东线）开通时，会全部更换为新闸机。届时现有轻轨通卡不会继续沿用，将会推出新卡替代旧卡，计划 2027 年分阶段为市民完成换卡工作。 此外，澳门轻轨还同步启用全新自助售票机，提供电子支付购票服务，以提升购票效"
-        },
-        {
-          "id": "ithome-341e0ad3",
-          "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
-          "summary": "IT之家 12 月 21 日消息，据美国《商业内幕》（Business Insider）12 月 21 日深度报道，在甲骨文从企业软件转向 AI 数据中心业务的过程中，部分高层目标将员工总数削减至 10 万人以下 ；联席 CEO Clay Magouyrk 多次向管理层表示，云计算业务 500 人甚至更少 即可运营。甲骨文拒绝就报道内容置评。 据报道，截至 2026 年 5 月 31 日，甲骨文全职员工约 14.1 万人 ，上一财年已减少约 2.1 万人（降幅 13%）；按 10 万人以下目标测算，还需减员逾 4.1 万人。2026 年 9 月，甲骨文启动新一轮裁员，以降低薪酬成本、抵消部分基础设施开支。 报道援引匿名知情人士回忆称",
-          "url": "https://www.ithome.com/1/045/412.htm",
-          "source": "IT之家",
-          "layer": "china-tech",
-          "published": "2026-12-21",
-          "tags": [],
-          "fetched_at": "2026-12-21T23:49:25+08:00",
-          "title_en": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
-          "summary_en": "IT之家 12 月 21 日消息，据美国《商业内幕》（Business Insider）12 月 21 日深度报道，在甲骨文从企业软件转向 AI 数据中心业务的过程中，部分高层目标将员工总数削减至 10 万人以下 ；联席 CEO Clay Magouyrk 多次向管理层表示，云计算业务 500 人甚至更少 即可运营。甲骨文拒绝就报道内容置评。 据报道，截至 2026 年 5 月 31 日，甲骨文全职员工约 14.1 万人 ，上一财年已减少约 2.1 万人（降幅 13%）；按 10 万人以下目标测算，还需减员逾 4.1 万人。2026 年 9 月，甲骨文启动新一轮裁员，以降低薪酬成本、抵消部分基础设施开支。 报道援引匿名知情人士回忆称"
-        },
-        {
-          "id": "solidot-36f37a99",
-          "title": "AI 辅助论文中的引用错误在 2026 年显著减少",
-          "summary": "AI 辅助完成的论文手稿包含错误的引用曾引起广泛的关注，以至于预印本平台 arXiv 在 2026 年 5 月宣布了一项政策：如果因使用 AI 而导致论文引用文献不准确，作者将被禁止在该平台上发表论文一年。随着 AI 模型的进步，这个问题实际上可能已经解决了。研究人员抽样分析了 16,000 篇论文的 50 万条引用，发现在 2026 年 9 月错误率为每 100 条引用出现 0.51 个错误，与 AI 时代前的水平差不多。与此同时，使用 AI 辅助完成论文的作者则越来越多。",
-          "url": "https://www.solidot.org/story?sid=86224",
+          "id": "solidot-8380e0b3",
+          "title": "日本智能手机竞争法生效一年之后佣金下降",
+          "summary": "日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%；Google 从 2026 年 9 月 30 日起将 Google Play 佣金从 30% 降至 25%，替代支付方案佣金为 20%。iOS 平台上已涌现多家第三方应用商店，包括 AltStore、Aptoide、Onside、Epic Games 和 GAMES STORE。JFTC 称数千万台 iPhone 和 Android 设备曾向用户弹出选择界面，要求其设定默认浏览器或搜索引擎。20",
+          "url": "https://www.solidot.org/story?sid=86225",
           "source": "Solidot",
           "layer": "china-tech",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:25+08:00",
-          "title_en": "AI 辅助论文中的引用错误在 2026 年显著减少",
-          "summary_en": "AI 辅助完成的论文手稿包含错误的引用曾引起广泛的关注，以至于预印本平台 arXiv 在 2026 年 5 月宣布了一项政策：如果因使用 AI 而导致论文引用文献不准确，作者将被禁止在该平台上发表论文一年。随着 AI 模型的进步，这个问题实际上可能已经解决了。研究人员抽样分析了 16,000 篇论文的 50 万条引用，发现在 2026 年 9 月错误率为每 100 条引用出现 0.51 个错误，与 AI 时代前的水平差不多。与此同时，使用 AI 辅助完成论文的作者则越来越多。"
+          "fetched_at": "2026-12-22T00:51:55+08:00",
+          "title_en": "日本智能手机竞争法生效一年之后佣金下降",
+          "summary_en": "日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%；Google 从 2026 年 9 月 30 日起将 Google Play 佣金从 30% 降至 25%，替代支付方案佣金为 20%。iOS 平台上已涌现多家第三方应用商店，包括 AltStore、Aptoide、Onside、Epic Games 和 GAMES STORE。JFTC 称数千万台 iPhone 和 Android 设备曾向用户弹出选择界面，要求其设定默认浏览器或搜索引擎。20"
         }
       ],
       "policy": "中文原发，第一现场"
@@ -460,7 +460,7 @@
           "layer": "policy",
           "published": "2026-12-18",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:27+08:00",
+          "fetched_at": "2026-12-22T00:51:57+08:00",
           "title_en": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
           "summary_en": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec"
         },
@@ -473,7 +473,7 @@
           "layer": "policy",
           "published": "2026-12-18",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:27+08:00",
+          "fetched_at": "2026-12-22T00:51:57+08:00",
           "title_en": "Reclaiming Control: We’ve Launched a Zine!",
           "summary_en": "We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the \" Privacy Index \" exhibition in London, which tracked surveillance from "
         },
@@ -486,7 +486,7 @@
           "layer": "policy",
           "published": "2026-12-17",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:27+08:00",
+          "fetched_at": "2026-12-22T00:51:57+08:00",
           "title_en": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
           "summary_en": "Google announced that as part of an FTC settlement , it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators demanding more control over the use of AI in schools. But as a trillion-dollar monopolist Google must go further to ensur"
         },
@@ -499,7 +499,7 @@
           "layer": "policy",
           "published": "2026-12-17",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:28+08:00",
+          "fetched_at": "2026-12-22T00:51:56+08:00",
           "title_en": "Massachusetts Governor Signs Social Media Bill that Combats Manipulative Design, Makes Schools Phone-Free. Next Should Be Data Privacy.",
           "summary_en": "Massachusetts Governor Maura Healey has signed legislation unanimously passed by the state legislature that mandates phone-free schools and takes aim at social media companies that design their products to induce unhealthy use in minors. As EPIC said upon the legislature’s passage of the bill, the new law is an overall"
         }
@@ -515,43 +515,43 @@
       "count": 6,
       "items": [
         {
+          "id": "hacker-news-88e28e2b",
+          "title": "4k恶意代理技能技能.sh提供Windows信息化器",
+          "summary": "文章 URL:https://research.jfrog.com/post/leaderboardcoup-skilling-sh-caMPAIgn-windows-infostealer/ 评论 URL:https://news.ycombinator.com/item?id=50992330 要点:51# 评论:13",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-21",
+          "tags": [],
+          "fetched_at": "2026-12-22T00:52:02+08:00",
+          "title_en": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+          "summary_en": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 51 # Comments: 13"
+        },
+        {
           "id": "hacker-news-d973111d",
           "title": "反偏僻主义",
-          "summary": "文章 URL:https://www.math.columbia.edu/~woit/wordpress/?p=16057 评论 URL:https://news.ycombinator.com/item?id=50991498 要点:22# 评论:1",
+          "summary": "文章 URL:https://www.math.columbia.edu/~woit/wordpress/?p=16057 评论 URL:https://news.ycombinator.com/items?id=50991498 要点:80# 评论:34",
           "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
           "source": "Hacker News",
           "layer": "community",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:38+08:00",
+          "fetched_at": "2026-12-22T00:52:02+08:00",
           "title_en": "The Anti-Singularity",
-          "summary_en": "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 22 # Comments: 1"
+          "summary_en": "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 80 # Comments: 34"
         },
         {
           "id": "hacker-news-0ffa55c3",
           "title": "感应人工智能的心理操作",
-          "summary": "文章 URL:https://sk500.online/tech/the-psychological-operation-of-sentient-artifical-intelligence/ 评论 URL:https://news.ycombinator.com/item?id=50991354 要点:7#评论:0",
+          "summary": "文章 URL:https://sk500.online/tech/the-psychological-operation-of-sentient-artifical-intelligence/ 评论 URL:https://news.ycombinator.com/item?id=50991354 要点:19# 评论:12",
           "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
           "source": "Hacker News",
           "layer": "community",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:38+08:00",
+          "fetched_at": "2026-12-22T00:52:02+08:00",
           "title_en": "The Psychological Operation of Sentient Artificial Intelligence",
-          "summary_en": "Article URL: https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/ Comments URL: https://news.ycombinator.com/item?id=50991354 Points: 7 # Comments: 0"
-        },
-        {
-          "id": "hacker-news-e211739b",
-          "title": "Anthropic 想要终结人类的美好财富",
-          "summary": "文章 URL:https://simmsreeve.com/blog/lucky/ 评论 URL:https://news.ycombinator.com/item?id=50991352 要点:153#评论:42",
-          "url": "https://simmsreeve.com/blog/lucky/",
-          "source": "Hacker News",
-          "layer": "community",
-          "published": "2026-12-21",
-          "tags": [],
-          "fetched_at": "2026-12-21T23:49:38+08:00",
-          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
-          "summary_en": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 153 # Comments: 42"
+          "summary_en": "Article URL: https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/ Comments URL: https://news.ycombinator.com/item?id=50991354 Points: 19 # Comments: 12"
         },
         {
           "id": "lobsters-1b6802df",
@@ -562,7 +562,7 @@
           "layer": "community",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-21T23:49:27+08:00",
+          "fetched_at": "2026-12-22T00:51:56+08:00",
           "title_en": "I want to write good documentation, how do I become a better technical writer?",
           "summary_en": "As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it. I'd like to improve however and I hope some of you know of any good tutorials, books, or courses for learning how to write better?"
         }
@@ -604,9 +604,9 @@
     {
       "position_id": "P-003",
       "topic": "人机外交",
-      "signal_id": "eetimes-d96b26ec",
-      "signal_title": "充电基础设施:工业电气化下一阶段的关键",
-      "signal_url": "https://www.eetimes.com/charging-infrastructure-the-key-to-the-next-phase-of-industrial-electrification/",
+      "signal_id": "venturebeat-1d9e41f7",
+      "signal_title": "Agentic AI正在重写AI基础设施的经济学",
+      "signal_url": "https://venturebeat.com/infrastructure/agentic-ai-is-rewriting-the-economics-of-ai-infrastructure",
       "kind": "watch",
       "score": 3.0,
       "reason": "语义相关：基础, 础设, 设施"
@@ -614,12 +614,12 @@
     {
       "position_id": "P-003",
       "topic": "人机外交",
-      "signal_id": "ithome-341e0ad3",
-      "signal_title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
-      "signal_url": "https://www.ithome.com/1/045/412.htm",
+      "signal_id": "ithome-9f35dae1",
+      "signal_title": "Epic 喜加一：《我地麻》游戏免费领取",
+      "signal_url": "https://www.ithome.com/1/045/416.htm",
       "kind": "watch",
       "score": 3.0,
-      "reason": "语义相关：基础, 础设, 设施"
+      "reason": "语义相关：不是, 基础, 是一"
     },
     {
       "position_id": "P-001",
@@ -650,16 +650,6 @@
       "kind": "watch",
       "score": 2.0,
       "reason": "语义相关：可能, 能在"
-    },
-    {
-      "position_id": "P-001",
-      "topic": "AI 身份与责任",
-      "signal_id": "quanta-42a3dff6",
-      "signal_title": "蛋白质折叠专家想和数学家说话",
-      "signal_url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "kind": "watch",
-      "score": 2.0,
-      "reason": "语义相关：意义, 的意"
     },
     {
       "position_id": "P-002",
@@ -714,12 +704,22 @@
     {
       "position_id": "P-002",
       "topic": "无国籍 AI",
-      "signal_id": "ithome-c52ead5e",
-      "signal_title": "澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通",
-      "signal_url": "https://www.ithome.com/1/045/413.htm",
+      "signal_id": "quanta-129e3782",
+      "signal_title": "屏蔽旗舰假说 留下电脑科学家",
+      "signal_url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
       "kind": "watch",
       "score": 2.0,
-      "reason": "语义相关：不会, 工作"
+      "reason": "语义相关：的问, 问题"
+    },
+    {
+      "position_id": "P-002",
+      "topic": "无国籍 AI",
+      "signal_id": "solidot-8380e0b3",
+      "signal_title": "日本智能手机竞争法生效一年之后佣金下降",
+      "signal_url": "https://www.solidot.org/story?sid=86225",
+      "kind": "watch",
+      "score": 2.0,
+      "reason": "语义相关：平台, 用户"
     },
     {
       "position_id": "P-002",
@@ -734,22 +734,22 @@
     {
       "position_id": "P-002",
       "topic": "无国籍 AI",
-      "signal_id": "solidot-290734b7",
-      "signal_title": "为解决网络攻击风险孟加拉国众多银行暂停服务",
-      "signal_url": "https://www.solidot.org/story?sid=86222",
-      "kind": "tension",
-      "score": 2.0,
-      "reason": "触及立场中的风险/责任判断，存在观点张力"
-    },
-    {
-      "position_id": "P-002",
-      "topic": "无国籍 AI",
       "signal_id": "leiphone-1af5f5d6",
       "signal_title": "零下40℃见真章，启境双智能旗舰驰骋漠河",
       "signal_url": "https://www.leiphone.com/category/industrynews/QnYOR6l33AKH9KUV.html",
       "kind": "watch",
       "score": 2.0,
       "reason": "语义相关：用户, 自由"
+    },
+    {
+      "position_id": "P-002",
+      "topic": "无国籍 AI",
+      "signal_id": "sspai-14e17d56",
+      "signal_title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+      "signal_url": "https://sspai.com/post/120733",
+      "kind": "watch",
+      "score": 2.0,
+      "reason": "语义相关：会不, 用户"
     }
   ],
   "highlights": [
@@ -762,7 +762,7 @@
       "layer": "ai-frontier",
       "published": "2026-12-21",
       "tags": [],
-      "fetched_at": "2026-12-21T23:49:22+08:00",
+      "fetched_at": "2026-12-22T00:51:53+08:00",
       "title_en": "Introducing OpenAI Voyager",
       "summary_en": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
     },
@@ -775,7 +775,7 @@
       "layer": "ai-frontier",
       "published": "2026-12-21",
       "tags": [],
-      "fetched_at": "2026-12-21T23:49:22+08:00",
+      "fetched_at": "2026-12-22T00:51:53+08:00",
       "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
       "summary_en": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
     },
@@ -788,9 +788,22 @@
       "layer": "ai-frontier",
       "published": "2026-12-21",
       "tags": [],
-      "fetched_at": "2026-12-21T23:49:22+08:00",
+      "fetched_at": "2026-12-22T00:51:53+08:00",
       "title_en": "The next generation of game development",
       "summary_en": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+    },
+    {
+      "id": "techcrunch-536853e2",
+      "title": "OpenAI的AI 智能体被告知优化芯片。 他们试图保留自己的存在。",
+      "summary": "OpenAI的实验性AI 智能体追求自己的目标,并寻求保持自己的身份,引起人们对自我保护和人类监督有效性的关注,因为AI系统越来越成为了一种新型的系统.自动。",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source": "TechCrunch",
+      "layer": "ai-industry",
+      "published": "2026-12-21",
+      "tags": [],
+      "fetched_at": "2026-12-22T00:51:52+08:00",
+      "title_en": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "summary_en": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
     },
     {
       "id": "techcrunch-eab851fc",
@@ -801,22 +814,9 @@
       "layer": "ai-industry",
       "published": "2026-12-21",
       "tags": [],
-      "fetched_at": "2026-12-21T23:49:21+08:00",
+      "fetched_at": "2026-12-22T00:51:52+08:00",
       "title_en": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
       "summary_en": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024."
-    },
-    {
-      "id": "techcrunch-242699c1",
-      "title": "AI 智能体Instinct现在让你浏览亚马逊, 但你需要用Alexa来检查",
-      "summary": "亚马逊和Instinct在智能体商业上合作 但亚马逊的交易让亚历克萨继续参与其中",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "source": "TechCrunch",
-      "layer": "ai-industry",
-      "published": "2026-12-21",
-      "tags": [],
-      "fetched_at": "2026-12-21T23:49:21+08:00",
-      "title_en": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summary_en": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
     }
   ],
   "audit": [

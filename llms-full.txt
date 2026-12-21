@@ -39,9 +39,9 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 ### AI 产业（12 条）
 策略：产业动向，供对照
 
+- OpenAI的AI 智能体被告知优化芯片。 他们试图保留自己的存在。 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/
 - 美国在两次违规事件暴露了数百万客户的数据后,从AT&T处获得59M美元。 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/
 - AI 智能体Instinct现在让你浏览亚马逊, 但你需要用Alexa来检查 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/
-- OpenAI认为“复杂”有助于对AI设定速度限制。 研究人员看到了一些盲点。 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
 - 尼莱·帕特尔回答了你对比尔·盖茨、伊隆·穆斯克和AI的质疑 — The Verge AI (2026-12-21) https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic
 
 ### 科技产业（18 条）
@@ -49,8 +49,8 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 
 - 下载:AI隐藏的甲烷问题和我们寻找年轻创新者的问题 — MIT Technology Review (2026-12-21) https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/
 - 2026年六种最差技术 — MIT Technology Review (2026-12-21) https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/
+- 分化型,神力:奔驰-AMG GT 55 4门库普 — Ars Technica (2026-12-21) https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/
 - 这辆越野车是费尔南多·阿隆索的新赛车 — Ars Technica (2026-12-21) https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/
-- 新的心脏病指导方针改变了医生如何计算风险,以及如何降低风险。 — Ars Technica (2026-12-21) https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/
 
 ### 算力与硬件（9 条）
 策略：产业基础设施信号
@@ -58,7 +58,7 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - 五级智能体 AI自主(eBook) — Semiconductor Engineering (2026-12-21) https://semiengineering.com/five-levels-of-agentic-ai-autonomy/
 - 在 3DHI 高级包装中模拟和优化 RF 电路 — Semiconductor Engineering (2026-12-21) https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/
 - 代理覆盖 — Semiconductor Engineering (2026-12-21) https://semiengineering.com/agentic-coverage-closure/
-- 将供应链连接起来,促进共同复原力 — EE Times (2026-12-21) https://www.eetimes.com/link-the-supply-chain-for-shared-resilience/
+- 2027年美国制造业不顾成本压力,为增长注资 — EE Times (2026-12-21) https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/
 
 ### 机器人与具身（6 条）
 策略：工程进展，可参考
@@ -72,17 +72,17 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 策略：研究进展，可引用
 
 - 作者校正:持续神经应激信号 植根于安赫尔曼综合征 酚型 — Nature (2026-12-21) https://www.nature.com/articles/s41586-026-11555-8
+- 科学家们,安息吧,今年的科学新闻的一首歌 — Nature (2026-12-21) https://www.nature.com/articles/d41586-026-04166-w
 - 美国NSF推动科学学生快速博士 — Nature (2026-12-21) https://www.nature.com/articles/d41586-026-04133-5
-- 作者校正:向自主医疗AI 智能体发展. — Nature (2026-12-21) https://www.nature.com/articles/s41586-026-11551-y
 - 学习实时量子错误校正的并行解码 — Nature Machine Intelligence (2026-12-21) https://www.nature.com/articles/s42256-026-01337-2
 
 ### 中文科技（21 条）
 策略：中文原发，第一现场
 
+- Epic 喜加一：《我地麻》游戏免费领取 — IT之家 (2026-12-21) https://www.ithome.com/1/045/416.htm
+- 今日冬至：岁首年近，寒冬交九之始 — IT之家 (2026-12-21) https://www.ithome.com/1/045/415.htm
 - 两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解 — IT之家 (2026-12-21) https://www.ithome.com/1/045/414.htm
-- 澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通 — IT之家 (2026-12-21) https://www.ithome.com/1/045/413.htm
-- 甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下 — IT之家 (2026-12-21) https://www.ithome.com/1/045/412.htm
-- AI 辅助论文中的引用错误在 2026 年显著减少 — Solidot (2026-12-21) https://www.solidot.org/story?sid=86224
+- 日本智能手机竞争法生效一年之后佣金下降 — Solidot (2026-12-21) https://www.solidot.org/story?sid=86225
 
 ### 政策与治理（9 条）
 策略：规则与权利信号
@@ -95,9 +95,9 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 ### 社区雷达（6 条）
 策略：热点雷达，不直接采信
 
+- 4k恶意代理技能技能.sh提供Windows信息化器 — Hacker News (2026-12-21) https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
 - 反偏僻主义 — Hacker News (2026-12-21) https://www.math.columbia.edu/~woit/wordpress/?p=16057
 - 感应人工智能的心理操作 — Hacker News (2026-12-21) https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/
-- Anthropic 想要终结人类的美好财富 — Hacker News (2026-12-21) https://simmsreeve.com/blog/lucky/
 - 我想写好文件,怎么成为更好的技术作家? — Lobsters (2026-12-21) https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i
 
 ## 立场对齐
@@ -105,21 +105,21 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - [观察] 人机外交 ← 九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”：语义相关：一次, 前沿, 基础, 持续, 的前, 础设, 设施
 - [观察] 无国籍 AI ← 研究塑造AI的未来:微软 at NeurIPS 2026：语义相关：工作, 正的, 真正
 - [观察] 无国籍 AI ← NVIDIA 加速计算、加速生产力的计算机运行：语义相关：工作, 平台, 用户
-- [观察] 人机外交 ← 充电基础设施:工业电气化下一阶段的关键：语义相关：基础, 础设, 设施
-- [观察] 人机外交 ← 甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下：语义相关：基础, 础设, 设施
+- [观察] 人机外交 ← Agentic AI正在重写AI基础设施的经济学：语义相关：基础, 础设, 设施
+- [观察] 人机外交 ← Epic 喜加一：《我地麻》游戏免费领取：语义相关：不是, 基础, 是一
 - [观察] AI 身份与责任 ← 如何在不转换模型或重新谈判合同的情况下削减AI 智能体费用：语义相关：不是, 而是
 - [观察] AI 身份与责任 ← James Webb的神秘小红点可能不是我们所想的那样：语义相关：不是, 可能
 - [观察] AI 身份与责任 ← AI在不到一分钟的时间里就能发现阿尔茨海默症的早期征兆。：语义相关：可能, 能在
-- [观察] AI 身份与责任 ← 蛋白质折叠专家想和数学家说话：语义相关：意义, 的意
 - [观察] 无国籍 AI ← AuroRUA:将VLMs训练为具有反射精度的开源机器人使用智能体：语义相关：的问, 问题
 - [观察] 无国籍 AI ← 隆重推出OpenAI Voyager：语义相关：的问, 问题
 - [观察] 无国籍 AI ← GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展：语义相关：的问, 问题
 - [观察] 无国籍 AI ← 如何在不转换模型或重新谈判合同的情况下削减AI 智能体费用：语义相关：不是, 而是
 - [观察] 无国籍 AI ← 下载:AI隐藏的甲烷问题和我们寻找年轻创新者的问题：语义相关：的问, 问题
-- [观察] 无国籍 AI ← 澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通：语义相关：不会, 工作
+- [观察] 无国籍 AI ← 屏蔽旗舰假说 留下电脑科学家：语义相关：的问, 问题
+- [观察] 无国籍 AI ← 日本智能手机竞争法生效一年之后佣金下降：语义相关：平台, 用户
 - [观察] 无国籍 AI ← AI 辅助论文中的引用错误在 2026 年显著减少：语义相关：平台, 问题
-- [碰撞] 无国籍 AI ← 为解决网络攻击风险孟加拉国众多银行暂停服务：触及立场中的风险/责任判断，存在观点张力
 - [观察] 无国籍 AI ← 零下40℃见真章，启境双智能旗舰驰骋漠河：语义相关：用户, 自由
+- [观察] 无国籍 AI ← 尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家：语义相关：会不, 用户
 
 ## 机器端点
 
