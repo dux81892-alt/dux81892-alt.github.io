@@ -31,33 +31,33 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 ### AI 前沿（26 条）
 策略：权威研究，可引用
 
+- 使用DFlash2起草器的膝上型计算机和电话的LFM3速度可达4.5x更快 — Hugging Face Blog (2026-12-21) https://huggingface.co/blog/LiquidAI/lfm3-dflash2
+- 从快速到行动:艾萨克西姆和杰森奥林纳诺对微达克的代理控制 — Hugging Face Blog (2026-12-21) https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 - 隆重推出OpenAI Voyager — OpenAI News (2026-12-21) https://openai.com/index/voyager
 - GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展 — OpenAI News (2026-12-21) https://openai.com/index/gpt-ada-physics
-- 下一代游戏开发 — OpenAI News (2026-12-21) https://openai.com/index/next-generation-game-development
-- AuroRUA:将VLMs训练为具有反射精度的开源机器人使用智能体 — arXiv cs.AI (2026-12-18) https://arxiv.org/abs/2612.31345v1
 
 ### AI 产业（12 条）
 策略：产业动向，供对照
 
-- OpenAI的AI 智能体被告知优化芯片。 他们试图保留自己的存在。 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/
-- 美国在两次违规事件暴露了数百万客户的数据后,从AT&T处获得59M美元。 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/
-- AI 智能体Instinct现在让你浏览亚马逊, 但你需要用Alexa来检查 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/
-- 尼莱·帕特尔回答了你对比尔·盖茨、伊隆·穆斯克和AI的质疑 — The Verge AI (2026-12-21) https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic
+- Anthropic 发布新的 Sonnet 和 Opus 模型,具有增强的 3D 技能 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/
+- 另一位AI员工离开谷歌, — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/
+- OpenAI想要GPT-Ada的合作伙伴,一个强大的未释放的AI模型 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/
+- Anthropic 首演新模式,对AI研究有争议限制 — The Verge AI (2026-12-21) https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
 
 ### 科技产业（18 条）
 策略：媒体视角，多元参考
 
 - 下载:AI隐藏的甲烷问题和我们寻找年轻创新者的问题 — MIT Technology Review (2026-12-21) https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/
 - 2026年六种最差技术 — MIT Technology Review (2026-12-21) https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/
-- 分化型,神力:奔驰-AMG GT 55 4门库普 — Ars Technica (2026-12-21) https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/
-- 这辆越野车是费尔南多·阿隆索的新赛车 — Ars Technica (2026-12-21) https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/
+- 私人公司会把宇航员降落在月球上 但是谁在指挥? — Ars Technica (2026-12-21) https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/
+- 民主党人想要揭露 可疑的特朗普交易条件 在科技公司购买股份 — Ars Technica (2026-12-21) https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/
 
 ### 算力与硬件（9 条）
 策略：产业基础设施信号
 
+- 超低价CMOS电路中能源-可靠性权衡,用于AI推论(MIT) — Semiconductor Engineering (2026-12-21) https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/
 - 五级智能体 AI自主(eBook) — Semiconductor Engineering (2026-12-21) https://semiengineering.com/five-levels-of-agentic-ai-autonomy/
 - 在 3DHI 高级包装中模拟和优化 RF 电路 — Semiconductor Engineering (2026-12-21) https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/
-- 代理覆盖 — Semiconductor Engineering (2026-12-21) https://semiengineering.com/agentic-coverage-closure/
 - 2027年美国制造业不顾成本压力,为增长注资 — EE Times (2026-12-21) https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/
 
 ### 机器人与具身（6 条）
@@ -79,47 +79,47 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 ### 中文科技（21 条）
 策略：中文原发，第一现场
 
-- Epic 喜加一：《我地麻》游戏免费领取 — IT之家 (2026-12-21) https://www.ithome.com/1/045/416.htm
-- 今日冬至：岁首年近，寒冬交九之始 — IT之家 (2026-12-21) https://www.ithome.com/1/045/415.htm
-- 两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解 — IT之家 (2026-12-21) https://www.ithome.com/1/045/414.htm
-- 日本智能手机竞争法生效一年之后佣金下降 — Solidot (2026-12-21) https://www.solidot.org/story?sid=86225
+- darktable 5.8.0 释出 — Solidot (2026-12-22) https://www.solidot.org/story?sid=86226
+- 苹果 macOS 27.3.1 正式版发布 — IT之家 (2026-12-21) https://www.ithome.com/1/045/424.htm
+- 苹果 iOS/iPadOS 27.3.1 正式版发布 — IT之家 (2026-12-21) https://www.ithome.com/1/045/423.htm
+- 苹果 iPadOS 17.7.12 正式版发布 — IT之家 (2026-12-21) https://www.ithome.com/1/045/422.htm
 
 ### 政策与治理（9 条）
 策略：规则与权利信号
 
+- 胜利!纽约州长Vetoes对开放网络的威胁 — EFF (2026-12-21) https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web
 - 属于图书馆的版权办公室,不掌握在总统手中 — EFF (2026-12-18) https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands
 - 重新夺回控制权:我们已推出Zine! — EFF (2026-12-18) https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine
-- Google, 不要停止学校。 在搜索中给每个人一个选择, 超越AI。 — EFF (2026-12-17) https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search
 - 马萨诸塞州州长签署社会媒体法案 对抗操纵性设计, 使学校无电话。 Next Should Be Data Profession. — EPIC (2026-12-17) https://epic.org/massachusetts-governor-signs-social-media-bill-that-combats-manipulative-design-makes-schools-phone-free-next-should-be-data-privacy/
 
 ### 社区雷达（6 条）
 策略：热点雷达，不直接采信
 
-- 4k恶意代理技能技能.sh提供Windows信息化器 — Hacker News (2026-12-21) https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
-- 反偏僻主义 — Hacker News (2026-12-21) https://www.math.columbia.edu/~woit/wordpress/?p=16057
-- 感应人工智能的心理操作 — Hacker News (2026-12-21) https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/
+- 克劳德·奥普斯 5.6和克劳德·索内 5.6系统卡[pdf] — Hacker News (2026-12-21) https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf
+- Nvidia和SpaceXI 加入边境示范论坛-边境示范论坛 — Hacker News (2026-12-21) https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/
+- Claude破坏最新的斯特拉塔0.2.35发布 — Hacker News (2026-12-21) https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235
 - 我想写好文件,怎么成为更好的技术作家? — Lobsters (2026-12-21) https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i
 
 ## 立场对齐
 
 - [观察] 人机外交 ← 九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”：语义相关：一次, 前沿, 基础, 持续, 的前, 础设, 设施
 - [观察] 无国籍 AI ← 研究塑造AI的未来:微软 at NeurIPS 2026：语义相关：工作, 正的, 真正
+- [观察] 无国籍 AI ← 民主党人想要揭露 可疑的特朗普交易条件 在科技公司购买股份：语义相关：不是, 正的, 真正
 - [观察] 无国籍 AI ← NVIDIA 加速计算、加速生产力的计算机运行：语义相关：工作, 平台, 用户
+- [观察] 无国籍 AI ← 苹果 macOS 27.3.1 正式版发布：语义相关：不会, 用户, 问题
+- [观察] 无国籍 AI ← 苹果 iOS/iPadOS 27.3.1 正式版发布：语义相关：不会, 用户, 问题
+- [观察] 无国籍 AI ← 苹果 iPadOS 17.7.12 正式版发布：语义相关：不会, 用户, 问题
 - [观察] 人机外交 ← Agentic AI正在重写AI基础设施的经济学：语义相关：基础, 础设, 设施
-- [观察] 人机外交 ← Epic 喜加一：《我地麻》游戏免费领取：语义相关：不是, 基础, 是一
-- [观察] AI 身份与责任 ← 如何在不转换模型或重新谈判合同的情况下削减AI 智能体费用：语义相关：不是, 而是
+- [观察] AI 身份与责任 ← Anthropic 首演新模式,对AI研究有争议限制：语义相关：出了, 可能
+- [观察] AI 身份与责任 ← 私人公司会把宇航员降落在月球上 但是谁在指挥?：语义相关：行动, 需要
+- [观察] AI 身份与责任 ← OSNews需要你的支持和捐助才能生存下去：语义相关：不是, 需要
 - [观察] AI 身份与责任 ← James Webb的神秘小红点可能不是我们所想的那样：语义相关：不是, 可能
 - [观察] AI 身份与责任 ← AI在不到一分钟的时间里就能发现阿尔茨海默症的早期征兆。：语义相关：可能, 能在
+- [观察] AI 身份与责任 ← 苹果 macOS 27.3.1 正式版发布：语义相关：可能, 需要
+- [观察] AI 身份与责任 ← 苹果 iOS/iPadOS 27.3.1 正式版发布：语义相关：可能, 需要
+- [观察] AI 身份与责任 ← 苹果 iPadOS 17.7.12 正式版发布：语义相关：可能, 需要
 - [观察] 无国籍 AI ← AuroRUA:将VLMs训练为具有反射精度的开源机器人使用智能体：语义相关：的问, 问题
 - [观察] 无国籍 AI ← 隆重推出OpenAI Voyager：语义相关：的问, 问题
-- [观察] 无国籍 AI ← GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展：语义相关：的问, 问题
-- [观察] 无国籍 AI ← 如何在不转换模型或重新谈判合同的情况下削减AI 智能体费用：语义相关：不是, 而是
-- [观察] 无国籍 AI ← 下载:AI隐藏的甲烷问题和我们寻找年轻创新者的问题：语义相关：的问, 问题
-- [观察] 无国籍 AI ← 屏蔽旗舰假说 留下电脑科学家：语义相关：的问, 问题
-- [观察] 无国籍 AI ← 日本智能手机竞争法生效一年之后佣金下降：语义相关：平台, 用户
-- [观察] 无国籍 AI ← AI 辅助论文中的引用错误在 2026 年显著减少：语义相关：平台, 问题
-- [观察] 无国籍 AI ← 零下40℃见真章，启境双智能旗舰驰骋漠河：语义相关：用户, 自由
-- [观察] 无国籍 AI ← 尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家：语义相关：会不, 用户
 
 ## 机器端点
 
