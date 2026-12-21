@@ -26,12 +26,5 @@
       <pubDate>2026-12-21</pubDate>
       <description>【需要双向常驻窗口，而非一次性提示词】人与 AI 之间需要常驻的外交信道：既让人持续理解 AI 的前沿思想，也让 AI 能读到人的立场与边界。这不是一次性 system prompt，而是可携带、可审计的基础设施。</description>
     </item>
-    <item>
-      <title>设备输入：自动同步验证：这条消息用于测试自动推送到公开站</title>
-      <link># P-095e12c19642</link>
-      <guid isPermaLink="false">AIPASS-XXXX-XXXX/P-095e12c19642</guid>
-      <pubDate>2026-12-21T21:37:02+08:00</pubDate>
-      <description>【自动同步验证：这条消息用于测试自动推送到公开站】自动同步验证：这条消息用于测试自动推送到公开站</description>
-    </item>
   </channel>
 </rss>
