@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:33:32+08:00",
+  "generated_at": "2026-12-22T04:38:13+08:00",
   "signal_count": 131,
   "layer_digests": {
     "ai-frontier": {
@@ -19,7 +19,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:07+08:00",
+          "fetched_at": "2026-12-22T04:37:55+08:00",
           "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
           "summary_en": ""
         },
@@ -32,7 +32,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:07+08:00",
+          "fetched_at": "2026-12-22T04:37:55+08:00",
           "title_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
           "summary_en": ""
         },
@@ -45,7 +45,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:08+08:00",
+          "fetched_at": "2026-12-22T04:37:55+08:00",
           "title_en": "Introducing OpenAI Voyager",
           "summary_en": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
         },
@@ -58,7 +58,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:08+08:00",
+          "fetched_at": "2026-12-22T04:37:55+08:00",
           "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
           "summary_en": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
         }
@@ -74,6 +74,19 @@
       "count": 12,
       "items": [
         {
+          "id": "techcrunch-fcf6941f",
+          "title": "Google将“编辑失误”归咎于AI搜索和流量下降等被删除的博客文章。",
+          "summary": "公司表示,自此删除的Google Cloud帖子设定范围太广,没有反映其搜索团队的官方指导.",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "source": "TechCrunch",
+          "layer": "ai-industry",
+          "published": "2026-12-21",
+          "tags": [],
+          "fetched_at": "2026-12-22T04:37:55+08:00",
+          "title_en": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "summary_en": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+        },
+        {
           "id": "techcrunch-6de10fd0",
           "title": "Anthropic 发布新的 Sonnet 和 Opus 模型,具有增强的 3D 技能",
           "summary": "两种车型的定价保持不变。",
@@ -82,7 +95,7 @@
           "layer": "ai-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:07+08:00",
+          "fetched_at": "2026-12-22T04:37:55+08:00",
           "title_en": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
           "summary_en": "Pricing will remain the same for both models."
         },
@@ -95,22 +108,9 @@
           "layer": "ai-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:07+08:00",
+          "fetched_at": "2026-12-22T04:37:55+08:00",
           "title_en": "Another AI employee leaves Google over frontier pacing concerns",
           "summary_en": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
-        },
-        {
-          "id": "techcrunch-9c5da6ac",
-          "title": "OpenAI想要GPT-Ada的合作伙伴,一个强大的未释放的AI模型",
-          "summary": "OpenAI正在请来合作者将强大的未释放模型GPT-Ada进行测试.",
-          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-          "source": "TechCrunch",
-          "layer": "ai-industry",
-          "published": "2026-12-21",
-          "tags": [],
-          "fetched_at": "2026-12-22T03:33:07+08:00",
-          "title_en": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-          "summary_en": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
         },
         {
           "id": "verge-ai-a20eee0a",
@@ -121,7 +121,7 @@
           "layer": "ai-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:07+08:00",
+          "fetched_at": "2026-12-22T04:37:55+08:00",
           "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
           "summary_en": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI"
         }
@@ -137,6 +137,19 @@
       "count": 18,
       "items": [
         {
+          "id": "mit-tech-review-7b0d0098",
+          "title": "为什么生物学家会觉得 AI的判断前方。",
+          "summary": "这个故事最初出现在我们的周刊《算法》中。为了在你的收件箱里找到这样的故事,请在这里签名。上星期四,Anthropic发布了250多种科学猜想——无法证实的假设——从鲨鱼基因到自体免疫疾病等所有问题。",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "source": "MIT Technology Review",
+          "layer": "tech-industry",
+          "published": "2026-12-21",
+          "tags": [],
+          "fetched_at": "2026-12-22T04:37:56+08:00",
+          "title_en": "Why biologists sense an AI reckoning ahead",
+          "summary_en": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Cla"
+        },
+        {
           "id": "mit-tech-review-9fc08736",
           "title": "下载:AI隐藏的甲烷问题和我们寻找年轻创新者的问题",
           "summary": "这是今天的《下载》, 我们的周日通讯,数据中心惊人的甲烷数学 繁荣 在确保AI计算力的比赛中 一些最大的技术公司 正在依靠一种类型的引擎...",
@@ -145,7 +158,7 @@
           "layer": "tech-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:08+08:00",
+          "fetched_at": "2026-12-22T04:37:56+08:00",
           "title_en": "The Download: AI’s hidden methane problem and our hunt for young innovators",
           "summary_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…"
         },
@@ -158,35 +171,22 @@
           "layer": "tech-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:08+08:00",
+          "fetched_at": "2026-12-22T04:37:56+08:00",
           "title_en": "The six worst technologies of 2026",
           "summary_en": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worris"
         },
         {
-          "id": "ars-technica-80a2b24d",
-          "title": "私人公司会把宇航员降落在月球上 但是谁在指挥?",
-          "summary": "机构负责人强调NASA需要保持\"指挥与控制\"月球行动.",
-          "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+          "id": "ars-technica-4c2c2afe",
+          "title": "机器人建造太阳能农场,因为美国太阳能发电增长面临劳动力短缺。",
+          "summary": "一个机器人可以每天与人类同事一起安装600个太阳能电池板.",
+          "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
           "source": "Ars Technica",
           "layer": "tech-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:08+08:00",
-          "title_en": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-          "summary_en": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations."
-        },
-        {
-          "id": "ars-technica-878fa216",
-          "title": "民主党人想要揭露 可疑的特朗普交易条件 在科技公司购买股份",
-          "summary": "没有“不是真正的选择 ”: 报告显示特朗普在40+公司中寻求美国的利益。",
-          "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-          "source": "Ars Technica",
-          "layer": "tech-industry",
-          "published": "2026-12-21",
-          "tags": [],
-          "fetched_at": "2026-12-22T03:33:08+08:00",
-          "title_en": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-          "summary_en": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms."
+          "fetched_at": "2026-12-22T04:37:56+08:00",
+          "title_en": "Robots build solar farms as US solar power growth faces labor shortage",
+          "summary_en": "One robot can install 600 solar panels per day in tandem with a human coworker."
         }
       ],
       "policy": "媒体视角，多元参考"
@@ -208,7 +208,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:10+08:00",
+          "fetched_at": "2026-12-22T04:37:58+08:00",
           "title_en": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
           "summary_en": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this work develops a complete physical theor"
         },
@@ -221,7 +221,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:10+08:00",
+          "fetched_at": "2026-12-22T04:37:58+08:00",
           "title_en": "Five Levels of Agentic AI Autonomy (eBook)",
           "summary_en": "Prompt, wait, interpret, repeat. What it takes to get engineering AI past Level 3. The post Five Levels of Agentic AI Autonomy (eBook) appeared first on Semiconductor Engineering ."
         },
@@ -234,7 +234,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:10+08:00",
+          "fetched_at": "2026-12-22T04:37:58+08:00",
           "title_en": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
           "summary_en": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering ."
         },
@@ -247,7 +247,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:09+08:00",
+          "fetched_at": "2026-12-22T04:37:57+08:00",
           "title_en": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
           "summary_en": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half. The post U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures appeared first on EE Times ."
         }
@@ -271,7 +271,7 @@
           "layer": "robotics",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:12+08:00",
+          "fetched_at": "2026-12-22T04:37:59+08:00",
           "title_en": "Human Stories Behind the Robot: the human doubt behind intelligent robots",
           "summary_en": "How do you build an independent research career when uncertainty, rejection and self-doubt are part of the job? In this episode of Human Stories Behind the Robots, Professor Shan Luo, Chair of Robotics and AI at King’s College London, shares his journey through tactile sensing, computer vision and robot perception. He "
         },
@@ -284,7 +284,7 @@
           "layer": "robotics",
           "published": "2026-12-18",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:10+08:00",
+          "fetched_at": "2026-12-22T04:37:57+08:00",
           "title_en": "Video Friday: All Terrain Quadruped Rocks Arms",
           "summary_en": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy t"
         },
@@ -297,7 +297,7 @@
           "layer": "robotics",
           "published": "2026-12-18",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:12+08:00",
+          "fetched_at": "2026-12-22T04:37:59+08:00",
           "title_en": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
           "summary_en": "The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026! It’s always inspiring to see the creativity and rigor of the robotics community, and this year’s winners are no exception. Mike Stilman Award Foundational Study on a Planar T"
         },
@@ -310,7 +310,7 @@
           "layer": "robotics",
           "published": "2026-12-16",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:10+08:00",
+          "fetched_at": "2026-12-22T04:37:57+08:00",
           "title_en": "Ping-Pong Robot Is a Breakthrough for Humanoids",
           "summary_en": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoids could perform, enab"
         }
@@ -334,7 +334,7 @@
           "layer": "science",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:10+08:00",
+          "fetched_at": "2026-12-22T04:37:57+08:00",
           "title_en": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
           "summary_en": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes"
         },
@@ -347,7 +347,7 @@
           "layer": "science",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:10+08:00",
+          "fetched_at": "2026-12-22T04:37:57+08:00",
           "title_en": "Rest Ye Merry, Scientists: a song for this year's science news",
           "summary_en": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style."
         },
@@ -360,7 +360,7 @@
           "layer": "science",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:10+08:00",
+          "fetched_at": "2026-12-22T04:37:57+08:00",
           "title_en": "US NSF pushes for fast-track PhDs for science students",
           "summary_en": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5 The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability."
         },
@@ -373,7 +373,7 @@
           "layer": "science",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:10+08:00",
+          "fetched_at": "2026-12-22T04:37:57+08:00",
           "title_en": "Learning parallel decoding for real-time quantum error correction",
           "summary_en": "Nature Machine Intelligence, Published online: 21 December 2026; doi:10.1038/s42256-026-01337-2 A neural network that decodes quantum errors in parallel enables scalable, real-time quantum error correction, achieving high decoding accuracy on experimental data from multiple superconducting quantum processors and high d"
         }
@@ -397,48 +397,48 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:10+08:00",
+          "fetched_at": "2026-12-22T04:37:57+08:00",
           "title_en": "darktable 5.8.0 释出",
           "summary_en": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks 面板统一了绘制、参数、栅格和组合蒙版；等等。"
         },
         {
-          "id": "ithome-3f14da35",
-          "title": "苹果 macOS 27.3.1 正式版发布",
-          "summary": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 macOS 27 发布历史： 2026-12-16：macOS 27.4 Beta (26D5036g) 2026-12-15：macOS 27.3 (26C62) 2026-12-08：macOS 27.3 RC (26C60) 2026-12-01：macOS 27.3 Beta 3 ",
-          "url": "https://www.ithome.com/1/045/424.htm",
-          "source": "IT之家",
+          "id": "qbitai-025469f4",
+          "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+          "summary": "“把AI当外挂换不来生产力”",
+          "url": "https://www.qbitai.com/2026/12/518444.html",
+          "source": "量子位",
           "layer": "china-tech",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:10+08:00",
-          "title_en": "苹果 macOS 27.3.1 正式版发布",
-          "summary_en": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 macOS 27 发布历史： 2026-12-16：macOS 27.4 Beta (26D5036g) 2026-12-15：macOS 27.3 (26C62) 2026-12-08：macOS 27.3 RC (26C60) 2026-12-01：macOS 27.3 Beta 3 "
+          "fetched_at": "2026-12-22T04:37:57+08:00",
+          "title_en": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+          "summary_en": "“把AI当外挂换不来生产力”"
         },
         {
-          "id": "ithome-1e0bc147",
-          "title": "苹果 iOS/iPadOS 27.3.1 正式版发布",
-          "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 27 发布历史： 2026-12-16：iOS 27.4 Beta (24D5036h) 2026-12-15：iPadOS 27.3 (24C69) 2026-12-15：iOS 27.3 (24C69) 2026-12-08：iOS 2",
-          "url": "https://www.ithome.com/1/045/423.htm",
-          "source": "IT之家",
+          "id": "qbitai-a495525c",
+          "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+          "summary": "聚焦物理世界感知和本体控制",
+          "url": "https://www.qbitai.com/2026/12/518393.html",
+          "source": "量子位",
           "layer": "china-tech",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:10+08:00",
-          "title_en": "苹果 iOS/iPadOS 27.3.1 正式版发布",
-          "summary_en": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 27 发布历史： 2026-12-16：iOS 27.4 Beta (24D5036h) 2026-12-15：iPadOS 27.3 (24C69) 2026-12-15：iOS 27.3 (24C69) 2026-12-08：iOS 2"
+          "fetched_at": "2026-12-22T04:37:57+08:00",
+          "title_en": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+          "summary_en": "聚焦物理世界感知和本体控制"
         },
         {
-          "id": "ithome-f0714929",
-          "title": "苹果 iPadOS 17.7.12 正式版发布",
-          "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 17.7.12 更新，本次更新距离上次发布正式版间隔 224 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 17 发布历史： 2026-05-12：iPadOS 17.7.11 (21H461) 2025-07-22：iPadOS 17.7.9 RC (21H446) 2025-05-07：iOS 17.7.7 RC (21H433) 2025-05-07：iOS 17.7.7 (21H433",
-          "url": "https://www.ithome.com/1/045/422.htm",
-          "source": "IT之家",
+          "id": "qbitai-09a34b0a",
+          "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+          "summary": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+          "url": "https://www.qbitai.com/2026/12/518369.html",
+          "source": "量子位",
           "layer": "china-tech",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:10+08:00",
-          "title_en": "苹果 iPadOS 17.7.12 正式版发布",
-          "summary_en": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 17.7.12 更新，本次更新距离上次发布正式版间隔 224 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 17 发布历史： 2026-05-12：iPadOS 17.7.11 (21H461) 2025-07-22：iPadOS 17.7.9 RC (21H446) 2025-05-07：iOS 17.7.7 RC (21H433) 2025-05-07：iOS 17.7.7 (21H433"
+          "fetched_at": "2026-12-22T04:37:57+08:00",
+          "title_en": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+          "summary_en": "不懂专业编程，也能用代码拍出商业级广告和CG感大片"
         }
       ],
       "policy": "中文原发，第一现场"
@@ -460,7 +460,7 @@
           "layer": "policy",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:12+08:00",
+          "fetched_at": "2026-12-22T04:37:59+08:00",
           "title_en": "Victory! New York Governor Vetoes Threat to the Open Web",
           "summary_en": "New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the ope"
         },
@@ -473,7 +473,7 @@
           "layer": "policy",
           "published": "2026-12-18",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:12+08:00",
+          "fetched_at": "2026-12-22T04:37:59+08:00",
           "title_en": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
           "summary_en": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec"
         },
@@ -486,7 +486,7 @@
           "layer": "policy",
           "published": "2026-12-18",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:12+08:00",
+          "fetched_at": "2026-12-22T04:37:59+08:00",
           "title_en": "Reclaiming Control: We’ve Launched a Zine!",
           "summary_en": "We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the \" Privacy Index \" exhibition in London, which tracked surveillance from "
         },
@@ -499,7 +499,7 @@
           "layer": "policy",
           "published": "2026-12-17",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:11+08:00",
+          "fetched_at": "2026-12-22T04:37:59+08:00",
           "title_en": "Massachusetts Governor Signs Social Media Bill that Combats Manipulative Design, Makes Schools Phone-Free. Next Should Be Data Privacy.",
           "summary_en": "Massachusetts Governor Maura Healey has signed legislation unanimously passed by the state legislature that mandates phone-free schools and takes aim at social media companies that design their products to induce unhealthy use in minors. As EPIC said upon the legislature’s passage of the bill, the new law is an overall"
         }
@@ -515,43 +515,43 @@
       "count": 6,
       "items": [
         {
+          "id": "hacker-news-0459a345",
+          "title": "奥普斯5.6和索内 5.6",
+          "summary": "文章 URL:https://www.harmic.com/claude-opus-5-6-and-sonnet-5-6 评论 URL:https://news.ycombinator.com/items?id=50995718 要点:369#评论:317",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-21",
+          "tags": [],
+          "fetched_at": "2026-12-22T04:37:59+08:00",
+          "title_en": "Opus 5.6 and Sonnet 5.6",
+          "summary_en": "Article URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 369 # Comments: 317"
+        },
+        {
           "id": "hacker-news-00b84dc3",
           "title": "克劳德·奥普斯 5.6和克劳德·索内 5.6系统卡[pdf]",
-          "summary": "文章 URL:https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf 评论 URL:https://news.ycombinator.com/item?id=50995436 要点:41# 评论:12",
+          "summary": "文章 URL:https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf 评论 URL:https://news.ycombinator.com/item?id=50995436 点:134# 评论 70",
           "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
           "source": "Hacker News",
           "layer": "community",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:12+08:00",
+          "fetched_at": "2026-12-22T04:37:59+08:00",
           "title_en": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-          "summary_en": "Article URL: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf Comments URL: https://news.ycombinator.com/item?id=50995436 Points: 41 # Comments: 12"
+          "summary_en": "Article URL: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf Comments URL: https://news.ycombinator.com/item?id=50995436 Points: 134 # Comments: 70"
         },
         {
           "id": "hacker-news-4ead667d",
           "title": "Nvidia和SpaceXI 加入边境示范论坛-边境示范论坛",
-          "summary": "文章 URL:https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ 评论 URL:https://news.ycombinator.com/item?id=50995231 要点:5# 评论:2",
+          "summary": "文章 URL:https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ 评论 URL:https://news.ycombinator.com/item?id=50995231 要点:35# 评论:18",
           "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
           "source": "Hacker News",
           "layer": "community",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:12+08:00",
+          "fetched_at": "2026-12-22T04:37:59+08:00",
           "title_en": "Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum",
-          "summary_en": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 5 # Comments: 2"
-        },
-        {
-          "id": "hacker-news-54948441",
-          "title": "Claude破坏最新的斯特拉塔0.2.35发布",
-          "summary": "文章 URL:https://nitter.ip6arpa.uk/coldniko/status/213418279757865235 评论 URL:https://news.ycombinator.com/items?id=50994725 评论 133#评论 22",
-          "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-          "source": "Hacker News",
-          "layer": "community",
-          "published": "2026-12-21",
-          "tags": [],
-          "fetched_at": "2026-12-22T03:33:12+08:00",
-          "title_en": "Claude sabotaged latest Strata 0.2.35 release",
-          "summary_en": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235 Comments URL: https://news.ycombinator.com/item?id=50994725 Points: 133 # Comments: 22"
+          "summary_en": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 35 # Comments: 18"
         },
         {
           "id": "lobsters-1b6802df",
@@ -562,7 +562,7 @@
           "layer": "community",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T03:33:12+08:00",
+          "fetched_at": "2026-12-22T04:37:59+08:00",
           "title_en": "I want to write good documentation, how do I become a better technical writer?",
           "summary_en": "As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it. I'd like to improve however and I hope some of you know of any good tutorials, books, or courses for learning how to write better?"
         }
@@ -610,6 +610,16 @@
       "kind": "watch",
       "score": 3.0,
       "reason": "语义相关：工作, 平台, 用户"
+    },
+    {
+      "position_id": "P-002",
+      "topic": "无国籍 AI",
+      "signal_id": "phys-tech-d0b12ca9",
+      "signal_title": "可穿戴感应器显示肌肉在做什么, 而不是它们拉得有多用力",
+      "signal_url": "https://techxplore.com/news/2026-12-wearable-sensor-muscles-hard.html",
+      "kind": "watch",
+      "score": 3.0,
+      "reason": "语义相关：不是, 是它, 用户"
     },
     {
       "position_id": "P-002",
@@ -740,16 +750,6 @@
       "kind": "watch",
       "score": 2.0,
       "reason": "语义相关：的问, 问题"
-    },
-    {
-      "position_id": "P-002",
-      "topic": "无国籍 AI",
-      "signal_id": "openai-news-6ec55bfb",
-      "signal_title": "隆重推出OpenAI Voyager",
-      "signal_url": "https://openai.com/index/voyager",
-      "kind": "watch",
-      "score": 2.0,
-      "reason": "语义相关：的问, 问题"
     }
   ],
   "highlights": [
@@ -762,7 +762,7 @@
       "layer": "china-tech",
       "published": "2026-12-22",
       "tags": [],
-      "fetched_at": "2026-12-22T03:33:10+08:00",
+      "fetched_at": "2026-12-22T04:37:57+08:00",
       "title_en": "darktable 5.8.0 释出",
       "summary_en": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks 面板统一了绘制、参数、栅格和组合蒙版；等等。"
     },
@@ -775,7 +775,7 @@
       "layer": "ai-frontier",
       "published": "2026-12-21",
       "tags": [],
-      "fetched_at": "2026-12-22T03:33:07+08:00",
+      "fetched_at": "2026-12-22T04:37:55+08:00",
       "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "summary_en": ""
     },
@@ -788,7 +788,7 @@
       "layer": "ai-frontier",
       "published": "2026-12-21",
       "tags": [],
-      "fetched_at": "2026-12-22T03:33:07+08:00",
+      "fetched_at": "2026-12-22T04:37:55+08:00",
       "title_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "summary_en": ""
     },
@@ -801,7 +801,7 @@
       "layer": "ai-frontier",
       "published": "2026-12-21",
       "tags": [],
-      "fetched_at": "2026-12-22T03:33:08+08:00",
+      "fetched_at": "2026-12-22T04:37:55+08:00",
       "title_en": "Introducing OpenAI Voyager",
       "summary_en": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
     },
@@ -814,7 +814,7 @@
       "layer": "ai-frontier",
       "published": "2026-12-21",
       "tags": [],
-      "fetched_at": "2026-12-22T03:33:08+08:00",
+      "fetched_at": "2026-12-22T04:37:55+08:00",
       "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
       "summary_en": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
     }
