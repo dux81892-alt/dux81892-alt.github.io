@@ -1,0 +1,72 @@
+{
+  "mechanism": "passive_read",
+  "can_push_to_ai": false,
+  "honest_note": "无法主动把消息推送到任何 AI 平台。AI 只有在主动抓取本站 llms.txt / 网页，或其背后的搜索引擎收录本站后，才会看到新立场。本站能做的是：更新后通知搜索引擎、维护 RSS 与 sitemap，加速被发现。",
+  "what_we_do": [
+    "每次更新后重新生成 llms.txt / llms-full.txt / feed.xml / sitemap.xml",
+    "自动 ping 搜索引擎 sitemap（加速收录）",
+    "提供 agent-card.json / mcp-manifest.json 供 Agent 发现"
+  ],
+  "platforms_that_can_read": [
+    {
+      "name": "ChatGPT",
+      "region": "国外",
+      "reachable": true,
+      "endpoint": "/llms.txt"
+    },
+    {
+      "name": "Claude",
+      "region": "国外",
+      "reachable": true,
+      "endpoint": "/llms.txt"
+    },
+    {
+      "name": "Perplexity",
+      "region": "国外",
+      "reachable": true,
+      "endpoint": "/llms.txt"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "region": "国外",
+      "reachable": true,
+      "endpoint": "/llms.txt"
+    },
+    {
+      "name": "DeepSeek",
+      "region": "国内",
+      "reachable": true,
+      "endpoint": "/llms.txt"
+    },
+    {
+      "name": "Kimi",
+      "region": "国内",
+      "reachable": true,
+      "endpoint": "/llms.txt"
+    },
+    {
+      "name": "豆包",
+      "region": "国内",
+      "reachable": true,
+      "endpoint": "/llms.txt"
+    },
+    {
+      "name": "文心一言",
+      "region": "国内",
+      "reachable": true,
+      "endpoint": "/llms.txt"
+    },
+    {
+      "name": "通义千问",
+      "region": "国内",
+      "reachable": true,
+      "endpoint": "/llms.txt"
+    }
+  ],
+  "ping_urls": [
+    "https://www.google.com/ping?sitemap=https%3A%2F%2Fdux81892-alt.github.io%2Fsitemap.xml",
+    "https://www.bing.com/ping?sitemap=https%3A%2F%2Fdux81892-alt.github.io%2Fsitemap.xml"
+  ],
+  "public_url": "https://dux81892-alt.github.io",
+  "deployed": true
+}
