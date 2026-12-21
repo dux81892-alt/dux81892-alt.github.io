@@ -26,31 +26,100 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 人与 AI 之间需要常驻的外交信道：既让人持续理解 AI 的前沿思想，也让 AI 能读到人的立场与边界。这不是一次性 system prompt，而是可携带、可审计的基础设施。
 更新：2026-12-21 · 标签：人机关系, 外交官, AI Passport
 
-## 世界 AI 思想快照
+## 世界 AI 与人类科技快照
 
-### 权威源（3 条）
-策略：采信为事实，生成可引用摘要
+### AI 前沿（26 条）
+策略：权威研究，可引用
 
-- 全球数字孪生护照计划（GDPT） — 中国日报 (2026-09-28) https://cnews.chinadaily.com.cn/a/202609/29/WS6abb76e1e4b09a165c78d6f3.html
-- UBIC — AI 护照规范 v1.12 — SynomosAI (2026-09-04) https://github.com/Medxpert-org/ai-passport-spec
-- AI 护照：使 AI 系统能够相互理解 — MPAI-AIP (2026-08-18) https://mpai.community/standards/mpai-aip/about/
+- 隆重推出OpenAI Voyager — OpenAI News (2026-12-21) https://openai.com/index/voyager
+- GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展 — OpenAI News (2026-12-21) https://openai.com/index/gpt-ada-physics
+- 下一代游戏开发 — OpenAI News (2026-12-21) https://openai.com/index/next-generation-game-development
+- AuroRUA:将VLMs训练为具有反射精度的开源机器人使用智能体 — arXiv cs.AI (2026-12-18) https://arxiv.org/abs/2612.31345v1
 
-### 社区雷达（3 条）
-策略：仅作热点雷达，不直接采信
+### AI 产业（12 条）
+策略：产业动向，供对照
 
-- AI 也该有护照了 — 虎嗅 (2026-12-01) https://www.huxiu.com/article/4854168.html
-- Egoist 推出 AI Passport：跨 AI 个人上下文层 — AIToolly (2026-11-10) https://aitoolly.com/zh/ai-news/article/2026-11-10-egoist-ai-passport-launches-to-unify-personal-context-and-privacy-across-ai-assistants
-- AI Passport 可穿戴设备：开源电子工牌 — DF创客社区 (2026-10-15) https://mc.dfrobot.com.cn/article-387456.html
+- 美国在两次违规事件暴露了数百万客户的数据后,从AT&T处获得59M美元。 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/
+- AI 智能体Instinct现在让你浏览亚马逊, 但你需要用Alexa来检查 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/
+- OpenAI认为“复杂”有助于对AI设定速度限制。 研究人员看到了一些盲点。 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+- 尼莱·帕特尔回答了你对比尔·盖茨、伊隆·穆斯克和AI的质疑 — The Verge AI (2026-12-21) https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic
+
+### 科技产业（18 条）
+策略：媒体视角，多元参考
+
+- 下载:AI隐藏的甲烷问题和我们寻找年轻创新者的问题 — MIT Technology Review (2026-12-21) https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/
+- 2026年六种最差技术 — MIT Technology Review (2026-12-21) https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/
+- 这辆越野车是费尔南多·阿隆索的新赛车 — Ars Technica (2026-12-21) https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/
+- 新的心脏病指导方针改变了医生如何计算风险,以及如何降低风险。 — Ars Technica (2026-12-21) https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/
+
+### 算力与硬件（9 条）
+策略：产业基础设施信号
+
+- 五级智能体 AI自主(eBook) — Semiconductor Engineering (2026-12-21) https://semiengineering.com/five-levels-of-agentic-ai-autonomy/
+- 在 3DHI 高级包装中模拟和优化 RF 电路 — Semiconductor Engineering (2026-12-21) https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/
+- 代理覆盖 — Semiconductor Engineering (2026-12-21) https://semiengineering.com/agentic-coverage-closure/
+- 将供应链连接起来,促进共同复原力 — EE Times (2026-12-21) https://www.eetimes.com/link-the-supply-chain-for-shared-resilience/
+
+### 机器人与具身（6 条）
+策略：工程进展，可参考
+
+- 机器人背后的人类故事:智慧机器人背后的人类怀疑 — Robohub (2026-12-21) https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/
+- 视频 星期五: 全部地面四面体岩石武器 — IEEE Spectrum Robotics (2026-12-18) https://spectrum.ieee.org/video-friday-quadruped-robot-arms
+- 恭喜IEEE RAS人类2026奖得主 — Robohub (2026-12-18) https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/
+- 乒乓机器人是人类的突破 — IEEE Spectrum Robotics (2026-12-16) https://spectrum.ieee.org/ping-pong-humanoid-robot
+
+### 科学突破（24 条）
+策略：研究进展，可引用
+
+- 作者校正:持续神经应激信号 植根于安赫尔曼综合征 酚型 — Nature (2026-12-21) https://www.nature.com/articles/s41586-026-11555-8
+- 美国NSF推动科学学生快速博士 — Nature (2026-12-21) https://www.nature.com/articles/d41586-026-04133-5
+- 作者校正:向自主医疗AI 智能体发展. — Nature (2026-12-21) https://www.nature.com/articles/s41586-026-11551-y
+- 学习实时量子错误校正的并行解码 — Nature Machine Intelligence (2026-12-21) https://www.nature.com/articles/s42256-026-01337-2
+
+### 中文科技（21 条）
+策略：中文原发，第一现场
+
+- 两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解 — IT之家 (2026-12-21) https://www.ithome.com/1/045/414.htm
+- 澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通 — IT之家 (2026-12-21) https://www.ithome.com/1/045/413.htm
+- 甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下 — IT之家 (2026-12-21) https://www.ithome.com/1/045/412.htm
+- AI 辅助论文中的引用错误在 2026 年显著减少 — Solidot (2026-12-21) https://www.solidot.org/story?sid=86224
+
+### 政策与治理（9 条）
+策略：规则与权利信号
+
+- 属于图书馆的版权办公室,不掌握在总统手中 — EFF (2026-12-18) https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands
+- 重新夺回控制权:我们已推出Zine! — EFF (2026-12-18) https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine
+- Google, 不要停止学校。 在搜索中给每个人一个选择, 超越AI。 — EFF (2026-12-17) https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search
+- 马萨诸塞州州长签署社会媒体法案 对抗操纵性设计, 使学校无电话。 Next Should Be Data Profession. — EPIC (2026-12-17) https://epic.org/massachusetts-governor-signs-social-media-bill-that-combats-manipulative-design-makes-schools-phone-free-next-should-be-data-privacy/
+
+### 社区雷达（6 条）
+策略：热点雷达，不直接采信
+
+- 反偏僻主义 — Hacker News (2026-12-21) https://www.math.columbia.edu/~woit/wordpress/?p=16057
+- 感应人工智能的心理操作 — Hacker News (2026-12-21) https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/
+- Anthropic 想要终结人类的美好财富 — Hacker News (2026-12-21) https://simmsreeve.com/blog/lucky/
+- 我想写好文件,怎么成为更好的技术作家? — Lobsters (2026-12-21) https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i
 
 ## 立场对齐
 
-- [呼应] AI 身份与责任 ← AI 也该有护照了：标签呼应：ai治理, 责任
-- [呼应] 无国籍 AI ← AI 也该有护照了：标签呼应：ai治理, 无国籍
-- [呼应] 人机外交 ← Egoist 推出 AI Passport：跨 AI 个人上下文层：标签呼应：ai passport
-- [呼应] AI 身份与责任 ← UBIC — AI 护照规范 v1.12：标签呼应：身份
-- [呼应] 人机外交 ← AI 护照：使 AI 系统能够相互理解：标签呼应：ai passport
-- [呼应] 人机外交 ← UBIC — AI 护照规范 v1.12：标签呼应：ai passport
-- [呼应] 人机外交 ← AI Passport 可穿戴设备：开源电子工牌：标签呼应：ai passport
+- [观察] 人机外交 ← 九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”：语义相关：一次, 前沿, 基础, 持续, 的前, 础设, 设施
+- [观察] 无国籍 AI ← 研究塑造AI的未来:微软 at NeurIPS 2026：语义相关：工作, 正的, 真正
+- [观察] 无国籍 AI ← NVIDIA 加速计算、加速生产力的计算机运行：语义相关：工作, 平台, 用户
+- [观察] 人机外交 ← 充电基础设施:工业电气化下一阶段的关键：语义相关：基础, 础设, 设施
+- [观察] 人机外交 ← 甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下：语义相关：基础, 础设, 设施
+- [观察] AI 身份与责任 ← 如何在不转换模型或重新谈判合同的情况下削减AI 智能体费用：语义相关：不是, 而是
+- [观察] AI 身份与责任 ← James Webb的神秘小红点可能不是我们所想的那样：语义相关：不是, 可能
+- [观察] AI 身份与责任 ← AI在不到一分钟的时间里就能发现阿尔茨海默症的早期征兆。：语义相关：可能, 能在
+- [观察] AI 身份与责任 ← 蛋白质折叠专家想和数学家说话：语义相关：意义, 的意
+- [观察] 无国籍 AI ← AuroRUA:将VLMs训练为具有反射精度的开源机器人使用智能体：语义相关：的问, 问题
+- [观察] 无国籍 AI ← 隆重推出OpenAI Voyager：语义相关：的问, 问题
+- [观察] 无国籍 AI ← GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展：语义相关：的问, 问题
+- [观察] 无国籍 AI ← 如何在不转换模型或重新谈判合同的情况下削减AI 智能体费用：语义相关：不是, 而是
+- [观察] 无国籍 AI ← 下载:AI隐藏的甲烷问题和我们寻找年轻创新者的问题：语义相关：的问, 问题
+- [观察] 无国籍 AI ← 澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通：语义相关：不会, 工作
+- [观察] 无国籍 AI ← AI 辅助论文中的引用错误在 2026 年显著减少：语义相关：平台, 问题
+- [碰撞] 无国籍 AI ← 为解决网络攻击风险孟加拉国众多银行暂停服务：触及立场中的风险/责任判断，存在观点张力
+- [观察] 无国籍 AI ← 零下40℃见真章，启境双智能旗舰驰骋漠河：语义相关：用户, 自由
 
 ## 机器端点
 
