@@ -39,9 +39,9 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 ### AI 产业（12 条）
 策略：产业动向，供对照
 
-- Google将“编辑失误”归咎于AI搜索和流量下降等被删除的博客文章。 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/
-- Anthropic 发布新的 Sonnet 和 Opus 模型,具有增强的 3D 技能 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/
-- 另一位AI员工离开谷歌, — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/
+- 勤勉程度低,利害关系较小——《公约》在过去十年中的变化 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/
+- OpenAI正在放松对网络安全职业者模型的限制 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/
+- Slate Automa开始生产其低成本的模拟EV皮卡 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/
 - Anthropic 首演新模式,对AI研究有争议限制 — The Verge AI (2026-12-21) https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
 
 ### 科技产业（18 条）
@@ -50,7 +50,7 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - 为什么生物学家会觉得 AI的判断前方。 — MIT Technology Review (2026-12-21) https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/
 - 下载:AI隐藏的甲烷问题和我们寻找年轻创新者的问题 — MIT Technology Review (2026-12-21) https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/
 - 2026年六种最差技术 — MIT Technology Review (2026-12-21) https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/
-- 机器人建造太阳能农场,因为美国太阳能发电增长面临劳动力短缺。 — Ars Technica (2026-12-21) https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/
+- 复仇者:末日不值得仇恨——这也不是一部伟大的电影 — Ars Technica (2026-12-21) https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/
 
 ### 算力与硬件（9 条）
 策略：产业基础设施信号
@@ -95,24 +95,21 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 ### 社区雷达（6 条）
 策略：热点雷达，不直接采信
 
-- 奥普斯5.6和索内 5.6 — Hacker News (2026-12-21) https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
-- 克劳德·奥普斯 5.6和克劳德·索内 5.6系统卡[pdf] — Hacker News (2026-12-21) https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf
-- Nvidia和SpaceXI 加入边境示范论坛-边境示范论坛 — Hacker News (2026-12-21) https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/
+- 星舰16号班机 — Hacker News (2026-12-21) https://www.spacex.com/launches/starship-flight-16
+- 告诉HN:Google搜索联合听证会现在直播 — Hacker News (2026-12-21) https://news.ycombinator.com/item?id=50997356
+- 葡萄牙最大的银行在网络攻击后关闭网站和app — Hacker News (2026-12-21) https://www.cgd.pt/
 - 我想写好文件,怎么成为更好的技术作家? — Lobsters (2026-12-21) https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i
 
 ## 立场对齐
 
 - [观察] 人机外交 ← 九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”：语义相关：一次, 前沿, 基础, 持续, 的前, 础设, 设施
 - [观察] 无国籍 AI ← 研究塑造AI的未来:微软 at NeurIPS 2026：语义相关：工作, 正的, 真正
-- [观察] 无国籍 AI ← 民主党人想要揭露 可疑的特朗普交易条件 在科技公司购买股份：语义相关：不是, 正的, 真正
 - [观察] 无国籍 AI ← NVIDIA 加速计算、加速生产力的计算机运行：语义相关：工作, 平台, 用户
 - [观察] 无国籍 AI ← 可穿戴感应器显示肌肉在做什么, 而不是它们拉得有多用力：语义相关：不是, 是它, 用户
 - [观察] 无国籍 AI ← 苹果 macOS 27.3.1 正式版发布：语义相关：不会, 用户, 问题
 - [观察] 无国籍 AI ← 苹果 iOS/iPadOS 27.3.1 正式版发布：语义相关：不会, 用户, 问题
 - [观察] 无国籍 AI ← 苹果 iPadOS 17.7.12 正式版发布：语义相关：不会, 用户, 问题
-- [观察] 人机外交 ← Agentic AI正在重写AI基础设施的经济学：语义相关：基础, 础设, 设施
 - [观察] AI 身份与责任 ← Anthropic 首演新模式,对AI研究有争议限制：语义相关：出了, 可能
-- [观察] AI 身份与责任 ← 私人公司会把宇航员降落在月球上 但是谁在指挥?：语义相关：行动, 需要
 - [观察] AI 身份与责任 ← OSNews需要你的支持和捐助才能生存下去：语义相关：不是, 需要
 - [观察] AI 身份与责任 ← James Webb的神秘小红点可能不是我们所想的那样：语义相关：不是, 可能
 - [观察] AI 身份与责任 ← AI在不到一分钟的时间里就能发现阿尔茨海默症的早期征兆。：语义相关：可能, 能在
@@ -120,6 +117,9 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - [观察] AI 身份与责任 ← 苹果 iOS/iPadOS 27.3.1 正式版发布：语义相关：可能, 需要
 - [观察] AI 身份与责任 ← 苹果 iPadOS 17.7.12 正式版发布：语义相关：可能, 需要
 - [观察] 无国籍 AI ← AuroRUA:将VLMs训练为具有反射精度的开源机器人使用智能体：语义相关：的问, 问题
+- [观察] 无国籍 AI ← 隆重推出OpenAI Voyager：语义相关：的问, 问题
+- [观察] 无国籍 AI ← GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展：语义相关：的问, 问题
+- [观察] 无国籍 AI ← 下载:AI隐藏的甲烷问题和我们寻找年轻创新者的问题：语义相关：的问, 问题
 
 ## 机器端点
 
