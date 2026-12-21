@@ -86,7 +86,7 @@
       "max_seconds": 30,
       "max_bytes": 1048576,
       "status_endpoint": "/voice/status",
-      "transcribe_backend": "agent",
+      "transcribe_backend": "faster_whisper",
       "note": "设备不跑 ASR；云端转写后进同一收件箱，自动发布"
     },
     "auto_publish": true,

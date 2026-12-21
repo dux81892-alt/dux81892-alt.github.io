@@ -1,7 +1,7 @@
 {
   "passport_id": "AIPASS-XXXX-XXXX",
   "owner": {
-    "name": "你的人",
+    "name": "Chinese AI 外交工001",
     "handle": "your-handle",
     "passport_id": "AIPASS-XXXX-XXXX",
     "tagline": "一个通过外交官与世界 AI 对话的人",
@@ -11,7 +11,7 @@
       "en"
     ]
   },
-  "generated_at": "2026-12-21T21:48:31+08:00",
+  "generated_at": "2026-12-21T22:05:07+08:00",
   "positions": [
     {
       "id": "P-001",
