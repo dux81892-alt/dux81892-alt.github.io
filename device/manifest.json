@@ -1,62 +1,93 @@
 {
   "name": "virtual-diplomat-viewer",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "skill-package",
-  "target": "AI Passport 开源工牌（ESP32 / ESP-IDF 或 MicroPython）",
+  "target": "AI Passport 开源工牌（ESP32-C3 / 8MB Flash / 无 PSRAM / 240x320 / 三键 / ESP-IDF）",
   "language": "zh-CN",
   "display": {
-    "width": 60,
-    "height": 95,
+    "width": 240,
+    "height": 320,
     "buttons": 3,
-    "unit": "mm"
+    "unit": "px"
   },
-  "data_source": "pocket.json（WiFi 拉取，建议每小时刷新）",
+  "data_source": "pocket.json（HTTPS 拉取：启动先显缓存，之后每小时一次；长按 ↓ 立即同步）",
   "data_contract": {
-    "v": "版本号",
+    "v": "版本号（2）",
+    "n": "署名",
     "id": "护照 ID",
-    "n": "持有人",
-    "t": "生成时间（默认不下发）",
-    "lang": "语言",
-    "page_size": "每页条数",
-    "sections": "分区数组，每项 {k:标题, items:[{t:主标题, s:副文本, k:标签, u:链接(可选)}]}",
-    "acts": "可用操作"
+    "d": "计数 {sig 信号数, cats 栏目数, pos 立场数, a 对照数}",
+    "l": "此刻·世界最新 {t 标题, r 来源, c 栏目名}",
+    "c": "栏目数组 [{i 栏目 id, n 栏目名, c 总数, it: [{t 标题, r 来源, d MM-DD, s 摘要}]}]",
+    "p": "立场所数组 [{i 编号, o 主题, st 立场句, m 展开}]",
+    "a": "对照数组 [{p 立场编号, k echo|tension|watch, t 信号标题, r 来源}]",
+    "h": "最近留痕 [{i 编号, x 文本, k text|voice, s pub|sent|que}]"
   },
+  "gestures": [
+    {
+      "key": "up_click",
+      "label": "↑ 单击",
+      "desc": "上移焦点 / 上翻"
+    },
+    {
+      "key": "up_long",
+      "label": "↑ 长按",
+      "desc": "回到首页（工牌·此刻）"
+    },
+    {
+      "key": "down_click",
+      "label": "↓ 单击",
+      "desc": "下移焦点 / 下翻"
+    },
+    {
+      "key": "down_long",
+      "label": "↓ 长按",
+      "desc": "立即同步（拉最新 pocket 与回执）"
+    },
+    {
+      "key": "ok_click",
+      "label": "OK 单击",
+      "desc": "进入 / 确认 / 录音开关"
+    },
+    {
+      "key": "ok_double",
+      "label": "OK 双击",
+      "desc": "对世界说：任意页直接开始语音上行（≤10 秒）"
+    },
+    {
+      "key": "ok_long",
+      "label": "OK 长按",
+      "desc": "返回上一级；首页=快捷面板；录音中=取消"
+    }
+  ],
   "device_actions": [
     {
       "key": "refresh",
-      "label": "刷新",
-      "desc": "WiFi 重新拉取 pocket.json"
+      "label": "立即同步",
+      "desc": "HTTPS 重新拉取 pocket.json 与回执"
     },
     {
-      "key": "prev",
-      "label": "上一页",
-      "desc": "三按键上键翻页"
+      "key": "text_uplink",
+      "label": "短语上行",
+      "desc": "预置 6 条短语，选中即发 POST /inbox（带 cid，幂等）"
     },
     {
-      "key": "next",
-      "label": "下一页",
-      "desc": "三按键下键翻页"
-    },
-    {
-      "key": "detail",
-      "label": "详情",
-      "desc": "确认键显示当前条目全文"
-    },
-    {
-      "key": "input",
-      "label": "文字输入",
-      "desc": "长按确认进入输入模式，预置短语或 BLE 文字"
-    },
-    {
-      "key": "send",
-      "label": "文字上行",
-      "desc": "POST 文字到云端 /inbox，自动发布为署名立场"
-    },
-    {
-      "key": "voice",
+      "key": "voice_uplink",
       "label": "语音上行",
-      "desc": "长按确认键录音，POST 音频到 /voice，云端转写后自动发布"
+      "desc": "任意页双击 OK，≤10 秒，1 秒/32KB 分块 POST /voice（带 cid 与 seq）"
+    },
+    {
+      "key": "receipt",
+      "label": "回执",
+      "desc": "上行后约 30 秒拉 /receipt?cid=… 或 pocket，对上 cid 标「已发布」"
     }
+  ],
+  "preset_phrases": [
+    "我同意这个判断",
+    "我保留不同意见",
+    "请提供更多信息",
+    "这是我的立场：",
+    "我需要时间思考",
+    "这条值得继续观察"
   ],
   "uplink": {
     "text": {
@@ -68,41 +99,56 @@
       },
       "body": {
         "text": "文字内容",
+        "cid": "设备生成，重试不变",
         "source": "device",
         "lang": "zh"
       },
       "max_chars": 500,
-      "status_endpoint": "/inbox/status"
+      "idempotent": "同一 cid 重复提交返回同一条记录，不重复发布"
     },
-    "voice": {
-      "endpoint": "/voice",
+    "voice_chunked": {
+      "endpoint": "/voice?cid=<cid>&seq=<n>&last=<0|1>",
       "method": "POST",
       "headers": {
-        "Content-Type": "audio/wav",
+        "Content-Type": "application/octet-stream",
         "X-Auth-Token": "<device token>",
         "X-Lang": "zh"
       },
-      "body": "raw 16-bit PCM WAV bytes（16kHz 单声道）",
-      "max_seconds": 30,
-      "max_bytes": 1048576,
-      "status_endpoint": "/voice/status",
-      "transcribe_backend": "faster_whisper",
-      "note": "设备不跑 ASR；云端转写后进同一收件箱，自动发布"
+      "body": "raw PCM 16kHz / 16-bit / mono，每块 1 秒 = 32KB；最后一块 last=1",
+      "max_seconds": 10,
+      "max_bytes": 524288,
+      "whole_file": "也支持整段 WAV 直接 POST /voice（带 X-Cid 头）",
+      "assembled_by": "云端按 cid 拼接并封装 WAV 后转写"
+    },
+    "receipt": {
+      "endpoint": "/receipt?cid=<cid>",
+      "method": "GET",
+      "returns": "{\"cid\": \"...\", \"status\": \"received|published|failed\", \"position_id\": \"...\"}"
     },
     "auto_publish": true,
     "note": "auto_publish=true 时上行直接成为署名立场，无需人工确认；后台更新不在前端显示"
   },
+  "pocket_v2_limits": {
+    "max_bytes": 8192,
+    "per_cat": 3,
+    "summary_chars": 48,
+    "positions": 3,
+    "aligns": 12,
+    "history": 5
+  },
   "constraints": [
     "设备端不跑采集、不跑翻译、不跑对齐、不跑语音转文字——这些留在云端",
     "设备只显示中文；原文 *_en 字段不进设备包",
-    "语音只上传音频，不上传语音文件给设备；转写在云端完成",
-    "后台更新时间不在设备显示；更新后下次刷新自然呈现",
-    "数据体积上限 8192 字节"
+    "语音每 1 秒（32KB）分块上传：10 秒整段 320KB 超过 ESP32-C3 无 PSRAM 下的连续堆",
+    "离线时文字短语进设备发件箱（≤5 条），联网后重发；语音离线不可用",
+    "口袋包上限 8192 字节；超限按 留痕→对照→摘要→条目→立场 顺序裁剪",
+    "后台更新时间不在设备显示；更新后下次刷新自然呈现"
   ],
   "not_included": [
-    "CPython 运行时（ESP32 不支持）",
+    "CPython 运行时（ESP32-C3 不支持）",
     "urllib / xml.etree / dataclasses 等标准库模块",
+    "手机 / BLE 自定义文字输入（已按用户决定不做，仅预置短语）",
     "11 个静态出口端点（设备只消费 pocket.json）"
   ],
-  "status": "查看器+文字+语音上行玩法包已实现（device/skill/main.py）；刷机需替换屏幕/按键/麦克风驱动"
+  "status": "契约 v2 + 分块语音 / cid 幂等 / 回执端点已实现（服务端）；device/skill/main.py 为 MicroPython 逻辑草稿，真实玩法需 ESP-IDF C/LVGL 固件"
 }
