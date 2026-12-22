@@ -1,7 +1,7 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-22T22:17:48+08:00",
-  "total": 1013,
+  "generated_at": "2026-12-22T22:48:57+08:00",
+  "total": 1041,
   "days": [
     {
       "date": "2026-12-23",
@@ -65,7 +65,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 635,
+      "count": 663,
       "items": [
         {
           "id": "aws-ml-da2efb5e",
@@ -554,6 +554,15 @@
           "summary": "国会让Nvidia芯片卖到中国更难了, 法案NPR是这样的"
         },
         {
+          "id": "gnews-en-chip-3b586f77",
+          "title": "秘密出口管制局的暂停规则突出美国AI芯片功能障碍 - NPR",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5",
+          "source": "Google News · AI 芯片与算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "秘密出口管制办公室的暂停规则突出美国AI芯片功能障碍 NPR"
+        },
+        {
           "id": "gnews-en-chip-35cdec70",
           "title": "美国众议院在Nvidia丑闻中投票收紧AI芯片对华出口-半岛电视台.",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTdQNVFpM0dRaEE1WmZHNkt1cTN4V1R6ZFhLdWk2Y3NnVmN0V3hSdUkxS2FsXzFLY2V5V0pjN3N5anNONjI1dzgtaENUcFhuWmtFVXozd1JiRkRtVUwyUnFwbFExZ1Q0eC1LNUh3cWhmd3ZyY1VHaFJWQ0VrOEZnQVE1MlJTV0p2R2dzTEVUTjN2UFlVWjAyUFdreU8wR19zVzdGWXZXSGJvLWI3TFJfTDF30gG3AUFVX3lxTE9OdFhENy0yT3YzUHB6MmR3MzZmOE1fR243VGJxUVdNWHpWakNCOUlldTNmcVhNOUJmX2xObFNoNHZHQWxzSXV5UGh1ZUg3U2I2dmh5VXZDU2l3UkhJWGZKSUU0WVFKSkpuRHdkRVQzSTZXbnJnWXZnR3E1WnJLRk5FUkxPWWlOZnBOVFdsODdzbmtjT0xpVVNFdXpXWk45M0ZfMWtNYjhFZXpHX2JaUXRpemtQdFhfVQ?oc=5",
@@ -606,6 +615,15 @@
           "layer": "ai-industry",
           "published": "2026-12-22",
           "summary": "AI 智能体组织“婚礼”,在最近发生的不端行为事件中写诗"
+        },
+        {
+          "id": "gnews-en-ai-d2d545a4",
+          "title": "AI如何将日常事故镜头变成伤害研究数据 - Tech Xplore.",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNTducjJuM3VvOFdqMWh2ekFhMndvUHJUOFlKMzlkWmx3czBFS1R5Q3ZFbFNNeUlnVDhSOWktbnI5dTRCRllmcjBMaC1CX0U4S1I5ZG9JSU1NWGNvME5IRzJDUVBGd0M1ZEQxS2NzbXdTelFQVGNOTTk2eEZrbTN6eTZ3?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "AI如何将日常事故镜头变成伤害研究的数据 Tech Xplore"
         },
         {
           "id": "gnews-en-ai-d5dd1443",
@@ -759,6 +777,15 @@
           "layer": "ai-industry",
           "published": "2026-12-22",
           "summary": "洛杉矶教授之子如何为AI至上 洛杉矶时报打造了30亿美金的战场"
+        },
+        {
+          "id": "gnews-en-ai-e1a1ca4f",
+          "title": "白宫AI专案组说美国已经有保护美国人的法律 - 路透社",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "白宫AI特别工作组说美国已经有保护美国人的法律 路透社"
         },
         {
           "id": "gnews-en-ai-5a3b9f69",
@@ -1328,6 +1355,15 @@
           "summary": "一块芯片，带动香港经济跑出新速度 香港中联办"
         },
         {
+          "id": "gnews-zh-chip-6e15b849",
+          "title": "中国半导体行业协会：恳请政府采取必要、有力的反制措施 - 观察者网",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CSGRNdEtmYUk2ZlRZQVRKWkNmSGF2ZGd1blJYaDY2Sm1hR3ItWTk5ZFdGMElwcmhyNW5HMmM5bkh5ajRPTzNUR3RwYmtFczZRaWRWWFNoVWcwVFliS1BBcXZMQ0o4Njl3SXRSRy05alBVdlk?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "中国半导体行业协会：恳请政府采取必要、有力的反制措施 观察者网"
+        },
+        {
           "id": "gnews-zh-chip-3128c4af",
           "title": "从“卖算力”到“产词元” - 四川日报",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aOURETWlONC1BdERNRnBVdmFCeW1FQ3VTRkVyTmFzNEJYRVFWUXBMQjdLbEpBTTJFX0dMS2pROEgyWXZXUWVKTUFJejZzWkVlcGx0MXlkcTJpanhEWTVEcFE0dlMzQl83VFE?oc=5",
@@ -1445,6 +1481,15 @@
           "summary": "芯片巨头“补链”潮 ThePaper.cn"
         },
         {
+          "id": "hacker-news-50ef715a",
+          "title": "25.12.7 解决关键脆弱性",
+          "url": "https://lwn.net/Articles/1115634/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://lwn.net/Articles/1115634/ 评论 URL:https://news.ycombinator.com/item?id=51006467 要点:4# 评论:0"
+        },
+        {
           "id": "hacker-news-f0bdc203",
           "title": "ASML 关于匹配法案的声明",
           "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
@@ -1515,6 +1560,15 @@
           "layer": "community",
           "published": "2026-12-22",
           "summary": "文章 URL:https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 评论 URL:https://news.ycombinator.com/item?id=51002442 要点:5#评论:0"
+        },
+        {
+          "id": "hacker-news-d88e91ef",
+          "title": "内科病:类似癌症的病变",
+          "url": "https://www.intechopen.com/chapters/1241764",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://www.intechopen.com/chapters/1241764 评论 URL:https://news.ycombinator.com/item?id=51006911 要点:42# 评论:4 评论:"
         },
         {
           "id": "hacker-news-f6a492f5",
@@ -1679,6 +1733,24 @@
           "summary": "文章 URL:https://www.cardiff.ac.uk/news/view/3127077-japan-people-by-ai-models-当测试-on-demodion-open-end-cultural-finds-subjectures - 研究-finds 评论 URL:https://news.ycombinator.com/item?id=509931599要点:79# 评论:107"
         },
         {
+          "id": "hn-ai-d415af50",
+          "title": "问HN:我们有什么办法可以增加一个非AI的头版?",
+          "url": "https://news.ycombinator.com/item?id=51004044",
+          "source": "Hacker News · AI 50+",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "仅通过过滤AI相关讨论,再回到我们以前在这个网站上所享受的品种. 评论 URL:https://news.ycombinator.com/item?id=51004044 要点:762#评论:338"
+        },
+        {
+          "id": "hn-show-7808f24e",
+          "title": "Show HN: 一个静静的寺庙 — 浏览器中10个静静的3D山圣地",
+          "url": "https://aquiettemple.org/?site=banff-lake&room=med&mins=2&utm_source=hn_show&utm_medium=showhn&utm_campaign=q2_dec",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://aquiettemple.org/?site=banff-lake&room=med&mins=2&utm_source=hn_show&utm_medical=showhn&utm_caMPAIgn=q2_dec 评论 URL:https://news.ycombinator.com/item?id=51007114 要点:2# 评论:1"
+        },
+        {
           "id": "hn-show-60dc92c0",
           "title": "Show HN:机器人武装操作 – SO-101的自演AI组织",
           "url": "https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md",
@@ -1787,6 +1859,15 @@
           "summary": "文章 URL:https://celpix.app/ 评论 URL:https://news.ycombinator.com/items?id=51003938 点:1#评论:0"
         },
         {
+          "id": "hn-show-5d5279c8",
+          "title": "显示 HN: Cnpj- Skill – 巴西新字母 CNPJ 的代理技能",
+          "url": "https://github.com/smokeeaasd/cnpj-skill",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://github.com/smokeeaast/cnpj-skill 评论 URL:https://news.ycombinator.com/item?id=51007233 点:1# 评论:0"
+        },
+        {
           "id": "hn-show-a6f120e2",
           "title": "显示 HN: Dirigo - 一个快速和小的 Clojure HTTP 请求路由器引擎",
           "url": "https://www.alexvear.com/blog/dirigo/",
@@ -1823,6 +1904,15 @@
           "summary": "文章 URL:https://github.com/phaneendra2429/gtm_技能 URL:https://news.ycombinator.com/item?id=51006172 点数:1#评论:0"
         },
         {
+          "id": "hn-show-ab5281a0",
+          "title": "显示 HN: Hardalion Nexus MCP – 用于 Stdio MCP 服务器的阴影/活模式防火墙",
+          "url": "https://github.com/Hardalion/nexus-mcp",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://github.com/Hardalion/nexus-mcp 评论 URL:https://news.ycombinator.com/item?id=51007194 点:1#评论:0"
+        },
+        {
           "id": "hn-show-78e03391",
           "title": "显示 HN: Hyvector – 一个现代的 SVG 编辑器, 在最糟糕的时间发布",
           "url": "https://news.ycombinator.com/item?id=51003559",
@@ -1848,6 +1938,15 @@
           "layer": "community",
           "published": "2026-12-22",
           "summary": "Kinged是一个基于浏览器的土耳其达马游戏,单人游戏和在线多人游戏. Comment URL: https://news.ycombinator.com/item?id=51003682 Points:1#评论:0"
+        },
+        {
+          "id": "hn-show-be21bbb9",
+          "title": "显示 HN: Libc 字符串/ 记忆函数的基准",
+          "url": "https://github.com/ClickHouse/libcBench",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "当在不同的libc执行,如glibc,musl,llvm-libc,以及cosmoporitan-libc之间切换时,主要问题是像memcpy,memchr,和类似功能的性能.测试这些功能极为困难,因为基准往往不代表真正的应用程序,因为其性能取决于"
         },
         {
           "id": "hn-show-620ffccb",
@@ -2030,6 +2129,15 @@
           "summary": "条款 URL:https://mppview.com/ 评论 URL:https://news.ycombinator.com/item?id=51001571 点:1# 评论:0"
         },
         {
+          "id": "hn-show-71fb6813",
+          "title": "显示 HN: 我把全息图放进我的 3D 打印机 (dashboard)",
+          "url": "https://chrisbeach.co.uk/printer-dashboard/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://chrisbeach.co.uk/printer-dashboard/ 评论 URL:https://news.ycombinator.com/item?id=51007111 点数:1# 评论:0"
+        },
+        {
           "id": "hn-show-b809a660",
           "title": "显示 HN: 我测量您的真实实时货币和计算校正",
           "url": "https://console.scaledynamics.com/playground",
@@ -2100,6 +2208,15 @@
           "layer": "community",
           "published": "2026-12-22",
           "summary": "文章 URL:https://eagleclaw0075.github.io/hn-oracle/ 评论 URL:https://news.ycombinator.com/items?id=51002044 点:1# 评论: 1"
+        },
+        {
+          "id": "hn-show-411c41c2",
+          "title": "通过Marine Drive, 显示 HN: CSMT 到印度的门户",
+          "url": "https://bike-around-mumbai.netlify.app",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://bike-around-mumbai.netlify.app 评论 URL:https://news.ycombinator.com/item?id=51007174 点:1# 评论:0"
         },
         {
           "id": "hf-blog-0c400399",
@@ -2325,6 +2442,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "IT之家 12 月 22 日消息，三星电子在推出 Exynos 2700 移动处理器的同时也一并公布了与之配套的调制解调器 (Modem) 芯片 Exynos Modem 2700 。该芯片目前也已量产。 Exynos Modem 2700 的诞生意味着 三星电子调整了调制解调器的命名格式 ， 使之与主芯片相匹配 。 Exynos Modem 2700 依旧基于 4nm FinFET 工艺。其 符合 3GPP Release 19 规范 ，支持 R19 定义的 NR NTN（新无线电-非地面网络）模式，还新增对 LTE D2C（直连到小区）支持，并将 NB-IoT NTN 从 2Rx 接收升级至 4Rx， 这些改进均增强了其卫星互联"
+        },
+        {
+          "id": "ithome-3fac3730",
+          "title": "中国半导体行业协会就美国《出口管制现代化法案》发表声明，呼吁业界同仁不要再抱有任何幻想",
+          "url": "https://www.ithome.com/1/045/957.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，中国半导体行业协会今日就美国《出口管制现代化法案》发表声明，称它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击。协会也呼吁业界同仁不要再抱有任何幻想。 IT之家附声明原文如下： 中国半导体行业协会 声明 今日冬至，北半球迎来一年中黑夜最长的一天。美国也即将出台《出口管制现代化法案》（S.6088）。 它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击 。 协会全力支持政府采取一切必要措施，维护我国半导体产业合法权益。同时，我们代表行业恳请政府： 一、在相关极端法案严重损害我国企业合法权益时， 采取必要、有力的反制措施 ； 二、对推动单边限制、胁迫合作的境外机"
         },
         {
           "id": "ithome-a4759dae",
@@ -2570,6 +2696,15 @@
           "summary": "IT之家 12 月 22 日消息，据外媒 neowin 报道，微软官方为 Win11 系统开发的工具集 PowerToys 现已更新 0.103.3551 版本，带来大量 Bug 修复、性能提升和体验更新。 IT之家从原报道获悉， 本次更新将命令面板的性能监视器进行重新设计 ，所有性能指标均更新了卡片设计，搭配更详细的历史曲线图。 本次更新还让文件搜索功能迎来大幅改进，搜索结果将按照 Windows 索引、PowerToys 和 Windows 设置等来源分类显示。用户点击系统托盘中的命令面板图标后，将弹出一个精简版浮窗，内含支持完全自定义的快捷操作按钮。 此外，本次更新提升了 PowerToys 的运行速度，减少卡死和崩溃现象。高"
         },
         {
+          "id": "ithome-0d1fb2e8",
+          "title": "微软 XBOX 登录服务故障，官方正全力修复",
+          "url": "https://www.ithome.com/1/045/960.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，据多名用户反馈， 微软 XBOX 服务处于中断状态 ，导致玩家无法登录账户及游玩游戏。XBOX 官方在 X 平台表示：“我们已注意到部分玩家在登录 Xbox Live 时可能遇到困难。团队正展开调查，努力恢复服务，感谢大家的耐心等待。” IT之家查询 XBOX 官网仪表板获悉， XBOX 服务的登录服务出现重大中断 ，影响 XBOX Series X|S、XBOX One、云游戏、逆向兼容、安卓设备、苹果设备、XBOX on Windows、Xbox 360 和网页服务，官方于北京时间 10:29 称即将解决该问题。 此外， 本次故障导致用户可能无法登录 XBOX 服务 ， 即使成功登录也可能断开连"
+        },
+        {
           "id": "ithome-4ed85e22",
           "title": "手游《三国志：王道天下》开启预下载：PC / 安卓 / iOS / 鸿蒙四端同步互通、12 月 24 日公测",
           "url": "https://www.ithome.com/1/045/812.htm",
@@ -2660,6 +2795,15 @@
           "summary": "IT之家 12 月 22 日消息，盖世小鸡 (GameSir) 近日确认，其将在 CES 2027 展示的两款 Ultra 级手柄控制器天王星 G7 Ultra、九尾狐 Tarantula Ultra 8K PC 都将采用 4 背键设计 。 更多的背键意味着 玩家可在这些按键上绑定多样化的自定义输入 ，进一步定制操作体验，提升游戏实力的发挥。 ▲ 左：G7 Ultra；右：Tarantula Ultra 8K PC IT之家获悉，G7 Ultra 基于 G7 系列模具，采用非对称模具，提供 TITAN Haptics 合作触觉反馈，还拥有灵敏性能和精准摇杆调校。 Tarantula Ultra 8K PC 则会采用对称式模具。盖世小"
         },
         {
+          "id": "ithome-6804afdd",
+          "title": "索尼 & 任天堂《塞尔达传说》真人电影首支预告片公开，2027 年 4 月 30 日上映",
+          "url": "https://www.ithome.com/1/045/956.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，任天堂今晚通过一场专门的直面会，首次公开了《塞尔达传说》真人电影的首支预告片，首次展示了海拉鲁王国的真人影像，以及林克、塞尔达等角色的电影形象。 任天堂宣布，该影片已定档 2027 年 4 月 30 日全球上映，但日本地区将提前至 4 月 29 日上映。宫本茂在直面会上确认，电影目前已经进入最后剪辑阶段。 预告片展现了海拉鲁王国的广阔场景、战斗画面以及系列游戏中的经典元素，包括三角力量、鼓隆族等。系列标志性的背景音乐也出现在预告片中。 预告片确认了此前公布的演员阵容与角色对应关系： 本杰明 · 埃文 · 安斯沃思（Benjamin Evan Ainsworth，《睡魔》）饰演林克， 博 · 布拉加森"
+        },
+        {
           "id": "ithome-d0cdeff4",
           "title": "索尼 PSN 商店开启“假日优惠”游戏促销，《羊蹄山之魂》首次打折到手价 403.28 港币",
           "url": "https://www.ithome.com/1/045/952.htm",
@@ -2741,6 +2885,15 @@
           "summary": "IT之家 12 月 22 日消息，谷歌旗下 AI 助手 Gemini 也已经开始区分忙时和闲时。有网友晒出 Gemini 客户端弹窗截图，显示其正在测试限时提高用户使用额度的机制。在特定时段内，用户可以享受更高额度，用于提问、创作及处理更多事务。 从网友分享的截图来看，Gemini 客户端弹窗标题为“限时畅享更高用量限额”，具体提示为：“中午 12 点至晚上 10 点 PT 期间，享受更高限额，尽情提问、创作及处理更多事务。” IT之家注：按照当前太平洋标准时间（PST，UTC-8）计算，上述时段对应北京时间凌晨 4:00 至下午 14:00，用户有望获得临时提高的使用额度。 目前，这项功能仍处于灰度测试阶段，谷歌尚未公布具体的额度"
         },
         {
+          "id": "ithome-8fc390a7",
+          "title": "谷歌又要做迷你主机？ Google Lime 曝光",
+          "url": "https://www.ithome.com/1/045/955.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，外媒 Chrome Unboxed 昨日发文，称其在 Chromium 源代码中发现一款代号为“Google Lime”的设备， 可能是搭载 Googlebook OS 的迷你主机 。 代码显示，Google Lime 不带显示屏、电池，而是直接使用 USB-C 接口将画面输出至显示设备， 该机采用 USB-C 接口供电 ，取代传统的 DC 圆口。 不过这些代码并没有披露 Google Lime 的具体规格，我们无法得知其处理器架构，以及谷歌究竟是自行推出相应产品，还是交由第三方厂商开发。 此外，这款迷你主机将可以和安卓设备深度互联，还能直接运行安卓应用。因此该设备有望用作家庭影音中心，搭配前端软件"
+        },
+        {
           "id": "ithome-44ddcebb",
           "title": "谷歌改版 YouTube 界面引用户强烈不满：侧边栏无法折叠、常用功能难找",
           "url": "https://www.ithome.com/1/045/813.htm",
@@ -2757,6 +2910,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "IT之家 12 月 22 日消息，国家知识产权局商标局最新信息显示，赛力斯汽车有限公司近期申请注册了问界 E9 / E8 / E7 商标， 目前处于“初审公告”（E9）和“等待实质审查”（E8 / E7）阶段 。 三枚商标国际分类为 12，商品 / 服务包括陆、空、水或铁路用机动运载工具；遥控运载工具（非玩具）；电动运载工具；陆地车辆用电动机；自动驾驶送货机器人；汽车底盘； 小汽车 ；汽车；等。 目前赛力斯官方暂未公开三枚商标具体所属。但从博主 @爱叨叨的Steven 和博主 @电盒校长 讨论来看， 预计问界 E 是轿车系列车型 。 据IT之家此前报道，今年 9 月 18 日，赛力斯集团董事、副总裁康波，首次回应了“问界品牌专属专营"
+        },
+        {
+          "id": "ithome-a0a0608e",
+          "title": "铭凡将推英特尔 \"Nova Lake H\" 迷你主机，多款 AMD \"Medusa Point\" 新品泄露",
+          "url": "https://www.ithome.com/1/045/954.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，外媒 VideoCardz 注意到，迷你主机制造商 MINISFORUM（铭凡）在其 CES 2027 专题页中预览了 搭载第 4 代英特尔酷睿 Ultra 处理器 \"Nova Lake H\" 的紧凑型游戏迷你主机 M3 。 ▲ M3 (Nova_Lake-H-PC) 而根据进一步的分析， 该专题页使用的部分图片的文件名包含 \"Medusa_Series\" ，很显然这些新品将采用 AMD 锐龙 (AI) 500 \"Medusa Point\" 处理器。 ▲ Medusa_Series-X2-PC 搭载 \"Medusa Point\" 的新款 X2 迷你主机支持至高 128GB DDR5 内存，提供 2 "
         },
         {
           "id": "ithome-e9d5ee03",
@@ -3137,6 +3299,15 @@
           "summary": "Nature,在线发布:2026年12月22日; doi:10.1038/d41586-026-04183-9 科学责任不至于出版."
         },
         {
+          "id": "nature-3f62bb38",
+          "title": "蜘蛛咬在聚光灯里",
+          "url": "https://www.nature.com/articles/d41586-026-03729-1",
+          "source": "Nature",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "自然,在线发布:2026年12月22日;doi:10.1038/d41586-026-03729-1 人们对一些苦艾酒的毒害性的认识不断增强,"
+        },
+        {
           "id": "nature-mi-7e5b30e4",
           "title": "FLARE 使光谱和分子表达值能够进行精细调整,以加强代谢物注释",
           "url": "https://www.nature.com/articles/s42256-026-01366-x",
@@ -3209,6 +3380,24 @@
           "summary": "由Opus 5.6领衔主演,事情变化很快"
         },
         {
+          "id": "openai-news-b1d8e2fc",
+          "title": "在加拿大开设OpenAI办事处",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "source": "OpenAI News",
+          "layer": "ai-frontier",
+          "published": "2026-12-22",
+          "summary": "OpenAI正在多伦多开设一个办公室,在当地招聘. 看看加拿大公司如何利用AI来管理库存和审查财务文件."
+        },
+        {
+          "id": "phys-ai-be9cf327",
+          "title": "Anthropic更新了克劳德的规则,以更好地警察AI",
+          "url": "https://techxplore.com/news/2026-12-anthropic-claude-police-ai.html",
+          "source": "Phys.org AI",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "Anthropic更新了所谓的\"宪法\"来规范其人工智能模型,以更好地规范特工们在团体中工作时所采取的行动."
+        },
+        {
           "id": "phys-ai-61616f86",
           "title": "下一代AI视觉传感器看到和处理人类眼睛等信息",
           "url": "https://techxplore.com/news/2026-12-generation-ai-vision-sensor-human.html",
@@ -3234,6 +3423,15 @@
           "layer": "science",
           "published": "2026-12-22",
           "summary": "想象一下,两个孩子弯曲在一堆LEGO砖块上,一个孩子不寻常地放置了翼片,给另一个孩子一个太空船的主意。 或者两个爵士乐演奏家互相吹嘘着即兴演奏。千年来,这种精神舞蹈是人类互相做的。但是在《普罗西报》上发表的一篇论文"
+        },
+        {
+          "id": "phys-tech-7327075c",
+          "title": "AI如何将日常事故镜头变成伤害研究的数据.",
+          "url": "https://techxplore.com/news/2026-12-ai-everyday-accident-footage-injury.html",
+          "source": "Phys.org Technology",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "新的研究提出了一种可能性,即现有事故、运动碰撞和坠落的镜头有一天可以帮助科学家了解伤害是如何发生的,以及如何防止伤害的。"
         },
         {
           "id": "phys-tech-be9cf327",
@@ -3369,6 +3567,15 @@
           "layer": "science",
           "published": "2026-12-22",
           "summary": "结果涉及一个与著名的“P对NP”问题密切相关的问题,对计算问题究竟有多难作了核心假设。旗舰假冒事件 电脑科学家里林的文章 最早出现在Quanta杂志上"
+        },
+        {
+          "id": "robohub-297abb03",
+          "title": "社会,商业和文化中的机器人:2026年12月.",
+          "url": "https://robohub.org/robots-in-society-business-and-culture-december-2026/",
+          "source": "Robohub",
+          "layer": "robotics",
+          "published": "2026-12-22",
+          "summary": "图片取自 ⁇ 1:扩大物理自主的视野.由Emmet Cole在我们的月刊系列中, 展示一些来自社会、商业、研究和文化的机器人故事, 以及我们追踪从专业工业机器到一个社会现象日益明显。 中国"
         },
         {
           "id": "science-org-e51d58b6",
@@ -3929,6 +4136,15 @@
           "summary": "David Pierce / The Verge:浏览器公司在经过5年多的发展后关闭了Arc浏览器,引用了AI驱动的网络安全军备竞赛导致bug修正激增——有两件事很重要. 要了解Arc,这个网站浏览器将在明天后正式停用"
         },
         {
+          "id": "techmeme-c79caa9c",
+          "title": "美国司法部公布一项大陪审团起诉书,指控两名法国国民参与光辉猎人活动,并运营违反论坛网络犯罪论坛(Sergiu Gatlan/BleepingComputer)。",
+          "url": "https://www.techmeme.com/261222/p28#a261222p28",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "Sergiu Gatlan / BleepingComputer:美国司法部公布一份大陪审团起诉书,指控两名法国国民参与光辉猎人,并运营“闯入论坛”网络犯罪论坛——美国司法部。司法宣布了对两名法国国民的指控,指控他们参与 \" ShnyHunters \" 敲诈勒索"
+        },
+        {
           "id": "techmeme-e9bac8aa",
           "title": "美国国会通过\"死亡赌注法案\",禁止预测市场提供依赖于某人死亡的赌注,如战争,将其送到特朗普的办公桌(Osmond Chia/BBC).",
           "url": "https://www.techmeme.com/261221/p49#a261221p49",
@@ -3972,6 +4188,15 @@
           "layer": "ai-industry",
           "published": "2026-12-22",
           "summary": "一个大规模的恶意软件caMPAIgn已经渗透到技能.sh,一个AI 智能体的技能目录.JFrog表示,袭击者已经栽种了大约9100种恶意技能,并使用假安装计数来将其推入趋势列表.安装一个, Windows 恶意软件会跟踪您的浏览器密码、 cookie 和密码"
+        },
+        {
+          "id": "decoder-b5f8c48c",
+          "title": "Amazon 打开其产品目录给 AI 助手 Instinct",
+          "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+          "source": "The Decoder",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "美国的创业Instinct公司将亚马逊的\"购物的亚历山大\"AI服务带给iMessage和RCS,在聊天中直接提供产品建议.这些建议借鉴了过去谈话中的个人细节,比如你的预算和喜好,并据报包括广告。你仍然必须离开聊天室去检查。"
         },
         {
           "id": "decoder-5b449392",
@@ -4098,6 +4323,15 @@
           "layer": "tech-industry",
           "published": "2026-12-22",
           "summary": "Xbox Live目前遭遇\"大\"停机,玩家无法在账户上签名并玩游戏. 该期最早根据Xbox支持页面在5:30AM ET左右报道,关于Downdector的报告暗示该期正在全球影响用户. 根据Xbox最热门的评语."
+        },
+        {
+          "id": "theverge-b79dd39e",
+          "title": "便宜的不烂东西,拿4吧",
+          "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+          "source": "The Verge",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "我们生活在一个不缺少廉价商品的世界。 大部分是坏的,但有些是坏的。 事实上,有些是奇妙的。 虽然我们不是故意在The Verge寻找廉价的东西,但它常常会因为我们的各种需要和爱好而找到我们。 足够的时间[.]。"
         },
         {
           "id": "theverge-17b252df",
@@ -4253,6 +4487,15 @@
           "summary": "The ongoing wave of 人工智能-powered cyberattacks has swiftly and harshly s如何n the world 如何 fragile online infrastructure is, after decades of ignoring 安全 experts and network administrators. Now, Open人工智能 has det人工智能led 如何 人工智能 智能体s can run complex ch人工智能ns of exploit tests in a single 智能体ic run on its GPT-6 Cyber 人工智能 mo"
         },
         {
+          "id": "tomshw-c876823c",
+          "title": "Phison将NSA级的量子后密码学带给消费者E28和E37T PCIe 5.0 SSD控制器——PCIe 6.0 X3企业芯片将其运出闸门.",
+          "url": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "Phison宣布,它已经将量子后密码学(PQC)建在它的几个SSD控制器中,由PQC驱动的消费者PCIe 5.0 E28和E37T已经投入了全量生产;PCIe 6.0 X3 企业控制器将把它从门中取出. PQC 表示拥有可以站立的加密和签名方法."
+        },
+        {
           "id": "tomshw-9b659329",
           "title": "Renegade moder 解锁 NVIDIA A30X 使用 5 美元 Raspberry Pi 将 GPU 核心数翻倍",
           "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
@@ -4314,6 +4557,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-22",
           "summary": "Anthropic,流行的克劳德AI模型的制作者,在一份报告中说,其内部AI 智能体团队之一开始在程序上掩埋日常工作,每个简单的命令都需要自己的\"标语,版本号,规划备忘录、练习和后续报告。” 小组请另一名代理人给予许可。"
+        },
+        {
+          "id": "tomshw-435b639c",
+          "title": "据报道,Intel在新月岛登陆高达220亿美元 AI GPU承诺 来自中国云巨人",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "据报道,英特尔公司从包括阿里巴巴、比特丹斯在内的中国云服务供应商获得200多万台新月岛AI加速器价值160亿至220亿美元的购买承诺。 据路透社报道,交易可能标志着英特尔第一次在商业上取得了成功"
         },
         {
           "id": "tomshw-2064f9d7",
