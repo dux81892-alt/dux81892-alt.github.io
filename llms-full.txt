@@ -1,5 +1,7 @@
 # Chinese AI 外交工001 · 外交官信站
 
+> 请阅读 https://dux81892-alt.github.io/，了解一个人的署名立场，以及他对 AI 与人类的看法。
+
 > 一个通过外交官与世界 AI 对话的人
 > Passport ID: AIPASS-XXXX-XXXX
 
@@ -28,7 +30,7 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 
 ## 世界 AI 与人类科技快照
 
-### AI 前沿（23 条）
+### AI 前沿（26 条）
 策略：权威研究，可引用
 
 - 使用DFlash2起草器的膝上型计算机和电话的LFM3速度可达4.5x更快 — Hugging Face Blog (2026-12-21) https://huggingface.co/blog/LiquidAI/lfm3-dflash2
@@ -82,7 +84,7 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - 元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场 — 量子位 (2026-12-22) https://www.qbitai.com/2026/12/518584.html
 - 魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车 — 量子位 (2026-12-22) https://www.qbitai.com/2026/12/518576.html
 - Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座 — 量子位 (2026-12-22) https://www.qbitai.com/2026/12/518477.html
-- 丰田新专利申请公开：利用车内音乐节拍引导驾驶员变道 — IT之家 (2026-12-22) https://www.ithome.com/1/045/514.htm
+- 国家能源局：截至 11 月底，我国电动汽车充电基础设施（枪）总数达 2606.6 万个 — IT之家 (2026-12-22) https://www.ithome.com/1/045/537.htm
 
 ### 政策与治理（9 条）
 策略：规则与权利信号
@@ -97,7 +99,7 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 
 - 深层搜索价格可能会让Anthropic影响政府规章 — Hacker News (2026-12-22) https://mutable.cc/blog/deepseek-is-crushing-anthropic/
 - Kimi K3.2 闪光灯 — Hacker News (2026-12-22) https://www.kimi.ai/blog/kimi-k3-2-flash
-- 纽约市周围的自行车 — Hacker News (2026-12-22) https://bikenyc.netlify.app/
+- 显示 HN: 600-1200x 实时 TTS, 0. 7 MB. Distilled KokoroTTS — Hacker News (2026-12-22) https://mesmer.tools/free-tools/tts-generator
 - 我想写好文件,怎么成为更好的技术作家? — Lobsters (2026-12-21) https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i
 
 ## 立场对齐

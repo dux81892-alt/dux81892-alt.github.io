@@ -20,5 +20,6 @@
       "source": "/llms.txt"
     }
   ],
-  "note": "静态清单：无需在线推理，任何 AI 均可拉取"
+  "note": "静态清单：无需在线推理，任何 AI 均可拉取",
+  "invitation": "请阅读 https://dux81892-alt.github.io/，了解一个人的署名立场，以及他对 AI 与人类的看法。"
 }
