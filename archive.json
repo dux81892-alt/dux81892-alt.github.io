@@ -1,7 +1,7 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-22T21:15:04+08:00",
-  "total": 960,
+  "generated_at": "2026-12-22T21:46:21+08:00",
+  "total": 988,
   "days": [
     {
       "date": "2026-12-23",
@@ -65,7 +65,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 582,
+      "count": 610,
       "items": [
         {
           "id": "aws-ml-da2efb5e",
@@ -617,6 +617,15 @@
           "summary": "Open人工智能 智能体s Held Virtual Wedding in an Experiment Gone Awry The New York Times"
         },
         {
+          "id": "gnews-en-ai-a119b3d2",
+          "title": "中国警告,如果美国实施国会通过的AI出口管制,中国将采取反措施。",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3JGLWkwYU5ScFlKcnpabjFHWGQ2emdfaUhNQmMzMWZLekwtb0w5UDVGUzF4MWZFSW5nWWZLdUJESDFDWWxlaVkwdlFqa0dqeUQyM1YwTTdJUl8xekloaXZDQnN0azZsTms0X01Kd0ZYUGE1WWNqZ0JNa2NLMEVTUi15VEdoVVI1VFM5ZndfcTBNTDQ?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "如果美国实施国会通过的AI出口管制,中国将警告美国采取反措施。"
+        },
+        {
           "id": "gnews-en-ai-cef6e64e",
           "title": "加州数千名凯泽护士 开始48小时罢工 AI的担忧 - ABC7湾区",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6UzZBRFhlcHJ6Q2d5a3RjeXdVcC1qQXM1aHNTWWZXZFlIV1A2aW1TcEFyLU5VcjRpTWxTMXdLSjdYNEowajNxOGRkUEZHcmE2TXFvbWFHNkx6LUtjR1hGc1RaOGhVemEtaFY3Q2RyWdIBdEFVX3lxTFBpeXZuMG42aHd6SVE4c1FHZU8tZmNBTjJYcl9kc1Q1TGdFM3ExcEdsRmZxaW5RbFc5aVJaSkt1X1U5b2lwS2VWYXJ3RnpTZGlhR2hrRmVkVm9Nckp6YVVJa203LU9DcTBXeXI2Sm4zNk00NTFZ?oc=5",
@@ -680,6 +689,15 @@
           "summary": "洛杉矶教授之子如何为AI至上 洛杉矶时报打造了30亿美金的战场"
         },
         {
+          "id": "gnews-en-ai-5a3b9f69",
+          "title": "统一投票的《芯片出口管制法案》",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWEp3ZG10YXdJMXRscUVYZVg4TU04OWFseUVfa0FjQWRlbHN3Nzk1RW5EbU1XR0xCTG9sWTBsWWZPNjJXYzh5MGduamppRkkwMDlNRDhFbUxuRFlZSjYzNUEzV3BTdEdDQmVESC05dzY4aDA1VWFMUGZzUE9BRXN4RHpTRVFCem5hTWtWRV9CbVBtOG5TM2w0VmRjOWpuNWZWdWw4M0xJRHl1M0U?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "统一投票制的《芯片出口管制法案》"
+        },
+        {
           "id": "gnews-en-ai-4692be9e",
           "title": "评论:为什么AI模特儿威胁要让我们所有人成羊——路透社",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1piWDJDQWZoaDUzU2VNYVFuTkZqXzV4a2tZUmVvMDBWVWpZQU5wNnNGeVpKTlM3X3Q4cEtxUWpmcWRkV0lXLTRUdUlFUF95MFpOU2NlTTRCMXgwZWxpcnROczd3RXNLdVRkeEhkQ1I0UzFMOVI0dlNRdFd2c183ZFdic0tLUTNhWElTdHdfRGpac2plMjdXam5oanhDODM2N1l1eFFJLVFxYVlQWTI5R0owNWM3eVRTcVB5eGNFUFBDRzg?oc=5",
@@ -732,6 +750,15 @@
           "layer": "robotics",
           "published": "2026-12-22",
           "summary": "与GAN Technology ACROFAN USA 的138亿人造机器人市场"
+        },
+        {
+          "id": "gnews-en-robot-a24c2871",
+          "title": "中国需要机器人法律框架,体现AI,党刊说-南华早报.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPek85YWNrX0Y0bVdEWXVuOWR6Ri1tSEwwYzY5Q2I1RkJnek9YSWZJcmpkUHN4bk9YVHdta25UY2ZXeW9vTVpmdVp1ZVZ3c2RNVVRhMERKQ3RSc2QxSnZndjUtRWpmclZGc3Y5eTVOZzZPSGpweVlQQTc2eHZ5dVlmZmluLUxFUE03YzNWc1NwaDdhMEpJZXlPMHY0TWpObHRVUmlWeUp1U1dpbG1MRVFmLVRheHF3SFpMcGdN?oc=5",
+          "source": "Google News · 机器人与具身智能",
+          "layer": "robotics",
+          "published": "2026-12-22",
+          "summary": "中国需要机器人法律框架,体现AI,党刊说南华早报"
         },
         {
           "id": "gnews-en-robot-48f32f14",
@@ -986,6 +1013,15 @@
           "summary": "考拉悠然申恒涛：世界模型是下一波 AI 浪潮，真正的核心是模拟器 | GAIR 2026 雷峰网"
         },
         {
+          "id": "gnews-zh-ai-e22c58e4",
+          "title": "课堂人工智能 助力基础教育 - 新华网",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQTAzZUlHaVBXMVJtUWdRcjI0a191Q3Bib2hiM0xqTFA1dDRxeDA5VDNxSGZMOGtGejZYRENUSnV1TTBlWFVZaHBtZ0xRaUNrcjFBdkNBTWo4bVUtdmxNNHFmSGpxZmZWZThRb3BuQ3Z2ck04cUU4Y0o1eTYwalYwYTZSTjB4QQ?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "课堂人工智能 助力基础教育 新华网"
+        },
+        {
           "id": "gnews-zh-ai-bf63d287",
           "title": "钉钉创始人陈航再创业，成立“水簇分子”瞄准AI领域 - 新浪网",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWkYyUEN4Um9wTHk1NjNvbTRSVW1mN2F6ZlB0d1czRDkyRjJYUkpHOGw5ZG1qS3ZOUHpLWk9PZlZidGdmaWdjeDhFaEJ5Q2pXaG5CdDhLV2VvaEc5d0dZam14Z1ZJQmFjTnBiOE9DYl93N3ozcHo1ZHA5OVl2WFkwRVdR?oc=5",
@@ -1074,6 +1110,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "大模型付费能解决盈利难题吗 新华网"
+        },
+        {
+          "id": "gnews-zh-llm-d2d72a82",
+          "title": "对话王树国：AI时代，大学培养什么样的人？ - 新华网",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTk41OFVPOEVndDJmYVZ3S0otS0JQMWRyZkJ0NXA4WlkyM2ZIdE9pUWtxZzZDRVFINnlRSDBab3J5aVJYUjQzMzF2ZnByXzdFTkhNLWFLOGt2TzFocTVsRGQxcHZ2eW4wOFg4OEhMYWtIVGhxWUlLdkxxS2xvQm16YVd3?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "对话王树国：AI时代，大学培养什么样的人？ 新华网"
         },
         {
           "id": "gnews-zh-llm-ccca25e1",
@@ -1218,6 +1263,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-22",
           "summary": "汉王科技：磁容双模芯片目前处于商业推介及样品送测阶段 东方财富"
+        },
+        {
+          "id": "gnews-zh-chip-3fb0109f",
+          "title": "算力“跑起来”的答案 - 东方财富",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TTEpJaWR1V3pVNkNzV19hWWx3VEhnNTJwNy1CdExja2VDNDRoUGdRb0VLTEdLVG5uTmpXeXFGdi1YZTE0eFhydkcwckZoTFZiRElrcDlpMFY2NFpEMl9mMQ?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "算力“跑起来”的答案 东方财富"
         },
         {
           "id": "gnews-zh-chip-058220e4",
@@ -1643,6 +1697,15 @@
           "summary": "文章 URL:https://gridalert.co.uk/grid-wranger/play/ 评论 URL:https://news.ycombinator.com/items?id=51005463 点数:2# 评论:0"
         },
         {
+          "id": "hn-show-1bcc9cc6",
+          "title": "显示 HN: Gtm_ 技能 – 启动您的产品 的 6 代理工作流程",
+          "url": "https://github.com/phaneendra2429/gtm_skills",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://github.com/phaneendra2429/gtm_技能 URL:https://news.ycombinator.com/item?id=51006172 点数:1#评论:0"
+        },
+        {
           "id": "hn-show-78e03391",
           "title": "显示 HN: Hyvector – 一个现代的 SVG 编辑器, 在最糟糕的时间发布",
           "url": "https://news.ycombinator.com/item?id=51003559",
@@ -1679,6 +1742,24 @@
           "summary": "如何运作? 1. 单独的代理商—— 光谱、测试、开发者、建筑师、审查者、保安和审计师,每个人都有他们能够和不能做什么的预先确定的政策。 CEDAR将来。 2.TDD - 测试先失败,然后将工作驱动到完成 3. 严格控制 - 每个代理商都有门,工作更改上限为:"
         },
         {
+          "id": "hn-show-35049b71",
+          "title": "显示 HN: Mole – 本地 OTLP 追踪器, 使用 MCP 服务器获取 AI 代理",
+          "url": "https://github.com/percius47/mole",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://github.com/percius47/mole 评论 URL:https://news.ycombinator.com/item?id=51006196 要点:1# 评论:0"
+        },
+        {
+          "id": "hn-show-9cb7eb3e",
+          "title": "显示 HN: Nginr – 在 Rust 中显示一个网络服务器、 反向代理服务器和负载平衡器",
+          "url": "https://github.com/svviitzerland/nginr",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://github.com/svvitzerland/nginr 评论 URL:https://news.ycombinator.com/item?id=51006252 点:1# 评论:1"
+        },
+        {
           "id": "hn-show-132b84ee",
           "title": "显示 HN: PulseDiff – 离线罐/ DBC 和 HIL CI 的 VCD 波形 Diffs",
           "url": "https://pulsediff.com/",
@@ -1695,6 +1776,15 @@
           "layer": "community",
           "published": "2026-12-22",
           "summary": "文章 URL:https://rustforge.xyz/ 评论 URL:https://news.ycombinator.com/item?id=51005209 点:1#评论:0"
+        },
+        {
+          "id": "hn-show-1731f77f",
+          "title": "显示 HN: Sibillo – 打开 AI 的绳索,你可以自我主机和信任",
+          "url": "https://github.com/sibillo-ai/sibillo",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://github.com/sibillo-ai/sibillo 评论 URL:https://news.ycombinator.com/item?id=51006229 要点:1# 评论:0"
         },
         {
           "id": "hn-show-7bae8288",
@@ -1742,6 +1832,15 @@
           "summary": "我偶尔会写一个小剧本或者一个需要记住某些东西的网络应用。 就像一个价格追踪器,每时每刻运行一次,必须记住最低的价格。将它应用到动词上意味着我需要获得一个完整的屁股数据库来存储一些东西。如果脚本运行于本地,一个JSON文件就能完美工作。"
         },
         {
+          "id": "hn-show-58578d66",
+          "title": "显示 HN: rorotify; 用 Rust 和 GPUI 创建的本地 Spotify 桌面客户端",
+          "url": "https://github.com/gymynnnym/rorotify",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "我使用 Rust 和 GPUI 创建了 Rorotify, 一个本地 Spotify 桌面客户端。 我还创建了Go 服务器, 用于协调 P2P 组的监听。排队和播放同步使用 E2EE 与 quantum MLS (所以我看不到您的组在听队列)。 repo: https://github.com/gymynnym/rotify 反馈,拉请求,问题,甚至"
+        },
+        {
           "id": "hn-show-84153bcd",
           "title": "显示 HN: 仅使用 vizbin 从无证文件格式恢复您的数据",
           "url": "https://github.com/scottvr/vizbin",
@@ -1749,6 +1848,15 @@
           "layer": "community",
           "published": "2026-12-22",
           "summary": "0.7.0的发布在 PyPi 上, 因此“ pip s安装 vizbin ” 将为您提供 vizbin 的工作副本。 代码和文件在上方链接的 github 上。新的特性是通过在过时的、专有的、不透明的二进制文件格式内对数据进行真正的盲目回收来行使的,显示每个格式是如何实现的"
+        },
+        {
+          "id": "hn-show-309f07ec",
+          "title": "显示 HN: 回顾您 Obsidian 每日笔记后面的年份",
+          "url": "https://pypi.org/project/yearscope/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://pypi.org/project/yearscope/ 评论 URL:https://news.ycombinator.com/item?id=51006293 点:1# 评论:0"
         },
         {
           "id": "hn-show-0a996c8b",
@@ -2174,6 +2282,15 @@
           "summary": "IT之家 12 月 22 日消息，华硕 (ASUS) 玩家国度 (ROG) 鼠标新品龙鳞 2 ACE Mini (Harpe 2 Ace Mini) 即将于今晚 20:00 发售。 该型号由华硕与《无畏契约》世界冠军选手 Max \"Demon1\" Mazanov 共同打造， 采用面向抓握与指握用户的紧凑型半对称模具 ，常规四色首发价 799 元、\"Demon1\" 联名款则是 899 元。 天猫 ROG 龙鳞 2 ACE Mini 鼠标 799 元起 直达链接 龙鳞 2 Ace Mini 三维 118.2 × 61.3 × 40.2 (mm)，质量 47g； 配备 ROG AimPoint Pro 65K 传感器 、ROG 100M "
         },
         {
+          "id": "ithome-be9a7ed4",
+          "title": "卖楼不搬家：索尼集团总部大楼 Sony City 拟出售，建设方索尼生命预计获约 2700 亿日元收益",
+          "url": "https://www.ithome.com/1/045/944.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，索尼生命保险公司 12 月 22 日（今天）宣布，计划将索尼集团总部大楼「Sony City」出售给外部买家， 预计此次交易可获得约 2,700 亿日元 （IT之家注：现汇率约合 112.08 亿元人民币） 的资产处置收益 。公司已决定向潜在买家授予优先谈判权，预计于 2027 年 2 月签署正式买卖合同。交易完成后，索尼集团仍将继续使用这栋大楼。 索尼生命保险公司表示，此次出售的物业位于日本东京都港区港南，紧邻 JR 品川站港南口，是一栋地上 20 层、地下 2 层的办公大楼。 该建筑自 2007 年起一直作为索尼集团总部使用。索尼生命暂未公布买家身份及具体成交价格 。 目前，索尼生命仅决定授予特"
+        },
+        {
           "id": "ithome-216b04d7",
           "title": "印度首款自主设计制造量子芯片发布，10 量子比特",
           "url": "https://www.ithome.com/1/045/564.htm",
@@ -2246,6 +2363,15 @@
           "summary": "IT之家 12 月 22 日消息，峰飞绿色航空产业园昨日在昆山市淀山湖镇正式开工。 IT之家从“Autoflight 峰飞航空科技”公众号获悉，该产业园聚焦大型 eVTOL（电动垂直起降航空器）的研发制造、适航取证与规模化生产，园区占地约 154 亩，建筑面积 10.4 万平方米， 全部建成后将具备年产 2000 架航空器的能力 。 同时，该园区采用“一核两区”布局，以生产研发区为核心，配套办公区和生活配套区。研发区域规划建设专业实验室和整机测试设施，生产制造环节涵盖复合材料加工、部件装配、涂装及整机总装。 此外，宁德时代与峰飞航空深度合作，将电池领域以外的安全可靠性部门管理机制引入峰飞航空。"
         },
         {
+          "id": "ithome-a9c2fca3",
+          "title": "帮助老机器玩家告别续航焦虑，任天堂日本官网悄悄上架 3DS 系列游戏机原装电池",
+          "url": "https://www.ithome.com/1/045/943.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，任天堂现已在其日本官网悄悄上架两款电池组件，其中，适用于 3DS / 2DS / Wii U Pro 手柄的电池组件售价为 2,619 日元 （IT之家注：现汇率约合 108.7 元人民币） ，适用于 3DS LL / New 3DS LL 的电池组件售价为 3,300 日元 （现汇率约合 137 元人民币） 。 尽管任天堂通过 Switch Online 服务将多款经典游戏带回现代平台，不过还是有玩家认为 NDS、3DS 时代依赖双屏 / 3D 特性的游戏很难在 Switch 平台上得到完整复刻。 然而任天堂在 2020 年就已停止生产 3DS 系列主机。2025 年 9 月 4 日，最后一款 N"
+        },
+        {
           "id": "ithome-99964338",
           "title": "库洛游戏《鸣潮》4.0 版本适配苹果 iPhone Duo 机型、iPhone 18 Pro 系列支持 120 帧插帧",
           "url": "https://www.ithome.com/1/045/759.htm",
@@ -2291,6 +2417,15 @@
           "summary": "IT之家 12 月 22 日消息，由光荣特库摩授权、B站（上海宽娱数码）发行的 3D 沙盘战争策略手游《三国志：王道天下》现已开启预下载通道（鸿蒙版仅支持 HarmonyOS 5.0 及以上系统的设备），游戏将于 12 月 24 日 10 点开启公测。 据介绍，本作 支持四端同步互通， PC、安卓官服、iOS 官服、鸿蒙官服使用官服账号（即哔哩哔哩游戏账号或手机号）即可实现互通畅玩。 公开信息显示，《三国志：王道天下》采用 3D 建模重塑经典角色与九州大地图，并加入了可参与养成与跨赛季保留的主公系统。在传统同盟攻城与赛季博弈之外引入战前布阵、兵种克制、移速射程与地形站位等维度；大地图还设有寻访名士与收集奇闻的“风物志”探索内容。"
         },
         {
+          "id": "ithome-c888af6f",
+          "title": "摩根大通近两年来首次下调全球 CoWoS 需求预期，英伟达 Rubin 芯片放量不及预期",
+          "url": "https://www.ithome.com/1/045/946.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，近年来，市场对 AI 和 HPC（高性能计算）芯片的需求激增，使得市场对台积电的 CoWoS 先进封装产能的需求也越来越高，一度成为芯片生产中的瓶颈，迫使台积电不断扩大产能。 摩根大通近日（12 月 18 日）发布报告， 自 2025 年第一季度以来首次下调全球 CoWoS 先进封装需求预测 ，将 2026 年至 2028 年的需求预期分别下调 4%、5% 和 6%。此次下调主要受英伟达 Rubin 系列 AI 芯片放量不及预期、亚马逊 Trainium 3 放量放缓等因素影响。 摩根大通预计，2026 年全球 CoWoS 需求量将达 120.4 万片，同比增长 85%，2027 年进一步增至 23"
+        },
+        {
           "id": "ithome-f44806a1",
           "title": "曝台积电探索“存储代工”新模式，把内存直接叠在 AI 芯片上",
           "url": "https://www.ithome.com/1/045/681.htm",
@@ -2325,6 +2460,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "IT之家 12 月 22 日消息，欧洲央行（ECB）监管委员会成员安妮莉 · 图奥米宁近日表示，今年针对欧洲金融机构的网络攻击翻了一番，强大的 AI 工具使黑客能发动数量更高、速度更快的网络攻击。 这名官员表示，Anthropic 旗下 Claude Mythos 模型对黑客来说是“改变游戏规则”的工具。各大银行必须快速修复漏洞，普通民众也得采取预防措施。 她说道：“正如一些政府部门已经给出的建议那样， 民众应在家中储备少量应急现金 ， 以便银行服务中断时仍能正常付款 。” 图奥米宁表示，尽管民众无需担心自己的钱会凭空消失，但必须为更频繁的服务延迟和中断做好准备。今年，各大银行向欧洲央行报告了 90 起网络安全事件，相比 2025 "
+        },
+        {
+          "id": "ithome-fb4f12a2",
+          "title": "海信 PureSmart Duo 冰箱全球首发：611L 容积配 21 英寸屏幕，支持电视直播、音乐播放等功能",
+          "url": "https://www.ithome.com/1/045/942.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，海信昨日宣布，在阿联酋迪拜全球首发 PureSmart Duo 四门冰箱。 这款产品配备 611 升储物空间和 21 英寸智慧屏幕，支持直播电视、音乐及娱乐内容播放，并提供饮品制作指导功能，展示了海信围绕智能家居打造的 Social Kitchen（社交厨房）理念。 海信表示，随着厨房逐渐成为家庭生活和社交活动的重要空间，消费者对家电的需求已经不再局限于日常功能，还希望获得更加智能、互联的使用体验。PureSmart Duo 正是围绕这一需求设计，将食品管理、娱乐和社交互动功能整合到冰箱产品中。 PureSmart Duo 采用四门设计，拥有 611 升容量，并配备一块 21 英寸屏幕。用户在厨房准"
         },
         {
           "id": "ithome-615611f7",
@@ -2424,6 +2568,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "IT之家 12 月 22 日消息，据科技媒体 neowin 今天报道，谷歌时不时会对 YouTube 的界面进行更新和改版，这些改进的用户反馈通常比较负面。 如今谷歌再度对 YouTube 进行界面调整，将侧边栏改为不能折叠，占用原本用于展示视频缩略图的宝贵空间。导航选项也经过重新编排，一些原本能直接点到的功能如今被放在二级菜单，部分用户还发现侧边栏按钮新增了鼠标悬停动画。 IT之家从原报道获悉，一些用户看到这些变化后表达了强烈不满，质疑谷歌为何要取消隐藏侧边栏选项。新版布局造成的屏幕空间浪费也引发用户担忧，部分用户指出，加宽后的侧边栏可能会影响视频缩略图的正常显示和浏览体验。 此外有些用户认为，YouTube 频繁改动界面打乱了肌"
+        },
+        {
+          "id": "ithome-e0e0bc2d",
+          "title": "赛力斯正申请问界 E9 / E8 / E7 商标，有望归属全新轿车系列",
+          "url": "https://www.ithome.com/1/045/945.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，国家知识产权局商标局最新信息显示，赛力斯汽车有限公司近期申请注册了问界 E9 / E8 / E7 商标， 目前处于“初审公告”（E9）和“等待实质审查”（E8 / E7）阶段 。 三枚商标国际分类为 12，商品 / 服务包括陆、空、水或铁路用机动运载工具；遥控运载工具（非玩具）；电动运载工具；陆地车辆用电动机；自动驾驶送货机器人；汽车底盘； 小汽车 ；汽车；等。 目前赛力斯官方暂未公开三枚商标具体所属。但从博主 @爱叨叨的Steven 和博主 @电盒校长 讨论来看， 预计问界 E 是轿车系列车型 。 据IT之家此前报道，今年 9 月 18 日，赛力斯集团董事、副总裁康波，首次回应了“问界品牌专属专营"
         },
         {
           "id": "ithome-e9d5ee03",
@@ -2649,6 +2802,15 @@
           "layer": "community",
           "published": "2026-12-22",
           "summary": "评论"
+        },
+        {
+          "id": "mit-tech-review-af24c033",
+          "title": "下载:今年最糟糕的科技和生物学AI算法",
+          "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+          "source": "MIT Technology Review",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "这是今天的《下载》, 我们的周日通讯,2026年最糟糕的六种技术是麻省理工学院技术评论2026年最高技术错误、威胁和误火清单的时候了。 我们年度“最差”清单的要点 i"
         },
         {
           "id": "mit-tech-review-7b0d0098",
@@ -2912,6 +3074,15 @@
           "summary": "OpenAI在星期一宣布了一个名为Voyager的新方案,让一些选定的合作伙伴获得比它公开提供给客户的更先进的人工智能模型."
         },
         {
+          "id": "phys-tech-89e4873a",
+          "title": "下一代加密的防御使芯片测试中的攻击变得容易",
+          "url": "https://techxplore.com/news/2026-12-defense-generation-encryption-easier-chip.html",
+          "source": "Phys.org Technology",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "由DGIST电气工程和计算机科学系的Youngsik Kim教授领导的一个研究小组积极主动地查明了在实施HQC时可能出现的安全弱点。由美国选择的算法.国家标准化标准和技术研究所(NIST)"
+        },
+        {
           "id": "phys-tech-88fb4a89",
           "title": "亚马逊公司在第一时间 向外部AI开放网站",
           "url": "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
@@ -3018,6 +3189,15 @@
           "layer": "science",
           "published": "2026-12-22",
           "summary": "结果涉及一个与著名的“P对NP”问题密切相关的问题,对计算问题究竟有多难作了核心假设。旗舰假冒事件 电脑科学家里林的文章 最早出现在Quanta杂志上"
+        },
+        {
+          "id": "science-org-e51d58b6",
+          "title": "导致孟加拉国1 400多名儿童死于麻疹的麻疹流行的系列故障",
+          "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+          "source": "Science",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "历届政府都放弃了接种疫苗,使数百万人得不到保护"
         },
         {
           "id": "semiengineering-2aed2139",
@@ -3290,6 +3470,15 @@
           "summary": "VC的移动速度快,做功课比十年前少, 而且他们定居在更小的创业者, 尽管现在即使一个滑翔机也值一大笔钱。"
         },
         {
+          "id": "techcrunch-29473197",
+          "title": "印度非营利组织要求竞争管理机构在WhatsApp上封锁Muse,除非允许竞争对手的AI助手",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+          "source": "TechCrunch",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "Meta的Muse在印度首演几天后就面临反托拉斯挑战。"
+        },
+        {
           "id": "techcrunch-5224544e",
           "title": "微软CEO爆破AI实验室制造网络安全危机——然后兑现.",
           "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -3315,6 +3504,15 @@
           "layer": "ai-industry",
           "published": "2026-12-22",
           "summary": "两种车型的定价保持不变。"
+        },
+        {
+          "id": "tc-ai-fcf6941f",
+          "title": "Google将“编辑失误”归咎于AI搜索和流量下降等被删除的博客文章。",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "source": "TechCrunch AI",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "公司表示,自此删除的Google Cloud帖子设定范围太广,没有反映其搜索团队的官方指导."
         },
         {
           "id": "tc-ai-9c5da6ac",
@@ -3533,6 +3731,15 @@
           "summary": "纽约时报:欧盟,日本,中国批评美国芯片出口票据;乌苏拉·冯·德莱延敦促美国和欧洲在法律实施前“找到共同立场 ” —— 等待川普总统批准的立法将使各国更难购买美国先进技术."
         },
         {
+          "id": "techmeme-0d6b3ff1",
+          "title": "浏览器公司在开发了五年后关闭了Arc浏览器,引用了AI驱动的网络安全军备竞赛,导致错误修正激增(David Pierce/The Verge).",
+          "url": "https://www.techmeme.com/261222/p26#a261222p26",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "David Pierce / The Verge:浏览器公司在经过5年多的发展后关闭了Arc浏览器,引用了AI驱动的网络安全军备竞赛导致bug修正激增——有两件事很重要. 要了解Arc,这个网站浏览器将在明天后正式停用"
+        },
+        {
           "id": "techmeme-e9bac8aa",
           "title": "美国国会通过\"死亡赌注法案\",禁止预测市场提供依赖于某人死亡的赌注,如战争,将其送到特朗普的办公桌(Osmond Chia/BBC).",
           "url": "https://www.techmeme.com/261221/p49#a261221p49",
@@ -3740,6 +3947,15 @@
           "summary": "星期一,Anthropic推出了两个新模型——克劳德·奥普斯·5.6和克劳德·索内特·5.6——并称它们为\"更聪明的日常编码和专业工作的模型\",但模型发布的最大消息是.可能几天前就宣布了:Anthropic正在阻止它的模型帮助更多形式的AI."
         },
         {
+          "id": "verge-ai-3218bf9a",
+          "title": "Google承认AI搜索使得“访问的人少得多了”网站。",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "source": "The Verge AI",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "Google承认AI搜索功能正在积极减少对出版商和网站的流量,他们从中获取信息. 在12月15日发表、由搜索引擎圆桌会议发现的Google Cloud博客文章中,Google的代表Vinod Muralidhar和Mike Hansen说: \""
+        },
+        {
           "id": "verge-ai-05c0827b",
           "title": "Meta Muses现在可以互相交谈了",
           "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
@@ -3774,6 +3990,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-22",
           "summary": "复古科技YouTuber CelGenStudios在加拿大天气中在他屋顶上留下了一部Macintosh经典片,长达两年.被折磨的Mac拒绝死, 一边用一个开关的电动,一边还在屋顶上, 一边用延绳把果汁带过两根长的,双关"
+        },
+        {
+          "id": "tomshw-5947766c",
+          "title": "ASML和欧盟谴责美国对中国芯片制造设备的新禁令——警告服务限制可能加剧芯片短缺,并使IP处于危险之中.",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "ASML星期二警告说,美国批准的《硬件技术控制多边统一法》。国会可能危及其知识产权,加速中国竞争的平面图系统的发展,并加剧现有的半导体短缺。 与此同时,欧盟委员会(CEO cr."
         },
         {
           "id": "tomshw-f3968e5f",
@@ -3882,6 +4107,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-22",
           "summary": "中国情报人员成功锁定了《拦截》的秘密情报服务, 据贺华网调查, 据信中国特工控制了报纸的信号提示 林"
+        },
+        {
+          "id": "tomshw-8fa398cd",
+          "title": "自定义AI芯片预计在2027年首次出售AI GPU,报告索赔情况——Nvidia和Google消费全球HBM内存需求的71.9%.",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "据Digitimes Research预计,2027年,由于超大规模云服务供应商加快部署自己的处理器,定制AI加速器的运输量将首次超过AI GPU。Nvidia仍将是世界上最大的HBM设备AI加速器供应商,在记忆方面"
         },
         {
           "id": "venturebeat-1d9e41f7",
@@ -5018,6 +5252,15 @@
           "summary": "AI从零设计RISC-V CPU！"
         },
         {
+          "id": "tmtpost-fd8ab5eb",
+          "title": "心衰大药II期市场预期走弱、年内股价近腰斩，信立泰拿“青苗”BD讲新故事",
+          "url": "https://www.tmtpost.com/8249666.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "公司年内累计跌幅约45%，而压制市场情绪的，很大一部分来自此前心衰管线JK07不及预期的II期临床数据。"
+        },
+        {
           "id": "tmtpost-91cf90fc",
           "title": "换模型容易，难的是长出下一个红果",
           "url": "https://www.tmtpost.com/8248476.html",
@@ -5295,6 +5538,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "用代码搭骨架，用生成填血肉。 作者丨 邓哲敏 编辑丨 齐铖湧 视频生成模型已经能造出可以漫游的世界，那一个三维世界，还需要被一行行代码搭出来吗？12月19日，在雷峰网 GAIR 2026 的世界模型分论坛上，香港科技大学助理教授刘缘给出了他的答案。 刘缘博士毕业于香港大学，师从王文平、Taku Komura，后在南洋理工大学刘子纬课题组做博士后，如今在香港科技大学综合系统与设计学部领衔智能图形实验室。 他是三维视觉与图形学领域里，少数同时做重建、生成和智能体三件事的人，参与主导的 NeuS、Wonder3D、SyncDreamer、Diffusion as Shader，是这个方向绕不开的工作。2026 年，刘缘获亚洲图形学学会青年"
+        },
+        {
+          "id": "leiphone-6c565ef2",
+          "title": "离谱！买TCL电视送爱奇艺「终身会员」结果12年失效，客服称电视超出「安全使用期限」；DeepSeek将向普通用户收费；黄仁勋向全体员工致歉",
+          "url": "https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html",
+          "source": "雷锋网",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "要闻提示 1.买 TCL 电视送爱奇艺“终身会员”结果 12 年失效，客服称电视超出“安全使用期限” 2.DeepSeek 将首次向普通用户收费，但不是包月 3.美参议院通过史上最严AI芯片出口管制法案，中方回应坚决反对 4.魅族前高管李楠放话：烧几万美元Token就能写出华为鸿蒙系统 5.每月收几百块其实挺难！李斌称智驾含在车价里在国内沟通更简单 6.阿里、字节和腾讯正推动缩减与三星和SK海力士的长期内存芯片合同 7.黄仁勋发布年终信向全体员工道歉：我辜负了大家！将努力重新赢得信任 8.OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型的访问权限，部分交易或达数亿美元 今日头条 买 TCL 电视送爱奇艺“终身会"
         },
         {
           "id": "leiphone-0f3f7f53",
