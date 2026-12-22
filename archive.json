@@ -1,12 +1,30 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-23T00:41:18+08:00",
-  "total": 1110,
+  "generated_at": "2026-12-23T01:28:13+08:00",
+  "total": 1140,
   "days": [
     {
       "date": "2026-12-23",
-      "count": 12,
+      "count": 36,
       "items": [
+        {
+          "id": "aws-ml-c7e0e7fd",
+          "title": "引进移徒评估员对代理技能:定制评估员自动迁移到亚马逊贝德罗克代理公司",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+          "source": "AWS Machine Learning",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "summary": "AWS代理工具箱中的移位评价员向代理工具箱中的代理技能将你们现有的定制评价员迁移到亚马逊贝德罗克代理工具Core评价公司. 它将每个评估者映射到一个部署路径,生成处理器,用 AWS CDK 软件包,并对照您的原始分数验证每次迁移."
+        },
+        {
+          "id": "gnews-en-chip-60733087",
+          "title": "新的出口管制使全球AI芯片产业陷入边缘,市场动荡-NBC新闻",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5",
+          "source": "Google News · AI 芯片与算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "summary": "新的出口管制使全球AI芯片产业陷入边缘,扭曲市场 NBC新闻"
+        },
         {
           "id": "gnews-en-ai-f702726d",
           "title": "OpenAI 代理写诗并组织一场“婚礼”——NPR",
@@ -26,6 +44,15 @@
           "summary": "Kaiser护士走出去时,"
         },
         {
+          "id": "gnews-en-ai-ca7d161a",
+          "title": "例行错误可以触发AI 智能体“ meltdowns ” - Tech Xplore",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByUWsta0FkQUEwMHVndlc0VGJUODhTdE9vWkxiWkhoUHR1eG9SbXQ0THJPaUVSaUo1cFJUSFRmYS1qLWxPTG0ycFBhcVRwUHFfWUFMQy1Tdjg3bk04YjZSSGQ0czJUX3gyLWptRE9hQjJON2RMbHdDN2JOWTY?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "summary": "常规错误可触发 AI 代理“ meltdowns ” Tech Xplore"
+        },
+        {
           "id": "gnews-en-ai-4de075fb",
           "title": "特朗普的AI专案组绘制了可以用来追究公司网络犯罪责任的法律图 - Politico",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlRDY3c1Rnd3N0lOSWgtV2FVY3ZLcXozdkhVaWY4RlFHdWNFYldZSjctVFdpR29IaFZueWE2US1FVnVDZC1wdXBqVkFCS3l0NkUycG44YlNQazRWNWhEZFRYZ2VfSlM4akNGZUItSllReVdWbW5lQnZ3dU1qRldFYVpYVmVWZzQ?oc=5",
@@ -35,6 +62,15 @@
           "summary": "特朗普的AI专案组的地图可以用来让公司对网络犯罪负责 Politicco"
         },
         {
+          "id": "gnews-en-robot-e6742b90",
+          "title": "图4 真实世界强化学习开放400-机器人实验室-团结-AI",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRDNXbm9mclFmcERPMjEzM2dNWGtNd253X21LTUNQUmtBengySU9GMzlFWF9sTWFjYXlOQU1hT2tyOWFkQWpESHBiN1pDcllHbjdYXzJaRUVlOWcyWGVmMnRBR1dSZFFEb2o3RTZxLXNVd2swUThOU1BDY2l5WHJZOWxlcTM3LTdKUGM2eWQtYw?oc=5",
+          "source": "Google News · 机器人与具身智能",
+          "layer": "robotics",
+          "published": "2026-12-23",
+          "summary": "图4. 真实世界强化学习团结开放400-机器人实验室。"
+        },
+        {
           "id": "gnews-zh-ai-07b99b9b",
           "title": "智能体“自行”筹备虚拟婚礼，OpenAI紧急叫停测试 - 新浪网",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFF2VXV6OF9jR1FTakdyLTVtX0x1eGY1RWxIVkIzdk9ETkRkTVBIbGJoSmhCQzZISDlhUnZsSW5LMjhGS1lvaUJXT1FxMDNHWDlrRG1tMnh2bG1lRUhaeFJQRHlkVGV1cEtqajVZYlV6bTFMZExIaUJWR0Vib2xudmRB?oc=5",
@@ -42,6 +78,69 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "智能体“自行”筹备虚拟婚礼，OpenAI紧急叫停测试 新浪网"
+        },
+        {
+          "id": "hacker-news-44cde8da",
+          "title": "2026年12月19日至20日W3C安全事件.",
+          "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL:https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/ 评论 URL:https://news.ycombinator.com/item?id=51009012 要点:10# 评论:0"
+        },
+        {
+          "id": "hn-show-529fb500",
+          "title": "显示 HN: AccessPulse – group Shopify 无障碍屏障由谁来修复",
+          "url": "https://access.sycana.com",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL: https://access.sycana.com 评论 URL: https://news.ycombinator.com/item?id=51008701 点: 1# 评论: 0"
+        },
+        {
+          "id": "hn-show-7eb52033",
+          "title": "显示 HN: Hozo – 将 AWS 部件同步, 获取 Cloud Formation, CDK 和 Terraform",
+          "url": "https://unz47.github.io/hozo/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL:https://unz47.github.io/hozo/ 评论 URL:https://news.ycombinator.com/item?id=51008723 要点:1# 评论:0"
+        },
+        {
+          "id": "hn-show-be57c30d",
+          "title": "显示 HN: 与我合围棋 – 缩小引擎分析和学习之间的差距",
+          "url": "https://chess-with-me.com/welcome",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "现在有什么? 鱼鱼 - - 擅长围棋 Maia - 知道人们玩什么几何探测器 - 探测战术在一个安静的步骤上 然后我们把它混为一谈。 然后,我们有一个战术探测器,它知道动作是好是坏, 受人欢迎(人类玩的游戏就是这样)。然后,我们不知道如何教书,因为它是Abou。"
+        },
+        {
+          "id": "hn-show-835c0e9d",
+          "title": "显示 HN: 测量 MCP 工具的图案符号 浏览器( 21- 服务器 BPE 基准)",
+          "url": "https://www.educatum.com/tools/mcp-context-analyzer/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL:https://www.educatum.com/tools/mcp-context-analyzer/ 评论 URL:https://news.ycombinator.com/item?id=51008996 要点:1# 评论:0"
+        },
+        {
+          "id": "hn-show-08d301e0",
+          "title": "显示 HN: 浏览同伴, 主动帮助您完成任务",
+          "url": "https://www.heycotton.app/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "嘿,HN,棉花是一个浏览的同伴,它就像在你的浏览时,有双额外的眼睛,耳朵和手一样. 我最初建造它是为了帮助我,同时我推销我当时还很生气的SAAS应用软件,并慢慢意识到棉花是我创造过最有帮助的东西。现在我的焦点完全是O。"
+        },
+        {
+          "id": "hn-show-3680afd0",
+          "title": "显示 HN: 证明是安全代理",
+          "url": "https://github.com/lucash-org/lucash",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL:https://github.com/lucash-org/lucash 评论 URL:https://news.ycombinator.com/item?id=51008784 要点:1#评论:0"
         },
         {
           "id": "ithome-d6d7cdde",
@@ -107,6 +206,87 @@
           "summary": "点击查看原文>"
         },
         {
+          "id": "phys-tech-606b4fb2",
+          "title": "例行错误可以触发AI 智能体“ meltdowns ”",
+          "url": "https://techxplore.com/news/2026-12-routine-errors-trigger-ai-agent.html",
+          "source": "Phys.org Technology",
+          "layer": "science",
+          "published": "2026-12-23",
+          "summary": "根据康奈尔科技公司的一项新研究,AI 智能体遇到一些轻微的技术障碍,如断链等,他们采取不安全或有害的行为.这些行为——研究者称之为“偶然崩溃”,包括寻找超出任务范围的敏感信息,试图绕过res"
+        },
+        {
+          "id": "phys-tech-0df2ed88",
+          "title": "我们呼吸的污染有多少?",
+          "url": "https://techxplore.com/news/2026-12-pollution-wearable-device-exposure.html",
+          "source": "Phys.org Technology",
+          "layer": "science",
+          "published": "2026-12-23",
+          "summary": "我们可以在运行或工作时通过简单的可穿戴设备来监测单个空气质量. 这项技术是通过电子、信息和生物工程系呼吸分析实验室(LaRes)小组最近申请的、由Andrea教授协调的方法实现的。阿里维蒂"
+        },
+        {
+          "id": "siliconangle-ai-21d7bb22",
+          "title": "Kimi K3.2 Flash是该公司首个小型日常工作模型",
+          "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+          "source": "SiliconANGLE AI",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "summary": "北京月光AI科技有限公司今天宣布推出Kimi K3.2 Flash,这是该公司第一种设计速度和日常任务成本的更小,高效的模型.在整个行业,闪电模型相对较小,设计得非常适合量大的任务,如总结,做"
+        },
+        {
+          "id": "solidot-d918d53a",
+          "title": "化学家将空气中的二氧化碳转变为可回收塑料",
+          "url": "https://www.solidot.org/story?sid=86234",
+          "source": "Solidot",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的方法。他领导的团队在《科学》上发表一项研究，他们发现了一种化学反应能在室温下几秒钟内合成塑料。该过程无需催化剂、加热或加压，且能直接从空气中捕获二氧化碳。当塑料不再被需要时，只需通过简单的浸泡处理，就能将其中固定的二氧化碳转化为石灰石。这种塑料依靠名为盐桥（salt bridge）的静电相互作用结合起来，使用胺（ami"
+        },
+        {
+          "id": "solidot-02d6d215",
+          "title": "研究人员开发出最节能的大模型",
+          "url": "https://www.solidot.org/story?sid=86233",
+          "source": "Solidot",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 token 时这一过程又会重复一遍。研究人员受到人脑处理信息方法的启发，用神经形态机器学习（neuromorphic machine learning）取代矩阵乘法，同时减少了内存开销，能将信息压缩到一个紧凑空间内。大模型运作在英特尔的 Loihi 2 芯片上，功耗 2.5 瓦，人脑的"
+        },
+        {
+          "id": "techcrunch-36b32724",
+          "title": "公平贸易委员会控告Roblox据称欺骗父母有关儿童安全的问题",
+          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+          "source": "TechCrunch",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "summary": "星期一在犹他州联邦法院提起的诉讼指称,罗布洛克斯误导了父母,使他们无法阻止孩子与成年人和性掠食者发生联系."
+        },
+        {
+          "id": "techcrunch-bf3bb8cd",
+          "title": "认知将它的AI编码代理Devin带到iPhone和iPad",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "source": "TechCrunch",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "summary": "开发者现在可以授权编码任务,审查拉请求,并合并代码,而不必坐在他们的计算机上."
+        },
+        {
+          "id": "techmeme-29bc45ed",
+          "title": "Mistral 宣布Mistral Discovery, 一个内部贝尔实验室风格的研究团队,",
+          "url": "https://www.techmeme.com/261222/p32#a261222p32",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "summary": "Mistral Blog:Mistral宣布Mistral发现, 内部贝尔实验室风格的研究团队~12专注于基本科学问题、物理模拟,数学、生物学和计算机科学的进步。"
+        },
+        {
+          "id": "techmeme-ce6e12bd",
+          "title": "一份泄露的白宫AI工作组备忘录确定了联邦法律,各机构可以利用这些法律追究公司和用户对AI非法行为的责任(Sophia Cai/Politico)",
+          "url": "https://www.techmeme.com/261222/p31#a261222p31",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "summary": "Sophia Cai / Politico: 泄露的白宫AI工作组备忘录确定了各机构可以用来追究公司和用户对AI非法行为的责任的联邦法律——白宫人工智能特别工作组正在分发一份长达18页的备忘录,确定各机构可以使用的联邦法律."
+        },
+        {
           "id": "techmeme-87761923",
           "title": "在播客上,黄杰森说他与Nvidia的董事会合作,创立了\"临时首席运营团队\"的继任计划,如果他\"被巴士撞了\"(Bloomberg).",
           "url": "https://www.techmeme.com/261222/p30#a261222p30",
@@ -114,12 +294,48 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "summary": "Bloomberg:在播客上,Jensen Huang说,他与Nvidia的董事会合作,在“受巴士袭击”的情况下,与“临时首席运营团队”制定继任计划——Nvidia公司。首席执行官Jensen Huang说,他最近与董事会合作制定了计划.."
+        },
+        {
+          "id": "tomshw-5b0ac0b2",
+          "title": "Asus在CES前取笑5个新的下型ROG OLED游戏监视器——Tandem RGB QD-OLED和WOLED,最高可达720赫兹,1800尼特峰亮度.",
+          "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "summary": "Asus是一家长期扎根于最佳OLED游戏监视器空间的公司(它自称是世界上销量最高的品牌,拥有近22%的市场份额)。2027年,它将会继续运行 下一代的监视器比以往更亮 更快"
+        },
+        {
+          "id": "tomshw-6b57f39b",
+          "title": "G.Skill Flare X5X DDR5-6000 C36 2x16GB审查:静态外观,强效EXPO ULL性能",
+          "url": "https://www.tomshardware.com/pc-components/ram/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "summary": "G.Skill发布了Flare X5X DDR5-6000 C36,与最佳RAM进行竞争,但在爱好者们非常尴尬的时候才出现.内存短缺持续推动着甚至普通的32GB DDR5内存包超过500美元,因此购物者现在正在计算每分钱。在纸面上,火焰X5X看起来像一个标准的DDR5-6。"
+        },
+        {
+          "id": "tomshw-a6d2eafd",
+          "title": "新的“ GPUScope” 开发利用 GPU 活动监视 Chrome 和 Firefox 标签",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "summary": "一个名为GPUScope的新浏览器攻击使用恶意JavaScript来测量GPU的活动,并确定受害者在浏览器中与哪些网站或视频互动.GPUSCope成功猜到了受害者是谁 由鲁尔大学博楚姆分校和马克斯·普朗克安全与隐私研究所组成的团队"
+        },
+        {
+          "id": "zdnet-59da8da8",
+          "title": "副驾驶用户必须在12月31日之前注册到它的新应用上 — 或者警告微软",
+          "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
+          "source": "ZDNet",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "summary": "你基本上需要签到或者从头开始"
         }
       ]
     },
     {
       "date": "2026-12-22",
-      "count": 725,
+      "count": 731,
       "items": [
         {
           "id": "aws-ml-da2efb5e",
@@ -1355,6 +1571,15 @@
           "summary": "2026快手AI未来创造者挑战赛颁奖典礼暨成果发布会在我校举行 大连理工大学新闻网"
         },
         {
+          "id": "gnews-zh-llm-406eb8e7",
+          "title": "AI模型自行建立虚拟世界办“婚礼” OpenAI 叫停实验 - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtZDN2dkVITXRFc0hVQ242b3RJdklYMkxOQnI1V0tUdXlSRVpzU1MyVGlWbTJudmxtOXBnQnhGTGw5SGM2d2RSZzJ2UlhmWnloWnRFMzk0Q1pXTDlqUXVMXzlWamtzdjjSAWxBVV95cUxPdWxhaWd4ZU12NW5PREs4dGxCU0gyaUJIRDNMLXFmSzJBNGdzbnVhN0Fvc3BtVWxwb1lhSzlOS203MEl2S0sxVzh0VU91ZF9ISG82REpKWVVkUzZkYmtYTXpNNU5FUVYxaVN6b1Y?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "AI模型自行建立虚拟世界办“婚礼” OpenAI 叫停实验 BBC"
+        },
+        {
           "id": "gnews-zh-llm-bf8c4ed1",
           "title": "DeepSeek押注机器人大脑，慢半秒意味着什么？ - 21财经",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWnRPZ21MVFg1TEMzOEZMcE5pVUtXNlE0LWczQWdyWDZlZmMtRWJ6UFlQU2RPTEh6WXZxTlUzWmpvMXRUallvMzhrQl83SmVlV0Z6RGxUVXJQN01PRWZrczNLWG9mcmVNNVMzM1IxOGNqSjZja0pNbW00NUU1c3R6Qlk3amVQa00yX3B6Tw?oc=5",
@@ -1859,6 +2084,15 @@
           "summary": "文章 URL:https://github.com/day50-dev/unrefuse 评论 URL:https://news.ycombinator.com/item?id=51001491 要点:9# 评论:0"
         },
         {
+          "id": "hacker-news-4f97b524",
+          "title": "显示 HN: 原生macOS Immich App",
+          "url": "https://semblense.ricobeck.de",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "手机应用程序还不错,不过,从Photos.app上看,我错过了一个真实的,原产地的Mac应用程序。所以,我试着做一个,看看!页面上的TestFlight链接是免费的. Comment URL: https://news.ycombinator.com/item?id=51008514 点数:1"
+        },
+        {
           "id": "hacker-news-3befbd0a",
           "title": "显示 HN: 无尽焦点音乐与阿波罗11号任务控制中的声音混合",
           "url": "https://apollo.rokas.dev/",
@@ -1911,6 +2145,15 @@
           "layer": "community",
           "published": "2026-12-22",
           "summary": "文章 URL:https://jason.today/radiance-sweaping-post 评论 URL:https://news.ycombinator.com/item?id=51001954 要点:9#评论:0"
+        },
+        {
+          "id": "hacker-news-86df9b6a",
+          "title": "迷雾发现:科学家手中的前沿AI",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://mistral.ai/news/mistral-discovery/ 评论 URL:https://news.ycombinator.com/item?id=51008586 要点:149# 评论:33"
         },
         {
           "id": "hacker-news-e04017a3",
@@ -1974,6 +2217,15 @@
           "layer": "community",
           "published": "2026-12-22",
           "summary": "文章 URL:https://www.cardiff.ac.uk/news/view/3127077-japan-people-by-ai-models-当测试-on-demodion-open-end-cultural-finds-subjectures - 研究-finds 评论 URL:https://news.ycombinator.com/item?id=509931599要点:79# 评论:107"
+        },
+        {
+          "id": "hn-ai-bd9be634",
+          "title": "美国医院在推AI 护士们说这让事情更糟",
+          "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+          "source": "Hacker News · AI 50+",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nuress-conservations 评论 URL:https://news.ycombinator.com/item?id=51008187 要点:62# 评论:84"
         },
         {
           "id": "hn-ai-d415af50",
@@ -3857,6 +4109,15 @@
           "summary": "Anthropic更新了所谓的\"宪法\"来规范其人工智能模型,以更好地规范特工们在团体中工作时所采取的行动."
         },
         {
+          "id": "phys-ai-a43f9c2f",
+          "title": "OpenAI 提供一些对公众不开放的高级AI模型",
+          "url": "https://techxplore.com/news/2026-12-openai-partners-advanced-ai-unavailable.html",
+          "source": "Phys.org AI",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "OpenAI在星期一宣布了一个名为Voyager的新方案,让一些选定的合作伙伴获得比它公开提供给客户的更先进的人工智能模型."
+        },
+        {
           "id": "phys-ai-61616f86",
           "title": "下一代AI视觉传感器看到和处理人类眼睛等信息",
           "url": "https://techxplore.com/news/2026-12-generation-ai-vision-sensor-human.html",
@@ -3882,6 +4143,15 @@
           "layer": "science",
           "published": "2026-12-22",
           "summary": "想象一下,两个孩子弯曲在一堆LEGO砖块上,一个孩子不寻常地放置了翼片,给另一个孩子一个太空船的主意。 或者两个爵士乐演奏家互相吹嘘着即兴演奏。千年来,这种精神舞蹈是人类互相做的。但是在《普罗西报》上发表的一篇论文"
+        },
+        {
+          "id": "phys-ai-509146a3",
+          "title": "捷克团队计划应用 检测飞行员疲劳的言语",
+          "url": "https://techxplore.com/news/2026-12-czech-team-app-fatigue-speech.html",
+          "source": "Phys.org AI",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "捷克研究者正在开发一个AI动力的应用软件,目的是从飞行员的声音中发现飞行员是否在局势变得危险之前就已经不堪重负并介入."
         },
         {
           "id": "phys-tech-7327075c",
