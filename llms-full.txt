@@ -30,50 +30,50 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 
 ## 世界 AI 与人类科技快照
 
-### AI 前沿（96 条）
+### AI 前沿（101 条）
 策略：权威研究，可引用
 
+- 人类股票无法维持其两千亿美元的估值, — Google News · AI 实验室 (2026-12-23) https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaFlpOXF6cGNfeFZSb1dxa29iREZ2b1prMWVBd0dQTXpxNFB6VFFILU5DMWtzRUJFQmM3bU13ZEtFUU9WS05qZXo0c0tCbkhhaS0yNk1nOExlVkN0OWFraXdwaWcxNDQtS2JPSkNLTFFtRldTb3lVcG5jNkwwZw?oc=5
 - 更新克劳德的宪法-Anthropic — Google News · AI 实验室 (2026-12-22) https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5
 - Anthropic and OpenAI 推出具有更强攻击力的网络能力的新AI模型 - 黑客新闻 — Google News · AI 实验室 (2026-12-22) https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5
 - Introducing GPT‑6.2 Cyber and cyber-critical 模型 in Daybreak - Open人工智能 — Google News · AI 实验室 (2026-12-22) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5
-- 人类股票无法维持其两千亿美元的估值, — Google News · AI 实验室 (2026-12-22) https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaFlpOXF6cGNfeFZSb1dxa29iREZ2b1prMWVBd0dQTXpxNFB6VFFILU5DMWtzRUJFQmM3bU13ZEtFUU9WS05qZXo0c0tCbkhhaS0yNk1nOExlVkN0OWFraXdwaWcxNDQtS2JPSkNLTFFtRldTb3lVcG5jNkwwZw?oc=5
 - 像素之前的国家:代表空间中大规模文本到视频生成 — arXiv cs.CV (2026-12-22) https://arxiv.org/abs/2612.35523v1
 
-### AI 产业（67 条）
+### AI 产业（66 条）
 策略：产业动向，供对照
 
-- 例行错误可以触发AI 智能体“ meltdowns ” - Tech Xplore — Google News · Artificial Intelligence (2026-12-23) https://news.google.com/rss/articles/CBMifEFVX3lxTFByUWsta0FkQUEwMHVndlc0VGJUODhTdE9vWkxiWkhoUHR1eG9SbXQ0THJPaUVSaUo1cFJUSFRmYS1qLWxPTG0ycFBhcVRwUHFfWUFMQy1Tdjg3bk04YjZSSGQ0czJUX3gyLWptRE9hQjJON2RMbHdDN2JOWTY?oc=5
+- 意大利竞买欧盟支持的AI Gigaactory 冒着风险, — Google News · Artificial Intelligence (2026-12-23) https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c?oc=5
 - Kimi K3.2 Flash是该公司首个小型日常工作模型 — SiliconANGLE AI (2026-12-23) https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/
-- 引进移徒评估员对代理技能:定制评估员自动迁移到亚马逊贝德罗克代理公司 — AWS Machine Learning (2026-12-23) https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/
 - 认知将它的AI编码代理Devin带到iPhone和iPad — TechCrunch (2026-12-23) https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
 - 公平贸易委员会控告Roblox据称欺骗父母有关儿童安全的问题 — TechCrunch (2026-12-23) https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/
+- 引进移徒评估员对代理技能:定制评估员自动迁移到亚马逊贝德罗克代理公司 — AWS Machine Learning (2026-12-23) https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/
 
 ### 科技产业（50 条）
 策略：媒体视角，多元参考
 
+- 公平贸易委员会控告Roblox据称误导了父母的儿童安全 — The Verge (2026-12-23) https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit
+- 国会的AI政策 感觉就像带一个链锯进行手术, 因为它一致通过芯片 限制,民主党人 寻求DOJ审查 恩维迪亚的 Hugging Face 交易(布卢姆伯格) — Techmeme (2026-12-23) https://www.techmeme.com/261222/p34#a261222p34
 - Mistral 宣布Mistral Discovery, 一个内部贝尔实验室风格的研究团队, — Techmeme (2026-12-23) https://www.techmeme.com/261222/p32#a261222p32
 - 一份泄露的白宫AI工作组备忘录确定了联邦法律,各机构可以利用这些法律追究公司和用户对AI非法行为的责任(Sophia Cai/Politico) — Techmeme (2026-12-23) https://www.techmeme.com/261222/p31#a261222p31
 - 副驾驶用户必须在12月31日之前注册到它的新应用上 — 或者警告微软 — ZDNet (2026-12-23) https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/
-- 公平贸易委员会控告Roblox据称误导了父母的儿童安全 — The Verge (2026-12-22) https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit
-- 便宜的不烂东西,拿4吧 — The Verge (2026-12-22) https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers
 
 ### 算力与硬件（42 条）
 策略：产业基础设施信号
 
+- 美国祭出“史上最严”对华芯片出口法规，台湾厂商为合规切割“灰色订单” - 美国之音 — Google 新闻 · 芯片算力 (2026-12-23) https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU2tXQ0YtaFRFZEdXYmV1bC1RcFhMOE5sMy1PTnZVdHZnb2hHUlN6YUx0blJtNXVtY3B0R29tZUZ5UW8wRFZFNVRIdmR0cTJsdFlxcE9oc2Q0aF82eGxXc3dhY3U4dWtaRjdPei1QVEJ2RHhwN3NvUE9JUUFFeEJqVXRIcmNxU2VrMmJaaExsdTNibjNCNjE2QmxuWlpVTl90aUk0WjNENmdONDBJekRrNC1fSmZVTDZFc01wSy11R1BROTdRa2ZqbnJpYzZidHFKWV9aUjF6OWJyUjNlelJkRWhkcXNtdU9TUFdnNHFtX2ZOaFXSAfYBQVVfeXFMTzRibXVFY1dxYUZ4M0V0RzRZcmNCMGhlY1BjV0xMNGJJdWNvMU82dFJ0dUVBeE1TMG1pNC1PM1REb210YmV4NGNVSTBXZTlNdUpSOEg1cW01V25TNDk0d0ZKM1F1b1B3anU4aGJ0elAtNWlUZTFMV0YyMnlmdWdyLWdUTF9CRWMxM0NJX0pjYUxfdVBGRm9NaVFjTk5pdmtMZmluVjZJRGpGUlczUmxTNUtYazdlYVBQUzZUdDdRaTAyU0hfUGlrQllaWkZxcGpXME9rcEllV1BGT0l6cEZDYTBUcTlodDBVQmpLRmMxSnB6TTMtZ3p3?oc=5
 - 新的出口管制使全球AI芯片产业陷入边缘,市场动荡-NBC新闻 — Google News · AI 芯片与算力 (2026-12-23) https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5
 - G.Skill Flare X5X DDR5-6000 C36 2x16GB审查:静态外观,强效EXPO ULL性能 — Tom's Hardware (2026-12-23) https://www.tomshardware.com/pc-components/ram/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review
 - 新的“ GPUScope” 开发利用 GPU 活动监视 Chrome 和 Firefox 标签 — Tom's Hardware (2026-12-23) https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning
-- Asus在CES前取笑5个新的下型ROG OLED游戏监视器——Tandem RGB QD-OLED和WOLED,最高可达720赫兹,1800尼特峰亮度. — Tom's Hardware (2026-12-23) https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness
-- 一块芯片，带动香港经济跑出新速度 - 香港中联办 — Google 新闻 · 芯片算力 (2026-12-22) https://news.google.com/rss/articles/CBMifkFVX3lxTE1wV1hZY2FrZWhrYlBuZkxOSVFPSm1oWTBfUVdoc0VBNjV0TVZVeWxzSTBoUGUtRElucUl2LXc1QklnbWtKdG9jcVRSNUN0RzFYYktGNUpzTjNadE9zaXVySThDb3R6LWs5eVhLa1lCd2Q5Q05VbkpMWGdEMS1sQQ?oc=5
+- Asus在CES前取笑了5个新基因的ROG OLED游戏监视器 — Tom's Hardware (2026-12-23) https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness
 
-### 机器人与具身（29 条）
+### 机器人与具身（23 条）
 策略：工程进展，可参考
 
-- 图4 真实世界强化学习开放400-机器人实验室-团结-AI — Google News · 机器人与具身智能 (2026-12-23) https://news.google.com/rss/articles/CBMijwFBVV95cUxPRDNXbm9mclFmcERPMjEzM2dNWGtNd253X21LTUNQUmtBengySU9GMzlFWF9sTWFjYXlOQU1hT2tyOWFkQWpESHBiN1pDcllHbjdYXzJaRUVlOWcyWGVmMnRBR1dSZFFEb2o3RTZxLXNVd2swUThOU1BDY2l5WHJZOWxlcTM3LTdKUGM2eWQtYw?oc=5
 - 做SIMON 说: 人造机器人的代理性自我改进运动合成 — arXiv cs.RO (2026-12-22) https://arxiv.org/abs/2612.35514v1
 - 在不确定情况下可靠执行的可适应性 -- -- 了解任务和动机规划 — arXiv cs.RO (2026-12-22) https://arxiv.org/abs/2612.35510v1
 - 触摸有内存:学习共享反应模型,用于微软触控传感器的热校正 — arXiv cs.RO (2026-12-22) https://arxiv.org/abs/2612.35391v1
 - 资料来源:基因机器人政策兼容源的特征 — arXiv cs.RO (2026-12-22) https://arxiv.org/abs/2612.35371v1
+- 社会,商业和文化中的机器人:2026年12月. — Robohub (2026-12-22) https://robohub.org/robots-in-society-business-and-culture-december-2026/
 
 ### 科学突破（60 条）
 策略：研究进展，可引用
@@ -84,14 +84,14 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - OpenAI 提供一些对公众不开放的高级AI模型 — Phys.org AI (2026-12-22) https://techxplore.com/news/2026-12-openai-partners-advanced-ai-unavailable.html
 - Anthropic更新了克劳德的规则,以更好地警察AI — Phys.org AI (2026-12-22) https://techxplore.com/news/2026-12-anthropic-claude-police-ai.html
 
-### 中文科技（60 条）
+### 中文科技（65 条）
 策略：中文原发，第一现场
 
+- AI Agent与自动化正在重塑劳动议价权：从德国铁路罢工到生产资料分化 - 虎嗅网 — Google 新闻 · 人工智能 (2026-12-23) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wVmloZ3c0LWNHNG53UE5MV3pKbFh2RF9sWHJ1ZGpNeUdVVXY1X0FqUHFacnRIajhrcjlYVXNobmtST0NiNHJBX2J2RnMtQm4wZDBOVQ?oc=5
+- 从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026 — InfoQ 中文 (2026-12-23) https://www.infoq.cn/article/dKlU4VgMvxAoEaNo0gfF?utm_source=rss&utm_medium=article
 - 精彩预告｜对话上海海思：从服务大客户到走进开发者 — InfoQ 中文 (2026-12-23) https://www.infoq.cn/video/3D4rgRwbbQNTYJ7B0iGQ?utm_source=rss&utm_medium=article
 - AI歌终于不腻了？Mureka V9.6 重登全球榜单第一 — InfoQ 中文 (2026-12-23) https://www.infoq.cn/article/80fqKks9XyAl4kxywAxd?utm_source=rss&utm_medium=article
 - Epic 喜加一：《抓抓地牢》游戏免费领取 — IT之家 (2026-12-23) https://www.ithome.com/1/045/998.htm
-- 化学家将空气中的二氧化碳转变为可回收塑料 — Solidot (2026-12-23) https://www.solidot.org/story?sid=86234
-- 研究人员开发出最节能的大模型 — Solidot (2026-12-23) https://www.solidot.org/story?sid=86233
 
 ### 政策与治理（29 条）
 策略：规则与权利信号
@@ -99,17 +99,17 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - 民主党呼吁司法部调查Nvidia收购Hugging Face的情况 — Politico Tech (2026-12-22) https://www.politico.com/live-updates/2026/12/21/congress/democrats-call-on-doj-to-probe-nvidia-acquisition-of-hugging-face-01223072
 - 胜利!纽约州长Vetoes对开放网络的威胁 — EFF (2026-12-22) https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web
 - 民主党人想要揭露 可疑的特朗普交易条件 在科技公司购买股份 — Ars Technica Policy (2026-12-22) https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/
+- Timothée Chalamet’s call for 人工智能 guardr人工智能ls catches Democrats’ attention — Politico Tech (2026-12-22) https://www.politico.com/news/2026/12/21/timothee-chalamet-ai-snl-congress-01223644
 - 惊喜中的危险 — The Verge Policy (2026-12-22) https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse
-- 国会批准无证监控 但发誓改变即将来临 — The Verge Policy (2026-12-22) https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed
 
-### 社区雷达（23 条）
+### 社区雷达（24 条）
 策略：热点雷达，不直接采信
 
-- 显示 HN: 测量 MCP 工具的图案符号 浏览器( 21- 服务器 BPE 基准) — Hacker News · Show HN (2026-12-23) https://www.educatum.com/tools/mcp-context-analyzer/
-- 显示 HN: 证明是安全代理 — Hacker News · Show HN (2026-12-23) https://github.com/lucash-org/lucash
-- 显示 HN: 浏览同伴, 主动帮助您完成任务 — Hacker News · Show HN (2026-12-23) https://www.heycotton.app/
-- 显示 HN: 与我合围棋 – 缩小引擎分析和学习之间的差距 — Hacker News · Show HN (2026-12-23) https://chess-with-me.com/welcome
-- 显示 HN: Hozo – 将 AWS 部件同步, 获取 Cloud Formation, CDK 和 Terraform — Hacker News · Show HN (2026-12-23) https://unz47.github.io/hozo/
+- 显示 HN: 通过 MCP 与 Claude 或 ChatGPT 播放并修复您的音乐收藏 — Hacker News · Show HN (2026-12-23) https://losslesslocker.com/help/connect-an-assistant
+- 在带有 Kitty 图形的 WebGPU 终端中显示 HN: Microter – Pocket Linux VM — Hacker News · Show HN (2026-12-23) https://microterm.dev/
+- 显示 HN: Ratpress – 4.1 MB 单二进制 PDF, 幻灯片和 Factur-X 引擎 — Hacker News · Show HN (2026-12-23) https://github.com/ahmadyahya-fr/ratpress
+- 展示HN:数字路透(Digital Rite of Passage),引导孩子们进入数字成人. — Hacker News · Show HN (2026-12-23) https://news.ycombinator.com/item?id=51010468
+- 展示HN:礼物预算 — — 你知道预算而不是礼物。 — Hacker News · Show HN (2026-12-23) https://app.merryshipmas.com/try/gift-budget-6752b0
 
 ## 立场对齐
 
@@ -123,8 +123,8 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - [呼应] AI 身份与责任 ← 欧洲的搜索数据共享任务为何会危及用户隐私?：共同主题：治理与监管、身份与权利
 - [呼应] AI 身份与责任 ← Meta 被控上传了 82 TiB 安娜的档案盗版书库：共同主题：责任与问责、身份与权利
 - [呼应] 人机外交 ← Google 2026年度回顾：迈入智能体时代的突破性研究：共同主题：人机关系 · 信号「突破与印证」
+- [呼应] 人机外交 ← Uber和WeRide将自驾车伙伴关系扩大到伦敦：共同主题：人机关系 · 信号「合作与共识」
 - [呼应] 人机外交 ← 无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证：共同主题：人机关系 · 信号「突破与印证」
-- [呼应] 人机外交 ← 为背景层而战:为什么数据砖开源统一本体学：共同主题：人机关系 · 信号「开放与共享」
 
 ## 机器端点
 
