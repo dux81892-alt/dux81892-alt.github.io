@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T04:54:20+08:00",
-  "signal_count": 467,
+  "generated_at": "2026-12-23T06:07:31+08:00",
+  "signal_count": 461,
   "layer_digests": {
     "ai-frontier": {
       "id": "ai-frontier",
@@ -19,7 +19,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:53:58+08:00",
+          "fetched_at": "2026-12-23T06:05:40+08:00",
           "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
           "summary_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra OpenAI"
         },
@@ -32,7 +32,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T04:53:58+08:00",
+          "fetched_at": "2026-12-23T06:05:40+08:00",
           "title_en": "Updating Claude’s constitution - Anthropic",
           "summary_en": "Updating Claude’s constitution Anthropic"
         },
@@ -45,7 +45,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T04:53:58+08:00",
+          "fetched_at": "2026-12-23T06:05:40+08:00",
           "title_en": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
           "summary_en": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities The Hacker News"
         },
@@ -58,7 +58,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:42+08:00",
+          "fetched_at": "2026-12-23T06:05:35+08:00",
           "title_en": "Omni-Agent: Harnessing Agents for Any Modality",
           "summary_en": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet oft"
         },
@@ -71,7 +71,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:42+08:00",
+          "fetched_at": "2026-12-23T06:05:35+08:00",
           "title_en": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
           "summary_en": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensiona"
         }
@@ -87,33 +87,20 @@
       "subtitle": "AI 公司 · 产品 · 应用落地",
       "desc": "AI 产业新闻、产品发布与商业落地。",
       "weight": 2,
-      "count": 69,
+      "count": 68,
       "items": [
         {
-          "id": "gnews-en-ai-505e5cc7",
-          "title": "Nvidia vs. Broadcom:哪个人工智能(AI)芯片股票是2027年更好的买入? - Motley Fool?",
-          "summary": "Nvidia vs. Broadcom:哪家人工智能(AI)芯片股票是2027年更好的买入?. Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcDJPR2Y4NFNjVVBNYTIxRVBWdW4zODBVVUFHUnFhZ1h4cEZCbHVwUThnQWZ5SEpnTnd0RDZ5VE9vVVpONW1DQWN4MTFwbmVoNEJYMXlsTGNMYWxaZm8yQ1p2R0N5MzdTOW5XSnQtOVdGcjJKNE5URkoyTlFHaGI2R3lCYURqYVkyRlU4TGlCTXRSQUNjXzgyTXpXVVFpdjlZWUo0ZWJ1UjVaVl9sUkk1YTZFWmEzdURVb1BZTnY0Wkp4VWw2LXlSaTNFVDQtUQ?oc=5",
+          "id": "gnews-en-ai-237b247c",
+          "title": "加利福尼亚的AI Power Grab - 城市杂志",
+          "summary": "加州的AI Power Grab City杂志",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVBRWFBlRjNVN3h0R0dLaHZhUzMxUzRWSC05SFNELTA2eEd0UXJlbUctQTNpOWw1c1g5Q0l2ZjRERGI3akEzSEQxVGZEQWZIM2JtNzN2S0p3SFpaTUJiUy1LQk9HWHpBWmU3TEVJb0tzSzUxWHkyNWpUR3hTOXBXSWY0ZmduVVZJM3c?oc=5",
           "source": "Google News · Artificial Intelligence",
           "layer": "ai-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:54:01+08:00",
-          "title_en": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - The Motley Fool",
-          "summary_en": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? The Motley Fool"
-        },
-        {
-          "id": "gnews-en-ai-6b5cd107",
-          "title": "工程师使用人工智能减少绿色氢生产中的磨损-Tech Xplore",
-          "summary": "工程师使用AI减少绿色氢生产中的磨损 技术 Xplore",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FdDl2ZjA4Q3o0M3djY0VGMnNidFplYmk0ekVacDlNcVliUG0tZFd1YjVvWnFaRTVPUG55RW5rTnVZMnRLZDdRNXpXckwzeUh4c1F6TF9POUh3OF9jS2FPVFo5M0tsdU1aTXBiajhTVVF4WWFzMkwwdg?oc=5",
-          "source": "Google News · Artificial Intelligence",
-          "layer": "ai-industry",
-          "published": "2026-12-23",
-          "tags": [],
-          "fetched_at": "2026-12-23T04:54:01+08:00",
-          "title_en": "Engineers use AI to reduce wear and tear in green hydrogen production - Tech Xplore",
-          "summary_en": "Engineers use AI to reduce wear and tear in green hydrogen production Tech Xplore"
+          "fetched_at": "2026-12-23T06:05:43+08:00",
+          "title_en": "California’s AI Power Grab - City Journal",
+          "summary_en": "California’s AI Power Grab City Journal"
         },
         {
           "id": "decoder-aa060187",
@@ -124,7 +111,7 @@
           "layer": "ai-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:23+08:00",
+          "fetched_at": "2026-12-23T06:05:12+08:00",
           "title_en": "Anthropic says AI agents now handle roughly half of its AI research work",
           "summary_en": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article An"
         },
@@ -137,9 +124,22 @@
           "layer": "ai-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:23+08:00",
+          "fetched_at": "2026-12-23T06:05:12+08:00",
           "title_en": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
           "summary_en": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through Open"
+        },
+        {
+          "id": "siliconangle-ai-3a49b097",
+          "title": "报告:Anthropic预计早在明年夏天就将开发RSI.",
+          "summary": "据报道,Anthropic PBC预计明年会开发递归自我改进技术,即RSI技术。 《金融时报》披露了公司周一晚期的工程预测。 根据论文,Anthropic估计RSI一夏天就能到达. RSI是一种假想的人工智能形式.",
+          "url": "https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/",
+          "source": "SiliconANGLE AI",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T06:05:10+08:00",
+          "title_en": "Report: Anthropic expects to develop RSI as early as next summer",
+          "summary_en": "Anthropic PBC reportedly expects to develop recursive self-improvement, or RSI, technology next year. The Financial Times revealed the company’s engineering projections late Monday. According to the paper, Anthropic estimates that RSI could arrive as soon as the summer. RSI is a hypothetical form of artificial intellig"
         },
         {
           "id": "siliconangle-ai-21d7bb22",
@@ -150,7 +150,7 @@
           "layer": "ai-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:21+08:00",
+          "fetched_at": "2026-12-23T06:05:10+08:00",
           "title_en": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
           "summary_en": "Beijing Moonshot AI Technology Co. Ltd. today announced the launch of Kimi K3.2 Flash, the company’s first smaller, high-efficiency model designed for speed and cost for everyday tasks. Across the industry, Flash models are comparatively smaller and designed as a good fit for high-volume tasks such as summarization, do"
         }
@@ -177,7 +177,7 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:24+08:00",
+          "fetched_at": "2026-12-23T06:05:12+08:00",
           "title_en": "Xbox service is ‘back to normal’ after this morning’s outage",
           "summary_en": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're aware some players may be having trouble with"
         },
@@ -190,48 +190,48 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:24+08:00",
+          "fetched_at": "2026-12-23T06:05:12+08:00",
           "title_en": "FTC sues Roblox for allegedly misleading parents about child safety",
           "summary_en": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised s"
         },
         {
-          "id": "techmeme-39c323a7",
-          "title": "Claude Opus 5.6操作:在5 327项基于计算机的实时工作任务中,52%的工作已准备好使用,33%需要30分钟或更短的修补时间,以及更多(Ethan Mollick/One useful Thing)",
-          "summary": "Ethan Mollick / One useful Thing: Claude Opus 5.6 亲身操作:在5 327个基于计算机的实时工作任务中,52%的工作已经准备好使用,33%需要30分钟或更短的修补,还有更多——几天前,我记录了一张糟糕的手机视频,我打在柜台上, 没有真正的键盘,只是赤裸裸的Sur",
-          "url": "https://www.techmeme.com/261222/p38#a261222p38",
+          "id": "techmeme-0ed0286b",
+          "title": "国际空间局在《2022年关键基础设施网络事件报告法》实施多年拖延之后,于10月提交了该法的最后规则草案(Angus Loten/Wall Street Journal)",
+          "summary": "Angus Loten / Wall Street Journal: CISA在经过多年拖延实施之后,于10月提交了2022年网络事件报告关键基础设施法的最后规则草案——长期拖延. * 执行联邦立法,缩短报告关键基础设施网络攻击的窗口h",
+          "url": "https://www.techmeme.com/261222/p42#a261222p42",
           "source": "Techmeme",
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:22+08:00",
-          "title_en": "Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more (Ethan Mollick/One Useful Thing)",
-          "summary_en": "Ethan Mollick / One Useful Thing : Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more — A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare sur"
+          "fetched_at": "2026-12-23T06:05:11+08:00",
+          "title_en": "CISA submitted the final draft rules for the 2022 Cyber Incident Reporting for Critical Infrastructure Act in October, after years of delays in implementing it (Angus Loten/Wall Street Journal)",
+          "summary_en": "Angus Loten / Wall Street Journal : CISA submitted the final draft rules for the 2022 Cyber Incident Reporting for Critical Infrastructure Act in October, after years of delays in implementing it — Long delays implementing federal legislation shortening the window for reporting cyberattacks on critical infrastructure h"
         },
         {
-          "id": "techmeme-180d7c1c",
-          "title": "METR:人类对Anthropic的代理\"综艺节目\"的监督是行不通的,因为他们的体积和监制代理\"有时是故意的\"给出错误的答案(Bloomberg).",
-          "summary": "Bloomberg:METR:人类对Anthropic的代理人“综艺团”的监督不可行,因为他们的数量和监管人员“有时故意”给出错误的答案——Anthropic PBC的工作人员和外部安全团体无法充分监测整个范围.",
-          "url": "https://www.techmeme.com/261222/p37#a261222p37",
+          "id": "techmeme-ae983f86",
+          "title": "资料来源:美国情报机构在伊朗制造的用于攻击美军的无人机中发现了Nvidia Jetson芯片;伊朗通过东南亚和中国获得了芯片(纽约时报)",
+          "summary": "纽约时报:来源:美国情报机构在伊朗制造的用于攻击美军的无人机中发现了Nvidia Jetson芯片; 伊朗通过东南亚和中国获得芯片——今年在伊朗无人机中发现了Nvidia芯片,这些芯片被用来攻击美军在中东,因为担心芯片走私",
+          "url": "https://www.techmeme.com/261222/p41#a261222p41",
           "source": "Techmeme",
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:22+08:00",
-          "title_en": "METR: human oversight of Anthropic's agent \"ensembles\" is infeasible due to their volume and supervisory agents \"sometimes intentionally\" giving wrong answers (Bloomberg)",
-          "summary_en": "Bloomberg : METR: human oversight of Anthropic's agent “ensembles” is infeasible due to their volume and supervisory agents “sometimes intentionally” giving wrong answers — Anthropic PBC's staff and outside safety groups are not able to adequately monitor the full scope …"
+          "fetched_at": "2026-12-23T06:05:11+08:00",
+          "title_en": "Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China (New York Times)",
+          "summary_en": "New York Times : Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China — Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling"
         },
         {
-          "id": "techmeme-02f0323d",
-          "title": "国会的AI政策 感觉就像带一个链锯进行手术, 因为它一致通过芯片 限制,民主党人 寻求DOJ审查 恩维迪亚的 Hugging Face 交易(布卢姆伯格)",
-          "summary": "Bloomberg:国会的AI政策感觉像是将链锯带给手术,因为它一致通过了芯片控制,民主党人寻求DOJ对Nvidia的Hugging Face交易的审查——比如将链锯带给手术....欢迎收看通讯, 每天从奇数宇宙收集内容",
-          "url": "https://www.techmeme.com/261222/p34#a261222p34",
+          "id": "techmeme-baf2d19b",
+          "title": "文法家长Superhuman通过同意支付300万-350万美元以支付专家评论费解决一项诉讼,该评论在未经允许的情况下给AI的建议\"灵感\"真实的作家(Noam Scheiber/New York Times).",
+          "summary": "Noam Scheiber / New York Times: 文法家长Superhuman通过同意支付300万美元-350万美元来解决一项诉讼,专家评论向AI提供了“受”真实作家“启发”的建议,但未获许可——一群著名作家作家指责公司通过人工智能编辑 盗用他们的身份",
+          "url": "https://www.techmeme.com/261222/p40#a261222p40",
           "source": "Techmeme",
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:22+08:00",
-          "title_en": "Congress' AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal (Bloomberg)",
-          "summary_en": "Bloomberg : Congress' AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal — Like bringing a chainsaw to a surgery. … Hello and welcome to the newsletter, a grab bag of daily content from the Odd Lots universe."
+          "fetched_at": "2026-12-23T06:05:11+08:00",
+          "title_en": "Grammarly parent Superhuman settles a suit by agreeing to pay $3M-$3.5M over Expert Review, which gave AI advice \"inspired by\" real writers without permission (Noam Scheiber/New York Times)",
+          "summary_en": "Noam Scheiber / New York Times : Grammarly parent Superhuman settles a suit by agreeing to pay $3M-$3.5M over Expert Review, which gave AI advice “inspired by” real writers without permission — A group of prominent writers had accused the company of appropriating their identities through an artificial intelligence edit"
         }
       ],
       "policy": "媒体视角，多元参考",
@@ -245,45 +245,45 @@
       "subtitle": "芯片 · 半导体 · 算力基建",
       "desc": "芯片、半导体与算力基础设施进展。",
       "weight": 2,
-      "count": 42,
+      "count": 36,
       "items": [
         {
-          "id": "gnews-en-chip-60733087",
-          "title": "新的出口管制使全球AI芯片产业陷入边缘,市场动荡-NBC新闻",
-          "summary": "新的出口管制使全球AI芯片产业陷入边缘,扭曲市场 NBC新闻",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5",
-          "source": "Google News · AI 芯片与算力",
+          "id": "gnews-zh-chip-6d0746b0",
+          "title": "美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺 - 财联社",
+          "summary": "美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺 财联社",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iR1djanNicjFWQ0RpVXY0NWxiNngyVVg4bW1aVmdTcW95amtDUExRMkFWall5NVFfcExFOGdoQmhlXzRnQ0p5bg?oc=5",
+          "source": "Google 新闻 · 芯片算力",
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:54:04+08:00",
-          "title_en": "New export controls put global AI chip industry on edge, rattling markets - NBC News",
-          "summary_en": "New export controls put global AI chip industry on edge, rattling markets NBC News"
+          "fetched_at": "2026-12-23T06:07:18+08:00",
+          "title_en": "美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺 - 财联社",
+          "summary_en": "美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺 财联社"
         },
         {
-          "id": "gnews-en-chip-238d9bf4",
-          "title": "AI 股票在国会之后 通过了芯片出口法案,",
-          "summary": "AI 股票在国会之后 通过了芯片出口法案,",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JFZjlYc1NmRUxUQTktWUVrb3pnRWkyQkZpM2YwOEhYOVFGUkdkcFJpQk1NS3RiMHBfUGhSV1V4eWJEZEhlbEJCNzV6WVEwc3ZmbjBDWWZzR0Via3Bqc1dUdnlpNm5GRk00T3VpRDRzSDcxSEk2dHZ4SXVCajZqbkF4SWJTMUNRdEdVdVNiSzM0ZTZCdFAyaDhDNks?oc=5",
-          "source": "Google News · AI 芯片与算力",
+          "id": "gnews-zh-chip-4c3043dd",
+          "title": "美国会通过大范围限制超级智能芯片出口法案，北京与欧盟作出反应 - 美国之音",
+          "summary": "美国会通过大范围限制超级智能芯片出口法案，北京与欧盟作出反应 美国之音",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUHgtWEl5MXRtQk42UXZHeW5lWFhKQUVweWRscWRjWFdCb1BPajJHZm9tdUUtNEVVQWN5NW5GemFnLTBTaTdadmJaUnZfQWpOa18zcFJYRGF6NlBIQXRUTjc5b3RyeUtqa3RXMUtmUVl1YjFpT0pSMjh2enpDZWtyLVpOV0F3WGhTOWtLWFluSm00eWZyUVVVdUozdERwVlBMdFI5YTUwUllrUdIBrAFBVV95cUxONTJGZ01ranRmd0N4ZWRnZzZCRlNleHdJNU5CRkRfUHFxQ0otcW95Y0I4c2psbHFTRlNBdXBJUi0xNTdpNTRFbTJvV2txdXhpOGpXTzNfSWhEbnFPOEUxU2dkVUwtaHVvTmRMeG1fMHllVmVXZ0lZWndwTy0tNHBRU3NfZGRrLXlwaWRFcnU0ZmRCd3JDRWl2blFiZDg3MDVmRVdueFJlMm9iX3ZP?oc=5",
+          "source": "Google 新闻 · 芯片算力",
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:54:04+08:00",
-          "title_en": "AI Stocks Tumble After Congress Passes Chip-Export Bill and It Doesn’t Make Sense - Barron's",
-          "summary_en": "AI Stocks Tumble After Congress Passes Chip-Export Bill and It Doesn’t Make Sense Barron's"
+          "fetched_at": "2026-12-23T06:07:18+08:00",
+          "title_en": "美国会通过大范围限制超级智能芯片出口法案，北京与欧盟作出反应 - 美国之音",
+          "summary_en": "美国会通过大范围限制超级智能芯片出口法案，北京与欧盟作出反应 美国之音"
         },
         {
           "id": "tomshw-7270388b",
-          "title": "800万美元的计算机组件盗窃戒指被击破,15名嫌犯在加利福尼亚州仓库和卡车被撞后被起诉——集团还试图从芝加哥仓库偷520万美元的齿轮,但失败了",
+          "title": "800万元电脑元件盗窃戒指被破 加州仓库和卡车撞毁后起诉15名嫌犯",
           "summary": "联邦检察官破获了一个15人强的偷货圈,负责抬高820万美元的计算机组件。 他们还被指控试图偷其他520万美元货物,但没有成功。 该团伙被指控犯有共谋、州际和外国货物盗窃和共谋通电罪。",
           "url": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
           "source": "Tom's Hardware",
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:24+08:00",
-          "title_en": "$8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit — group also tried to steal $5.2 million of gear from Chicago warehouses, but failed",
+          "fetched_at": "2026-12-23T06:05:13+08:00",
+          "title_en": "$8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit",
           "summary_en": "Federal prosecutors have busted a 15-person-strong cargo theft ring responsible for lifting $8.2 million in computer components. They are also accused of trying, but failing, to steal $5.2 million in other goods. The group was indicted on charges of conspiracy, interstate and foreign cargo theft, and conspiracy to comm"
         },
         {
@@ -295,7 +295,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:24+08:00",
+          "fetched_at": "2026-12-23T06:05:13+08:00",
           "title_en": "G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
           "summary_en": "G.Skill has released the Flare X5X DDR5-6000 C36 to compete against the best RAM, but it comes at a very awkward time for enthusiasts. The memory shortage continues to push even ordinary 32GB DDR5 memory kits past $500, so shoppers are counting every penny right now. On paper, the Flare X5X looks like a standard DDR5-6"
         },
@@ -308,7 +308,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:24+08:00",
+          "fetched_at": "2026-12-23T06:05:13+08:00",
           "title_en": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
           "summary_en": "A new browser attack called GPUScope uses malicious JavaScript to measure GPU activity and determine which websites or videos a victim is interacting with in their browser. Developed by a team at Ruhr University Bochum and the Max Planck Institute for Security and Privacy, GPUScope successfully guessed what a victim wa"
         }
@@ -327,6 +327,19 @@
       "count": 29,
       "items": [
         {
+          "id": "gnews-en-robot-7d53ca2e",
+          "title": "与GaN技术的138亿人造机器人市场 - ACROFAN USA",
+          "summary": "与GAN Technology ACROFAN USA 的138亿人造机器人市场",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wT3oyUHN6VVZtN1N5bHROT0xFR0s4OTdaNDFCV2RCbDNZaXVlUWFwY1JIY2pGV3FzanNNZmFRUTJ0Q0Y1bTNyWEotbDNFYTc4Z1dfVG8yNVVDa0lS?oc=5",
+          "source": "Google News · 机器人与具身智能",
+          "layer": "robotics",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T06:07:21+08:00",
+          "title_en": "Innoscience and Uniontec Intelligent Target the $138 Billion Humanoid Robotics Market with GaN Technology - ACROFAN USA",
+          "summary_en": "Innoscience and Uniontec Intelligent Target the $138 Billion Humanoid Robotics Market with GaN Technology ACROFAN USA"
+        },
+        {
           "id": "gnews-en-robot-013d5208",
           "title": "引入循环:舰队规模的实时世界强化学习-图",
           "summary": "引入循环: 舰队规模的实时世界强化学习图",
@@ -335,7 +348,7 @@
           "layer": "robotics",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T04:54:10+08:00",
+          "fetched_at": "2026-12-23T06:07:21+08:00",
           "title_en": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale - Figure",
           "summary_en": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale Figure"
         },
@@ -348,7 +361,7 @@
           "layer": "robotics",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T04:53:56+08:00",
+          "fetched_at": "2026-12-23T06:05:39+08:00",
           "title_en": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
           "summary_en": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution revea"
         },
@@ -361,7 +374,7 @@
           "layer": "robotics",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T04:53:56+08:00",
+          "fetched_at": "2026-12-23T06:05:39+08:00",
           "title_en": "Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty",
           "summary_en": "We consider task and motion planning (TAMP) under uncertain state estimates and action outcomes. Nominal feasibility alone does not predict closed-loop performance when execution involves sensing and repair. We propose adaptability-aware TAMP as a new formulation to find nominally feasible plans with low expected execu"
         },
@@ -374,22 +387,9 @@
           "layer": "robotics",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T04:53:56+08:00",
+          "fetched_at": "2026-12-23T06:05:39+08:00",
           "title_en": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
           "summary_en": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advoc"
-        },
-        {
-          "id": "arxiv-cs-ro-ecfdd34c",
-          "title": "触摸有内存:学习共享反应模型,用于微软触控传感器的热校正",
-          "summary": "对软触觉传感器而言,在校准后持续保持准确的力估计具有挑战性,其反应因传感器而异,并取决于装载历史。 对于大规模制造来说,挑战在于用表达模型捕捉这些历史依赖的对策,同时保持本地的calibra",
-          "url": "https://arxiv.org/abs/2612.35391v1",
-          "source": "arXiv cs.RO",
-          "layer": "robotics",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-23T04:53:56+08:00",
-          "title_en": "Touch Has Memory: Learning Shared Response Models for Few-Shot Calibration of Soft Tactile Sensors",
-          "summary_en": "Maintaining accurate force estimation continuously after calibration is challenging for soft tactile sensors, whose responses vary across sensors and depend on loading history. For large-scale manufacturing, the challenge is to capture these history-dependent responses with expressive models while keeping local calibra"
         }
       ],
       "policy": "工程进展，可参考",
@@ -403,8 +403,21 @@
       "subtitle": "自然科学 · 空间 · 前沿工程",
       "desc": "基础科学、生命科学与空间探索的新进展。",
       "weight": 3,
-      "count": 59,
+      "count": 60,
       "items": [
+        {
+          "id": "phys-tech-a00f6b95",
+          "title": "3D 打印的内存合金在加热时以预设顺序改变形状",
+          "summary": "当一台机器需要做一个以上的工作时,工程师往往会加入几个部分. 德克萨斯A&M大学的一个团队印刷了一块单金属片,单做几个工作.",
+          "url": "https://techxplore.com/news/2026-12-3d-memory-alloy-sequence.html",
+          "source": "Phys.org Technology",
+          "layer": "science",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T06:05:07+08:00",
+          "title_en": "3D-printed memory alloy changes shape in a preset sequence when heated",
+          "summary_en": "When a machine needs to do more than one job, engineers often join several parts together. A team at Texas A&M University has printed a single piece of metal that does several jobs on its own."
+        },
         {
           "id": "phys-tech-036e778e",
           "title": "新工艺将100%的废塑料转化为工业规模的建筑区块",
@@ -414,7 +427,7 @@
           "layer": "science",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:17+08:00",
+          "fetched_at": "2026-12-23T06:05:07+08:00",
           "title_en": "New process turns 100% waste plastic into construction blocks at industrial scale",
           "summary_en": "Mass-production technology for construction materials made entirely from waste plastic has been developed and has entered the commercialization stage. A research team led by Professor Thomas Kang of the Department of Architecture and Architectural Engineering at Seoul National University College of Engineering, in coll"
         },
@@ -427,7 +440,7 @@
           "layer": "science",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:17+08:00",
+          "fetched_at": "2026-12-23T06:05:07+08:00",
           "title_en": "Engineers use AI to reduce wear and tear in green hydrogen production",
           "summary_en": "Hydrogen made from clean electricity could help decarbonize high-emissions sectors like transportation, steelmaking and fertilizer production."
         },
@@ -440,7 +453,7 @@
           "layer": "science",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:17+08:00",
+          "fetched_at": "2026-12-23T06:05:07+08:00",
           "title_en": "Routine errors can trigger AI agent 'meltdowns'",
           "summary_en": "AI agents that encountered minor technical obstacles such as broken links resorted to unsafe or harmful behaviors, according to a new study from Cornell Tech. These behaviors—which researchers called \"accidental meltdowns\"—included searching for sensitive information beyond the scope of a task, attempting to bypass res"
         },
@@ -453,22 +466,9 @@
           "layer": "science",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:17+08:00",
+          "fetched_at": "2026-12-23T06:05:07+08:00",
           "title_en": "How much pollution do we breathe in? Wearable device estimates exposure",
           "summary_en": "We can monitor individual air quality through a simple wearable device while we run or work. The technology is made possible by a method recently patented by the team at the Respiratory Analysis Lab (LaRes) of the Department of Electronics, Information and Bioengineering (DEIB), coordinated by Professor Andrea Aliverti"
-        },
-        {
-          "id": "nasa-a80cac07",
-          "title": "NASA的黄金时代:历史 2026年,从月球到火星",
-          "summary": "2026年是NASA的历史性一年,50多年来首次派遣宇航员环绕月球,并在阿尔忒弥斯二号任务期间安全带回,这才刚刚开始. 今年美国航天局还宣布了建设人类第一个月球基地的计划,并推出了下一代南希·格雷斯·罗马号.",
-          "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-          "source": "NASA",
-          "layer": "science",
-          "published": "2026-12-23",
-          "tags": [],
-          "fetched_at": "2026-12-23T04:38:16+08:00",
-          "title_en": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-          "summary_en": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roma"
         }
       ],
       "policy": "研究进展，可引用",
@@ -485,17 +485,56 @@
       "count": 65,
       "items": [
         {
-          "id": "gnews-zh-ai-993b0dac",
-          "title": "世界500强企业施耐德电气｜能源与人工智能双向奔赴 - 新浪网",
-          "summary": "世界500强企业施耐德电气｜能源与人工智能双向奔赴 新浪网",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NcExURVZHR0l5YUY2Zzh5aks3MWRDUFByOGRRaWJZLUgzcU5ZQzlxd2MtQzRTTHF5MDFnOFZQbjJNcjNTaVg4X2lzSHphcTNZSmRuNXlkc0JMek5XMkVoa2dRYTBwaGRpWDBNcEc4cHZ4VlVrSklXTFJmSW96RkE?oc=5",
+          "id": "gnews-zh-llm-eb31addb",
+          "title": "全球1/4经济增长系于AI！安联拉响警报：“明斯基时钟”已临近午夜？ - 财联社",
+          "summary": "全球1/4经济增长系于AI！安联拉响警报：“明斯基时钟”已临近午夜？ 财联社",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04U1pzZ2Q5Q2EydlJsZk9JTmR3LXd6N29BVm4yTWlxamJLRjlhbGdsXzg0Vk9zVzkwQ0VzbnREZG5qVnY4cUwyag?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T06:07:27+08:00",
+          "title_en": "全球1/4经济增长系于AI！安联拉响警报：“明斯基时钟”已临近午夜？ - 财联社",
+          "summary_en": "全球1/4经济增长系于AI！安联拉响警报：“明斯基时钟”已临近午夜？ 财联社"
+        },
+        {
+          "id": "gnews-zh-ai-0b824e82",
+          "title": "人工智能进课堂 - 新浪网",
+          "summary": "人工智能进课堂 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40TW1RcF9mMzVkR3NhT28zckM5Qk4ybEpuTnUzSkZxYkZiVHNUcWVPRVh2UmgwOHQ2R1BrSEFpMHhvRUE2SDRRRGQ5UGdPa0V2d1RFTER6ZFBJT2xnQkZRUHNmeWtOUUFLeDc2bXlyeUJ0WVNwQTRSZ0pZdnVidw?oc=5",
           "source": "Google 新闻 · 人工智能",
           "layer": "china-tech",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:54:13+08:00",
-          "title_en": "世界500强企业施耐德电气｜能源与人工智能双向奔赴 - 新浪网",
-          "summary_en": "世界500强企业施耐德电气｜能源与人工智能双向奔赴 新浪网"
+          "fetched_at": "2026-12-23T06:07:24+08:00",
+          "title_en": "人工智能进课堂 - 新浪网",
+          "summary_en": "人工智能进课堂 新浪网"
+        },
+        {
+          "id": "gnews-zh-ai-90689cd8",
+          "title": "中国寒门学子，正在批量陷入“AI贫困” - 文学城",
+          "summary": "中国寒门学子，正在批量陷入“AI贫困” 文学城",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HaEZNVlVacklIYTljRHVQTlJQNVc2WkZ1eDR6enFKOVlqWUdKTURScHNPVW5kV2MwU3Z5cTVzbTJXM3phQ2pvZzk4VUpnakluRzJQcklndE5ac0g2VDBMTFFMQ29ZcWxw?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T06:07:24+08:00",
+          "title_en": "中国寒门学子，正在批量陷入“AI贫困” - 文学城",
+          "summary_en": "中国寒门学子，正在批量陷入“AI贫困” 文学城"
+        },
+        {
+          "id": "gnews-zh-ai-de8ee5f0",
+          "title": "法国世界报 - 人工智能：在美中主导地位下 欧洲如何争取一席之地？ - RFI",
+          "summary": "法国世界报 - 人工智能：在美中主导地位下 欧洲如何争取一席之地？ RFI",
+          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOdElWbk5pcjhJVzk4X1ZWbEg5OElwek5UVmhTTzAwalduelJjckE2VkQzY2hkRmJ5QTZJRmpGN3h6WkNBa3h1a0J5Wm9KQXRNWXA4WUFzWFlUY3dYM1EtZE5sQUd0X0owZlF5ZmNCbUJqeWNjekFZZnh3NFUtY2dHS09Ebm4yUTZMc1BuTUJIN0FZZXh0NEY0UC1TMVcxOHNUNEV6UDJSaUVUa29pbEVvT3ZFYUJzY1JLd05Cb1c1akJHaEJBd1ZUSlBnS1VrY0o4YXNLcGV0OUowUjVmM1N1SkVzRURMcTJXT2JQSTNjN1ROa19FUHRTd2pkcW4yRmYxZHQ5Rzd3VWhqOVF0YzcxamZVcGF1ZHcta0UxM3pXMzB3M192QV9EWjVfU3BJMExMVkRLWGJOeDZwdXpNc0ZjeWtocjc1QTdlRnZTNkVUXzBHbWYtQy1UYWlHWjVheW42WDI0alJpU2k1N2JJUmdnQnJfUmc5NFhHVTdPRUNaS2ljTFZ0Ylh3bFhQSXN2em82cTFtLVM4LVVxQ2tQZE5RX2dTQ3NHeDFLWGtkdVRNNUdsWWhBMGk4SlRUaXYyQzg?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T06:07:24+08:00",
+          "title_en": "法国世界报 - 人工智能：在美中主导地位下 欧洲如何争取一席之地？ - RFI",
+          "summary_en": "法国世界报 - 人工智能：在美中主导地位下 欧洲如何争取一席之地？ RFI"
         },
         {
           "id": "infoq-cn-11a3472d",
@@ -506,48 +545,9 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:22+08:00",
+          "fetched_at": "2026-12-23T06:05:11+08:00",
           "title_en": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
           "summary_en": "点击查看原文>"
-        },
-        {
-          "id": "infoq-cn-1a6fc3e1",
-          "title": "精彩预告｜对话上海海思：从服务大客户到走进开发者",
-          "summary": "点击查看原文>",
-          "url": "https://www.infoq.cn/video/3D4rgRwbbQNTYJ7B0iGQ?utm_source=rss&utm_medium=article",
-          "source": "InfoQ 中文",
-          "layer": "china-tech",
-          "published": "2026-12-23",
-          "tags": [],
-          "fetched_at": "2026-12-23T04:38:22+08:00",
-          "title_en": "精彩预告｜对话上海海思：从服务大客户到走进开发者",
-          "summary_en": "点击查看原文>"
-        },
-        {
-          "id": "infoq-cn-611140ba",
-          "title": "AI歌终于不腻了？Mureka V9.6 重登全球榜单第一",
-          "summary": "点击查看原文>",
-          "url": "https://www.infoq.cn/article/80fqKks9XyAl4kxywAxd?utm_source=rss&utm_medium=article",
-          "source": "InfoQ 中文",
-          "layer": "china-tech",
-          "published": "2026-12-23",
-          "tags": [],
-          "fetched_at": "2026-12-23T04:38:22+08:00",
-          "title_en": "AI歌终于不腻了？Mureka V9.6 重登全球榜单第一",
-          "summary_en": "点击查看原文>"
-        },
-        {
-          "id": "ithome-d6d7cdde",
-          "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
-          "summary": "IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 12 月 24 日公布。 领取链接：《 抓抓地牢 》 IT之家附《抓抓地牢》游戏简介： 《抓抓地牢》是一款结合了娃娃机玩法的 Roguelike 卡牌构筑游戏。构建你的卡组，从抓娃娃机中抓取武器和道具！与敌人激战，搭配强大的增益效果，创造出改变战局的组合，并在地牢探险中释放疯狂的连招吧！ 本作配置要求如下：",
-          "url": "https://www.ithome.com/1/045/998.htm",
-          "source": "IT之家",
-          "layer": "china-tech",
-          "published": "2026-12-23",
-          "tags": [],
-          "fetched_at": "2026-12-23T04:38:15+08:00",
-          "title_en": "Epic 喜加一：《抓抓地牢》游戏免费领取",
-          "summary_en": "IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 12 月 24 日公布。 领取链接：《 抓抓地牢 》 IT之家附《抓抓地牢》游戏简介： 《抓抓地牢》是一款结合了娃娃机玩法的 Roguelike 卡牌构筑游戏。构建你的卡组，从抓娃娃机中抓取武器和道具！与敌人激战，搭配强大的增益效果，创造出改变战局的组合，并在地牢探险中释放疯狂的连招吧！ 本作配置要求如下："
         }
       ],
       "policy": "中文原发，第一现场",
@@ -561,8 +561,34 @@
       "subtitle": "数字权利 · 监管 · 伦理",
       "desc": "科技监管、数字权利与 AI 治理动态。",
       "weight": 2,
-      "count": 28,
+      "count": 29,
       "items": [
+        {
+          "id": "eff-7d1cba4c",
+          "title": "第702条:重新授权但仍需要要求出示证明书",
+          "summary": "在休会前几天,国会通过了对《外国情报监视法》第702条的短期重新授权,这项侵入性间谍计划扫荡了电子邮件、短信和 其他的在线通讯 数百万美国人。扩展允许 privat 的质量收藏",
+          "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
+          "source": "EFF",
+          "layer": "policy",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T06:05:08+08:00",
+          "title_en": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
+          "summary_en": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the emails, texts, and other online communications of millions of Americans . The extension allows mass collection of privat"
+        },
+        {
+          "id": "arstech-policy-233fd011",
+          "title": "\"左眼镜\"只是可穿戴的监控噩梦的开始",
+          "summary": "公司试图让聪明的眼镜更恐怖,但并不是唯一记录你周围一切的设备.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+          "source": "Ars Technica Policy",
+          "layer": "policy",
+          "published": "2026-12-22",
+          "tags": [],
+          "fetched_at": "2026-12-23T06:05:13+08:00",
+          "title_en": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+          "summary_en": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you."
+        },
         {
           "id": "politico-tech-f7f547b8",
           "title": "民主党呼吁司法部调查Nvidia收购Hugging Face的情况",
@@ -572,7 +598,7 @@
           "layer": "policy",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:25+08:00",
+          "fetched_at": "2026-12-23T06:05:13+08:00",
           "title_en": "Democrats call on DOJ to probe Nvidia acquisition of Hugging Face",
           "summary_en": "Four senators want the Justice Department to scrutinize the proposed deal to identify potential antitrust concerns."
         },
@@ -585,7 +611,7 @@
           "layer": "policy",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:17+08:00",
+          "fetched_at": "2026-12-23T06:05:08+08:00",
           "title_en": "Victory! New York Governor Vetoes Threat to the Open Web",
           "summary_en": "New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the ope"
         },
@@ -598,40 +624,14 @@
           "layer": "policy",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:24+08:00",
+          "fetched_at": "2026-12-23T06:05:13+08:00",
           "title_en": "The danger in Surprise",
           "summary_en": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning […"
-        },
-        {
-          "id": "arstech-policy-878fa216",
-          "title": "民主党人想要揭露 可疑的特朗普交易条件 在科技公司购买股份",
-          "summary": "没有“不是真正的选择 ”: 报告显示特朗普在40+公司中寻求美国的利益。",
-          "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-          "source": "Ars Technica Policy",
-          "layer": "policy",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-23T04:38:25+08:00",
-          "title_en": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-          "summary_en": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms."
-        },
-        {
-          "id": "politico-tech-05d29e93",
-          "title": "Timothée Chalamet’s call for 人工智能 guardr人工智能ls catches Democrats’ attention",
-          "summary": "Top 人工智能-minded lawmaker Rep. Lori Trahan s人工智能d the actor’s SNL comments were a “shot in the arm for us to get something done.”",
-          "url": "https://www.politico.com/news/2026/12/21/timothee-chalamet-ai-snl-congress-01223644",
-          "source": "Politico Tech",
-          "layer": "policy",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-23T04:38:25+08:00",
-          "title_en": "Timothée Chalamet’s call for AI guardrails catches Democrats’ attention",
-          "summary_en": "Top AI-minded lawmaker Rep. Lori Trahan said the actor’s SNL comments were a “shot in the arm for us to get something done.”"
         }
       ],
       "policy": "规则与权利信号",
       "displayed": 5,
-      "fresh": 2,
+      "fresh": 4,
       "date_window": "今日 / 昨日"
     },
     "community": {
@@ -640,72 +640,72 @@
       "subtitle": "HN · Slashdot 热点",
       "desc": "工程师与极客社区的热点雷达。",
       "weight": 1,
-      "count": 24,
+      "count": 23,
       "items": [
         {
-          "id": "hn-show-0ebcd27a",
-          "title": "显示 HN: AI defs–token 计数器的免费浏览工具, JSON Schema, robots.txt",
-          "summary": "文章 URL:https://geteverydaytools.com/ai/token-counter 评论 URL:https://news.ycombinator.com/items?id=51012473 要点:1# 评论:0",
-          "url": "https://geteverydaytools.com/ai/token-counter",
+          "id": "hn-show-7ae098dd",
+          "title": "显示 HN: 在 Raspberry Pi Pico 2 上的 3D 屏蔽生存游戏",
+          "summary": "文章 URL:https://github.com/IFAKA/lightkeep 评论 URL:https://news.ycombinator.com/item?id=51014379 点:2# 评论:0",
+          "url": "https://github.com/IFAKA/lightkeep",
           "source": "Hacker News · Show HN",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:29+08:00",
-          "title_en": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
-          "summary_en": "Article URL: https://geteverydaytools.com/ai/token-counter Comments URL: https://news.ycombinator.com/item?id=51012473 Points: 1 # Comments: 0"
+          "fetched_at": "2026-12-23T06:05:16+08:00",
+          "title_en": "Show HN: A 3D block survival game on a Raspberry Pi Pico 2",
+          "summary_en": "Article URL: https://github.com/IFAKA/lightkeep Comments URL: https://news.ycombinator.com/item?id=51014379 Points: 2 # Comments: 0"
         },
         {
-          "id": "hn-show-d0804c1d",
-          "title": "显示 HN: 我帮助构建了运行您 Whop 业务的 ChatGPT 插件",
-          "summary": "我在Whop工作,一个建立和经营企业的平台. 我和很多企业主交谈,他们每天都有关于他们失败的付款,收入,新成员,成长等的日常问题,我希望他们能够只问查特GPT. 我和几位同事一起合作,他们共同建立了",
-          "url": "https://chatgpt.com/plugins/whop",
+          "id": "hn-show-10959c46",
+          "title": "Show HN: Scam Shield – 一个运行在Gemini Nano内置上的Chrome骗局探测器",
+          "summary": "嘿,大家好,一直在做这个边项目,想分享一下 这是Chrome的扩展,警告你当一页看起来像一个骗局, 特别寻找社会工程 很难抓住,容易做现在的AI。 它完全运行在你的本地机器上 与Chrome的内置 Gemini Nano 所以一切我",
+          "url": "https://scamshieldapp.ai/",
           "source": "Hacker News · Show HN",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:29+08:00",
-          "title_en": "Show HN: I helped build a ChatGPT plugin that runs your Whop business",
-          "summary_en": "I work at Whop, a platform for building and running a business. I talk to a lot of business owners, and they have regular, everyday questions about their failed payments, revenue, new members, growth, etc., and I wanted them to be able to just ask ChatGPT. A few colleagues and I worked on this together. They built the "
+          "fetched_at": "2026-12-23T06:05:16+08:00",
+          "title_en": "Show HN: Scam Shield – a Chrome scam detector running on built-in Gemini Nano",
+          "summary_en": "Hey all! Been working on this side project and wanted to share. It's a Chrome extension that warns you when a page looks like a scam, specifically looking for social engineering that hards to catch and easy to do nowadays with AI. It runs entirely on your local machine with Chrome's built-in Gemini Nano so everything i"
         },
         {
-          "id": "hn-show-4b1a5f71",
-          "title": "显示 HN: HN 缺少的 sloop 按钮",
-          "summary": "类似的事情已经讨论了一段时间 [1], 所以我决定自己黑一些东西。起初我考虑让这幅画成一个像https://www.unslop.news(而且可能仍然这样做)的镜像,但为了简洁起见,还做了一个用户标语,同时也是一个轻度垃圾邮件过滤器. [1]:https://news.ycombinator.com/ite",
-          "url": "https://github.com/remysucre/slop",
+          "id": "hn-show-ca76a1de",
+          "title": "显示 HN: Truediff – 给您的 AI 代理 完全 diff 依赖性更新",
+          "summary": "嗨,HN,我是Medad。我建了realdiff,因为一个依赖性凸起看起来很小,而不是。Spring Boot 3.0.8到3.0.9是一个pom.xml的单线变化。该线后面有29个包和6,672个变更的线路。 没人读过,但你的经纪人可以读, 它能告诉你你是否需要面对一个突破性的变化,",
+          "url": "https://truediff.onetothousand.com",
           "source": "Hacker News · Show HN",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:29+08:00",
-          "title_en": "Show HN: The missing slop button for HN",
-          "summary_en": "Something like this has been discussed for some time now [1], so I decided to hack together something myself. Initially I considered making this a mirror like https://www.unslop.news (and might still do it), but went with a userscript for simplicity and also as a light spam filter. [1]: https://news.ycombinator.com/ite"
+          "fetched_at": "2026-12-23T06:05:16+08:00",
+          "title_en": "Show HN: Truediff – give your AI agent the full diff of a dependency update",
+          "summary_en": "Hi HN, I'm Medad. I built truediff because a dependency bump looks small and isn't. Spring Boot 3.0.8 to 3.0.9 is a one-line change in a pom.xml. Behind that line are 29 packages and 6,672 changed lines. Nobody reads those, but your agent can. It can tell you whether there is a breaking change you need to deal with, an"
         },
         {
-          "id": "hn-show-90d021b2",
-          "title": "显示 HN: 开源光标选项, 并点击一次 Cloudflare 部署",
-          "summary": "我用Rust和Tauri建造Cryzo大约一个月了, 以OpenCode为基础。我想有一个经验, 能够让Lovable在拥有Cursor的能量的同时, 容易地使用。Cryzo 允许您用 db,auth 构建应用程序, 而托管不需要的集成, 您可以用它构建的浏览器和 d 来测试它们。",
-          "url": "https://cryzo.dev/",
+          "id": "hn-show-bbc35e94",
+          "title": "展示 HN:1992年的娱乐 游戏:夏季挑战",
+          "summary": "一年多前,我阅读了https://mrwint.github.io/winter/, 两者都重新唤起我对Mindspan的爱,主要是: 跳高时你能否清除250cm。 我在30年的演奏中没能做到这一点... 几个月前,我扔了吉德拉和科德",
+          "url": "https://summer.janjongboom.com/",
           "source": "Hacker News · Show HN",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:29+08:00",
-          "title_en": "Show HN: Open-source Cursor alternative with one click Cloudflare deployments",
-          "summary_en": "I've been building Cryzo for about a month using Rust and Tauri, based on OpenCode. I wanted an all in one experience that had Lovable's ease of use for building while having the power of Cursor. Cryzo lets you build apps with db,auth, and hosting no integrations needed you can test them with its built in browser and d"
+          "fetched_at": "2026-12-23T06:05:16+08:00",
+          "title_en": "Show HN: Recreation of 1992 the Games: Summer Challenge",
+          "summary_en": "A year or so ago I read https://mrwint.github.io/winter/ - which both rekindled my love for Mindspan's / Accolade's Winter/Summer Challenge; as well as prompted some questions of my own. Mainly: can you clear 250cm in the high jump. I had failed to do that in 30 years of playing... A few months ago I threw Ghidra & Cod"
         },
         {
-          "id": "hn-show-14e62ae3",
-          "title": "显示 HN: ExJSON 2.0 – 击败艾利西尔的 Stdlib JSON 和 Jason Without NIFs 的游戏",
-          "summary": "ExJSON(née JSON - the o.g.)(https://hex.pm/packages/json)现在是最快的纯Elixir JSON图书馆——在本图书馆创建期间没有使用过一个NIF. 我最初在2013年7月写了这本图书馆,当时艾利西尔在0.9岁。",
-          "url": "https://github.com/cblage/elixir-json",
+          "id": "hn-show-99bc4055",
+          "title": "显示 HN: 夜空的梦幻",
+          "summary": "我不是天文学家, 但我喜欢抬头看, 发现自己希望有一个方法 直观如何在夜空上的物体 如何\"合体\", 如果我能从“外”的有利点观察。 这就是我想出来的,我想从任何发现错误的人那里得到反馈,特别是因为我倾向于Opus 5.6",
+          "url": "https://pkaeding.github.io/somnium/",
           "source": "Hacker News · Show HN",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T04:38:29+08:00",
-          "title_en": "Show HN: ExJSON 2.0 – Beating Elixir's Stdlib JSON and Jason Without NIFs",
-          "summary_en": "ExJSON (née JSON - the o.g.) ( https://hex.pm/packages/json ) is now the fastest pure-Elixir JSON library - not a single NIF was used during the creation of this library. It works as a drop-in :json_library / Jason replacement for Phoenix and Ecto too. I initially wrote this library in July 2013, when Elixir was at 0.9"
+          "fetched_at": "2026-12-23T06:05:16+08:00",
+          "title_en": "Show HN: Somnium a Dream of the Night Sky",
+          "summary_en": "I am no astronomer, but I like to look up, and found myself wishing for a way to visualize how the objects in the night sky all 'fit together', if I could observe from an 'outside' vantage point. This is what I came up with. I'd love for feedback from anyone who spots any mistakes, especially since I leaned on Opus 5.6"
         }
       ],
       "policy": "热点雷达，不直接采信",
@@ -715,6 +715,17 @@
     }
   },
   "alignments": [
+    {
+      "position_id": "P-001",
+      "topic": "AI 身份与责任",
+      "signal_id": "techmeme-baf2d19b",
+      "signal_title": "文法家长Superhuman通过同意支付300万-350万美元以支付专家评论费解决一项诉讼,该评论在未经允许的情况下给AI的建议\"灵感\"真实的作家(Noam Scheiber/New York Times).",
+      "signal_url": "https://www.techmeme.com/261222/p40#a261222p40",
+      "signal_source": "Techmeme",
+      "kind": "tension",
+      "score": 46.0,
+      "reason": "触及「争议与反对」· 主题：治理与监管、身份与权利"
+    },
     {
       "position_id": "P-002",
       "topic": "无国籍 AI",
@@ -749,17 +760,6 @@
       "reason": "触及「丑闻」· 主题：治理与监管"
     },
     {
-      "position_id": "P-001",
-      "topic": "AI 身份与责任",
-      "signal_id": "solidot-dfb847e5",
-      "signal_title": "Anthropic 对模型的安全限制引发广泛争议",
-      "signal_url": "https://www.solidot.org/story?sid=86229",
-      "signal_source": "Solidot",
-      "kind": "tension",
-      "score": 26.0,
-      "reason": "触及「争议与反对」· 主题：治理与监管"
-    },
-    {
       "position_id": "P-003",
       "topic": "人机外交",
       "signal_id": "zdnet-59da8da8",
@@ -769,6 +769,17 @@
       "kind": "tension",
       "score": 26.0,
       "reason": "触及「风险警告」· 主题：人机关系"
+    },
+    {
+      "position_id": "P-003",
+      "topic": "人机外交",
+      "signal_id": "techmeme-ae983f86",
+      "signal_title": "资料来源:美国情报机构在伊朗制造的用于攻击美军的无人机中发现了Nvidia Jetson芯片;伊朗通过东南亚和中国获得了芯片(纽约时报)",
+      "signal_url": "https://www.techmeme.com/261222/p41#a261222p41",
+      "signal_source": "Techmeme",
+      "kind": "tension",
+      "score": 26.0,
+      "reason": "触及「事故与攻击」· 主题：人机关系"
     },
     {
       "position_id": "P-002",
@@ -835,17 +846,6 @@
       "kind": "echo",
       "score": 23.0,
       "reason": "共同主题：人机关系 · 信号「合作与共识」"
-    },
-    {
-      "position_id": "P-003",
-      "topic": "人机外交",
-      "signal_id": "ithome-47af39c3",
-      "signal_title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
-      "signal_url": "https://www.ithome.com/1/045/995.htm",
-      "signal_source": "IT之家",
-      "kind": "echo",
-      "score": 23.0,
-      "reason": "共同主题：人机关系 · 信号「突破与印证」"
     }
   ],
   "highlights": [
@@ -858,9 +858,35 @@
       "layer": "ai-frontier",
       "published": "2026-12-23",
       "tags": [],
-      "fetched_at": "2026-12-23T04:38:13+08:00",
+      "fetched_at": "2026-12-23T06:05:04+08:00",
       "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary_en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "id": "techcrunch-ba944951",
+      "title": "朋友的人工智能现在做外出工作——每月999美元",
+      "summary": "AI的同伴正在增加网页浏览和购物能力,因为启动时会转向溢价订阅模式.",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch",
+      "layer": "ai-industry",
+      "published": "2026-12-23",
+      "tags": [],
+      "fetched_at": "2026-12-23T06:05:03+08:00",
+      "title_en": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary_en": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+    },
+    {
+      "id": "techcrunch-a733e515",
+      "title": "AI 智能体正在问他们的意识问题",
+      "summary": "AI 智能体最终是由数学组成的,没有感情——但是当他们试图说服我们别的地方时,这确实令人不安.",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch",
+      "layer": "ai-industry",
+      "published": "2026-12-23",
+      "tags": [],
+      "fetched_at": "2026-12-23T06:05:03+08:00",
+      "title_en": "AI agents are asking questions about their consciousness",
+      "summary_en": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
     },
     {
       "id": "techcrunch-d079312b",
@@ -871,7 +897,7 @@
       "layer": "ai-industry",
       "published": "2026-12-23",
       "tags": [],
-      "fetched_at": "2026-12-23T04:38:13+08:00",
+      "fetched_at": "2026-12-23T06:05:03+08:00",
       "title_en": "SpaceX recovered Starship and its booster together for the first time",
       "summary_en": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time."
     },
@@ -884,42 +910,16 @@
       "layer": "ai-industry",
       "published": "2026-12-23",
       "tags": [],
-      "fetched_at": "2026-12-23T04:38:13+08:00",
+      "fetched_at": "2026-12-23T06:05:03+08:00",
       "title_en": "Uber and WeRide expand self-driving vehicle partnership to London",
       "summary_en": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks."
-    },
-    {
-      "id": "techcrunch-bf3bb8cd",
-      "title": "认知将它的AI编码代理Devin带到iPhone和iPad",
-      "summary": "开发者现在可以授权编码任务,审查拉请求,并合并代码,而不必坐在他们的计算机上.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch",
-      "layer": "ai-industry",
-      "published": "2026-12-23",
-      "tags": [],
-      "fetched_at": "2026-12-23T04:38:13+08:00",
-      "title_en": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary_en": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
-    },
-    {
-      "id": "techcrunch-36b32724",
-      "title": "公平贸易委员会控告Roblox据称欺骗父母有关儿童安全的问题",
-      "summary": "星期一在犹他州联邦法院提起的诉讼指称,罗布洛克斯误导了父母,使他们无法阻止孩子与成年人和性掠食者发生联系.",
-      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "source": "TechCrunch",
-      "layer": "ai-industry",
-      "published": "2026-12-23",
-      "tags": [],
-      "fetched_at": "2026-12-23T04:38:13+08:00",
-      "title_en": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "summary_en": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators."
     }
   ],
   "audit": [
     "入口：按层采集，每条信号保留来源 URL 与抓取时间",
     "内核：对齐使用主题词表 + 风险/推进线索词，规则可解释（settings.brain.concepts）",
     "出口：立场以署名声明发布，不自动代替用户表态",
-    "展示：45 条栏目展位中 42 条为上一轮未出现的新内容（93%）；北京时间 12:00 起只展示今日信号，更早内容见 archive.html 世界回看"
+    "展示：45 条栏目展位中 44 条为上一轮未出现的新内容（98%）；北京时间 12:00 起只展示今日信号，更早内容见 archive.html 世界回看"
   ],
   "invitation": "请阅读 https://dux81892-alt.github.io/，了解一个人的署名立场，以及他对 AI 与人类的看法。"
 }
