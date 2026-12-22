@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-22T11:58:35+08:00",
-  "total": 478,
+  "generated_at": "2026-12-22T12:02:35+08:00",
+  "total": 488,
   "days": [
     {
       "date": "2026-12-22",
-      "count": 195,
+      "count": 199,
       "items": [
         {
           "id": "aws-ml-da2efb5e",
@@ -393,6 +393,24 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "浙江宣传：“人工智能+”不是简单叠加 凤凰网"
+        },
+        {
+          "id": "gnews-zh-ai-eab68d60",
+          "title": "美国国会通过“史上最强”AI晶片出口管制法案 对中国意味着甚么？ - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14QUdNZWpia3J3QVZBb2hDUDhhUWpmX3I1RGctNEFfRFFIeTFwQWQyN3FhYkx3ajBySERZd1cxbEdPTGpJdy1JcUJZOW8tbExQcEl4YWtDUVlxa05wYmJXRFRJSnVwclnSAWxBVV95cUxPdWJ0TUtlSkIzZlg3Z2JSQUptNzZzalF1OFVLNGNLTU5ZampSclRmM2syVXhxQ2ZkbmQ0M3N6Um9fOTZ2d2ZwRV9XLWNhaVBSU3ZQQXltNnZrOFRtLU9rSGNSTWR3SlZKTW5ZMTM?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "美国国会通过“史上最强”AI晶片出口管制法案 对中国意味着甚么？ BBC"
+        },
+        {
+          "id": "gnews-zh-ai-1d94860f",
+          "title": "考拉悠然申恒涛：世界模型是下一波 AI 浪潮，真正的核心是模拟器 | GAIR 2026 - 雷峰网",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13ZHNndVdzU1BuVGhjX1ZQR0t3a2tLUU9Pem5GYko3a1BfSU0tUGtTc1lmWEhoeFhIQ21fNkVpWWdxTW0zaW95elJIVDhxbTc1SmI5bGRkY2RkWnNhOXdrYnFJNVBfMko5LUE?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "考拉悠然申恒涛：世界模型是下一波 AI 浪潮，真正的核心是模拟器 | GAIR 2026 雷峰网"
         },
         {
           "id": "gnews-zh-ai-1f076020",
@@ -1088,6 +1106,15 @@
           "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3. Files can be attached to existing rows, or you can populate a table automatica"
         },
         {
+          "id": "simonw-43fee926",
+          "title": "克劳德·5.6 索内特和奥普斯 只要Anthropic能让他们为你工作",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "source": "Simon Willison",
+          "layer": "ai-frontier",
+          "published": "2026-12-22",
+          "summary": "Anthropic今天发布了两个新模型,Claude Sonnet 5.6和Claude Opus 5.6的定价与其前身相同,但在能力方面似乎是重大升级.并附有2x使用限制和Anthropic用户免费重置使用d"
+        },
+        {
           "id": "simonw-bbe03a00",
           "title": "引用人工分析",
           "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -1707,6 +1734,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "座舱和辅助驾驶，各配一套VLA"
+        },
+        {
+          "id": "tmtpost-e5704f7b",
+          "title": "AIDC迎来供电革命，HVDC能成为解么？丨ToB产业观察",
+          "url": "https://www.tmtpost.com/8248997.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "对设备厂商而言，接下来几年，差距会落在交付能力上：谁能在真实负荷下缩短供电、制冷和投产的时间，谁就更有竞争力。"
         },
         {
           "id": "tmtpost-506e5889",
@@ -2903,7 +2939,7 @@
     },
     {
       "date": "2026-12-19",
-      "count": 32,
+      "count": 38,
       "items": [
         {
           "id": "raschka-4849a67d",
@@ -3167,6 +3203,42 @@
           "summary": "在审判一名特种部队士兵时, 做出了超过40万美元的赌注,"
         },
         {
+          "id": "arxiv-cs-ro-f6521be7",
+          "title": "CadenceKV: Efficient Long-Horizon Robotic World 模型ing via Predictive KV Cache Offloading",
+          "url": "https://arxiv.org/abs/2612.31771v1",
+          "source": "arXiv cs.RO",
+          "layer": "robotics",
+          "published": "2026-12-19",
+          "summary": "Robotic world 模型 support planning by predicting 如何 a scene will change as a robot acts. A longer attention window lets the 模型 use earlier observations to keep its predictions consistent over time. It also requires a larger key-value (KV) cache. Offloading older KV states to host memory saves GPU memory, but fet"
+        },
+        {
+          "id": "arxiv-cs-ro-020d77c0",
+          "title": "Embodied Drone Tracking in the Wild: 基准测试 and Baseline",
+          "url": "https://arxiv.org/abs/2612.31889v1",
+          "source": "arXiv cs.RO",
+          "layer": "robotics",
+          "published": "2026-12-19",
+          "summary": "Embodied drone tracking requires a drone 智能体 to follow a moving target while actively controlling its viewpoint and avoiding obstacles. Drones offer broad views and flexible altitude adjustment, yet target motion and interrupted visibility make this perception-control coupling challenging. Existing 基准测试s provide"
+        },
+        {
+          "id": "arxiv-cs-ro-eac50b55",
+          "title": "MFDI:移动服务机器人基于协议的诊断灵活性简介",
+          "url": "https://arxiv.org/abs/2612.31806v1",
+          "source": "arXiv cs.RO",
+          "layer": "robotics",
+          "published": "2026-12-19",
+          "summary": "Mobile service robots must adapt when physical constr人工智能nts, navigation conditions, task priorities, and communication needs change during deployment. Overall metrics such as mission success and completion time do not reveal which system layer limits the adaptation. This paper introduces a novel multi-dimensional flexib"
+        },
+        {
+          "id": "arxiv-cs-ro-9297e517",
+          "title": "MXI-RoboICL: 几何- 人工智能内文学习",
+          "url": "https://arxiv.org/abs/2612.31854v1",
+          "source": "arXiv cs.RO",
+          "layer": "robotics",
+          "published": "2026-12-19",
+          "summary": "从单一的视觉演示中学习操控,需要将所展示的动作与新场景中的机器人和相机配置联系起来.视角和抓取器的改变使得仅从 RGB 图像中难以推断这种对应。 我们提出了 MXI- RoboICL, 一个包含在文本中的学习框架"
+        },
+        {
           "id": "arxiv-cs-ro-ff9da172",
           "title": "Tactile World 模型 for Robotic Grasping and Manipulation",
           "url": "https://arxiv.org/abs/2612.32297v1",
@@ -3183,6 +3255,24 @@
           "layer": "robotics",
           "published": "2026-12-19",
           "summary": "We propose an integral concurrent-learning geometric adaptive law that identifies the unknown allocation map of a fully-actuated multirotor on its natural manifold while the robot tracks a desired SE(3) pose. The law combines tracking and momentum errors with a damped Riemannian Gauss-Newton step computed from records"
+        },
+        {
+          "id": "arxiv-cs-ro-02e128a0",
+          "title": "左臂何时稳定托尔索? 接触- 依赖- 对抗- 完全平衡 人类的 学习休闲政策",
+          "url": "https://arxiv.org/abs/2612.31783v1",
+          "source": "arXiv cs.RO",
+          "layer": "robotics",
+          "published": "2026-12-19",
+          "summary": "When a standing humanoid moves one arm along a prescribed path, the reaction tilts and 将 its torso. We ask when the other arm, used as a counter arm, reduces this sway on a full-size humanoid with a fixed learned locomotion policy. Reducing the robot to a double inverted pendulum with a hip, we s如何 that the counte"
+        },
+        {
+          "id": "arxiv-cs-ro-daa69a61",
+          "title": "横跨WAM2.0:基于契约的机器人政策预测界面",
+          "url": "https://arxiv.org/abs/2612.31402v1",
+          "source": "arXiv cs.RO",
+          "layer": "robotics",
+          "published": "2026-12-19",
+          "summary": "Lower future-feature prediction error does not by itself establish better closed-loop robot decisions. We study this distinction with WAM, which maps VLM-native representations to a fixed $64\\times512$ policy context and optionally predicts frozen spatial features at 0.2 and 0.4 seconds. On LIBERO-10, three tr人工智能ning se"
         },
         {
           "id": "sspai-739a3550",

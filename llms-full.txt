@@ -30,68 +30,65 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 
 ## 世界 AI 与人类科技快照
 
-### AI 前沿（102 条）
+### AI 前沿（97 条）
 策略：权威研究，可引用
 
-- [人工智能News] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy — Latent Space (2026-12-22) https://latent.space/p/ainews-claude-opus-sonnet-5-6/
-- 如何 Y Combinator Reinvented Itself for 人工智能 | Jared Friedman, Y Combinator — Latent Space (2026-12-22) https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/
-- 如何 Y Combinator Reinvented Itself for 人工智能 — Jared Friedman | Forward Deployed — Latent Space (2026-12-22) https://latent.space/p/yc-ai/
-- 我睡梦中制造的机器 — One Useful Thing (2026-12-22) https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep
-- Is It Still Worth Learning to Code in the Age of 人工智能? — Ahead of AI (2026-12-22) https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42
+- 引用人工分析 — Simon Willison (2026-12-22) https://simonwillison.net/2026/Dec/21/artificial-analysis/
+- 克劳德·5.6 索内特和奥普斯 只要Anthropic能让他们为你工作 — Simon Willison (2026-12-22) https://simonwillison.net/2026/Dec/21/claude-5-6/
+- Datasette 文件( Datasette Advent 第 21 日) 页面存档备份,存于互联网档案馆 — Simon Willison (2026-12-22) https://simonwillison.net/2026/Dec/21/datasette-files/
+- 循环变换器, DGX Spark 上的 Quen4, 和 开放- 重量差距 — Ahead of AI (2026-12-22) https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3
+- 2026年的70个最有用的提示和提示 — Google AI Blog (2026-12-22) https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/
 
 ### AI 产业（67 条）
 策略：产业动向，供对照
 
-- Big AI 预算小姐返回而不深工作流集成 - PYMNTS.com — Google News · Artificial Intelligence (2026-12-22) https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZVpDWk1CcFN0RTFkYnM2NlZqNEN1TnltclY4RGNCalB6WmpTMTZGNGVIb05RYzUzOWhBU2p0clVoVzNaemc4cTJ3ZGVpWFVlQ0dVVThEOHNGb05fQUtaRmdGR25faUd0OXFETkcwZTNIQjhLUlVsR01HLTVJR3k3Yzcwdm5RRlRoMmtrdWgyTWs4NU5mQmNfMVpLejVIU0ZxQzhyYzBla0U5N1hXdlBodWV4TUlIdkNJcHg4?oc=5
-- 2026年"前6大技术政策故事". — IEEE Spectrum AI (2026-12-22) https://spectrum.ieee.org/top-tech-policy-news-2026
-- Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial 推理 — The Decoder (2026-12-22) https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/
-- Open人工智能 and Anthropic reportedly float nine-figure deals for exclusive access to unreleased 人工智能 模型 — The Decoder (2026-12-22) https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/
-- Open人工智能's GPT-Ada solves a research problem that stumped an expert for years — The Decoder (2026-12-22) https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/
+- Open人工智能 智能体s Held Virtual Wedding in an Experiment Gone Awry - The New York Times — Google News · Artificial Intelligence (2026-12-22) https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo?oc=5
+- China's securities regulator vows to step up efforts ag人工智能nst 人工智能 risks, state media says - Reuters — Google News · Artificial Intelligence (2026-12-22) https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR?oc=5
+- Anthropic updates Claude ‘constitution’ to curb 人工智能 misuse - Al Jazeera — Google News · Artificial Intelligence (2026-12-22) https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmduWUN0QjdtUG9WWmZmMHN0T3d5TlZaTnREcXFyT0h1dXNjbmZ6VEs2RGJ6dVhsek9paHk5TnpmakZfRDdPWmZVTWJ1dmZTNWNieXBQWFhlN09xblhWUHhNZ1BxdDFPalBSNXg0R2pGQVoza1MySHQ1ZEg5eVdmWFpqOUVTNlE1R2xoUDJQRW11ZHktOTQ0TGd5OEwxM3BrSWfSAacBQVVfeXFMTXVzRW8wOWowWlJBMFJsNThzVzFxUlY0cHN1MmdHcVI4UUNhMHZJSmJTNE1FbDJ4VTdWNXF0VTgwaEQzcFlRTTlQZmZ5ZEhtbEZiLXM1ZXBKX0dfZXZ1aEhpSjF6SWVPc1lEcHJoWGJvOG5CSUZ1NGMzaWtfc050MnFYRUlCekJXek1PSVAzZTRFRG9obVlXdnlkbXRYN3FvbkJHejJpcU0?oc=5
+- 人工智能 chatbot companies are blocking independent tests for mental health risks, study finds — The Decoder (2026-12-22) https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/
+- New York requires 人工智能 developers to disclose what data they tr人工智能n their 模型 on — The Decoder (2026-12-22) https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/
 
 ### 科技产业（49 条）
 策略：媒体视角，多元参考
 
-- 国会批准无证监控 但发誓改变即将来临 — The Verge (2026-12-22) https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed
-- Linux 7.4 发布,支持 AMD 显卡的 HDMI 2.1 — The Verge (2026-12-22) https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1
-- 美国航天局的火星奥德赛轨道飞行器的 最终图像包括探索的陨石坑好奇心 — The Verge (2026-12-22) https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended
-- 金德尔纸白色仍然在销售 在圣诞节前一直低迷 — The Verge (2026-12-22) https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale
-- The US FTC sues Roblox and its CEO for allegedly deceiving parents about the 安全 of its platform, especially its text and voice chat features (Jody Godoy/Reuters) — Techmeme (2026-12-22) https://www.techmeme.com/261221/p50#a261221p50
+- 美国国会通过"死亡赌注法案",禁止预测市场提供依赖于某人死亡的赌注,如战争,将其送到特朗普的办公桌(Osmond Chia/BBC). — Techmeme (2026-12-22) https://www.techmeme.com/261221/p49#a261221p49
+- 引诱特工到伦敦GPS追踪的HDD的调查发现,黑客可能在中国的支援下,劫持了拦截者信号线数月(赫瓦). — Techmeme (2026-12-22) https://www.techmeme.com/261221/p48#a261221p48
+- Google launches Antigravity apps for Android and iOS; they're not currently av人工智能lable in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web) — Techmeme (2026-12-22) https://www.techmeme.com/261221/p47#a261221p47
+- Baltimore-based Apkudo, which uses 人工智能 to grade used phones and other devices for trade-in programs, announces $105M in funding, after last r人工智能sing ~$38M in 2023 (Ana-Maria Stanciuc/The Next Web) — Techmeme (2026-12-22) https://www.techmeme.com/261221/p46#a261221p46
+- Opus 5.6 顶端为人工分析智能指数,Opus 5.6(x高)匹配Fable 5.2(最大),为成本/任务的~10%;知识工作结果有好有坏(人工分析) — Techmeme (2026-12-22) https://www.techmeme.com/261221/p45#a261221p45
 
-### 算力与硬件（42 条）
+### 算力与硬件（36 条）
 策略：产业基础设施信号
 
-- T早报｜美国众议院通过AI芯片出口管制法案；Anthropic发布两款新模型；DeepSeek拟首次向普通用户收费 - 财新 — Google 新闻 · 芯片算力 (2026-12-22) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlT3RXc0xjOW9jd3NBVmhPSHZtSTFyVjRqTXFjUlFXTGxNcF9oSGxTeUNBcnc5ZENENVBxYk8tS2cxX1ZrYk1nU1djc1FySVc2czlpY1RMS0VhcTJLU3JnTUp2ejE?oc=5
-- House passes 人工智能 export control bills, sending them to Trump amid Nvidia scandal fallout - CNBC — Google News · AI 芯片与算力 (2026-12-22) https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5
-- House passes 人工智能 chip export restrictions, sending bill to Trump’s desk - NBC News — Google News · AI 芯片与算力 (2026-12-22) https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUdKSDZTZUhNdTBzblNSbkdlYkxySklnWDNGX1lqNldWUEFfNFZwcFczWFJONWF2dFNPQlVPem1HX0FBVWNiN3NIMmdfRkQ5eG9IU1kyTE5wRHcxQlAyNGl4b2s2WFlKNl9RWExseU5qUTRIcldYZTFTRDg4LVRaT2tFT1hhSlFCaWN4ZExjeXNHR0RZU3pfYVRsb3pyY19S?oc=5
-- US Congress passes 人工智能 chip export restrictions in wake of Nvidia scandal - BBC — Google News · AI 芯片与算力 (2026-12-22) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5
-- WATCH: House passes bill to limit 人工智能 chip exports in wake of Nvidia hearings, following the Senate - PBS — Google News · AI 芯片与算力 (2026-12-22) https://news.google.com/rss/articles/CBMizwFBVV95cUxOT3g5VXBnS3ItUW16WWRQN2ZaU0FabkJPWDhNWjJJVVc4ak50NmJCTHVvX1h6OThtV3p2ZDZwdlA3VmZhc1cwVWlIVV83U09oVzN2Vk5fUTZZWC1YalppdjAwanN6cmpkSnh1b2hEZUhJY2FvQ19qY0tsX2t1OVh1ZzZDNGZjZ0ZhVEdGRUc3NWNJSEVmVzhaejMtSGxBM2tmTUl6a1lGNlZ1V1NiVnE5b0hoeXI2a0pEYUlOWFVpM3J0WmRLa3F5aHoxcVNITXM?oc=5
+- 国会让Nvidia芯片卖到中国更难, 法案内容如下: NPR — Google News · AI 芯片与算力 (2026-12-22) https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5
+- Congress passes 人工智能 chip export controls package - Nextgov/FCW — Google News · AI 芯片与算力 (2026-12-22) https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDZQT0hkcFVjV3I2eWtXUXZzSEhiWGh3OHMtSzhQX1BWUXJwdzJCVUtTeFpSMlBrOHFmdVF1OE9lbkplVnljaGlVcXZSYWlXMTNiZTFacEFKQ09kM1p1VkwzSUc2SFJ6dk1QNkg2QlJVZzlQOEc5YUEtMGd0M3JWdG9KRXFSVEw4VEhubzVlWFE5MENfVnloa3NPdGlkNGE5WXlsb2d4TVZZel9jVkJNWA?oc=5
+- Open人工智能 Voyager debuts for 人工智能-assisted chip design and the 'next generation of game development' — Tom's Hardware (2026-12-22) https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model
+- Acemagic 的新5号迷你个人电脑已经在亚马逊停机200美元 — Tom's Hardware (2026-12-22) https://www.tomshardware.com/desktops/mini-pcs/acemagics-new-retro-5-mini-pc-is-already-usd200-off-at-amazon-solid-performance-in-a-nostalgic-shell
+- Open人工智能's 'dynamic weird machine programming' s如何s 如何 GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — Tom's Hardware (2026-12-22) https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further
 
 ### 机器人与具身（30 条）
 策略：工程进展，可参考
 
 - Chinese Robot Invasion Looms— CEO Sees Software Opportunity - Global X Robotics & 人工智能 - Benzinga — Google News · 机器人与具身智能 (2026-12-22) https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHBYUWNtZzNkak1oaTZERzNpak91bmR4Zl9LZFFjdDlteWtNTG1kdnEwaWFzNUtrWnJhNDMzWEpGNUt0NVNtVnpUOVlyRnVLa1VGSmZYcTFPYl9wZnluSDJYb1pMdWRTZlpocTZxQ1ZkZjc5Z2loa195UEY1d1JCZ2pGNmRMUDc5YXFWaGdB?oc=5
 - Meet 如何l, the Egg-Collecting Robot With a Gentle Touch - Thomasnet — Google News · 机器人与具身智能 (2026-12-22) https://news.google.com/rss/articles/CBMiekFVX3lxTE5JZm9kYnFiWWlfZGFXOGtTczhqbkZRUnFRWkpLV2ZzMWdJeENfeFFhQnVMeHZyQ19KZFVtdEMyQWhlNElHbkxXZjJ5STgzaDFqUHpyZkxPWmhTUFB5ZUQwR20tc1hrMHlGQUJJLTYxU1ZKUkxzMV94ZVFR?oc=5
-- X-Humanoid launches $447m plan to boost embodied 人工智能 - China D人工智能ly — Google News · 机器人与具身智能 (2026-12-21) https://news.google.com/rss/articles/CBMifkFVX3lxTE1pY0xoam11blhoMHN4cFI3NmlKLUQzSTJnaVRYN1h5alRCUFppcm9BMTI5eGJwQXhiM0IwQlJQZldUckZZNHNRWTJhTUpVaERXMS1LczNyMTltall3VFp3MnI2eElNYTRqOUpqWEFFZy1lYk1rTEs1R1E5WWdXdw?oc=5
-- FF E人工智能 Robotics Ecosystem Inc. - Faraday Future — Google News · 机器人与具身智能 (2026-12-21) https://news.google.com/rss/articles/CBMigAJBVV95cUxPUUdWNWFFRUsyYkV0WUdtZU5OMDJwS19YMFh4UnI4aFk0MDNibkVOV0JtLTZIYUxsdVN3NU1pdEFIV1N6bkpocFdweXh1dXQzSm1oQjROaEN5N0htYTBDWnhVbU95WjNhbHhadThfWnBiV2FackFDS1pJTEZhODRFbEMtMllnQXhxZWJOMjNBMDNUdy1PR1BYaGZyZU95LU5yOHFfVHE2YnA0MnJhb1NGb1hDWFJtWkZpYmtHNmw5WmQ5VEhsYW42cWFwQWxTallmZ2xwZzdwOVBlMWVwRGk2YV9Ccks1MXVRX0l0UDl3TndEcENaYUxYUGdBOUVRVFQx?oc=5
-- 机器人背后的人类故事:智慧机器人背后的人类怀疑 — Robohub (2026-12-21) https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/
 
 ### 科学突破（61 条）
 策略：研究进展，可引用
 
-- 下一代AI视觉传感器看到和处理人类眼睛等信息 — Phys.org AI (2026-12-22) https://techxplore.com/news/2026-12-generation-ai-vision-sensor-human.html
-- 可穿戴感应器显示肌肉在做什么, 而不是它们拉得有多用力 — Phys.org Technology (2026-12-22) https://techxplore.com/news/2026-12-wearable-sensor-muscles-hard.html
-- 思考中的伙伴:AI帮助人类通过记忆搜索 — Phys.org Technology (2026-12-22) https://techxplore.com/news/2026-12-partners-thought-ai-humans-memory.html
-- 亚马逊公司在第一时间 向外部AI开放网站 — Phys.org Technology (2026-12-22) https://techxplore.com/news/2026-12-amazon-site-external-ai.html
-- 研究揭示了负离子源中回流正离子的行为 — Phys.org Technology (2026-12-22) https://techxplore.com/news/2026-12-reveals-behavior-backstreaming-positive-ions.html
+- 自行重建高强度合金电极,为更有效、更持久的水电解铺平道路 — Phys.org Technology (2026-12-22) https://techxplore.com/news/2026-12-reconstructing-high-entropy-alloy-electrodes.html
+- 在寄生虫反应的帮助下,电池更好 — Phys.org Technology (2026-12-22) https://techxplore.com/news/2026-12-battery-parasitic-reactions.html
+- 好奇心博客, Sols 5104-5110: 在“Valle Grande” 拍摄沉积特征 — NASA (2026-12-22) https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/
+- NASA 扩大月球基地开发合同 — NASA (2026-12-22) https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/
+- 美国航天局的 " 月亮欢乐 " 展览与奥兰多旅行者分享阿耳忒弥斯二世 — NASA (2026-12-22) https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/
 
-### 中文科技（64 条）
+### 中文科技（65 条）
 策略：中文原发，第一现场
 
-- “人工智能+”，银行业在国家战略中如何打造新场景 - 新浪网 — Google 新闻 · 人工智能 (2026-12-22) https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1JqU2RvSlBNZWZkcVpESnhxeWc2VkdoY0pOQ1lrdW9ITjJnVFNyU01KZ0Z2NmdDOWV2V3g0NGNvRDhPNHNYMmhhUUFKYXExclF3aW5FM3YyU2xiNmpqMnpZSWxsc2c1WW1KUFJyaThBUjV3ZGt2b1l5ZU5KcFNTRVJNSHNBQ3lrWWQ5aTdtcTI?oc=5
-- 今夜！AI巨头，突然“崩了” - 新浪网 — Google 新闻 · 人工智能 (2026-12-22) https://news.google.com/rss/articles/CBMickFVX3lxTE8tbzkxeEM5WTVaNVJfYmY0UHpBbk9FWVB6WnhkcGRuVVlKVHoxX0NwQThPcFBRMkVwMWdYRl95VlRleHowdWJHOFpGc25vZ05YQ3l6SlpNTE9pTl9oNkJqSUhSX25ORTktZ2RIUXlOZ2Eydw?oc=5
-- 就在AI安全争议风口？OpenAI与 Anthropic同日密集发布新模型！ - 财联社 — Google 新闻 · 人工智能 (2026-12-22) https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iZEpMUlF4ZlQ3YWxHd0h6SVRTLTZYMTZCMkFCcE1BSU1iekhmRXZweEhkdkJBY3FqaGdleTJVVVB4Q3FEWGRNVw?oc=5
-- Anthropic 敦促开发者从智能体治理框架中移除过时的结构 — InfoQ 中文 (2026-12-22) https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8?utm_source=rss&utm_medium=article
-- 被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬 — InfoQ 中文 (2026-12-22) https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI?utm_source=rss&utm_medium=article
+- 郑宇做客明德论坛 主讲时空AI：人工智能进入物理世界的基础理论和关键技术 - 清华大学公共管理学院 — Google 新闻 · 大模型与机器人 (2026-12-22) https://news.google.com/rss/articles/CBMiYEFVX3lxTE14OHp4dS14NU42TEJxTlkwRWliR1VRZlZKbkJSTHJxZXFEWFhlS0VuLThZaGhwMnNyVEVlbjNHTmRHbENVVW0yaWlyTjB5SlJkb1hPQ0x0MkxrMzFXMDdXTw?oc=5
+- 北航六足轮腿机器人亮相珠海航展 - 北航新闻网 — Google 新闻 · 大模型与机器人 (2026-12-22) https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QOEtVR2JLVXlaWmFzV3B2anpKRlpzb2pnZ3hQRFZyQjlfQ1o0bjlFV3QwZ2tSOTJpQndEa1BBOTNxYlFOa3ZaelBBUmJMM3VnUjA2TDNHQQ?oc=5
+- 2026快手AI未来创造者挑战赛颁奖典礼暨成果发布会在我校举行 - 大连理工大学新闻网 — Google 新闻 · 大模型与机器人 (2026-12-22) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tbTc4YTRDVkRxbnotTGFTSEdYVTNyZ2R4VmRsRXlIeFNJWEpBS1FZUTF3M3BKRmpKWUxQSlJScE9uMy1YaUVwM1JlUEhRd3VLV3FISlJ2VFU?oc=5
+- 未来5年投入30亿元生态扶持，北京人形机器人创新中心推出“共生计划” - 国际科技创新中心 — Google 新闻 · 大模型与机器人 (2026-12-22) https://news.google.com/rss/articles/CBMihAFBVV95cUxNenJsbVdGamg4eHJLTXYyRzFRTXd1aVQwZUdqdFdKNmEteDBXNmVlRk1lLV84VWcybURGbUtUcnQ5YkdqaEdYYklmeUduRTYtTmJkQUxIRjZVYkhCN056cmlLakh4T3QySkZIaWtGeW1Kb1kwQjB5aHRFSExMc1dlSXdTVjE?oc=5
+- 美国国会通过“史上最强”AI晶片出口管制法案 对中国意味着甚么？ - BBC — Google 新闻 · 人工智能 (2026-12-22) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14QUdNZWpia3J3QVZBb2hDUDhhUWpmX3I1RGctNEFfRFFIeTFwQWQyN3FhYkx3ajBySERZd1cxbEdPTGpJdy1JcUJZOW8tbExQcEl4YWtDUVlxa05wYmJXRFRJSnVwclnSAWxBVV95cUxPdWJ0TUtlSkIzZlg3Z2JSQUptNzZzalF1OFVLNGNLTU5ZampSclRmM2syVXhxQ2ZkbmQ0M3N6Um9fOTZ2d2ZwRV9XLWNhaVBSU3ZQQXltNnZrOFRtLU9rSGNSTWR3SlZKTW5ZMTM?oc=5
 
 ### 政策与治理（30 条）
 策略：规则与权利信号
@@ -101,14 +98,13 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - 民主党呼吁司法部调查Nvidia收购Hugging Face的情况 — Politico Tech (2026-12-22) https://www.politico.com/live-updates/2026/12/21/congress/democrats-call-on-doj-to-probe-nvidia-acquisition-of-hugging-face-01223072
 - 胜利!纽约州长Vetoes对开放网络的威胁 — EFF (2026-12-22) https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web
 
-### 社区雷达（24 条）
+### 社区雷达（12 条）
 策略：热点雷达，不直接采信
 
-- S如何 HN: DeepClause Rules – Prolog-Based Policy Layer for Pi — Hacker News · Show HN (2026-12-22) https://github.com/deepclause/deepclause-rules
-- S如何 HN: App P人工智能n API – ranked p人工智能n points from any app's 审查s, via MCP — Hacker News · Show HN (2026-12-22) https://hawkmill.com/?src=show-hn
-- S如何 HN: A token Exchange Rate board for 人工智能 模型 — Hacker News · Show HN (2026-12-22) https://tokenrate.shiptiffin.app/
-- S如何 HN: Map of Wikipedia articles mentioning a New York City address — Hacker News · Show HN (2026-12-22) https://nycwikipedia.greg.technology/
-- S如何 HN: 3D Time Zones — Hacker News · Show HN (2026-12-22) https://3dtz.world/
+- 会计师协会理事会关于AI和开放密码学研究前景的声明 — Hacker News · AI 50+ (2026-12-22) https://iacr.org/policy/ai_statement.html
+- 日本在对开放式文化问题进行测试时,倾向于AI模式 — Hacker News · AI 50+ (2026-12-22) https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds
+- 无锁编程:一种精神模型(2023年) — Lobsters (2026-12-22) https://xorvoid.com/lockfree_programming_a_mental_model.html
+- 闪光的死亡 — Lobsters (2026-12-22) https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/
 
 ## 立场对齐
 
