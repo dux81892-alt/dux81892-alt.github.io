@@ -1,14 +1,5 @@
 {
   "note": "本人通过 AI Passport 发布的全部消息，按时间顺序，只增不减。",
-  "total": 1,
-  "items": [
-    {
-      "seq": 1,
-      "id": "H-897ab1af43",
-      "text": "公网上行联调测试：此条稍后清理",
-      "source": "device",
-      "position_id": "P-1add7828c141",
-      "at": "2026-12-22T09:55:03+08:00"
-    }
-  ]
+  "total": 0,
+  "items": []
 }
