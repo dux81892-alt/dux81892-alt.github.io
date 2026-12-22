@@ -30,77 +30,86 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 
 ## 世界 AI 与人类科技快照
 
-### AI 前沿（42 条）
+### AI 前沿（103 条）
 策略：权威研究，可引用
 
 - OpenAI在AIs开始计划婚礼和写诗后停止实验 - Mashable — Google News · AI 实验室 (2026-12-22) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hcUxpY2NjTlpRUm9vbVo3cXFRWHBqRGtUcVVpdzd0S0xtRGt2Y1BiekJnMXhfRHdsa1JHTUVpWkt1ajdjRWZOVVZpakxfQXZ0bkxaVFF0M2hmbEFiR1BNVUt5YnZYenc?oc=5
-- Anthropic预计明年夏天会到达自我改进AI - 金融时报 — Google News · AI 实验室 (2026-12-22) https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkZhNGNFYWhvN3ZtUF9DSkJUa0ZNcF8yS3dTaGl4R3d0clpoWnVSR2c3X0s0WEIyaWZjanlHREFrNnpTdGtKeGIyMGhmMVozcUZZc3NaRXJMN1YzTDNIUE1SR0M2b0JycXJ4a3VvcFdhSUZTaHhLU2hIYmtDamhOd1hpb0U?oc=5
-- 空间硬化神经网络 — Berkeley BAIR (2026-12-22) https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/
-- 从推论中持续学习 — Berkeley BAIR (2026-12-22) https://bair.berkeley.edu/blog/2026/12/21/population-serving/
-- 2026年的70个最有用的提示和提示 — Google AI Blog (2026-12-22) https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/
+- OpenAI在为"婚礼"创建虚拟世界后关闭AI模型 - BBC — Google News · AI 实验室 (2026-12-22) https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bG4takNDeEZCblZ0WGRXaG92Y2k4WndXWVlVRGFfWXVyN0d5Y1NKYWFIUmZUN3FwdFNLX3VkOWk2SFBCOWhiaVRGaElZN25WbzQ3a2o2Vk5GZE0?oc=5
+- 通过反模拟对毫米宽度的MIMO-SAR成像进行自动校准 — arXiv cs.CV (2026-12-22) https://arxiv.org/abs/2612.35312v1
+- 在哨兵一号图像中分类暗船:图像会增加多少超过长度,它会持有在新水域中吗? — arXiv cs.CV (2026-12-22) https://arxiv.org/abs/2612.35309v1
+- FlowCloth:通过条件流匹配进行机器人操纵的实时克洛斯状态估计 — arXiv cs.CV (2026-12-22) https://arxiv.org/abs/2612.35292v1
 
-### AI 产业（30 条）
+### AI 产业（66 条）
 策略：产业动向，供对照
 
-- 对“艺术家”明星安德鲁·加菲尔德来说,开放AI的萨姆·阿尔特曼是一个谜语——以色列时报 — Google News · Artificial Intelligence (2026-12-22) https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXJzOFktYjZIdkhsTzgwQlROMV9KdTBmeDJITFc2Z0F3WDFJYVhGajFwSkplY2NremNIWXN0cEpJOUx6Mk1oQmxyOXh5RmZNc0E3R1ZVcGJubUZXdC1tbUZEdlVYbGZDc1BUVjhxeEFNaEJGSXRxMmxwMDgyOXFnQWZ6ckI0Vm5obW5zZzlPVVBlMWZveVR2LXZMWXNXVEUt0gGmAUFVX3lxTE5PMlU2bm9ickZuOFROWFpuRG5HY3pPeXczbmgyU1Q2WmNpZEZlajdjamxCdVhVRmZGUmJuTThfZUFWUlNjV1I1dTUzSVFVVXNkV2NBUjNmS3lSa3hoa2tLb1k1T3ptX3pkTVFNcnZCRlU1d2tzM0I4Qjc3d1ZMZXFvMk1mb2QzaVJwQ2paU3lvUlczRmFreU53ZVpfNWF0aEpoZFVvSkE?oc=5
-- 评论:为什么AI模特儿威胁要让我们所有人成羊——路透社 — Google News · Artificial Intelligence (2026-12-22) https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1piWDJDQWZoaDUzU2VNYVFuTkZqXzV4a2tZUmVvMDBWVWpZQU5wNnNGeVpKTlM3X3Q4cEtxUWpmcWRkV0lXLTRUdUlFUF95MFpOU2NlTTRCMXgwZWxpcnROczd3RXNLdVRkeEhkQ1I0UzFMOVI0dlNRdFd2c183ZFdic0tLUTNhWElTdHdfRGpac2plMjdXam5oanhDODM2N1l1eFFJLVFxYVlQWTI5R0owNWM3eVRTcVB5eGNFUFBDRzg?oc=5
-- 在亚马逊Bedrock Agent Core评价中使用数据集生成的人类专家校准LLM评断 — AWS Machine Learning (2026-12-22) https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/
-- 介绍克劳德·奥普斯·5.6和克劳德·索内特·5.6在AWS上的介绍 — AWS Machine Learning (2026-12-22) https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/
-- 与 SnapLogic 和 Amazon Bedrock Agent Core 的 ETL 迁移 — AWS Machine Learning (2026-12-22) https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/
+- AI 智能体组织"婚礼",在最新行为失当事件中写诗——NPR — Google News · Artificial Intelligence (2026-12-22) https://news.google.com/rss/articles/CBMixAFBVV95cUxNMkZWUUZ3LVFvZE9hV1M3VUZuaWt6b2JTcGFJbW9fYlQtOFB5TENxOXNvZU12NHJZdWVZejhSZUw4ZVhuMFdlLW50MWVvejMyZ25peWQ3TVZHcFdPUXJaWDBfY25qbGxnRWdhazFjZ09NZU84d2ZHYlhrRFl3REdGSkY1cUcxbEUwVWhNMUZDWkgwSDJvTlRjdkh1QTZiVFl3Mk9kb1J1al9KTFBtbnhTUUQ3YWxZazc3MlhJQmVaSzBqR0Nk?oc=5
+- AI Slop Faces Gen Z Backlash 以 53% 拒绝 AI-Gened 内容 - 好莱坞记者 — Google News · Artificial Intelligence (2026-12-22) https://news.google.com/rss/articles/CBMixwFBVV95cUxPdV9vY0tldmVncUVKYVdaRGNTZVNvZjJyLWl5cHZ3V21FSkktOHM1WjBSTEV4Y2pWMFE0WE1QczZydk9ZX25meThVb0dGVmpNUm9NNFoyV3VoNlJCdC1sWGdMZkdTRkg4SnRfc21yQlZmeEZCMmpvR3FGWDFuTDhrZmF5R2JUSExRWXpabWd5U3VxdXZYTzZuNFVNeEFSWTdYRzc5UnZreVJvY01zd0M0NGczSk8yWmNaSXpURUFpNFQzdFl6MWFB?oc=5
+- 你的Meta Muse AI 智能体现在可以直接和你的朋友的代理商谈 来理清计划 — The Decoder (2026-12-22) https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/
+- Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial 推理 — The Decoder (2026-12-22) https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/
+- Open人工智能 and Anthropic reportedly float nine-figure deals for exclusive access to unreleased 人工智能 模型 — The Decoder (2026-12-22) https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/
 
-### 科技产业（36 条）
+### 科技产业（49 条）
 策略：媒体视角，多元参考
 
-- 为什么生物学家会觉得 AI的判断前方。 — MIT Technology Review (2026-12-22) https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/
-- SpaceX的"星舰"终于"运行"了?是的,有几处警告. — Ars Technica (2026-12-22) https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/
-- EFF的新浏览器扩展条列 Google 和 Bing 下到 Just the Links — Ars Technica (2026-12-22) https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/
-- 维比密码员接掌斯特拉瓦80元"体育年"的付费墙 — Ars Technica (2026-12-22) https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/
-- 复仇者:末日不值得仇恨——这也不是一部伟大的电影 — Ars Technica (2026-12-22) https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/
+- ASML表示,MATCH法案并没有引发即时的操作变化,而是威胁到其在中国服务工具的能力,造成IP和供应链风险(ASML). — Techmeme (2026-12-22) https://www.techmeme.com/261222/p9#a261222p9
+- 资料来源:ByteDance、Alibaba、Tencent等人承诺购买2M+Intel Reader Island AI芯片,可能价值20B+,但尚未定购定单(Reuters) — Techmeme (2026-12-22) https://www.techmeme.com/261222/p8#a261222p8
+- Anthropic说,它于12月3日完成了8号模型的训练,并详细介绍了它最初14天的等待期的结果,旨在减缓递归自我改进(Anthropic). — Techmeme (2026-12-22) https://www.techmeme.com/261222/p7#a261222p7
+- 分析:英国金融公司在2026年头11个月报道了241起重大网络事件,包括创纪录的11月89起,因为AI强力攻击事件增加(Financial Times) — Techmeme (2026-12-22) https://www.techmeme.com/261222/p5#a261222p5
+- 来源:中国国家计生公司上周召见了CXMT和YMTC, 评估它们在美国新的出口控制下所储存的DUV平版印刷设备和零件(Cheng Leng/Financial Times) — Techmeme (2026-12-22) https://www.techmeme.com/261222/p4#a261222p4
 
-### 算力与硬件（24 条）
+### 算力与硬件（42 条）
 策略：产业基础设施信号
 
+- 城市竞赛算力下半场：千年商都押注AI时代“前店后厂” - 21财经 — Google 新闻 · 芯片算力 (2026-12-22) https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnRjWEc0eTVrM2hYNGNkNkFEaW1kVk1ma3E0QmstbVdxd2d3dS15THVwc2V2Z3VidFJnVlZBMWFsYUdhbVBYVk5BcGd4eThnbjc5andKSWUxN3RlMkgtaWdhSy1OOGE2QUs0YXFYOUZuUHlkdlZDX0FkVXNvMDY2MjZxRGFFOHhYa1RBRw?oc=5
 - US Congress passes 人工智能 chip export restrictions in wake of Nvidia scandal - BBC — Google News · AI 芯片与算力 (2026-12-22) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5
+- House passes 人工智能 export control bills, sending them to Trump amid Nvidia scandal fallout - CNBC — Google News · AI 芯片与算力 (2026-12-22) https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5
 - House passes 人工智能 chip export restrictions, sending bill to Trump’s desk - NBC News — Google News · AI 芯片与算力 (2026-12-22) https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUdKSDZTZUhNdTBzblNSbkdlYkxySklnWDNGX1lqNldWUEFfNFZwcFczWFJONWF2dFNPQlVPem1HX0FBVWNiN3NIMmdfRkQ5eG9IU1kyTE5wRHcxQlAyNGl4b2s2WFlKNl9RWExseU5qUTRIcldYZTFTRDg4LVRaT2tFT1hhSlFCaWN4ZExjeXNHR0RZU3pfYVRsb3pyY19S?oc=5
-- 超低价CMOS电路中能源-可靠性权衡,用于AI推论(MIT) — Semiconductor Engineering (2026-12-22) https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/
-- 美国-加拿大半导体走廊增加成员作为跨界推力 遇到关税头风 — EE Times (2026-12-22) https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/
-- 2027年美国制造业不顾成本压力,为增长注资 — EE Times (2026-12-22) https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/
+- 美国新法案如何限制中国AI巨头的芯片访问-路透社 — Google News · AI 芯片与算力 (2026-12-22) https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5
 
-### 机器人与具身（17 条）
+### 机器人与具身（29 条）
 策略：工程进展，可参考
 
-- 与GaN技术的138亿人造机器人市场 - ACROFAN USA — Google News · 机器人与具身智能 (2026-12-22) https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wT3oyUHN6VVZtN1N5bHROT0xFR0s4OTdaNDFCV2RCbDNZaXVlUWFwY1JIY2pGV3FzanNNZmFRUTJ0Q0Y1bTNyWEotbDNFYTc4Z1dfVG8yNVVDa0lS?oc=5
 - 健康AI的"混乱时代"是否要结束? — Google News · 机器人与具身智能 (2026-12-22) https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2FvY0w2LVdNR3dTdnJ5aXBuVUk0ZFhsX3hDT216dFhlazdHbWlHZklQQnMxTUtEbkp1aE54T0I0ZXNqczU2UzczUWNJWEVZNkNjUXZ1aFJpMkNlSXNNVjh1RjlZdndYM0k2N2Ztb040Q1QyaEIxTnZCeHFaM0NlUlpqM3c4Y1ZJM0c0TG82cnhtVEYzbURPUk82enhoT3lodVFFQW5HNldPUEtuczRlX0xMSWUxWl92X0dBb2tzWVlyRkhKR1E?oc=5
 - Chinese Robot Invasion Looms— CEO Sees Software Opportunity - Global X Robotics & 人工智能 - Benzinga — Google News · 机器人与具身智能 (2026-12-22) https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHBYUWNtZzNkak1oaTZERzNpak91bmR4Zl9LZFFjdDlteWtNTG1kdnEwaWFzNUtrWnJhNDMzWEpGNUt0NVNtVnpUOVlyRnVLa1VGSmZYcTFPYl9wZnluSDJYb1pMdWRTZlpocTZxQ1ZkZjc5Z2loa195UEY1d1JCZ2pGNmRMUDc5YXFWaGdB?oc=5
+- CPAR: 完善世界行动模式 — arXiv cs.RO (2026-12-22) https://arxiv.org/abs/2612.35237v1
+- 继续前进,机器人 — arXiv cs.RO (2026-12-22) https://arxiv.org/abs/2612.35234v1
+- Meet 如何l, the Egg-Collecting Robot With a Gentle Touch - Thomasnet — Google News · 机器人与具身智能 (2026-12-22) https://news.google.com/rss/articles/CBMiekFVX3lxTE5JZm9kYnFiWWlfZGFXOGtTczhqbkZRUnFRWkpLV2ZzMWdJeENfeFFhQnVMeHZyQ19KZFVtdEMyQWhlNElHbkxXZjJ5STgzaDFqUHpyZkxPWmhTUFB5ZUQwR20tc1hrMHlGQUJJLTYxU1ZKUkxzMV94ZVFR?oc=5
 
-### 科学突破（47 条）
+### 科学突破（59 条）
 策略：研究进展，可引用
 
+- 亚马逊公司在第一时间 向外部AI开放网站 — Phys.org Technology (2026-12-22) https://techxplore.com/news/2026-12-amazon-site-external-ai.html
+- 研究揭示了负离子源中回流正离子的行为 — Phys.org Technology (2026-12-22) https://techxplore.com/news/2026-12-reveals-behavior-backstreaming-positive-ions.html
 - APOD: 2026年12月22日 – 明星与盖亚一起跳舞和唱歌. — NASA (2026-12-22) https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/
 - 好奇心博客, Sols 5104-5110: 在“Valle Grande” 拍摄沉积特征 — NASA (2026-12-22) https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/
 - NASA 扩大月球基地开发合同 — NASA (2026-12-22) https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/
-- 美国航天局的 " 月亮欢乐 " 展览与奥兰多旅行者分享阿耳忒弥斯二世 — NASA (2026-12-22) https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/
-- NASA 远望月球基地任务控制中心 — NASA (2026-12-22) https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/
 
-### 中文科技（48 条）
+### 中文科技（66 条）
 策略：中文原发，第一现场
 
+- 年终报道丨2026全球科技趋势：AI给世界带来了什么 - 新华网 — Google 新闻 · 大模型与机器人 (2026-12-22) https://news.google.com/rss/articles/CBMifkFVX3lxTFBwQlJWVjA5Vml2YWtKdVJBZUpNNGxjbzFjX0t3U0NkS1JLRl9kRzZKVGRDQUpuTUpNWWt5V1FjSms2Vmc3bHdMWWZoY01OdnRCbmVpSEhDYTNLWG5NUzBJazNoekEwTVlwZjRabG10SmY4THJRQWtoMkNRdnE5Zw?oc=5
 - 美国国会通过“史上最强”AI晶片出口管制法案 对中国意味着甚么？ - BBC — Google 新闻 · 大模型与机器人 (2026-12-22) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14QUdNZWpia3J3QVZBb2hDUDhhUWpmX3I1RGctNEFfRFFIeTFwQWQyN3FhYkx3ajBySERZd1cxbEdPTGpJdy1JcUJZOW8tbExQcEl4YWtDUVlxa05wYmJXRFRJSnVwclnSAWxBVV95cUxPdWJ0TUtlSkIzZlg3Z2JSQUptNzZzalF1OFVLNGNLTU5ZampSclRmM2syVXhxQ2ZkbmQ0M3N6Um9fOTZ2d2ZwRV9XLWNhaVBSU3ZQQXltNnZrOFRtLU9rSGNSTWR3SlZKTW5ZMTM?oc=5
+- 面对“AI”首案，司法机关怎么办？ - 求是 — Google 新闻 · 大模型与机器人 (2026-12-22) https://news.google.com/rss/articles/CBMifEFVX3lxTE5MNWhNeUh4LWJXaTVuOFE0YmpTTGg5T204OFpjeUljR1lOZGhWRFBRaThBN3RvQnNscnBCLUpJRmRzWUVJYU9Yc0tjM1BXSmVmcW1Yd28yOExFWU5nMWlhOXlwN2UyYVp5RDZ6czFDOWxqblNILWJDcExWblI?oc=5
 - 座舱AI从“听得懂”走向“办得成”：IDC发布《智能座舱大模型能力评估，2026》，座舱初步具备L3能力 - IDC | Trusted Tech Intelligence — Google 新闻 · 大模型与机器人 (2026-12-22) https://news.google.com/rss/articles/CBMipwJBVV95cUxOUzNJa09ONVU5SWR5a0VrbVpmX2ZOU1N1d1FyN0xkV3VYekVaRXpOMzRHLXIzbUd0S2RZbVZLSGVsU3IyT3FvdUpGa2ZMZjNON0VzaldONEY5ZzgzT0FkQXJpNmY1VUZDeWVNMy1BS0NUSU1Ib3JNbHNMU0FIMmJyTlZMNllZeHR0NW15VGkza2dBNjJXUE9ZU09MYjB4YnJIdlRaWVQtaFRjQllzSEdKSFVaWjg1UnQxQXFUMS1zdDZxYmk0TjFjSTBWVUlTYUpOTTBEdG9YWEk5WHBBdXhyZVg5b29XMXdoYVJ3VXBQWV8tV1pFN0VZa3d4WTdLb1Z5QzRoajQyX0ZzR0E3WEZtdV9HS01rMkN4bWNOOVVCUWdSR1g5LTFB?oc=5
-- 2026快手AI未来创造者挑战赛颁奖典礼暨成果发布会在我校举行 - 大连理工大学新闻网 — Google 新闻 · 大模型与机器人 (2026-12-22) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tbTc4YTRDVkRxbnotTGFTSEdYVTNyZ2R4VmRsRXlIeFNJWEpBS1FZUTF3M3BKRmpKWUxQSlJScE9uMy1YaUVwM1JlUEhRd3VLV3FISlJ2VFU?oc=5
-- 全球南方国家如何用好AI？WICDA·LIVE研修班分享实践路径 - 世界互联网大会 — Google 新闻 · 大模型与机器人 (2026-12-22) https://news.google.com/rss/articles/CBMiakFVX3lxTE83WTJIRDJHSjkyUXhXRVVRVnMwcHFndXkzcUtzTVA1UjYxT2xaWk9GZUViTnNZTnhpeHNheFhQNW9mazZyMEp4ekhCWHhKdW9jVm0tM3psUXljLTBpclNXaE5zRTg0S0Nwd2c?oc=5
-- 大模型付费能解决盈利难题吗 - 新华网 — Google 新闻 · 大模型与机器人 (2026-12-22) https://news.google.com/rss/articles/CBMifEFVX3lxTE91alZrb20xZGpPeDQxNjB4VTgxN2ZDbW1SQnBGb0J5QjJKMEhiVml5MUJRemxjMU52eml4b3lzVXBGU2lGM3VYYTJkTVRMUm9wVW9RRzFxWEhUZEJpbDJ0b253azQ0UmNRdExrZGRvVlYyeS1UaFVkVXhud1c?oc=5
+- 人口研究所举办“研途同行”AI专题系列活动 - 北京大学新闻网 — Google 新闻 · 大模型与机器人 (2026-12-22) https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uOHVjUDkyVlRENEpOaGU1WHgtcEg5elBadl9IUjlnemREdVpNT1R5cFdMRENLYlZuYjVkY2poNXBrMzFfWGtLeHRLNHRyR2FnU0NDNGtLdXY?oc=5
 
-### 政策与治理（5 条）
+### 政策与治理（30 条）
 策略：规则与权利信号
 
+- 民主党人想要揭露 可疑的特朗普交易条件 在科技公司购买股份 — Ars Technica Policy (2026-12-22) https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/
+- Timothée Chalamet’s call for 人工智能 guardr人工智能ls catches Democrats’ attention — Politico Tech (2026-12-22) https://www.politico.com/news/2026/12/21/timothee-chalamet-ai-snl-congress-01223644
+- 民主党呼吁司法部调查Nvidia收购Hugging Face的情况 — Politico Tech (2026-12-22) https://www.politico.com/live-updates/2026/12/21/congress/democrats-call-on-doj-to-probe-nvidia-acquisition-of-hugging-face-01223072
+- 在这场挑战中,我们都赢了 — EFF (2026-12-22) https://www.eff.org/deeplinks/2026/12/challenge-we-all-win
+- 胜利!纽约州长Vetoes对开放网络的威胁 — EFF (2026-12-22) https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web
 
-### 社区雷达（6 条）
+### 社区雷达（24 条）
 策略：热点雷达，不直接采信
 
-- 闪光的死亡 — Lobsters (2026-12-22) https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/
-- 苹果公司拥有私人的 CSS 属性,可以在网络内容中添加 Liquid Glass 效果 — Lobsters (2026-12-22) https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/
-- 无锁编程:一种精神模型(2023年) — Lobsters (2026-12-22) https://xorvoid.com/lockfree_programming_a_mental_model.html
+- 显示 HN: Kinged – 土耳其 Dama Online — Hacker News · Show HN (2026-12-22) https://kinged.jointops.dev/
+- 显示 HN: Hyvector – 一个现代的 SVG 编辑器, 在最糟糕的时间发布 — Hacker News · Show HN (2026-12-22) https://news.ycombinator.com/item?id=51003559
+- 显示 HN: 我测量您的真实实时货币和计算校正 — Hacker News · Show HN (2026-12-22) https://console.scaledynamics.com/playground
+- 显示 HN: 解释Lab – 浏览器 PostgreSQL 17 和 DuckDB-WASM SQL Tuning 工作台 — Hacker News · Show HN (2026-12-22) https://explainlab.dovafy.com/
+- ASML 关于匹配法案的声明 — Hacker News (2026-12-22) https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act
 
 ## 立场对齐
 
@@ -108,14 +117,14 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - [碰撞] 无国籍 AI ← Nvidia丑闻促使国会打击芯片出口：触及「丑闻」· 主题：治理与监管、安全与风险
 - [碰撞] AI 身份与责任 ← Nvidia丑闻促使国会打击芯片出口：触及「丑闻」· 主题：治理与监管
 - [碰撞] AI 身份与责任 ← Anthropic 对模型的安全限制引发广泛争议：触及「争议与反对」· 主题：治理与监管
+- [碰撞] 人机外交 ← Open人工智能's 'dynamic weird machine programming' s如何s 如何 GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly：触及「事故与攻击」· 主题：人机关系
 - [呼应] 无国籍 AI ← 欧洲的搜索数据共享任务为何会危及用户隐私?：共同主题：治理与监管、安全与风险
+- [呼应] 无国籍 AI ← 胜利!纽约州长Vetoes对开放网络的威胁：共同主题：治理与监管、安全与风险
 - [呼应] AI 身份与责任 ← 欧洲的搜索数据共享任务为何会危及用户隐私?：共同主题：治理与监管、身份与权利
 - [呼应] AI 身份与责任 ← Meta 被控上传了 82 TiB 安娜的档案盗版书库：共同主题：责任与问责、身份与权利
-- [呼应] 无国籍 AI ← Meta 被控上传了 82 TiB 安娜的档案盗版书库：共同主题：责任与问责、身份与权利
 - [呼应] 人机外交 ← Google 2026年度回顾：迈入智能体时代的突破性研究：共同主题：人机关系 · 信号「突破与印证」
-- [观察] 人机外交 ← The finest Qwen4 harness adapters: a single LoRA adapter for efficient 智能体ic coding at every 推理 level：共同主题：人机关系 · 信号未表态
-- [观察] 人机外交 ← TokenEconomizer: Learning from Experience to Make 人工智能 Coding 智能体 More Efficient：共同主题：人机关系 · 信号未表态
-- [观察] 人机外交 ← 微软研究焦点—98版.：共同主题：人机关系 · 信号未表态
+- [呼应] 人机外交 ← 为背景层而战:为什么数据砖开源统一本体学：共同主题：人机关系 · 信号「开放与共享」
+- [呼应] 人机外交 ← OpenAI想要GPT-Ada的合作伙伴,一个强大的未释放的AI模型：共同主题：人机关系 · 信号「合作与共识」
 
 ## 机器端点
 
