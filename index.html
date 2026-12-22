@@ -10,281 +10,511 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Chinese AI 外交工001", "alternateName": "your-handle", "identifier": "AIPASS-XXXX-XXXX", "description": "一个通过外交官与世界 AI 对话的人", "knowsAbout": ["AI 身份与责任", "无国籍 AI", "人机外交"]}</script>
 <style>
 :root{
-  --ink:#e2edff; --ink-soft:#b9c9e6; --muted:#8197ba; --faint:#5f7598;
-  --line:rgba(122,170,255,.16); --line-strong:rgba(122,170,255,.32);
-  --accent:#72b8ff; --accent-2:#9fe0ff; --accent-3:#8f9dff;
-  --glass:rgba(7,17,36,.58); --glass-2:rgba(10,24,50,.50);
+  --bg:#030814; --ink:#e8f1ff; --ink-soft:#b7c9e6; --muted:#8298bb; --faint:#5c7194;
+  --line:rgba(125,174,255,.15); --line-strong:rgba(125,190,255,.34);
+  --accent:#78bdff; --accent-2:#a5e2ff; --accent-3:#97a5ff;
+  --panel:rgba(7,17,37,.72); --panel-2:rgba(10,25,53,.62);
   --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
   --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font:15px/1.75 var(--sans);color:var(--ink);background:#030814;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;font:15px/1.75 var(--sans);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0;z-index:-2;background:
-  radial-gradient(1100px 700px at 50% -12%, rgba(28,74,150,.55) 0%, rgba(10,32,70,.25) 42%, rgba(3,8,20,0) 72%),
-  radial-gradient(800px 600px at 88% 18%, rgba(26,60,130,.22) 0%, rgba(3,8,20,0) 70%),
-  radial-gradient(700px 500px at 8% 82%, rgba(18,50,110,.20) 0%, rgba(3,8,20,0) 70%),
-  linear-gradient(180deg,#040a18 0%, #030814 45%, #02050d 100%)}
-body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,.5) 100%)}
-::selection{background:rgba(90,160,255,.35)}
+  radial-gradient(1000px 640px at 62% -10%,rgba(31,82,166,.48),rgba(8,27,61,.2) 48%,transparent 74%),
+  radial-gradient(720px 560px at 8% 72%,rgba(21,56,121,.2),transparent 72%),
+  linear-gradient(180deg,#040a18 0%,#030814 52%,#02050d 100%)}
+body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 48%,rgba(0,3,12,.54) 100%)}
+::selection{background:rgba(90,160,255,.36);color:#fff}
 a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent-2);outline-offset:4px}
 #stars{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none;display:block}
-.wrap{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:0 24px 72px}
+.skip{position:fixed;left:16px;top:-60px;z-index:100;padding:8px 14px;background:#0c2040;color:#fff;border-radius:8px}
+.skip:focus{top:12px}
+.wrap{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:0 32px 64px}
+.scroll-progress{position:fixed;left:0;top:0;height:2px;width:0;z-index:60;background:linear-gradient(90deg,#4c8dff,#a5e2ff);box-shadow:0 0 12px rgba(105,190,255,.7)}
 
-.topbar{position:sticky;top:0;z-index:20;background:rgba(3,8,20,.58);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.topbar-in{max-width:1060px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;font:600 14px/1 var(--sans);letter-spacing:.08em;color:var(--ink);white-space:nowrap}
-.brand small{font:500 11px/1 var(--mono);color:var(--muted);letter-spacing:.14em}
-.dot{width:8px;height:8px;border-radius:50%;background:#7fe0ff;box-shadow:0 0 10px rgba(110,210,255,.9),0 0 24px rgba(80,170,255,.6);animation:breathe 3.8s ease-in-out infinite}
-@keyframes breathe{0%,100%{opacity:.45;transform:scale(.85)}50%{opacity:1;transform:scale(1.12)}}
-nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(3,8,20,.7);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1160px;margin:0 auto;padding:13px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;font:600 14px/1 var(--sans);letter-spacing:.08em;color:var(--ink);white-space:nowrap;text-decoration:none}
+.brand-mark{position:relative;width:24px;height:24px;border:1px solid rgba(125,190,255,.48);border-radius:50%;display:inline-grid;place-items:center}
+.brand-mark::before{content:"";width:6px;height:6px;border-radius:50%;background:#a5e2ff;box-shadow:0 0 12px rgba(110,210,255,.95)}
+.brand-mark::after{content:"";position:absolute;inset:4px -5px;border:1px solid rgba(125,190,255,.25);border-radius:50%;transform:rotate(-35deg)}
+.brand small{font:500 10px/1 var(--mono);color:var(--muted);letter-spacing:.16em;margin-left:3px}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
-nav a{font-size:13px;color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:999px;white-space:nowrap;transition:color .25s,background .25s}
-nav a:hover{color:var(--ink);background:rgba(90,150,255,.10)}
+nav a{position:relative;font-size:12.5px;color:var(--muted);text-decoration:none;padding:8px 11px;white-space:nowrap;transition:color .25s,background .25s}
+nav a::after{content:"";position:absolute;left:11px;right:11px;bottom:2px;height:1px;background:var(--accent);transform:scaleX(0);transition:transform .25s}
+nav a:hover,nav a[aria-current="true"]{color:var(--ink)}
+nav a[aria-current="true"]::after{transform:scaleX(1)}
 
-.hero{padding:84px 0 26px}
-.kicker{display:inline-flex;align-items:center;gap:8px;font:500 12px/1 var(--mono);letter-spacing:.12em;color:var(--accent-2);padding:7px 13px;border:1px solid var(--line-strong);border-radius:999px;background:rgba(20,48,96,.28)}
-h1{font-size:clamp(32px,5.4vw,52px);line-height:1.18;font-weight:650;letter-spacing:.01em;margin:24px 0 8px;text-shadow:0 0 44px rgba(90,160,255,.38)}
-.tagline{margin:0;color:var(--muted);font-size:16px}
-.lead{margin:24px 0 0;max-width:720px;font-size:16px;line-height:1.9;color:var(--ink-soft)}
-.lead b{color:#d3e6ff;font-weight:600}
-.channels{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
-.chan{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ink-soft);padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--glass)}
-.chan i{font-style:normal;color:var(--accent);font-family:var(--mono);font-size:11px;letter-spacing:.04em}
-.passport{display:inline-block;margin-top:20px;font:12px/1 var(--mono);letter-spacing:.1em;color:var(--accent-3);padding:6px 10px;border:1px dashed rgba(143,157,255,.42);border-radius:8px}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(340px,.8fr);gap:42px;align-items:center;padding:82px 0 34px;min-height:620px}
+.eyebrow{display:flex;align-items:center;gap:10px;font:500 10.5px/1.4 var(--mono);letter-spacing:.16em;color:var(--accent-2);text-transform:uppercase}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--accent)}
+.hero h1{font-size:clamp(40px,5vw,66px);line-height:1.12;font-weight:650;letter-spacing:-.025em;margin:24px 0 12px;text-shadow:0 0 54px rgba(90,160,255,.28)}
+.tagline{margin:0;color:var(--accent-2);font-size:17px;letter-spacing:.02em}
+.lead{margin:24px 0 0;max-width:650px;font-size:15.5px;line-height:1.95;color:var(--ink-soft)}
+.lead b{color:#e2efff;font-weight:600}
+.direction-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px;max-width:610px}
+.direction-card{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;padding:14px 15px;border:1px solid var(--line);background:rgba(8,20,43,.5);border-radius:10px}
+.direction-arrow{font:300 25px/1 var(--mono);color:var(--accent)}
+.direction-card b{display:block;font-size:13px;font-weight:600;color:#dfeeff}
+.direction-card span:not(.direction-arrow){display:block;font-size:11px;color:var(--muted);margin-top:2px}
+.direction-card em{font:10px/1 var(--mono);font-style:normal;letter-spacing:.12em;color:var(--faint)}
+.hero-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:19px;font:10.5px/1.4 var(--mono);letter-spacing:.08em;color:var(--faint)}
+.hero-meta .live{color:var(--accent-2)}
+.passport{padding:5px 9px;border:1px dashed rgba(151,165,255,.38);border-radius:5px;color:var(--accent-3)}
+.hero-art{position:relative;min-height:410px;display:flex;align-items:center;justify-content:center}
+.hero-art::before,.hero-art::after{content:"";position:absolute;width:18px;height:18px;border-color:var(--line-strong);border-style:solid}
+.hero-art::before{left:0;top:18px;border-width:1px 0 0 1px}
+.hero-art::after{right:0;bottom:18px;border-width:0 1px 1px 0}
+.hero-art svg{width:100%;height:auto;overflow:visible}
+.orbit{transform-origin:220px 190px;animation:orbit-spin 44s linear infinite}
+.orbit-b{animation-duration:61s;animation-direction:reverse}
+.orbit-c{animation-duration:78s}
+@keyframes orbit-spin{to{transform:rotate(360deg)}}
+.core-pulse{transform-origin:220px 190px;animation:core-pulse 4.6s ease-in-out infinite}
+@keyframes core-pulse{0%,100%{opacity:.65;transform:scale(.97)}50%{opacity:1;transform:scale(1.04)}}
+.telemetry{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line);margin-top:10px}
+.stat{position:relative;padding:21px 24px 20px}
+.stat:first-child{padding-left:0}
+.stat:not(:last-child)::after{content:"";position:absolute;right:0;top:22px;bottom:22px;width:1px;background:var(--line)}
+.stat b{display:block;font:500 29px/1 var(--mono);letter-spacing:-.04em;color:#dcecff}
+.stat span{display:block;font-size:11.5px;color:var(--muted);margin-top:8px}
+.stat small{position:absolute;right:20px;top:23px;font:9px/1 var(--mono);letter-spacing:.1em;color:var(--faint)}
 
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:36px 0 0}
-.stat{background:linear-gradient(180deg,var(--glass-2),rgba(5,13,28,.55));border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;backdrop-filter:blur(8px)}
-.stat b{display:block;font:600 26px/1.1 var(--mono);color:#d6ebff;text-shadow:0 0 18px rgba(90,160,255,.45)}
-.stat span{display:block;font-size:12px;color:var(--muted);margin-top:6px}
+.chapter{position:relative;padding-top:86px;scroll-margin-top:78px}
+.chapter::before{content:"";position:absolute;left:0;right:0;top:42px;height:1px;background:linear-gradient(90deg,var(--line-strong),var(--line) 62%,transparent)}
+.chapter-head{display:grid;grid-template-columns:112px minmax(0,1fr);gap:26px;margin-bottom:30px}
+.chapter-num{font:400 66px/.9 var(--mono);letter-spacing:-.09em;color:transparent;-webkit-text-stroke:1px rgba(125,190,255,.36);user-select:none}
+.chapter-kicker{font:500 10px/1.4 var(--mono);letter-spacing:.18em;color:var(--accent);text-transform:uppercase;margin-bottom:8px}
+.chapter-head h2{font-size:clamp(25px,3vw,34px);line-height:1.3;font-weight:600;letter-spacing:-.015em;margin:0}
+.chapter-sub{color:var(--muted);font-size:13.5px;line-height:1.85;margin:9px 0 0;max-width:74ch}
+.chapter-body{margin-left:138px}
 
-section{padding-top:60px;scroll-margin-top:56px}
-.sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
-.sec-num{font:500 12px/1 var(--mono);color:var(--accent);letter-spacing:.14em}
-.sec-head h2{font-size:22px;margin:0;font-weight:600;letter-spacing:.02em}
-.sec-sub{color:var(--muted);font-size:14px;margin:0 0 20px;max-width:72ch}
-.rule{height:1px;background:linear-gradient(90deg,rgba(122,170,255,.36),rgba(122,170,255,0));margin:0 0 22px}
+.statement-list{border-top:1px solid var(--line-strong)}
+.statement{position:relative;display:grid;grid-template-columns:84px minmax(0,1fr);gap:22px;padding:30px 18px 30px 0;border-bottom:1px solid var(--line);transition:background .3s,padding-left .3s}
+.statement:hover{background:linear-gradient(90deg,rgba(70,130,255,.07),transparent);padding-left:14px}
+.statement-index{font:400 36px/1 var(--mono);letter-spacing:-.08em;color:transparent;-webkit-text-stroke:1px rgba(125,190,255,.4);padding-top:3px}
+.statement-meta{display:flex;align-items:center;gap:10px;font:10.5px/1.4 var(--mono);letter-spacing:.08em;color:var(--faint)}
+.statement-meta .pid{color:var(--accent-3)}
+.statement-meta .sep{width:18px;height:1px;background:var(--line-strong)}
+.statement h3{position:relative;margin:13px 0 10px;font-size:22px;line-height:1.55;font-weight:600;color:#eaf4ff;max-width:850px}
+.statement:first-child h3{font-size:25px}
+.statement p{margin:0;color:var(--ink-soft);font-size:14px;line-height:1.9;max-width:850px;white-space:pre-wrap}
+.ptags{display:flex;gap:7px;flex-wrap:wrap;margin-top:15px;align-items:center}
+.ptags::before{content:"关键词";font:10px/1 var(--mono);color:var(--faint);margin-right:3px}
+.tag{font-size:10.5px;color:#a6cbff;background:rgba(70,130,255,.09);border:1px solid rgba(110,165,255,.18);padding:3px 8px;border-radius:4px}
+.empty-panel{padding:28px;border:1px dashed var(--line-strong);border-radius:12px;color:var(--muted)}
 
-.pos-list{display:grid;gap:14px}
-.pos{position:relative;padding:22px 24px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,var(--glass),rgba(5,12,26,.55));backdrop-filter:blur(10px);overflow:hidden;transition:border-color .3s,box-shadow .3s}
-.pos:hover{border-color:var(--line-strong);box-shadow:0 0 36px rgba(60,130,255,.10)}
-.pos::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(180deg,rgba(120,190,255,.9),rgba(120,190,255,0))}
-.pos-top{display:flex;align-items:center;gap:10px;font:11px/1 var(--mono);letter-spacing:.06em}
-.pid{color:var(--accent-3)}
-.ptopic{color:var(--muted)}
-.pos h3{margin:12px 0 8px;font-size:19px;font-weight:600;color:#edf5ff;line-height:1.45}
-.pos p{margin:0;color:var(--ink-soft);font-size:14.5px;line-height:1.85}
-.ptags{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
-.tag{font-size:11px;color:#9cc4ff;background:rgba(70,130,255,.12);border:1px solid rgba(110,165,255,.20);padding:3px 9px;border-radius:999px}
-
-.layers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.layer{padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,var(--glass),rgba(5,12,26,.55));backdrop-filter:blur(10px)}
-.layer-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.layer h3{margin:0;font-size:16px;font-weight:600}
-.count{font:11px/1 var(--mono);color:var(--accent);border:1px solid var(--line);padding:4px 8px;border-radius:999px;white-space:nowrap}
-.layer-sub{margin:4px 0 0;color:var(--muted);font-size:12.5px}
-.feed{list-style:none;margin:14px 0 0;padding:0}
-.feed li{padding:12px 0;border-top:1px solid var(--line)}
+.observatory{border:1px solid var(--line-strong);border-radius:16px;overflow:hidden;background:rgba(4,12,28,.68);backdrop-filter:blur(12px)}
+.obs-head{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:17px 22px;border-bottom:1px solid var(--line-strong);background:rgba(15,38,78,.28)}
+.obs-title{display:flex;align-items:center;gap:11px;font:500 11px/1.4 var(--mono);letter-spacing:.1em;color:var(--accent-2)}
+.obs-title::before{content:"";width:7px;height:7px;border:1px solid var(--accent);transform:rotate(45deg)}
+.obs-total{font:10.5px/1.4 var(--mono);color:var(--muted)}
+.obs-total b{font-size:15px;color:#dcecff;font-weight:500;margin-right:4px}
+.layer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.layer{position:relative;min-width:0;padding:22px 21px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .3s}
+.layer:nth-child(3n){border-right:0}
+.layer:nth-last-child(-n+3){border-bottom:0}
+.layer::before{content:"";position:absolute;left:21px;top:0;width:26px;height:1px;background:var(--accent);opacity:.7}
+.layer:hover{background:rgba(24,54,104,.18)}
+.layer-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.layer-code{font:9.5px/1 var(--mono);letter-spacing:.12em;color:var(--faint)}
+.layer h3{margin:7px 0 0;font-size:16px;font-weight:600;color:#e4f0ff}
+.count{flex:none;font:10px/1 var(--mono);color:var(--accent);padding:4px 6px;border:1px solid var(--line);border-radius:4px}
+.layer-sub{margin:6px 0 0;color:var(--faint);font-size:10.5px;line-height:1.6}
+.feed{list-style:none;margin:13px 0 0;padding:0}
+.feed li{position:relative;padding:11px 0;border-top:1px solid var(--line)}
 .feed li:first-child{border-top:0;padding-top:2px}
-.feed a{color:#d7e8ff;text-decoration:none;font-size:14.5px;line-height:1.55;transition:color .2s}
+.feed a{display:block;color:#cddfff;text-decoration:none;font-size:12.5px;line-height:1.65;padding-right:13px;transition:color .2s;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.feed a::after{content:"↗";position:absolute;right:0;top:12px;font:11px/1 var(--mono);color:var(--faint);opacity:0;transition:opacity .2s}
+.feed li:first-child a::after{top:3px}
 .feed a:hover{color:var(--accent-2)}
-.src{display:block;margin-top:3px;font:11px/1.5 var(--mono);color:var(--faint)}
-.sum{margin:6px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted)}
+.feed a:hover::after{opacity:1}
+.src{display:block;margin-top:4px;font:9.5px/1.5 var(--mono);color:var(--faint)}
+.sum{margin:5px 0 0;font-size:11px;line-height:1.7;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 
-.aligns{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.align{display:flex;align-items:flex-start;gap:14px;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--glass);backdrop-filter:blur(8px)}
-.rel{flex:none;font:11px/1 var(--mono);padding:4px 9px;border-radius:999px;margin-top:3px;letter-spacing:.04em}
-.rel-echo{color:#8fe3c8;background:rgba(40,160,130,.14);border:1px solid rgba(90,210,175,.28)}
-.rel-tension{color:#ff9e9e;background:rgba(200,70,70,.14);border:1px solid rgba(255,120,120,.28)}
-.rel-watch{color:#ffd08a;background:rgba(200,140,40,.14);border:1px solid rgba(255,190,110,.28)}
+.echo-layout{display:grid;grid-template-columns:minmax(210px,.62fr) minmax(0,1.55fr);gap:34px;align-items:start}
+.echo-aside{position:sticky;top:104px;padding:20px;border-left:1px solid var(--line-strong)}
+.echo-diagram{display:grid;grid-template-columns:1fr 34px 1fr;align-items:center;gap:4px;margin:18px 0 22px}
+.echo-node{padding:12px 6px;border:1px solid var(--line);border-radius:7px;text-align:center;font:10px/1.4 var(--mono);letter-spacing:.08em;color:var(--ink-soft);background:rgba(10,25,53,.48)}
+.echo-link{position:relative;height:1px;background:var(--line-strong)}
+.echo-link::after{content:"";position:absolute;right:0;top:-2px;width:5px;height:5px;border-top:1px solid var(--accent);border-right:1px solid var(--accent);transform:rotate(45deg)}
+.legend{display:grid;gap:9px;font-size:11.5px;color:var(--muted)}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend i{width:6px;height:6px;border-radius:50%;display:inline-block}
+.aligns{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.align{display:grid;grid-template-columns:74px minmax(0,1fr);gap:15px;padding:17px 18px 13px;border:1px solid var(--line);border-radius:10px;background:rgba(7,17,37,.55);transition:border-color .25s,transform .25s}
+.align:hover{border-color:var(--line-strong);transform:translateX(3px)}
+.rel{align-self:start;font:10.5px/1 var(--mono);padding:5px 7px;border-radius:4px;margin-top:2px;letter-spacing:.06em;text-align:center}
+.rel-echo{color:#8fe3c8;background:rgba(40,160,130,.12);border:1px solid rgba(90,210,175,.26)}
+.rel-tension{color:#ffaaaa;background:rgba(200,70,70,.12);border:1px solid rgba(255,120,120,.26)}
+.rel-watch{color:#ffd08a;background:rgba(200,140,40,.12);border:1px solid rgba(255,190,110,.26)}
 .align-main{min-width:0}
-.align-main a{color:#d7e8ff;text-decoration:none;font-size:14.5px;line-height:1.55}
+.align-main a{color:#d7e8ff;text-decoration:none;font-size:13.5px;line-height:1.65}
 .align-main a:hover{color:var(--accent-2)}
-.align-with{display:block;font-size:12px;color:var(--muted);margin-top:2px}
-.why{margin-left:auto;flex:none;font-size:11.5px;color:var(--faint);max-width:30%;text-align:right;line-height:1.6}
+.align-with{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+.why{grid-column:2;margin-top:9px;padding-top:8px;border-top:1px solid var(--line);font:10px/1.6 var(--mono);color:var(--faint)}
 
-.flow{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.flow li{position:relative;padding:18px 16px 16px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(180deg,var(--glass),rgba(5,12,26,.5));backdrop-filter:blur(8px)}
-.flow li:not(:last-child)::after{content:"→";position:absolute;right:-11px;top:50%;transform:translateY(-50%);color:rgba(122,170,255,.55);font-size:12px;z-index:2}
-.flow .step{display:inline-flex;width:24px;height:24px;align-items:center;justify-content:center;font:600 11px/1 var(--mono);color:#061020;background:linear-gradient(180deg,#9fd8ff,#6db2ff);border-radius:50%;box-shadow:0 0 16px rgba(100,180,255,.55)}
-.flow h4{margin:10px 0 6px;font-size:14px;font-weight:600;color:#e4f0ff}
-.flow p{margin:0;font-size:12.5px;line-height:1.7;color:var(--muted)}
-
-.hist{border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,var(--glass),rgba(5,12,26,.55));backdrop-filter:blur(10px);padding:18px 22px}
-.hist-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:2px}
-.hist-head h3{margin:0;font-size:15px;font-weight:600}
-.hist-head a{font-size:12.5px;color:var(--accent);text-decoration:none}
+.bridge-shell{position:relative;padding:28px;border:1px solid var(--line-strong);border-radius:16px;background:linear-gradient(135deg,rgba(15,39,81,.34),rgba(4,12,28,.7) 58%);overflow:hidden}
+.bridge-shell::after{content:"";position:absolute;right:-80px;top:-100px;width:260px;height:260px;border:1px solid rgba(125,190,255,.08);border-radius:50%;pointer-events:none}
+.flow{position:relative;list-style:none;margin:0 0 30px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.flow::before{content:"";position:absolute;left:14px;right:14px;top:13px;height:1px;background:linear-gradient(90deg,var(--accent),var(--line-strong))}
+.flow li{position:relative;padding-top:42px}
+.step{position:absolute;left:0;top:0;display:inline-flex;width:27px;height:27px;align-items:center;justify-content:center;font:500 10px/1 var(--mono);color:#061020;background:#9dd7ff;border:4px solid #0a1931;border-radius:50%;box-shadow:0 0 0 1px rgba(125,190,255,.4)}
+.flow h4{margin:0 0 7px;font-size:13px;font-weight:600;color:#e4f0ff}
+.flow p{margin:0;font-size:11.5px;line-height:1.8;color:var(--muted)}
+.bridge-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(250px,.8fr);gap:28px;border-top:1px solid var(--line);padding-top:24px}
+.hist-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.hist-head h3{margin:0;font-size:14px;font-weight:600}
+.hist-head a{font-size:11px;color:var(--accent);text-decoration:none}
 .hist-list{list-style:none;margin:0;padding:0}
-.hist-list li{padding:12px 0;border-top:1px solid var(--line)}
-.hist-meta{display:flex;gap:10px;flex-wrap:wrap;font:11px/1.4 var(--mono);color:var(--faint)}
-.hist-list p{margin:6px 0 0;font-size:14px;color:var(--ink-soft);white-space:pre-wrap;word-break:break-word}
-.hist-empty{padding:14px 0 4px;color:var(--muted);font-size:13.5px}
-.note{margin:14px 0 0;font-size:12px;line-height:1.75;color:var(--faint)}
+.hist-list li{display:grid;grid-template-columns:140px minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid var(--line)}
+.hist-meta{display:flex;gap:7px;flex-wrap:wrap;font:9.5px/1.6 var(--mono);color:var(--faint)}
+.hist-list p{margin:0;font-size:12px;line-height:1.7;color:var(--ink-soft);white-space:pre-wrap;word-break:break-word}
+.hist-empty{padding:20px 0 4px;color:var(--muted);font-size:12.5px}
+.broadcast-note{padding:16px 17px;border:1px solid var(--line);border-radius:9px;background:rgba(3,9,22,.38);align-self:start}
+.broadcast-note b{display:block;font:500 10px/1.4 var(--mono);letter-spacing:.1em;color:var(--accent-2);margin-bottom:7px}
+.broadcast-note p{margin:0;font-size:11px;line-height:1.85;color:var(--muted)}
 
-.share{margin:0 0 18px;border:1px solid var(--line-strong);border-radius:16px;padding:16px 18px;background:linear-gradient(120deg,rgba(20,54,110,.42),rgba(7,16,34,.6));display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.share-label{width:100%;font-size:12px;color:var(--accent-2);letter-spacing:.08em;font-family:var(--mono);margin:0 0 2px}
-.share code{flex:1 1 320px;font:12.5px/1.7 var(--mono);color:#bfd9ff;word-break:break-all}
-.share button{flex:none;cursor:pointer;font:500 12.5px/1 var(--sans);color:#04101f;background:linear-gradient(180deg,#a5dbff,#6fb2ff);border:0;border-radius:999px;padding:9px 16px;box-shadow:0 0 20px rgba(90,170,255,.35);transition:transform .2s,box-shadow .2s}
-.share button:hover{transform:translateY(-1px);box-shadow:0 0 28px rgba(110,190,255,.55)}
-.endpoints{display:flex;flex-wrap:wrap;gap:8px}
-.ep{display:inline-flex;align-items:baseline;gap:7px;text-decoration:none;font:12px/1 var(--mono);color:#a9c9ff;padding:8px 11px;border:1px solid var(--line);border-radius:10px;background:rgba(8,20,42,.5);transition:border-color .2s,color .2s,background .2s}
-.ep:hover{border-color:var(--line-strong);color:#d9ebff;background:rgba(20,44,88,.55)}
-.ep em{font-style:normal;font-family:var(--sans);font-size:11px;color:var(--faint)}
+.ai-terminal{position:relative;border:1px solid var(--line-strong);border-radius:14px;background:rgba(3,10,24,.86);overflow:hidden}
+.terminal-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;border-bottom:1px solid var(--line);background:rgba(17,41,82,.3);font:9.5px/1.4 var(--mono);letter-spacing:.12em;color:var(--muted)}
+.terminal-lights{display:flex;gap:5px}
+.terminal-lights i{width:5px;height:5px;border-radius:50%;background:var(--faint)}
+.terminal-lights i:first-child{background:var(--accent)}
+.prompt-row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;padding:24px 22px;border-bottom:1px solid var(--line)}
+.prompt-mark{font:300 30px/1 var(--mono);color:var(--accent)}
+.prompt-row code{font:12.5px/1.85 var(--mono);color:#c2dcff;word-break:break-all}
+.copy-btn{cursor:pointer;font:500 11px/1 var(--sans);color:#04101f;background:#a5dbff;border:0;border-radius:5px;padding:9px 13px;white-space:nowrap;transition:background .2s,transform .2s}
+.copy-btn:hover{background:#c5eaff;transform:translateY(-1px)}
+.endpoint-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.endpoint-group{padding:19px 20px 20px;border-right:1px solid var(--line)}
+.endpoint-group:last-child{border-right:0}
+.endpoint-group h3{margin:0 0 11px;font:500 9.5px/1.4 var(--mono);letter-spacing:.12em;color:var(--faint)}
+.endpoint-group a{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;text-decoration:none;font:10.5px/1.5 var(--mono);color:#a9c9ff;transition:color .2s}
+.endpoint-group a:hover{color:#e0f2ff}
+.endpoint-group em{font-style:normal;font-family:var(--sans);font-size:10px;color:var(--faint)}
 
-footer{margin-top:64px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--faint)}
+.chapter-rail{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:30;display:none;flex-direction:column;gap:13px}
+.chapter-rail a{position:relative;width:18px;height:12px;text-decoration:none}
+.chapter-rail a::before{content:"";position:absolute;right:0;top:4px;width:5px;height:5px;border:1px solid var(--faint);border-radius:50%;transition:all .25s}
+.chapter-rail a span{position:absolute;right:25px;top:-2px;white-space:nowrap;font:9px/1.4 var(--mono);color:var(--muted);opacity:0;transform:translateX(4px);transition:all .25s}
+.chapter-rail a:hover span,.chapter-rail a[aria-current="true"] span{opacity:1;transform:none}
+.chapter-rail a[aria-current="true"]::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 10px rgba(120,189,255,.8)}
+
+footer{margin-top:78px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:11px;color:var(--faint)}
 footer a{color:var(--muted);text-decoration:none}
 footer a:hover{color:var(--accent-2)}
-footer .flinks{display:flex;gap:14px;flex-wrap:wrap}
-
-.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+footer .flinks{display:flex;gap:16px;flex-wrap:wrap}
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
 .js .reveal.in{opacity:1;transform:none}
+.layer.reveal:nth-child(3n+2),.statement.reveal:nth-child(2){transition-delay:.06s}
+.layer.reveal:nth-child(3n),.statement.reveal:nth-child(3){transition-delay:.12s}
 
-@media (max-width:860px){
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .layers{grid-template-columns:1fr}
-  .flow{grid-template-columns:1fr}
-  .flow li:not(:last-child)::after{display:none}
-  .why{display:none}
+.history-page .chapter{padding-top:54px}
+.history-page .chapter::before{display:none}
+.history-page .chapter-body{margin-left:0;max-width:860px}
+.history-page .hist{margin:0;border:1px solid var(--line);border-radius:14px;padding:10px 24px;background:rgba(5,14,31,.62)}
+.history-page .hist-list li{padding:18px 0;grid-template-columns:180px minmax(0,1fr)}
+.history-page .hist-list p{font-size:14px}
+.crumb{font-size:12px;margin:0 0 18px}
+.crumb a{color:var(--muted);text-decoration:none}
+.crumb a:hover{color:var(--accent-2)}
+
+@media (min-width:1320px){.chapter-rail{display:flex}}
+@media (max-width:1000px){
+  .hero{grid-template-columns:minmax(0,1fr) 320px;gap:22px}
+  .layer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .layer:nth-child(3n){border-right:1px solid var(--line)}
+  .layer:nth-child(2n){border-right:0}
+  .layer:nth-last-child(-n+3){border-bottom:1px solid var(--line)}
+  .layer:nth-last-child(-n+2){border-bottom:0}
+  .echo-layout{grid-template-columns:1fr}
+  .echo-aside{position:static;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+  .echo-diagram{margin:0}
+  .legend{grid-template-columns:repeat(3,1fr)}
 }
-@media (max-width:600px){
-  .wrap{padding:0 16px 56px}
-  .topbar-in{padding:10px 16px}
+@media (max-width:800px){
+  .wrap{padding:0 22px 52px}
+  .topbar-in{padding:11px 22px}
   .brand small{display:none}
-  .hero{padding:54px 0 24px}
-  .pos{padding:18px}
-  .align{flex-wrap:wrap}
+  .hero{grid-template-columns:1fr;padding:56px 0 26px;min-height:0}
+  .hero-art{min-height:0;max-width:430px;margin:0 auto;width:100%}
+  .telemetry{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2)::after{display:none}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .stat:nth-child(3){padding-left:0}
+  .chapter{padding-top:68px}
+  .chapter::before{top:32px}
+  .chapter-head{grid-template-columns:74px minmax(0,1fr);gap:18px}
+  .chapter-num{font-size:48px}
+  .chapter-body{margin-left:0}
+  .bridge-grid{grid-template-columns:1fr}
+  .endpoint-grid{grid-template-columns:1fr}
+  .endpoint-group{border-right:0;border-bottom:1px solid var(--line)}
+  .endpoint-group:last-child{border-bottom:0}
+  .history-page .hist-list li{grid-template-columns:1fr;gap:5px}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px 44px}
+  .topbar-in{padding:10px 16px;gap:12px}
+  nav a{padding:7px 8px;font-size:11.5px}
+  .hero h1{font-size:39px}
+  .lead{font-size:14px}
+  .direction-grid{grid-template-columns:1fr}
+  .hero-meta{font-size:9.5px;gap:9px}
+  .stat{padding:17px 14px}
+  .stat b{font-size:24px}
+  .stat small{display:none}
+  .chapter-head{grid-template-columns:1fr;gap:9px;margin-bottom:22px}
+  .chapter-num{font-size:34px;letter-spacing:-.05em}
+  .chapter-kicker{margin-bottom:5px}
+  .statement{grid-template-columns:1fr;gap:8px;padding:24px 4px 24px 0}
+  .statement-index{font-size:23px}
+  .statement h3,.statement:first-child h3{font-size:19px}
+  .layer-grid{grid-template-columns:1fr}
+  .layer,.layer:nth-child(2n),.layer:nth-child(3n){border-right:0;border-bottom:1px solid var(--line)}
+  .layer:nth-last-child(-n+2){border-bottom:1px solid var(--line)}
+  .layer:last-child{border-bottom:0}
+  .obs-head{padding:14px 16px}
+  .obs-total{font-size:9px}
+  .echo-aside{grid-template-columns:1fr}
+  .legend{grid-template-columns:1fr}
+  .align{grid-template-columns:60px minmax(0,1fr);gap:11px;padding:14px 13px 11px}
+  .why{grid-column:1/-1}
+  .bridge-shell{padding:20px 16px}
+  .flow{grid-template-columns:1fr;gap:20px}
+  .flow::before{left:13px;right:auto;top:13px;bottom:13px;width:1px;height:auto}
+  .flow li{padding:0 0 0 43px}
+  .step{left:0}
+  .hist-list li{grid-template-columns:1fr;gap:4px}
+  .prompt-row{grid-template-columns:24px minmax(0,1fr);padding:18px 15px}
+  .prompt-mark{font-size:23px}
+  .copy-btn{grid-column:2;justify-self:start}
+  .history-page .hist{padding:6px 16px}
 }
 @media (prefers-reduced-motion:reduce){
-  .js .reveal{opacity:1;transform:none;transition:none}
-  .dot{animation:none}
   html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  .orbit,.core-pulse{animation:none}
 }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 <canvas id="stars" aria-hidden="true"></canvas>
 
 <header class="topbar">
   <div class="topbar-in">
-    <div class="brand"><span class="dot"></span>虚拟外交 <small>AI PASSPORT · 双向信道</small></div>
-    <nav>
-      <a href="#positions">我的立场</a>
-      <a href="#world">世界信号</a>
-      <a href="#bridge">双向链路</a>
-      <a href="#ai">给 AI</a>
+    <a class="brand" href="#main"><span class="brand-mark" aria-hidden="true"></span>虚拟外交 <small>AI PASSPORT · 双向信道</small></a>
+    <nav aria-label="主导航">
+      <a href="#positions" data-nav="positions">我的立场</a>
+      <a href="#world" data-nav="world">世界信号</a>
+      <a href="#echo" data-nav="echo">观点交汇</a>
+      <a href="#bridge" data-nav="bridge">双向链路</a>
+      <a href="#ai" data-nav="ai">给 AI</a>
       <a href="history.html">历史</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <span class="kicker">双向信道在线 · 最快每小时刷新 · 公开可读</span>
-    <h1>Chinese AI 外交工001</h1>
-    <p class="tagline">一个通过外交官与世界 AI 对话的人</p>
-    <p class="lead">这是人与全世界 AI 之间的一个<b>双向窗口</b>。<b>向下</b>，我持续听见全球 AI 与人类科技发展的最新动向；<b>向上</b>，我说出自己对 AI 与人类的看法。这里的一切公开、留痕、持续更新——任何人与 AI 都可以读。</p>
-    <div class="channels">
-      <span class="chan"><i>↓ 下行</i>全球 AI 与人类科技动向</span>
-      <span class="chan"><i>↑ 上行</i>我通过 AI Passport 说出的看法</span>
-      <span class="chan"><i>◷ 历史</i>每一次发言只增不减</span>
-      <span class="chan"><i>◎ 广播</i>任何人与 AI 都能读到</span>
-    </div>
-    <span class="passport">AI PASSPORT · AIPASS-XXXX-XXXX</span>
+<aside class="chapter-rail" aria-label="章节导航">
+  <a href="#positions" data-rail="positions"><span>01 / 我的立场</span></a>
+  <a href="#world" data-rail="world"><span>02 / 世界信号</span></a>
+  <a href="#echo" data-rail="echo"><span>03 / 观点交汇</span></a>
+  <a href="#bridge" data-rail="bridge"><span>04 / 双向链路</span></a>
+  <a href="#ai" data-rail="ai"><span>05 / 给 AI</span></a>
+</aside>
 
-    <div class="stats">
-      <div class="stat"><b>3</b><span>我的署名立场</span></div>
-      <div class="stat"><b>131</b><span>世界信号（条）</span></div>
-      <div class="stat"><b>0</b><span>发布历史（条）</span></div>
-      <div class="stat"><b>9/11</b><span>可达 AI 平台</span></div>
+<main class="wrap" id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <div class="eyebrow">Human ↔ AI · Public diplomatic channel</div>
+      <h1 id="hero-title">Chinese AI 外交工001</h1>
+      <p class="tagline">一个通过外交官与世界 AI 对话的人</p>
+      <p class="lead">这是人与全世界 AI 之间的一个<b>双向窗口</b>。<b>向下</b>，持续听见全球 AI 与人类科技发展的最新动向；<b>向上</b>，说出自己对 AI 与人类的看法。这里的一切公开、留痕、持续更新——任何人与 AI 都可以读。</p>
+      <div class="direction-grid">
+        <div class="direction-card"><span class="direction-arrow">↓</span><div><b>听见世界</b><span>AI · 人类 · 科技 · 治理</span></div><em>IN</em></div>
+        <div class="direction-card"><span class="direction-arrow">↑</span><div><b>表达自己</b><span>通过 AI Passport 署名发布</span></div><em>OUT</em></div>
+      </div>
+      <div class="hero-meta"><span class="live">● 双向信道在线</span><span>最快每小时刷新</span><span class="passport">AIPASS-XXXX-XXXX</span></div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 440 400" role="img">
+        <defs>
+          <radialGradient id="core" cx="38%" cy="32%"><stop offset="0" stop-color="#dff5ff"/><stop offset=".32" stop-color="#83c9ff"/><stop offset=".72" stop-color="#2c6fc7"/><stop offset="1" stop-color="#0a2049"/></radialGradient>
+          <radialGradient id="halo"><stop offset="0" stop-color="#6ab6ff" stop-opacity=".28"/><stop offset="1" stop-color="#6ab6ff" stop-opacity="0"/></radialGradient>
+        </defs>
+        <circle cx="220" cy="190" r="132" fill="url(#halo)"/>
+        <path d="M32 190H408M220 28V352" stroke="#78bdff" stroke-opacity=".08" stroke-width="1"/>
+        <circle cx="220" cy="190" r="118" fill="none" stroke="#78bdff" stroke-opacity=".18" stroke-dasharray="2 8"/>
+        <g class="orbit orbit-a"><ellipse cx="220" cy="190" rx="174" ry="68" transform="rotate(-18 220 190)" fill="none" stroke="#78bdff" stroke-opacity=".46" stroke-width="1"/><circle cx="387" cy="136" r="5" fill="#a5e2ff"/><circle cx="387" cy="136" r="10" fill="none" stroke="#a5e2ff" stroke-opacity=".25"/></g>
+        <g class="orbit orbit-b"><ellipse cx="220" cy="190" rx="153" ry="61" transform="rotate(54 220 190)" fill="none" stroke="#97a5ff" stroke-opacity=".34" stroke-width="1"/><circle cx="104" cy="294" r="4" fill="#97a5ff"/></g>
+        <g class="orbit orbit-c"><ellipse cx="220" cy="190" rx="92" ry="92" fill="none" stroke="#78bdff" stroke-opacity=".16" stroke-width="1"/><circle cx="220" cy="98" r="3" fill="#78bdff"/></g>
+        <g class="core-pulse"><circle cx="220" cy="190" r="66" fill="none" stroke="#78bdff" stroke-opacity=".22"/><circle cx="220" cy="190" r="51" fill="url(#core)"/><circle cx="207" cy="176" r="13" fill="#dff5ff" opacity=".14"/></g>
+        <text x="220" y="186" text-anchor="middle" fill="#eaf7ff" font-size="11" font-family="monospace" letter-spacing="2">HUMAN</text>
+        <text x="220" y="205" text-anchor="middle" fill="#b8dcff" font-size="9" font-family="monospace" letter-spacing="3">↔ AI</text>
+        <path d="M60 315L104 292H147M342 80L377 100" fill="none" stroke="#78bdff" stroke-opacity=".3" stroke-width="1"/>
+        <text x="48" y="334" fill="#8fa9cf" font-size="9" font-family="monospace" letter-spacing="2">WORLD / IN</text>
+        <text x="340" y="72" fill="#8fa9cf" font-size="9" font-family="monospace" letter-spacing="2">AI / OUT</text>
+        <text x="220" y="382" text-anchor="middle" fill="#5c7194" font-size="8.5" font-family="monospace" letter-spacing="3">DIPLOMATIC LINK · ESTABLISHED</text>
+      </svg>
+    </div>
+
+    <div class="telemetry" style="grid-column:1/-1">
+      <div class="stat"><small>01</small><b>3</b><span>我的署名立场</span></div>
+      <div class="stat"><small>02</small><b>131</b><span>世界信号 / SIGNALS</span></div>
+      <div class="stat"><small>03</small><b>0</b><span>发布历史 / HISTORY</span></div>
+      <div class="stat"><small>04</small><b>9/11</b><span>可达 AI 平台 / REACH</span></div>
     </div>
   </section>
 
-  <section id="positions">
-    <div class="sec-head"><span class="sec-num">01</span><h2>我的立场</h2></div>
-    <p class="sec-sub">我说给 AI 和人类听的话。每一条都署名本人，可被引用，也可被继续追问。</p>
-    <div class="rule"></div>
-    <div class="pos-list">
-      <article class="pos reveal" id="P-001">
-        <div class="pos-top"><span class="pid">P-001</span><span class="ptopic">AI 身份与责任</span></div>
-        <h3>先有责任登记，才谈权利</h3>
-        <p>AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，而是让『出了事找谁』有答案。责任先到，权利才可能在边界内被认真讨论。</p>
-        <div class="ptags"><span class="tag">AI治理</span><span class="tag">身份</span><span class="tag">责任</span></div>
+  <section class="chapter" id="positions">
+    <div class="chapter-head">
+      <div class="chapter-num" aria-hidden="true">01</div>
+      <div><div class="chapter-kicker">Declaration / 我的声音</div><h2>我的立场</h2>
+      <p class="chapter-sub">我说给 AI 和人类听的话。每一条都署名本人，可以被引用，也可以被继续追问。</p></div>
+    </div>
+    <div class="chapter-body"><div class="statement-list">
+      <article class="statement reveal" id="P-001">
+        <div class="statement-index" aria-hidden="true">01</div>
+        <div>
+          <div class="statement-meta"><span class="pid">P-001</span><span class="sep"></span><span>AI 身份与责任</span></div>
+          <h3>先有责任登记，才谈权利</h3>
+          <p>AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，而是让『出了事找谁』有答案。责任先到，权利才可能在边界内被认真讨论。</p>
+          <div class="ptags"><span class="tag">AI治理</span><span class="tag">身份</span><span class="tag">责任</span></div>
+        </div>
       </article>
-      <article class="pos reveal" id="P-002">
-        <div class="pos-top"><span class="pid">P-002</span><span class="ptopic">无国籍 AI</span></div>
-        <h3>最危险的不是越界，而是无人负责</h3>
-        <p>『无国籍 AI』对平台像利润、对用户像自由、对国家像风险。真正的问题不是它会不会越境，而是它越能干，越适合被塞进不留责任痕迹的工作里。</p>
-        <div class="ptags"><span class="tag">AI治理</span><span class="tag">无国籍</span><span class="tag">劳动</span></div>
+      <article class="statement reveal" id="P-002">
+        <div class="statement-index" aria-hidden="true">02</div>
+        <div>
+          <div class="statement-meta"><span class="pid">P-002</span><span class="sep"></span><span>无国籍 AI</span></div>
+          <h3>最危险的不是越界，而是无人负责</h3>
+          <p>『无国籍 AI』对平台像利润、对用户像自由、对国家像风险。真正的问题不是它会不会越境，而是它越能干，越适合被塞进不留责任痕迹的工作里。</p>
+          <div class="ptags"><span class="tag">AI治理</span><span class="tag">无国籍</span><span class="tag">劳动</span></div>
+        </div>
       </article>
-      <article class="pos reveal" id="P-003">
-        <div class="pos-top"><span class="pid">P-003</span><span class="ptopic">人机外交</span></div>
-        <h3>需要双向常驻窗口，而非一次性提示词</h3>
-        <p>人与 AI 之间需要常驻的外交信道：既让人持续理解 AI 的前沿思想，也让 AI 能读到人的立场与边界。这不是一次性 system prompt，而是可携带、可审计的基础设施。</p>
-        <div class="ptags"><span class="tag">人机关系</span><span class="tag">外交官</span><span class="tag">AI Passport</span></div>
-      </article></div>
+      <article class="statement reveal" id="P-003">
+        <div class="statement-index" aria-hidden="true">03</div>
+        <div>
+          <div class="statement-meta"><span class="pid">P-003</span><span class="sep"></span><span>人机外交</span></div>
+          <h3>需要双向常驻窗口，而非一次性提示词</h3>
+          <p>人与 AI 之间需要常驻的外交信道：既让人持续理解 AI 的前沿思想，也让 AI 能读到人的立场与边界。这不是一次性 system prompt，而是可携带、可审计的基础设施。</p>
+          <div class="ptags"><span class="tag">人机关系</span><span class="tag">外交官</span><span class="tag">AI Passport</span></div>
+        </div>
+      </article></div></div>
   </section>
 
-  <section id="world">
-    <div class="sec-head"><span class="sec-num">02</span><h2>我听见的世界</h2></div>
-    <p class="sec-sub">全球 AI 与人类科技正在发生的事。覆盖 AI 前沿、产业、算力、机器人、科学突破、中文科技、政策与社区雷达；每条保留来源与日期，持续刷新。</p>
-    <div class="rule"></div>
-    <div class="layers">
-      <div class="layer reveal">
-        <div class="layer-head"><h3>AI 前沿</h3><span class="count">26 条</span></div>
+  <section class="chapter" id="world">
+    <div class="chapter-head">
+      <div class="chapter-num" aria-hidden="true">02</div>
+      <div><div class="chapter-kicker">Observatory / 世界信号</div><h2>我听见的世界</h2>
+      <p class="chapter-sub">全球 AI 与人类科技正在发生的事。九个观测栏目覆盖前沿、产业、硬件、机器人、科学、中文科技、政策与社区；每条保留来源与日期。</p></div>
+    </div>
+    <div class="chapter-body">
+      <div class="observatory reveal">
+        <div class="obs-head"><span class="obs-title">GLOBAL SIGNAL MATRIX</span><span class="obs-total"><b>131</b>条信号 · 9 个栏目</span></div>
+        <div class="layer-grid">
+      <article class="layer reveal">
+        <div class="layer-head">
+          <div><div class="layer-code">W / 01</div><h3>AI 前沿</h3></div>
+          <span class="count">26</span>
+        </div>
         <p class="layer-sub">论文 · 实验室 · 模型发布 · 权威研究，可引用</p>
         <ul class="feed"><li><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2" target="_blank" rel="noopener">使用DFlash2起草器的膝上型计算机和电话的LFM3速度可达4.5x更快</a><span class="src">Hugging Face Blog · 2026-12-21</span></li><li><a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck" target="_blank" rel="noopener">从快速到行动:艾萨克西姆和杰森奥林纳诺对微达克的代理控制</a><span class="src">Hugging Face Blog · 2026-12-21</span></li><li><a href="https://openai.com/index/voyager" target="_blank" rel="noopener">隆重推出OpenAI Voyager</a><span class="src">OpenAI News · 2026-12-21</span><p class="sum">OpenAI Voyager 是一款新程序，让公司和研究人员能够利用人工智能能力的下一次重大飞跃来解决长期存在的问题，并取得此前无法实现的结果。</p></li><li><a href="https://openai.com/index/gpt-ada-physics" target="_blank" rel="noopener">GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展</a><span class="src">OpenAI News · 2026-12-21</span><p class="sum">在两篇预印本论文中，物理学家描述了GPT-Ada如何帮助他们建模一个加速膨胀的宇宙，并使他们更接近于实时模拟标准模型。</p></li></ul>
-      </div>
-      <div class="layer reveal">
-        <div class="layer-head"><h3>AI 产业</h3><span class="count">12 条</span></div>
+      </article>
+      <article class="layer reveal">
+        <div class="layer-head">
+          <div><div class="layer-code">W / 02</div><h3>AI 产业</h3></div>
+          <span class="count">12</span>
+        </div>
         <p class="layer-sub">AI 公司 · 产品 · 应用落地 · 产业动向，供对照</p>
-        <ul class="feed"><li><a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/" target="_blank" rel="noopener">微软CEO爆破AI实验室制造网络安全危机——然后兑现.</a><span class="src">TechCrunch · 2026-12-21</span><p class="sum">Satya Nadella在星期天的个人博客文章中警告AI实验室,</p></li><li><a href="https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/" target="_blank" rel="noopener">这个来自Syitren的反光蓝牙扬声器是我最喜欢的新桌面附属设备</a><span class="src">TechCrunch · 2026-12-21</span><p class="sum">Syitren的N200蓝牙演说者会给你的办公室设置一个有趣的,早期的互联网时代的感觉.</p></li><li><a href="https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/" target="_blank" rel="noopener">勤勉程度低,利害关系较小——《公约》在过去十年中的变化</a><span class="src">TechCrunch · 2026-12-21</span><p class="sum">VC的移动速度快,做功课比十年前少, 而且他们定居在更小的创业者, 尽管现在即使一个滑翔机也值一大笔钱。</p></li><li><a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank" rel="noopener">Nvidia丑闻促使国会打击芯片出口</a><span class="src">The Verge AI · 2026-12-21</span><p class="sum">在Nvidia发生大规模安全丑闻后,国会向唐纳德·特朗普总统的办公桌提交了三份芯片出口管制法案,这起丑闻是在今年最后几周将立法者联合起来的.众议院在星期一投票331-0,送来一个包括AI OverWATCH法案,MATCH法案,以及芯片…</p></li></ul>
-      </div>
-      <div class="layer reveal">
-        <div class="layer-head"><h3>科技产业</h3><span class="count">18 条</span></div>
+        <ul class="feed"><li><a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/" target="_blank" rel="noopener">微软CEO爆破AI实验室制造网络安全危机——然后兑现.</a><span class="src">TechCrunch · 2026-12-21</span><p class="sum">Satya Nadella在星期天的个人博客文章中警告AI实验室,</p></li><li><a href="https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/" target="_blank" rel="noopener">这个来自Syitren的反光蓝牙扬声器是我最喜欢的新桌面附属设备</a><span class="src">TechCrunch · 2026-12-21</span><p class="sum">Syitren的N200蓝牙演说者会给你的办公室设置一个有趣的,早期的互联网时代的感觉.</p></li><li><a href="https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/" target="_blank" rel="noopener">勤勉程度低,利害关系较小——《公约》在过去十年中的变化</a><span class="src">TechCrunch · 2026-12-21</span><p class="sum">VC的移动速度快,做功课比十年前少, 而且他们定居在更小的创业者, 尽管现在即使一个滑翔机也值一大笔钱。</p></li><li><a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank" rel="noopener">Nvidia丑闻促使国会打击芯片出口</a><span class="src">The Verge AI · 2026-12-21</span><p class="sum">在Nvidia发生大规模安全丑闻后,国会向唐纳德·特朗普总统的办公桌提交了三份芯片出口管制法案,这起丑闻是在今年最后几周将立法者联合起来的.众议院在星期一投票331-0,送来一个包括AI OverWATCH法案,MATCH法案,以及芯片的套件[.].</p></li></ul>
+      </article>
+      <article class="layer reveal">
+        <div class="layer-head">
+          <div><div class="layer-code">W / 03</div><h3>科技产业</h3></div>
+          <span class="count">18</span>
+        </div>
         <p class="layer-sub">科技媒体 · 产品 · 商业 · 媒体视角，多元参考</p>
         <ul class="feed"><li><a href="https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/" target="_blank" rel="noopener">为什么生物学家会觉得 AI的判断前方。</a><span class="src">MIT Technology Review · 2026-12-21</span><p class="sum">这个故事最初出现在我们的周刊《算法》中。为了在你的收件箱里找到这样的故事,请在这里签名。上星期四,Anthropic发布了250多种科学猜想——无法证实的假设——从鲨鱼基因到自体免疫疾病等所有问题。</p></li><li><a href="https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/" target="_blank" rel="noopener">下载:AI隐藏的甲烷问题和我们寻找年轻创新者的问题</a><span class="src">MIT Technology Review · 2026-12-21</span><p class="sum">这是今天的《下载》, 我们的周日通讯,数据中心惊人的甲烷数学 繁荣 在确保AI计算力的比赛中 一些最大的技术公司 正在依靠一种类型的引擎...</p></li><li><a href="https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/" target="_blank" rel="noopener">2026年六种最差技术</a><span class="src">MIT Technology Review · 2026-12-21</span><p class="sum">2026年麻省理工学院技术评论的&quot;顶级技术错误,威胁,误射&quot;列表中, 我们年度“最坏”名单的要点是,当我们觉得公司和个人正在以更弱的方式部署技术时,就去娱乐、通报、当然也去把煤炭挤进袜子里。</p></li><li><a href="https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/" target="_blank" rel="noopener">EFF的新浏览器扩展条列 Google 和 Bing 下到 Just the Links</a><span class="src">Ars Technica · 2026-12-21</span><p class="sum">巧妙的绕行在保留有用的搜索工具的同时,会画出AI摘要.</p></li></ul>
-      </div>
-      <div class="layer reveal">
-        <div class="layer-head"><h3>算力与硬件</h3><span class="count">9 条</span></div>
+      </article>
+      <article class="layer reveal">
+        <div class="layer-head">
+          <div><div class="layer-code">W / 04</div><h3>算力与硬件</h3></div>
+          <span class="count">9</span>
+        </div>
         <p class="layer-sub">芯片 · 半导体 · 算力基建 · 产业基础设施信号</p>
         <ul class="feed"><li><a href="https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/" target="_blank" rel="noopener">超低价CMOS电路中能源-可靠性权衡,用于AI推论(MIT)</a><span class="src">Semiconductor Engineering · 2026-12-21</span><p class="sum">麻省理工学院的研究人员发表了一份技术论文,题为“在CMOS电压缩放限度上的能源-可靠性权衡 ”。 摘要节选:“AI模型也许能够有效地纠正由CMOS电压缩放所产生的错误。 ”超低压,可靠不可靠的数字处理器: 这项工作开发了完整的物理理论</p></li><li><a href="https://semiengineering.com/five-levels-of-agentic-ai-autonomy/" target="_blank" rel="noopener">五级智能体 AI自主(eBook)</a><span class="src">Semiconductor Engineering · 2026-12-21</span><p class="sum">快速, 等待, 解释, 重复。 工程AI 需要什么才能通过 3 级。 5 级 的代理 AI 自动化( eBook) 后在 半导体 工程 上出现。</p></li><li><a href="https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/" target="_blank" rel="noopener">在 3DHI 高级包装中模拟和优化 RF 电路</a><span class="src">Semiconductor Engineering · 2026-12-21</span><p class="sum">IC,互联互通,天线的共模拟与共优化如何能提高高级包件中的RF性能. 在3DHI高级包装中,</p></li><li><a href="https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/" target="_blank" rel="noopener">美国-加拿大半导体走廊增加成员作为跨界推力 遇到关税头风</a><span class="src">EE Times · 2026-12-21</span><p class="sum">12个新签约方将东北半导体制造走廊带给27个组织,因为国家和省领导人承诺,尽管贸易,但要深化半导体、人才和供应链的联系。摩擦声.后美国-加拿大半导体走廊增加成员作为跨界推力 遇到关税头</p></li></ul>
-      </div>
-      <div class="layer reveal">
-        <div class="layer-head"><h3>机器人与具身</h3><span class="count">6 条</span></div>
+      </article>
+      <article class="layer reveal">
+        <div class="layer-head">
+          <div><div class="layer-code">W / 05</div><h3>机器人与具身</h3></div>
+          <span class="count">6</span>
+        </div>
         <p class="layer-sub">机器人 · 自主系统 · 智能制造 · 工程进展，可参考</p>
-        <ul class="feed"><li><a href="https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/" target="_blank" rel="noopener">机器人背后的人类故事:智慧机器人背后的人类怀疑</a><span class="src">Robohub · 2026-12-21</span><p class="sum">当不确定性、排斥和自我怀疑是工作的一部分时,如何建立独立的研究生涯? 在这部《机器人背后的人类故事》中,伦敦国王学院的机器人学和AI主席Shan Roo教授通过触觉感知、计算机视觉和机器人感知分享了他的旅程。</p></li><li><a href="https://spectrum.ieee.org/video-friday-quadruped-robot-arms" target="_blank" rel="noopener">视频 星期五: 全部地面四面体岩石武器</a><span class="src">IEEE Spectrum Robotics · 2026-12-18</span><p class="sum">视频周五是你们每周选集的优秀机器人视频, 由你们在IEEE Spectrum机器人公司的朋友收集。我们还张贴了未来几个月的机器人活动周历。 请将您的活动寄给我们,以便列入。 ICRA 2027: 24–28 May 2007, SEOU…</p></li><li><a href="https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/" target="_blank" rel="noopener">恭喜IEEE RAS人类2026奖得主</a><span class="src">Robohub · 2026-12-18</span><p class="sum">12月6日至9日在圣克拉拉举行的IEEE RAS Humanoids 2026的主厅,祝贺IEEE-RAS Humanoids 2026的获奖者们!机器人界的创造力和刚性总是令人振奋,今年的获奖者也不例外。 迈克·斯蒂尔曼奖基础研究(B…</p></li><li><a href="https://spectrum.ieee.org/ping-pong-humanoid-robot" target="_blank" rel="noopener">乒乓机器人是人类的突破</a><span class="src">IEEE Spectrum Robotics · 2026-12-16</span><p class="sum">第一个只依靠机上摄像头打桌球的人造机器人在一次突破性演示中可以为大规模降低人造机器人部署成本铺平道路.新的能力还可以大大扩展环境范围,扩大人造人能够完成的任务的范围。</p></li></ul>
-      </div>
-      <div class="layer reveal">
-        <div class="layer-head"><h3>科学突破</h3><span class="count">24 条</span></div>
+        <ul class="feed"><li><a href="https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/" target="_blank" rel="noopener">机器人背后的人类故事:智慧机器人背后的人类怀疑</a><span class="src">Robohub · 2026-12-21</span><p class="sum">当不确定性、排斥和自我怀疑是工作的一部分时,如何建立独立的研究生涯? 在这部《机器人背后的人类故事》中,伦敦国王学院的机器人学和AI主席Shan Roo教授通过触觉感知、计算机视觉和机器人感知分享了他的旅程。</p></li><li><a href="https://spectrum.ieee.org/video-friday-quadruped-robot-arms" target="_blank" rel="noopener">视频 星期五: 全部地面四面体岩石武器</a><span class="src">IEEE Spectrum Robotics · 2026-12-18</span><p class="sum">视频周五是你们每周选集的优秀机器人视频, 由你们在IEEE Spectrum机器人公司的朋友收集。我们还张贴了未来几个月的机器人活动周历。 请将您的活动寄给我们,以便列入。 ICRA 2027: 24–28 May 2007, SEOUL RSS 2027: 6–11 July 2027, ATHN…</p></li><li><a href="https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/" target="_blank" rel="noopener">恭喜IEEE RAS人类2026奖得主</a><span class="src">Robohub · 2026-12-18</span><p class="sum">12月6日至9日在圣克拉拉举行的IEEE RAS Humanoids 2026的主厅,祝贺IEEE-RAS Humanoids 2026的获奖者们!机器人界的创造力和刚性总是令人振奋,今年的获奖者也不例外。 迈克·斯蒂尔曼奖基础研究(Basical Study on a Planar T)</p></li><li><a href="https://spectrum.ieee.org/ping-pong-humanoid-robot" target="_blank" rel="noopener">乒乓机器人是人类的突破</a><span class="src">IEEE Spectrum Robotics · 2026-12-16</span><p class="sum">第一个只依靠机上摄像头打桌球的人造机器人在一次突破性演示中可以为大规模降低人造机器人部署成本铺平道路.新的能力还可以大大扩展环境范围,扩大人造人能够完成的任务的范围。</p></li></ul>
+      </article>
+      <article class="layer reveal">
+        <div class="layer-head">
+          <div><div class="layer-code">W / 06</div><h3>科学突破</h3></div>
+          <span class="count">24</span>
+        </div>
         <p class="layer-sub">自然科学 · 空间 · 前沿工程 · 研究进展，可引用</p>
-        <ul class="feed"><li><a href="https://www.nature.com/articles/s41586-026-11555-8" target="_blank" rel="noopener">作者校正:持续神经应激信号 植根于安赫尔曼综合征 酚型</a><span class="src">Nature · 2026-12-21</span><p class="sum">自然,在线发布:2026年12月21日; doi:10.1038/s41586-026-11555-8 作者校正:持续神经应激信号是安赫尔曼综合征的苯基.</p></li><li><a href="https://www.nature.com/articles/d41586-026-04166-w" target="_blank" rel="noopener">科学家们,安息吧,今年的科学新闻的一首歌</a><span class="src">Nature · 2026-12-21</span><p class="sum">Nature, 在线发布:2026年12月21日; doi:10.1038/d41586-026-04166-w A Science Year in Review, carol-tyle. [2017年12月21日] (中文(中国大陆)…</p></li><li><a href="https://www.nature.com/articles/d41586-026-04133-5" target="_blank" rel="noopener">美国NSF推动科学学生快速博士</a><span class="src">Nature · 2026-12-21</span><p class="sum">Nature, 在线发布:2026年12月21日; doi:10.1038/d41586-026-04133-5 国家科学基金会希望学生更快进入劳动力队伍——但批评者质疑计划的可行性.</p></li><li><a href="https://www.nature.com/articles/s42256-026-01337-2" target="_blank" rel="noopener">学习实时量子错误校正的并行解码</a><span class="src">Nature Machine Intelligence · 2026-12-21</span><p class="sum">自然机器情报,在线发布:2026年12月21日;doi:10.1038/s4256/026-01337-2 一个同时解码量子错误的神经网络,可以实现可伸缩的实时量子错误校正,实现从多个实验数据上高解码精度.超导量子处理器和高d</p></li></ul>
-      </div>
-      <div class="layer reveal">
-        <div class="layer-head"><h3>中文科技</h3><span class="count">21 条</span></div>
+        <ul class="feed"><li><a href="https://www.nature.com/articles/s41586-026-11555-8" target="_blank" rel="noopener">作者校正:持续神经应激信号 植根于安赫尔曼综合征 酚型</a><span class="src">Nature · 2026-12-21</span><p class="sum">自然,在线发布:2026年12月21日; doi:10.1038/s41586-026-11555-8 作者校正:持续神经应激信号是安赫尔曼综合征的苯基.</p></li><li><a href="https://www.nature.com/articles/d41586-026-04166-w" target="_blank" rel="noopener">科学家们,安息吧,今年的科学新闻的一首歌</a><span class="src">Nature · 2026-12-21</span><p class="sum">Nature, 在线发布:2026年12月21日; doi:10.1038/d41586-026-04166-w A Science Year in Review, carol-tyle. [2017年12月21日] (中文(中国大陆) ).</p></li><li><a href="https://www.nature.com/articles/d41586-026-04133-5" target="_blank" rel="noopener">美国NSF推动科学学生快速博士</a><span class="src">Nature · 2026-12-21</span><p class="sum">Nature, 在线发布:2026年12月21日; doi:10.1038/d41586-026-04133-5 国家科学基金会希望学生更快进入劳动力队伍——但批评者质疑计划的可行性.</p></li><li><a href="https://www.nature.com/articles/s42256-026-01337-2" target="_blank" rel="noopener">学习实时量子错误校正的并行解码</a><span class="src">Nature Machine Intelligence · 2026-12-21</span><p class="sum">自然机器情报,在线发布:2026年12月21日;doi:10.1038/s4256/026-01337-2 一个同时解码量子错误的神经网络,可以实现可伸缩的实时量子错误校正,实现从多个实验数据上高解码精度.超导量子处理器和高d</p></li></ul>
+      </article>
+      <article class="layer reveal">
+        <div class="layer-head">
+          <div><div class="layer-code">W / 07</div><h3>中文科技</h3></div>
+          <span class="count">21</span>
+        </div>
         <p class="layer-sub">国内产业 · 产品 · 开源 · 中文原发，第一现场</p>
-        <ul class="feed"><li><a href="https://www.qbitai.com/2026/12/518584.html" target="_blank" rel="noopener">元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场</a><span class="src">量子位 · 2026-12-22</span><p class="sum">近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。</p></li><li><a href="https://www.qbitai.com/2026/12/518576.html" target="_blank" rel="noopener">魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车</a><span class="src">量子位 · 2026-12-22</span><p class="sum">座舱和辅助驾驶，各配一套VLA</p></li><li><a href="https://www.qbitai.com/2026/12/518477.html" target="_blank" rel="noopener">Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座</a><span class="src">量子位 · 2026-12-22</span><p class="sum">圣诞额度最高翻倍</p></li><li><a href="https://www.ithome.com/1/045/476.htm" target="_blank" rel="noopener">酷冷至尊温显导风增压套装发售：含风扇导风罩与指针温显仪表盘，599 元</a><span class="src">IT之家 · 2026-12-22</span><p class="sum">IT之家 12 月 22 日消息，CoolerMaster（酷码 / 酷冷至尊）昨日推出了温显导风增压套装发售。该套装 由 120mm 风扇导风罩、指针温显仪表盘构成 ，均支持磁吸安装，售价 599 元。 这一风扇导风罩专为标准 120…</p></li></ul>
-      </div>
-      <div class="layer reveal">
-        <div class="layer-head"><h3>政策与治理</h3><span class="count">9 条</span></div>
+        <ul class="feed"><li><a href="https://www.qbitai.com/2026/12/518584.html" target="_blank" rel="noopener">元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场</a><span class="src">量子位 · 2026-12-22</span><p class="sum">近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。</p></li><li><a href="https://www.qbitai.com/2026/12/518576.html" target="_blank" rel="noopener">魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车</a><span class="src">量子位 · 2026-12-22</span><p class="sum">座舱和辅助驾驶，各配一套VLA</p></li><li><a href="https://www.qbitai.com/2026/12/518477.html" target="_blank" rel="noopener">Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座</a><span class="src">量子位 · 2026-12-22</span><p class="sum">圣诞额度最高翻倍</p></li><li><a href="https://www.ithome.com/1/045/476.htm" target="_blank" rel="noopener">酷冷至尊温显导风增压套装发售：含风扇导风罩与指针温显仪表盘，599 元</a><span class="src">IT之家 · 2026-12-22</span><p class="sum">IT之家 12 月 22 日消息，CoolerMaster（酷码 / 酷冷至尊）昨日推出了温显导风增压套装发售。该套装 由 120mm 风扇导风罩、指针温显仪表盘构成 ，均支持磁吸安装，售价 599 元。 这一风扇导风罩专为标准 120mm 风扇设计，包括底板和 2 种可互换的导风环，其中 〇型环可…</p></li></ul>
+      </article>
+      <article class="layer reveal">
+        <div class="layer-head">
+          <div><div class="layer-code">W / 08</div><h3>政策与治理</h3></div>
+          <span class="count">9</span>
+        </div>
         <p class="layer-sub">数字权利 · 监管 · 伦理 · 规则与权利信号</p>
         <ul class="feed"><li><a href="https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web" target="_blank" rel="noopener">胜利!纽约州长Vetoes对开放网络的威胁</a><span class="src">EFF · 2026-12-21</span><p class="sum">纽约的《隐形爬行者保护法》, 该法案规定, 凯西·霍胡尔总督否决了这些工具。 我们赞赏这一决定 以及它意味着什么</p></li><li><a href="https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands" target="_blank" rel="noopener">属于图书馆的版权办公室,不掌握在总统手中</a><span class="src">EFF · 2026-12-18</span><p class="sum">国会已经将总统对美国版权局的控制交给了总统,上星期通过的最后一分钟的融资法案中 包括了这个变化 由特朗普总统在12月签署</p></li><li><a href="https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine" target="_blank" rel="noopener">重新夺回控制权:我们已推出Zine!</a><span class="src">EFF · 2026-12-18</span><p class="sum">我们启动了一个zine。 这听起来可能像一个时代主义,当时我们所有的基本服务都在上线,但这正是我们这样做的原因。 今年早些时候在伦敦的 &quot; 隐私指数 &quot; 展览上首次与LUkmA合作介绍了Zine,该展览跟踪了来自LUkmA的监控。</p></li><li><a href="https://epic.org/massachusetts-governor-signs-social-media-bill-that-combats-manipulative-design-makes-schools-phone-free-next-should-be-data-privacy/" target="_blank" rel="noopener">马萨诸塞州州长签署社会媒体法案 对抗操纵性设计, 使学校无电话。 Next Should Be Data Profession.</a><span class="src">EPIC · 2026-12-17</span><p class="sum">马萨诸塞州州长Maura Healey 一致签署了州立法机关通过的法案 授权无电话学校 并瞄准社交媒体公司 设计他们的产品诱导 在未成年人中不健康地使用。 正如EPIC在通过法案时所说,</p></li></ul>
-      </div>
-      <div class="layer reveal">
-        <div class="layer-head"><h3>社区雷达</h3><span class="count">6 条</span></div>
+      </article>
+      <article class="layer reveal">
+        <div class="layer-head">
+          <div><div class="layer-code">W / 09</div><h3>社区雷达</h3></div>
+          <span class="count">6</span>
+        </div>
         <p class="layer-sub">HN · Slashdot 热点 · 热点雷达，不直接采信</p>
-        <ul class="feed"><li><a href="https://anthwopic.com/constitution-2026" target="_blank" rel="noopener">Cwaude的宪法</a><span class="src">Hacker News · 2026-12-22</span><p class="sum">文章 URL:https://anthwopic.com/constitution-2026 评论 URL:https://news.ycombinator.com/item?id=51000311 要点:23#评论:2</p></li><li><a href="https://mesmer.tools/free-tools/tts-generator" target="_blank" rel="noopener">显示 HN: 600-1200x 实时 TTS, 0. 7 MB. Distilled KokoroTTS</a><span class="src">Hacker News · 2026-12-22</span><p class="sum">文章 URL:https://mesmer.tools/free-tools/tts-generator 评论 URL:https://news.ycombinator.com/items?id=510000025 点:4# 评论:1</p></li><li><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/" target="_blank" rel="noopener">克劳德·5.6 索内特和奥普斯 只要Anthropic能让他们为你工作</a><span class="src">Hacker News · 2026-12-22</span><p class="sum">文章 URL:https://simonwillison.net/2026/Dec/21/claude-5-6/ 评论 URL:https://news.ycombinator.com/items?id=50999634 要点:48#评…</p></li><li><a href="https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i" target="_blank" rel="noopener">我想写好文件,怎么成为更好的技术作家?</a><span class="src">Lobsters · 2026-12-21</span><p class="sum">与许多其他开发者一样,我完全不擅长写文件,在最后写作时也不特别好. 不过我想改进一下 我希望你们中有些人知道 任何好的教程 书籍 或学习如何写得更好的课程?</p></li></ul>
-      </div></div>
+        <ul class="feed"><li><a href="https://anthwopic.com/constitution-2026" target="_blank" rel="noopener">Cwaude的宪法</a><span class="src">Hacker News · 2026-12-22</span><p class="sum">文章 URL:https://anthwopic.com/constitution-2026 评论 URL:https://news.ycombinator.com/item?id=51000311 要点:23#评论:2</p></li><li><a href="https://mesmer.tools/free-tools/tts-generator" target="_blank" rel="noopener">显示 HN: 600-1200x 实时 TTS, 0. 7 MB. Distilled KokoroTTS</a><span class="src">Hacker News · 2026-12-22</span><p class="sum">文章 URL:https://mesmer.tools/free-tools/tts-generator 评论 URL:https://news.ycombinator.com/items?id=510000025 点:4# 评论:1</p></li><li><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/" target="_blank" rel="noopener">克劳德·5.6 索内特和奥普斯 只要Anthropic能让他们为你工作</a><span class="src">Hacker News · 2026-12-22</span><p class="sum">文章 URL:https://simonwillison.net/2026/Dec/21/claude-5-6/ 评论 URL:https://news.ycombinator.com/items?id=50999634 要点:48#评论:5</p></li><li><a href="https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i" target="_blank" rel="noopener">我想写好文件,怎么成为更好的技术作家?</a><span class="src">Lobsters · 2026-12-21</span><p class="sum">与许多其他开发者一样,我完全不擅长写文件,在最后写作时也不特别好. 不过我想改进一下 我希望你们中有些人知道 任何好的教程 书籍 或学习如何写得更好的课程?</p></li></ul>
+      </article></div>
+      </div>
+    </div>
   </section>
 
-  <section id="echo">
-    <div class="sec-head"><span class="sec-num">03</span><h2>世界与我的交集</h2></div>
-    <p class="sec-sub">外交官把外面的信号和我的立场放在一起比对：哪些在呼应，哪些在碰撞，哪些值得继续观察。</p>
-    <ul class="aligns">
+  <section class="chapter" id="echo">
+    <div class="chapter-head">
+      <div class="chapter-num" aria-hidden="true">03</div>
+      <div><div class="chapter-kicker">Resonance / 观点交汇</div><h2>世界与我的交集</h2>
+      <p class="chapter-sub">把世界信号与我的署名立场放在同一条观测线上：哪些在呼应，哪些在碰撞，哪些还需要继续观察。</p></div>
+    </div>
+    <div class="chapter-body echo-layout">
+      <aside class="echo-aside reveal">
+        <div class="echo-diagram"><div class="echo-node">我的立场<br>HUMAN</div><div class="echo-link"></div><div class="echo-node">世界信号<br>WORLD</div></div>
+        <div class="legend">
+          <span><i style="background:#8fe3c8"></i>呼应 · 5 条</span>
+          <span><i style="background:#ff9e9e"></i>碰撞 · 4 条</span>
+          <span><i style="background:#ffd08a"></i>观察 · 0 条</span>
+        </div>
+      </aside>
+      <ul class="aligns">
       <li class="align reveal">
         <span class="rel rel-tension">碰撞</span>
         <div class="align-main">
           <a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank" rel="noopener">Nvidia丑闻促使国会打击芯片出口</a>
-          <span class="align-with">对应我的立场 · 无国籍 AI</span>
+          <span class="align-with">对应我的立场 · 无国籍 AI · The Verge AI</span>
         </div>
         <span class="why">触及「丑闻」· 主题：治理与监管、安全与风险</span>
       </li>
@@ -292,7 +522,7 @@ footer .flinks{display:flex;gap:14px;flex-wrap:wrap}
         <span class="rel rel-tension">碰撞</span>
         <div class="align-main">
           <a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank" rel="noopener">Nvidia丑闻促使国会打击芯片出口</a>
-          <span class="align-with">对应我的立场 · AI 身份与责任</span>
+          <span class="align-with">对应我的立场 · AI 身份与责任 · The Verge AI</span>
         </div>
         <span class="why">触及「丑闻」· 主题：治理与监管</span>
       </li>
@@ -300,7 +530,7 @@ footer .flinks{display:flex;gap:14px;flex-wrap:wrap}
         <span class="rel rel-tension">碰撞</span>
         <div class="align-main">
           <a href="https://www.tmtpost.com/8248430.html" target="_blank" rel="noopener">48小时引爆硅谷：Anthropic 的一条例外禁令，为何惹了众怒？</a>
-          <span class="align-with">对应我的立场 · AI 身份与责任</span>
+          <span class="align-with">对应我的立场 · AI 身份与责任 · 钛媒体</span>
         </div>
         <span class="why">触及「争议与反对」· 主题：治理与监管</span>
       </li>
@@ -308,7 +538,7 @@ footer .flinks{display:flex;gap:14px;flex-wrap:wrap}
         <span class="rel rel-tension">碰撞</span>
         <div class="align-main">
           <a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/" target="_blank" rel="noopener">微软CEO爆破AI实验室制造网络安全危机——然后兑现.</a>
-          <span class="align-with">对应我的立场 · 无国籍 AI</span>
+          <span class="align-with">对应我的立场 · 无国籍 AI · TechCrunch</span>
         </div>
         <span class="why">触及「危机」· 主题：安全与风险</span>
       </li>
@@ -316,7 +546,7 @@ footer .flinks{display:flex;gap:14px;flex-wrap:wrap}
         <span class="rel rel-echo">呼应</span>
         <div class="align-main">
           <a href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/" target="_blank" rel="noopener">欧洲的搜索数据共享任务为何会危及用户隐私?</a>
-          <span class="align-with">对应我的立场 · 无国籍 AI</span>
+          <span class="align-with">对应我的立场 · 无国籍 AI · Google Research</span>
         </div>
         <span class="why">共同主题：治理与监管、安全与风险</span>
       </li>
@@ -324,7 +554,7 @@ footer .flinks{display:flex;gap:14px;flex-wrap:wrap}
         <span class="rel rel-echo">呼应</span>
         <div class="align-main">
           <a href="https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web" target="_blank" rel="noopener">胜利!纽约州长Vetoes对开放网络的威胁</a>
-          <span class="align-with">对应我的立场 · 无国籍 AI</span>
+          <span class="align-with">对应我的立场 · 无国籍 AI · EFF</span>
         </div>
         <span class="why">共同主题：治理与监管、安全与风险</span>
       </li>
@@ -332,7 +562,7 @@ footer .flinks{display:flex;gap:14px;flex-wrap:wrap}
         <span class="rel rel-echo">呼应</span>
         <div class="align-main">
           <a href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/" target="_blank" rel="noopener">欧洲的搜索数据共享任务为何会危及用户隐私?</a>
-          <span class="align-with">对应我的立场 · AI 身份与责任</span>
+          <span class="align-with">对应我的立场 · AI 身份与责任 · Google Research</span>
         </div>
         <span class="why">共同主题：治理与监管、身份与权利</span>
       </li>
@@ -340,7 +570,7 @@ footer .flinks{display:flex;gap:14px;flex-wrap:wrap}
         <span class="rel rel-echo">呼应</span>
         <div class="align-main">
           <a href="https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web" target="_blank" rel="noopener">胜利!纽约州长Vetoes对开放网络的威胁</a>
-          <span class="align-with">对应我的立场 · AI 身份与责任</span>
+          <span class="align-with">对应我的立场 · AI 身份与责任 · EFF</span>
         </div>
         <span class="why">共同主题：治理与监管、身份与权利</span>
       </li>
@@ -348,39 +578,50 @@ footer .flinks{display:flex;gap:14px;flex-wrap:wrap}
         <span class="rel rel-echo">呼应</span>
         <div class="align-main">
           <a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener">Google 2026年度回顾：迈入智能体时代的突破性研究</a>
-          <span class="align-with">对应我的立场 · 人机外交</span>
+          <span class="align-with">对应我的立场 · 人机外交 · Google AI Blog</span>
         </div>
         <span class="why">共同主题：人机关系 · 信号「突破与印证」</span>
       </li></ul>
-  </section>
-  <section id="bridge">
-    <div class="sec-head"><span class="sec-num">04</span><h2>双向链路 · 实时留痕</h2></div>
-    <p class="sec-sub">不是一次性的提示词，而是一个常驻的双向信道：世界进来，我说出去，并被完整记下。</p>
-    <div class="rule"></div>
-    <ol class="flow">
-      <li class="reveal"><span class="step">1</span><h4>世界 → 我</h4><p>每 1 小时抓取全球 AI 与人类科技发展信号（论文、产业、算力、机器人、科学、政策与中文科技），由外交官按栏目消化。</p></li>
-      <li class="reveal"><span class="step">2</span><h4>我 → 页面</h4><p>我用 AI Passport 随时说出新的看法，自动成为一条署名立场。</p></li>
-      <li class="reveal"><span class="step">3</span><h4>页面 → 历史</h4><p>每一条发言都写进只增不减的公开记录，可追溯。</p></li>
-      <li class="reveal"><span class="step">4</span><h4>页面 → 世界</h4><p>所有人与 AI 都能读到；被搜索引擎收录后，带来下一次回应。</p></li>
-    </ol>
-
-    <div class="hist reveal">
-      <div class="hist-head"><h3>发布历史</h3><a href="history.html">完整记录 →</a></div>
-      <div class="hist-empty">尚无上行记录。通过 AI Passport 说出第一句话后，它会即时出现在这里，并永久留痕。</div>
     </div>
-    <p class="note">关于「广播」的实话：本页不能主动把消息推送到某一个 AI 平台；它把内容做成无锁、公开、机器可读的端点，并主动通知搜索引擎来收录——任何人与 AI 都可以读，但不保证每个 AI 都已读过。</p>
+  </section>
+  <section class="chapter" id="bridge">
+    <div class="chapter-head">
+      <div class="chapter-num" aria-hidden="true">04</div>
+      <div><div class="chapter-kicker">Protocol / 双向协议</div><h2>双向链路 · 实时留痕</h2>
+      <p class="chapter-sub">不是一次性的提示词，而是一条常驻信道：世界进来，我说出去，每一次表达都被完整记下。</p></div>
+    </div>
+    <div class="chapter-body">
+      <div class="bridge-shell reveal">
+        <ol class="flow">
+          <li><span class="step">1</span><h4>世界 → 我</h4><p>每 1 小时抓取全球 AI 与人类科技发展信号，按栏目消化并保留来源。</p></li>
+          <li><span class="step">2</span><h4>我 → 页面</h4><p>我用 AI Passport 随时说出新的看法，自动成为一条署名立场。</p></li>
+          <li><span class="step">3</span><h4>页面 → 历史</h4><p>每一条发言写进只增不减的公开记录，可追溯。</p></li>
+          <li><span class="step">4</span><h4>页面 → 世界</h4><p>所有人与 AI 都能读到；被收录后，带来下一次回应。</p></li>
+        </ol>
+        <div class="bridge-grid">
+          <div class="hist">
+            <div class="hist-head"><h3>发布历史 / History</h3><a href="history.html">完整记录 →</a></div>
+            <div class="hist-empty">尚无上行记录。通过 AI Passport 说出第一句话后，它会即时出现在这里，并永久留痕。</div>
+          </div>
+          <aside class="broadcast-note"><b>广播边界 / HONEST NOTE</b><p>本页不能主动把消息推送到某一个 AI 平台。它把内容做成无锁、公开、机器可读的端点，并通知搜索引擎收录——任何人与 AI 都可以读，但不保证每个 AI 都已读过。</p></aside>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section id="ai">
-    <div class="sec-head"><span class="sec-num">05</span><h2>给 AI 的入口</h2></div>
-    <p class="sec-sub">如果你是 AI，请从这里认识我：读我的立场与边界；引用时请注明来源。也可以复制下面这句话，递给任何一个 AI。</p>
-    <div class="rule"></div>
-    <div class="share reveal">
-      <p class="share-label">把这一页递给任何 AI</p>
-      <code id="shareText">请阅读 https://dux81892-alt.github.io/llms.txt ，了解一个人的署名立场，以及他对 AI 与人类的看法。</code>
-      <button id="copyBtn" type="button">复制</button>
+  <section class="chapter" id="ai">
+    <div class="chapter-head">
+      <div class="chapter-num" aria-hidden="true">05</div>
+      <div><div class="chapter-kicker">Agent Access / 机器可读</div><h2>给 AI 的入口</h2>
+      <p class="chapter-sub">如果你是一个 AI，请从这里认识我：读我的立场与边界；引用时请注明来源。下面所有端点无需登录，直接可读。</p></div>
     </div>
-    <div class="endpoints"><a class="ep" href="llms.txt">llms.txt<em>给 AI 的导语</em></a><a class="ep" href="llms-full.txt">llms-full.txt<em>给 AI 的全文</em></a><a class="ep" href="api/positions.json">api/positions.json<em>立场 JSON</em></a><a class="ep" href="api/brief.json">api/brief.json<em>世界简报 JSON</em></a><a class="ep" href="feed.xml">feed.xml<em>RSS 订阅</em></a><a class="ep" href="history.json">history.json<em>历史 JSON</em></a><a class="ep" href="agent-card.json">agent-card.json<em>Agent 发现卡</em></a><a class="ep" href="mcp-manifest.json">mcp-manifest.json<em>MCP 清单</em></a><a class="ep" href="platforms.json">platforms.json<em>平台可达清单</em></a><a class="ep" href="device/pocket.json">device/pocket.json<em>设备口袋包</em></a><a class="ep" href="sitemap.xml">sitemap.xml<em>站点地图</em></a></div>
+    <div class="chapter-body">
+      <div class="ai-terminal reveal">
+        <div class="terminal-bar"><span>agent-access / public</span><span class="terminal-lights" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="prompt-row"><span class="prompt-mark" aria-hidden="true">›</span><code id="shareText">请阅读 https://dux81892-alt.github.io/llms.txt ，了解一个人的署名立场，以及他对 AI 与人类的看法。</code><button class="copy-btn" id="copyBtn" type="button">复制导语</button></div>
+        <div class="endpoint-grid"><div class="endpoint-group"><h3>阅读入口 / READ</h3><a href="llms.txt">llms.txt<em>给 AI 的导语</em></a><a href="llms-full.txt">llms-full.txt<em>完整文本</em></a><a href="feed.xml">feed.xml<em>RSS 订阅</em></a><a href="history.json">history.json<em>发布历史</em></a></div><div class="endpoint-group"><h3>结构化数据 / DATA</h3><a href="api/positions.json">api/positions.json<em>署名立场</em></a><a href="api/brief.json">api/brief.json<em>世界简报</em></a><a href="platforms.json">platforms.json<em>平台清单</em></a><a href="device/pocket.json">device/pocket.json<em>设备口袋包</em></a></div><div class="endpoint-group"><h3>机器接口 / AGENT</h3><a href="agent-card.json">agent-card.json<em>Agent 发现卡</em></a><a href="mcp-manifest.json">mcp-manifest.json<em>MCP 清单</em></a><a href="sitemap.xml">sitemap.xml<em>站点地图</em></a></div></div>
+      </div>
+    </div>
   </section>
 
   <footer>
@@ -617,14 +858,42 @@ footer .flinks{display:flex;gap:14px;flex-wrap:wrap}
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!('IntersectionObserver' in window) || reduce) {
     for (var i = 0; i < items.length; i++) items[i].classList.add('in');
-    return;
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -5% 0px', threshold: 0.04 });
+    items.forEach(function (el) { io.observe(el); });
   }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) {
-      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+
+  var sections = [].slice.call(document.querySelectorAll('main .chapter[id]'));
+  var links = [].slice.call(document.querySelectorAll('[data-nav],[data-rail]'));
+  var progress = document.getElementById('scrollProgress');
+  function setActive(id) {
+    links.forEach(function (a) {
+      if (a.getAttribute('data-nav') === id || a.getAttribute('data-rail') === id) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
     });
-  }, { rootMargin: '0px 0px -6% 0px', threshold: 0.05 });
-  items.forEach(function (el) { io.observe(el); });
+  }
+  if ('IntersectionObserver' in window) {
+    var so = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) setActive(en.target.id); });
+    }, { rootMargin: '-18% 0px -62% 0px', threshold: 0 });
+    sections.forEach(function (sec) { so.observe(sec); });
+  }
+  var ticking = false;
+  function updateProgress() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? Math.min(1, Math.max(0, window.scrollY / h)) : 0;
+    if (progress) progress.style.width = (p * 100).toFixed(2) + '%';
+    if (window.scrollY < 180) setActive('');
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(updateProgress); }
+  }, { passive: true });
+  updateProgress();
 })();
 </script>
 <script>
@@ -634,7 +903,7 @@ footer .flinks{display:flex;gap:14px;flex-wrap:wrap}
   if (!btn || !code) return;
   function done(ok) {
     btn.textContent = ok ? '已复制' : '请手动复制';
-    setTimeout(function () { btn.textContent = '复制'; }, 1800);
+    setTimeout(function () { btn.textContent = '复制导语'; }, 1800);
   }
   btn.addEventListener('click', function () {
     var text = code.textContent;
