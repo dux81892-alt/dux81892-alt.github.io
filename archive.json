@@ -1,7 +1,7 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-22T22:48:57+08:00",
-  "total": 1041,
+  "generated_at": "2026-12-22T23:20:09+08:00",
+  "total": 1059,
   "days": [
     {
       "date": "2026-12-23",
@@ -65,7 +65,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 663,
+      "count": 681,
       "items": [
         {
           "id": "aws-ml-da2efb5e",
@@ -347,6 +347,15 @@
           "summary": "Anthropic and Open人工智能 announce new 模型 as 安全 debate intensifies CNBC"
         },
         {
+          "id": "gnews-en-labs-713ff2fd",
+          "title": "Anthropic 发布新的保障措施 遏制AI自主,自我改进 - 路透社",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+          "source": "Google News · AI 实验室",
+          "layer": "ai-frontier",
+          "published": "2026-12-22",
+          "summary": "Anthropic为限制AI自主,自我改进的新保障发布 路透社"
+        },
+        {
           "id": "gnews-en-labs-63e64596",
           "title": "Anthropic预计明年夏天会到达自我改进AI - 金融时报",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkZhNGNFYWhvN3ZtUF9DSkJUa0ZNcF8yS3dTaGl4R3d0clpoWnVSR2c3X0s0WEIyaWZjanlHREFrNnpTdGtKeGIyMGhmMVozcUZZc3NaRXJMN1YzTDNIUE1SR0M2b0JycXJ4a3VvcFdhSUZTaHhLU2hIYmtDamhOd1hpb0U?oc=5",
@@ -554,6 +563,15 @@
           "summary": "国会让Nvidia芯片卖到中国更难了, 法案NPR是这样的"
         },
         {
+          "id": "gnews-en-chip-73e7dc7b",
+          "title": "独家英特尔赢得中国AI芯片大项承诺 Nvidia动摇-雅虎金融.",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSEEzbWlnbmdIRThZTWJkZ0F1VHpxeGh0T1R4LU5WTnZjMU1CU0tOdXRvYUYzZEhYLVI5ZU0xYXZwX200eUl3VWpUUzQtOUwzdVZ2NWpjb05WVEktUm14MlZhNDA0MDk5ZVA1V01zLXNKV2YycXpkU2QyLVVxUEppaDhzeWZ5V2M4Vklzd1VpdEV6R256MG1HQ2xzSHY?oc=5",
+          "source": "Google News · AI 芯片与算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "Nvidia动摇雅虎金融 独家英特尔赢得了中国AI芯片投资"
+        },
+        {
           "id": "gnews-en-chip-3b586f77",
           "title": "秘密出口管制局的暂停规则突出美国AI芯片功能障碍 - NPR",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5",
@@ -689,6 +707,15 @@
           "summary": "Open人工智能 智能体s Held Virtual Wedding in an Experiment Gone Awry The New York Times"
         },
         {
+          "id": "gnews-en-ai-ea6e4607",
+          "title": "中国警告,如果特朗普签署新的出口管制成为法律——立法将18个月的布莱克韦尔级禁令,走私侦测,以及相关芯片制造工具限制——汤姆的硬件捆绑起来,将遭到报复.",
+          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNTE1tZUhhU2p0UVpYLTZGaGxYRV9XWFpCNk9TNlRLSEI5cTc4U2tsZU5hUFhNdERZZm9Cem1sV1NxcmtFU0prQ0hub2dHSWVfRFlRUzlHSUEzUm44U2h1ZTl4djNqTXNhcWdsWlBYcGNDYkNCa1VQRkpCYktUejg4RGduQ2ZadU1nTkt3eklFZE4xckNra1c5T1pHWXB0Sm00WTlPZFA2SnpIakFGZVdxR3hlQ3BiYU13U1F1Um02enN5TVMyWFFlWVRENEM5NkV3MGQxTkp3MXF3cVNKUDdtWDlPRk9MWGQySG5zWG1JRXNtdHdjRTFVbjNhc3o2d3lTUmIzOUJVc1FHaHRfcHZrWGIxem83RnNhODk2NkdiakZiNmNnbWZuOHJGVlJRX1RlblFsUzRQZlNDLVNVc3pqZW9heWpIbzFxT0ZYRm91QTNvcko2ZnFfXzdGWnNYUVVJZ3ZYRVNGSEEwQzhFTlE?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "中国警告,如果特朗普签署新的出口管制措施成为法律——立法将18个月的布莱克威尔级禁令,走私侦测,以及相关芯片制造工具的软件限制捆绑起来。"
+        },
+        {
           "id": "gnews-en-ai-a119b3d2",
           "title": "中国警告,如果美国实施国会通过的AI出口管制,中国将采取反措施。",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3JGLWkwYU5ScFlKcnpabjFHWGQ2emdfaUhNQmMzMWZLekwtb0w5UDVGUzF4MWZFSW5nWWZLdUJESDFDWWxlaVkwdlFqa0dqeUQyM1YwTTdJUl8xekloaXZDQnN0azZsTms0X01Kd0ZYUGE1WWNqZ0JNa2NLMEVTUi15VEdoVVI1VFM5ZndfcTBNTDQ?oc=5",
@@ -813,6 +840,15 @@
           "layer": "ai-industry",
           "published": "2026-12-22",
           "summary": "随着研究人员、立法者呼吁保障措施,"
+        },
+        {
+          "id": "gnews-en-robot-90c33c20",
+          "title": "AI 机器人制造者超机器人在布鲁克林工业城扩展至31K SF - 商业观察家.",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOckNURU94Q3ZpX2Y0MnVwZFQtRzExMFJ5QzYzeHVkOEpKZWZEYTJjVVpfYTlFOE44b1BwLVdpWWxzSmUzMldOenFBb3NUX21PYlpnMXpOVUd4a0pXTGNOM0k0TEhKaFJzbFRWWGZrNDZVei0tNzdGc1pXT0NYNUZEa3RKeWlBbTZkVlM4?oc=5",
+          "source": "Google News · 机器人与具身智能",
+          "layer": "robotics",
+          "published": "2026-12-22",
+          "summary": "AI 机器人制造者超机器人在布鲁克林工业城商业观察家的 31K SF 扩展至 31K SF"
         },
         {
           "id": "gnews-en-robot-0aa0a980",
@@ -1355,6 +1391,15 @@
           "summary": "一块芯片，带动香港经济跑出新速度 香港中联办"
         },
         {
+          "id": "gnews-zh-chip-a4b5b474",
+          "title": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益 - 东方财富",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKYjBrZmtNZ25HYnFRVVUwN3NpLXZTT2dzUXpySnlRUHNHSTJUZV9ZUG5EaWc5VW5waWVYMUJjdnY1eUVSZXR3NkFKWXFuVG5tUzNmdmlUOUVhVHprVnVCWQ?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益 东方财富"
+        },
+        {
           "id": "gnews-zh-chip-6e15b849",
           "title": "中国半导体行业协会：恳请政府采取必要、有力的反制措施 - 观察者网",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CSGRNdEtmYUk2ZlRZQVRKWkNmSGF2ZGd1blJYaDY2Sm1hR3ItWTk5ZFdGMElwcmhyNW5HMmM5bkh5ajRPTzNUR3RwYmtFczZRaWRWWFNoVWcwVFliS1BBcXZMQ0o4Njl3SXRSRy05alBVdlk?oc=5",
@@ -1416,6 +1461,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-22",
           "summary": "算力“跑起来”的答案 东方财富"
+        },
+        {
+          "id": "gnews-zh-chip-8c357578",
+          "title": "算力“跑起来”的答案 - 经济参考报",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNWRjQktBc3lQVExvRWYyb0JaWGhKM0Y2SHg5UVY4emlFQ01BZWJNREpsVW54alItVTNzU1d2OFFzY0tlWThtLW14ank2VXpXekZjTF8tWUJoaG1CaGt3N1F3ZDJWdHVkVTZHc0xvcWhRek5KczZHTjh0SEZlaDFtZQ?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "算力“跑起来”的答案 经济参考报"
         },
         {
           "id": "gnews-zh-chip-058220e4",
@@ -1632,6 +1686,15 @@
           "layer": "community",
           "published": "2026-12-22",
           "summary": "文章 URL:https://github.com/day50-dev/unrefuse 评论 URL:https://news.ycombinator.com/item?id=51001491 要点:9# 评论:0"
+        },
+        {
+          "id": "hacker-news-3befbd0a",
+          "title": "显示 HN: 无尽焦点音乐与阿波罗11号任务控制中的声音混合",
+          "url": "https://apollo.rokas.dev/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "嗨,我制作了一个网站,播放背景声音,以达到深度焦点或只是背景噪音。它将浏览器中产生的音乐与阿波罗11号任务控制中记录的真实声音混合在一起。灵感:多年前我在这里在HN上发现了lofiatc.com,它用直播的空中交通管制音频播放lofi音乐."
         },
         {
           "id": "hacker-news-b8109e3f",
@@ -2363,6 +2426,15 @@
           "summary": "IT之家 12 月 22 日消息，MINIX 近日推出了 AI 迷你工作站 EU738-AI Ultra。这一型号 基于英特尔酷睿 Ultra X7 处理器 358H ，配备 3.8\" 硬件实时监控显示屏，集成 ARGB 照明。 IT之家了解到，EU738-AI Ultra 当前仅有一个市售配置，包括 64GB LPDDR5X-8533 内存、1TB M.2 2280 (PCIe Gen4 ×4) SSD 存储， 定价 2,499 美元 （IT之家注：现汇率约合 16,773 元人民币） 。 EU738-AI Ultra 三维 198.7 × 268.2 × 73.8 (mm)，内置三涡轮风扇散热系统，支持 50W / 65W / "
         },
         {
+          "id": "ithome-0e241ba9",
+          "title": "OpenAI 将在加拿大多伦多开设办公室，大幅扩充当地团队",
+          "url": "https://www.ithome.com/1/045/961.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，OpenAI 今天宣布， 公司将在加拿大多伦多成立办公室 。这家公司此前已在伦敦、新加坡等地设立办事处，拓展全球业务布局。 OpenAI 称其将大幅扩充多伦多研究团队 ，创造新的就业岗位，让更多加拿大人有机会在本国发展 AI 职业履历。 IT之家注意到，OpenAI 表示，加拿大目前已成为其全球 API 开发者数量排名前十的市场。业务合作方面，加拿大零售商 Loblaw 利用 OpenAI 的模型开发 Robin 助手，帮助门店经理管理库存。毕马威加拿大已向超过 3000 名员工部署 ChatGPT 企业版。 此外，OpenAI 还将与加拿大本地新闻网络 Village Media 合作，让人们获取"
+        },
+        {
           "id": "ithome-3088c2f9",
           "title": "OpenWrt 25.12.7 发布：修复 CVSS 9.8 分严重漏洞，无需登录即可尝试获取 root 权限",
           "url": "https://www.ithome.com/1/045/951.htm",
@@ -2379,6 +2451,24 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "IT之家 12 月 22 日消息，科技媒体 Slate 昨日（12 月 21 日）发布博文，指出曾被视为“美国最佳购物体验”的 Apple Store 线下门店已变味， 已从“用户体验至上”转向“业绩优先”，其店员的推销指标越来越重。 被誉为“Apple Store 之父”、曾与乔布斯共同打造苹果零售体系的罗恩 · 约翰逊（Ron Johnson）指出，2026 年走访了米兰、巴黎和法国南部的 Apple Store 门店， 发现线下体验“过度流程化”。 罗恩 · 约翰逊，图源：WikiMedia IT之家查询公开资料，他曾任苹果零售业务高级副总裁，也是 Apple Store 的主要缔造者，他在苹果工作约 12 年，经手开设了 3"
+        },
+        {
+          "id": "ithome-8d33fa6c",
+          "title": "Steam 周销榜：《流放之路 2》领跑全球，《星露谷物语》登顶国区、《黑神话：悟空》再上榜",
+          "url": "https://www.ithome.com/1/045/959.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，Steam 平台现公布了最新一周游戏销量排行榜（IT之家注：2026 年 12 月 15 日 - 2026 年 12 月 22 日，剔除免费游戏），《流放之路 2》登顶全球榜。 同期首发的即时战略游戏《Defilade》直接冲入全球前三，国区方面《星露谷物语》凭借 40% 折扣飙升 67 位登顶。 全球榜单： 流放之路 2 艾尔登法环 Defilade EA SPORTS FC 27 博德之门 3 使命召唤：现代战争 4 赛博朋克 2077 绝地潜兵 2 荒野大镖客：救赎 2 酒鬼女神的酒诡 国区榜单： 星露谷物语 双人成行 GTA5 增强版 黑神话：悟空 艾尔登法环 博德之门 3 胡闹厨房 2 双"
+        },
+        {
+          "id": "ithome-c3e2fcb2",
+          "title": "TCL 公布 CES 2027 参展阵容，全球首发 115 英寸 SQD-Mini LED 电视",
+          "url": "https://www.ithome.com/1/045/984.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，TCL 于 12 月 17 日宣布将携多款全球首发产品亮相 CES 2027，参展主题为“AI for Real”。其中，最新款 115 英寸 SQD-Mini LED 电视将作为重点产品迎来全球首秀。 根据 TCL 官方公告，此次参展产品涵盖电视、显示器、移动设备、家用电器和能源产品等多个品类。TCL 还将在名为“Screen Universe”的展示区域呈现最新款 NXTPAPER 产品，进一步展示其在显示技术及相关产品领域的布局。 115 英寸 SQD-Mini LED 电视是此次参展的重点新品。TCL 将通过这款超大尺寸电视展示其在 Mini LED 显示技术和大屏产品领域的最新进展，具体配"
         },
         {
           "id": "ithome-4d2bede9",
@@ -2669,6 +2759,15 @@
           "summary": "IT之家 12 月 22 日消息，库洛游戏今天宣布，《鸣潮》4.0 版本「归于暮乡的旧痂」已正式开启。 IT之家注意到，本次更新优化了移动端着色器编译，新下载移动端游戏客户端后，将会在进入游戏标题界面进行资源下载的同时，同步进行编译流程，大幅减少后续进行编译流程的等待时间。更新移动端游戏客户端后，将会在进入游戏标题界面进行资源下载，以及合成补丁的同时，同步进行编译流程。 同时，本次更新让苹果 iPhone 18 Pro 系列机型支持插帧， 开启后游戏的最高运行帧数将提升至 120 帧 。 本次更新还适配了 iPhone Duo 机型 ，并将编队界面默认开启【3D】编队显示，玩家也可手动切换至【2D】编队显示。 此外，本次更新在主机端"
         },
         {
+          "id": "ithome-c5014e35",
+          "title": "微信 Windows / macOS PC 版 4.2.2 更新发布",
+          "url": "https://www.ithome.com/1/045/968.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，微信官网今日发布公告，宣布推出微信 4.2.2 for Windows、微信 4.2.2 for Mac 更新发布。 虽然官方更新日志依然为“修复了一些已知问题”，但有IT之家用户发现，微信 4.2.2 for Mac 的聊天界面已经发生变化。 IT之家附官网下载地址： 微信 4.2.2 for Windows： https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.2.exe 微信 4.2.2 for Mac： https://dldir1v6.qq.com/weixin/Universal/Mac/WeChatMac_4.2"
+        },
+        {
           "id": "ithome-9fcf9273",
           "title": "微信鸿蒙版 App 获 8.0.25.16 邀测升级，电话界面图标对齐其他端",
           "url": "https://www.ithome.com/1/045/685.htm",
@@ -2874,6 +2973,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "IT之家 12 月 22 日消息，德国科技媒体 ComputerBase 今日发文，对英特尔 Arc B580 显卡过去两年的驱动优化成果进行了对比测试。 结果显示，与 2025 年初的驱动版本相比，经过持续优化后，Arc B580 在 1080P 分辨率下的平均光栅化性能提升了 16%，平均光线追踪性能提升了 29%，游戏性能提升最高达到 136%。 测试者使用英特尔 Arc B580 公版（即限量版）显卡，在 19 款游戏中进行了测试，对比了三个不同版本的显卡驱动，分别为 2025 年 1 月发布的 32.0.101.6257、2026 年 1 月发布的 32.0.101.8425，以及 2026 年 11 月发布的 32.0."
+        },
+        {
+          "id": "ithome-cc85c692",
+          "title": "苹果被迫在韩国官网发布公告，承认 App Store 存在违法行为",
+          "url": "https://www.ithome.com/1/045/985.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，苹果已按照韩国政府要求在其官网发布声明，详细说明 App Store 的行为违反了韩国法律。 当用户在苹果韩国官网访问 App Store 页面时，就能在导航栏下方看到这则公告。该公告的位置，恰好位于主栏宣传语“你喜爱的 App，来自值得信赖的地方”的正上方。 IT之家附该公告译文如下： Apple Inc.及 Apple Distribution International Limited 因违反《电信事业法》被责令整改 Apple Inc.及 Apple Distribution International Limited 因不当利用交易优势地位，强制使用特定支付方式、不合理拖延应用审核，以及在"
         },
         {
           "id": "ithome-9f819d75",
@@ -3252,6 +3360,15 @@
           "layer": "science",
           "published": "2026-12-22",
           "summary": "访问佛罗里达奥兰多国际机场的游客可以通过Artemis II号宇航员在“月亮欢乐”中的眼睛体验月球,这是美国航天局的一个新摄影展,展出由机组人员和宇航员挑选的图像。伴随着他们个人的反思。 美国航天局宇航员Reid Wiseman、Victor Glover和Christina Koch,"
+        },
+        {
+          "id": "nature-0bdfa491",
+          "title": "2026年:前沿AI实验室必须遵循科学规范",
+          "url": "https://www.nature.com/articles/d41586-026-03980-6",
+          "source": "Nature",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "Nature, 在线发布: 22 December 2026; doi:10.1038/d41586-026-03980-6 高级AI模型已转型数学. 由于AI公司将重点扩大到物理科学,它们必须更加透明地了解自己的过程,并在应有的情况下给予赞扬。"
         },
         {
           "id": "nature-e7f538f2",
@@ -3821,6 +3938,15 @@
           "summary": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks 面板统一了绘制、参数、栅格和组合蒙版；等等。"
         },
         {
+          "id": "spacenews-ab3c6a57",
+          "title": "Sparkwing已准备好对地观测分布式轨道:SWISSto12的蜂蜜卫星第一台地球静止飞行翼完成",
+          "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+          "source": "SpaceNews",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "火花要进入地球静止轨道了 荷兰空中客车建造的商用现成小型卫星太阳能阵列线已经完成了第一个地球静止飞行翼并进行了初步部署。地球同步轨道:为SWISSto完成的首个地球静止飞行翼1"
+        },
+        {
           "id": "techcrunch-fcf6941f",
           "title": "Google将“编辑失误”归咎于AI搜索和流量下降等被删除的博客文章。",
           "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
@@ -3873,6 +3999,15 @@
           "layer": "ai-industry",
           "published": "2026-12-22",
           "summary": "Satya Nadella在星期天的个人博客文章中警告AI实验室,"
+        },
+        {
+          "id": "techcrunch-924f5024",
+          "title": "我们是在下一场秘密战争中吗?",
+          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+          "source": "TechCrunch",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "对密码分析的限制最近由主要AI实验室推出,这激怒了美国密码学界。 许多人认为这是一场长期争夺谁控制加密的争吵中最新的一次。"
         },
         {
           "id": "techcrunch-70d01d6a",
@@ -4206,6 +4341,15 @@
           "layer": "ai-industry",
           "published": "2026-12-22",
           "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new 模型 pull ahead of the competition on 智能体ic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost p"
+        },
+        {
+          "id": "decoder-c8ec61cf",
+          "title": "Anthropic 过滤出选择的训练数据 可能让Claude对公司不利",
+          "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+          "source": "The Decoder",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "Anthropic在自己的系统卡中说,它过滤出训练数据,\"可以让Claude反Anthropic\",这包括批评公司在模型福利上的立场.人类研究者塞缪尔·马克斯(Samuel Marks)表示,过滤器的用意是只捕捉AI生成的操纵未来模型的尝试,而不是批判性."
         },
         {
           "id": "decoder-544c2e6d",
@@ -4800,6 +4944,15 @@
           "layer": "tech-industry",
           "published": "2026-12-22",
           "summary": "ChatGPT Plus和Business Standard用户可以免费抽取Skydive,但访问受到限制,并在1月初结束."
+        },
+        {
+          "id": "zdnet-1a67407e",
+          "title": "苹果刚刚补齐了与目标攻击挂钩的零天缺陷 — ASAP更新",
+          "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
+          "source": "ZDNet",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "所有苹果用户都应该安装最新的更新以补补上严重的安全缺陷。 这就是为什么。"
         },
         {
           "id": "arxiv-cs-ai-7dfed797",
@@ -5538,6 +5691,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。"
+        },
+        {
+          "id": "qbitai-37e2b647",
+          "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+          "url": "https://www.qbitai.com/2026/12/518871.html",
+          "source": "量子位",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "允悲！"
         },
         {
           "id": "qbitai-8d2e4db1",
