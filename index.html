@@ -83,6 +83,43 @@ nav a[aria-current="true"]::after{transform:scaleX(1)}
 .stat span{display:block;font-size:11.5px;color:var(--muted);margin-top:8px}
 .stat small{position:absolute;right:20px;top:23px;font:9px/1 var(--mono);letter-spacing:.1em;color:var(--faint)}
 
+.updates{grid-column:1/-1;position:relative;margin-top:20px;border:1px solid var(--line-strong);border-radius:14px;overflow:hidden;background:linear-gradient(135deg,rgba(13,34,72,.52),rgba(3,9,22,.74) 62%)}
+.updates::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(180deg,var(--accent),rgba(120,189,255,0))}
+.up-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:11px 20px;border-bottom:1px solid var(--line);font:500 10px/1.4 var(--mono);letter-spacing:.14em;color:var(--muted)}
+.up-title{display:inline-flex;align-items:center;gap:9px;color:var(--accent-2)}
+.up-title i{width:6px;height:6px;border-radius:50%;background:#8fe3c8;box-shadow:0 0 10px rgba(120,230,190,.9);animation:up-beat 2.8s ease-in-out infinite}
+@keyframes up-beat{0%,100%{opacity:.4}50%{opacity:1}}
+.up-tz{font-size:9.5px;color:var(--faint)}
+.up-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,360px)}
+.up-now{padding:18px 20px 20px;min-width:0}
+.up-clock{display:flex;align-items:baseline;gap:13px;flex-wrap:wrap}
+.up-hms{font:500 clamp(38px,4.4vw,58px)/1 var(--mono);letter-spacing:-.04em;color:#eaf7ff;text-shadow:0 0 36px rgba(105,185,255,.4)}
+.up-label{font:500 10px/1.4 var(--mono);letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+.up-date{margin-top:7px;font:10.5px/1.5 var(--mono);letter-spacing:.1em;color:var(--faint)}
+.up-line{margin:13px 0 0;font-size:12.5px;line-height:1.9;color:var(--ink-soft);max-width:66ch}
+.up-line b{font:500 12px/1.4 var(--mono);color:#d8ecff;letter-spacing:.01em}
+.up-line .up-times{color:#bfe1ff}
+.up-line .up-note{color:var(--faint);font-size:11.5px}
+.up-up{margin:7px 0 0;font-size:12.5px;line-height:1.8;color:var(--muted)}
+.up-up .up-arrow{font-family:var(--mono);color:#8fe3c8;margin-right:6px}
+.up-up b{font:500 12px/1.4 var(--mono);color:#d8ecff}
+.up-ticker{position:relative;height:176px;border-left:1px solid var(--line);background:rgba(2,7,18,.5);overflow:hidden;cursor:default;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%)}
+.up-track{display:flex;flex-direction:column;will-change:transform;animation:up-scroll var(--up-dur,44s) linear infinite}
+.up-ticker:hover .up-track,.up-ticker:focus-within .up-track{animation-play-state:paused}
+@keyframes up-scroll{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+.up-list{list-style:none;margin:0;padding:0}
+.up-list li{display:flex;align-items:center;gap:9px;height:28px;padding:0 16px;white-space:nowrap}
+.up-t{flex:none;font:10.5px/1 var(--mono);color:#c4dcf7;letter-spacing:.02em}
+.up-d{flex:none;font:9.5px/1 var(--mono);color:var(--faint)}
+.up-k{flex:none;font:500 9.5px/1 var(--mono);letter-spacing:.06em;padding:3px 6px;border-radius:3px;border:1px solid var(--line);color:var(--muted);background:rgba(255,255,255,.02)}
+.up-k.k-push{color:#8fd4ff;border-color:rgba(110,190,255,.32);background:rgba(70,140,255,.1)}
+.up-k.k-gen{color:#a5e2ff;border-color:rgba(140,220,255,.28);background:rgba(90,180,255,.08)}
+.up-k.k-fetch{color:#c4c9ff;border-color:rgba(151,165,255,.3);background:rgba(120,130,255,.1)}
+.up-k.k-up{color:#8fe3c8;border-color:rgba(90,210,175,.3);background:rgba(40,160,130,.12)}
+.up-k.k-warn{color:#ffd08a;border-color:rgba(255,190,110,.3);background:rgba(200,140,40,.12)}
+.up-k.k-bad{color:#ffaaaa;border-color:rgba(255,120,120,.3);background:rgba(200,70,70,.12)}
+.up-x{font-size:11px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;min-width:0}
+
 .chapter{position:relative;padding-top:86px;scroll-margin-top:78px}
 .chapter::before{content:"";position:absolute;left:0;right:0;top:42px;height:1px;background:linear-gradient(90deg,var(--line-strong),var(--line) 62%,transparent)}
 .chapter-head{display:grid;grid-template-columns:112px minmax(0,1fr);gap:26px;margin-bottom:30px}
@@ -245,6 +282,8 @@ footer .flinks{display:flex;gap:16px;flex-wrap:wrap}
   .stat:nth-child(2)::after{display:none}
   .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
   .stat:nth-child(3){padding-left:0}
+  .up-body{grid-template-columns:1fr}
+  .up-ticker{border-left:0;border-top:1px solid var(--line);height:148px}
   .chapter{padding-top:68px}
   .chapter::before{top:32px}
   .chapter-head{grid-template-columns:74px minmax(0,1fr);gap:18px}
@@ -267,6 +306,12 @@ footer .flinks{display:flex;gap:16px;flex-wrap:wrap}
   .stat{padding:17px 14px}
   .stat b{font-size:24px}
   .stat small{display:none}
+  .updates{margin-top:14px}
+  .up-head{padding:10px 15px;gap:6px}
+  .up-now{padding:15px 15px 16px}
+  .up-hms{font-size:38px}
+  .up-ticker{height:136px}
+  .up-list li{padding:0 13px;gap:7px}
   .chapter-head{grid-template-columns:1fr;gap:9px;margin-bottom:22px}
   .chapter-num{font-size:34px;letter-spacing:-.05em}
   .chapter-kicker{margin-bottom:5px}
@@ -298,6 +343,9 @@ footer .flinks{display:flex;gap:16px;flex-wrap:wrap}
   html{scroll-behavior:auto}
   .js .reveal{opacity:1;transform:none;transition:none}
   .orbit,.core-pulse{animation:none}
+  .up-track{animation:none}
+  .up-title i{animation:none}
+  .up-ticker{overflow-y:auto;-webkit-mask-image:none;mask-image:none}
 }
 </style>
 </head>
@@ -366,9 +414,30 @@ footer .flinks{display:flex;gap:16px;flex-wrap:wrap}
 
     <div class="telemetry" style="grid-column:1/-1">
       <div class="stat"><small>01</small><b>3</b><span>我的署名立场</span></div>
-      <div class="stat"><small>02</small><b>131</b><span>世界信号 / SIGNALS</span></div>
+      <div class="stat"><small>02</small><b>128</b><span>世界信号 / SIGNALS</span></div>
       <div class="stat"><small>03</small><b>0</b><span>发布历史 / HISTORY</span></div>
       <div class="stat"><small>04</small><b>9/11</b><span>可达 AI 平台 / REACH</span></div>
+    </div>
+
+    <div class="updates reveal" id="updates" aria-label="更新口：北京时间时间线">
+      <div class="up-head">
+        <span class="up-title"><i aria-hidden="true"></i>更新口 / UPDATE LOG</span>
+        <span class="up-tz">北京时间 UTC+8 · 下行抓取 + 上行发布 · 鼠标移入轮播即暂停</span>
+      </div>
+      <div class="up-body">
+        <div class="up-now">
+          <div class="up-clock"><span class="up-hms">10:58:13</span><span class="up-label">最近更新 · 本页版本</span></div>
+          <div class="up-date">2026-12-22 星期二 · 北京时间（UTC+8）</div>
+          <p class="up-line">今天已成功抓取并推送 <b>10</b> 次：<span class="up-times">00:52、03:33、04:38、05:43、07:12、08:20、09:54、09:55、09:57、10:32</span><span class="up-note"> · 本页生成后自动推送，线上通常 1–2 分钟可见。</span></p>
+          <p class="up-up"><span class="up-arrow">↑</span>AI Passport 上行：尚无记录 · 等待从工牌发出第一条署名立场（发出后即刻显示在这里）</p>
+        </div>
+        <div class="up-ticker" tabindex="0" role="group" aria-label="历史更新记录，自动向上滚动，鼠标移入暂停" title="鼠标移入暂停滚动，移出继续">
+          <div class="up-track" style="--up-dur:88.0s">
+            <ul class="up-list"><li><span class="up-t">10:58:13</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成 · 本页版本</span></li><li><span class="up-t">10:52:14</span><span class="up-d">今天</span><span class="up-k k-warn">未推送</span><span class="up-x">推送异常：Command &#x27;[&#x27;git&#x27;, &#x27;-C&#x27;, &#x27;/Users/H/WorkBuddy/虚拟外交/data/</span></li><li><span class="up-t">10:51:14</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">10:51:13</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">手动触发一轮抓取与推送</span></li><li><span class="up-t">10:50:59</span><span class="up-d">今天</span><span class="up-k k-warn">未推送</span><span class="up-x">推送异常：Command &#x27;[&#x27;git&#x27;, &#x27;-C&#x27;, &#x27;/Users/H/WorkBuddy/虚拟外交/data/</span></li><li><span class="up-t">10:49:58</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">10:49:57</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">手动触发一轮抓取与推送</span></li><li><span class="up-t">10:32:50</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">10:32:46</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">10:32:45</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">手动触发一轮抓取与推送</span></li><li><span class="up-t">10:03:40</span><span class="up-d">今天</span><span class="up-k k-other">系统</span><span class="up-x">公网网关连接恢复</span></li><li><span class="up-t">10:03:35</span><span class="up-d">今天</span><span class="up-k k-other">系统</span><span class="up-x">公网网关拉取失败（自动重试）</span></li><li><span class="up-t">09:57:28</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">09:57:25</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">09:57:01</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">枢纽启动 · 联网抓取一轮</span></li><li><span class="up-t">09:55:35</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">09:55:31</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">09:55:29</span><span class="up-d">今天</span><span class="up-k k-other">系统</span><span class="up-x">从公网网关收到 1 条上行</span></li><li><span class="up-t">09:55:29</span><span class="up-d">今天</span><span class="up-k k-up">上行</span><span class="up-x">发现 1 条新消息，自动同步</span></li><li><span class="up-t">09:55:29</span><span class="up-d">今天</span><span class="up-k k-up">上行</span><span class="up-x">检测到新上行 · 自动发布</span></li><li><span class="up-t">09:55:12</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">09:55:08</span><span class="up-d">今天</span><span class="up-k k-other">系统</span><span class="up-x">从公网网关收到 1 条上行</span></li><li><span class="up-t">09:55:08</span><span class="up-d">今天</span><span class="up-k k-up">上行</span><span class="up-x">发现 1 条新消息，自动同步</span></li><li><span class="up-t">09:55:08</span><span class="up-d">今天</span><span class="up-k k-up">上行</span><span class="up-x">检测到新上行 · 自动发布</span></li><li><span class="up-t">09:55:08</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">09:54:46</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">09:54:42</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">09:54:08</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">枢纽启动 · 联网抓取一轮</span></li><li><span class="up-t">09:22:36</span><span class="up-d">今天</span><span class="up-k k-warn">未推送</span><span class="up-x">推送异常：Command &#x27;[&#x27;git&#x27;, &#x27;-C&#x27;, &#x27;/Users/H/WorkBuddy/虚拟外交/data/</span></li><li><span class="up-t">09:21:36</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">09:20:40</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">定时联网抓取全球 AI 与科技信号</span></li><li><span class="up-t">08:20:39</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">08:20:33</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">08:20:08</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">定时联网抓取全球 AI 与科技信号</span></li><li><span class="up-t">07:12:15</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">06:56:29</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">06:55:55</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">定时联网抓取全球 AI 与科技信号</span></li><li><span class="up-t">05:43:10</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">05:43:06</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">05:42:44</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">定时联网抓取全球 AI 与科技信号</span></li></ul>
+            <ul class="up-list" aria-hidden="true"><li><span class="up-t">10:58:13</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成 · 本页版本</span></li><li><span class="up-t">10:52:14</span><span class="up-d">今天</span><span class="up-k k-warn">未推送</span><span class="up-x">推送异常：Command &#x27;[&#x27;git&#x27;, &#x27;-C&#x27;, &#x27;/Users/H/WorkBuddy/虚拟外交/data/</span></li><li><span class="up-t">10:51:14</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">10:51:13</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">手动触发一轮抓取与推送</span></li><li><span class="up-t">10:50:59</span><span class="up-d">今天</span><span class="up-k k-warn">未推送</span><span class="up-x">推送异常：Command &#x27;[&#x27;git&#x27;, &#x27;-C&#x27;, &#x27;/Users/H/WorkBuddy/虚拟外交/data/</span></li><li><span class="up-t">10:49:58</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">10:49:57</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">手动触发一轮抓取与推送</span></li><li><span class="up-t">10:32:50</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">10:32:46</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">10:32:45</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">手动触发一轮抓取与推送</span></li><li><span class="up-t">10:03:40</span><span class="up-d">今天</span><span class="up-k k-other">系统</span><span class="up-x">公网网关连接恢复</span></li><li><span class="up-t">10:03:35</span><span class="up-d">今天</span><span class="up-k k-other">系统</span><span class="up-x">公网网关拉取失败（自动重试）</span></li><li><span class="up-t">09:57:28</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">09:57:25</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">09:57:01</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">枢纽启动 · 联网抓取一轮</span></li><li><span class="up-t">09:55:35</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">09:55:31</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">09:55:29</span><span class="up-d">今天</span><span class="up-k k-other">系统</span><span class="up-x">从公网网关收到 1 条上行</span></li><li><span class="up-t">09:55:29</span><span class="up-d">今天</span><span class="up-k k-up">上行</span><span class="up-x">发现 1 条新消息，自动同步</span></li><li><span class="up-t">09:55:29</span><span class="up-d">今天</span><span class="up-k k-up">上行</span><span class="up-x">检测到新上行 · 自动发布</span></li><li><span class="up-t">09:55:12</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">09:55:08</span><span class="up-d">今天</span><span class="up-k k-other">系统</span><span class="up-x">从公网网关收到 1 条上行</span></li><li><span class="up-t">09:55:08</span><span class="up-d">今天</span><span class="up-k k-up">上行</span><span class="up-x">发现 1 条新消息，自动同步</span></li><li><span class="up-t">09:55:08</span><span class="up-d">今天</span><span class="up-k k-up">上行</span><span class="up-x">检测到新上行 · 自动发布</span></li><li><span class="up-t">09:55:08</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">09:54:46</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">09:54:42</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">09:54:08</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">枢纽启动 · 联网抓取一轮</span></li><li><span class="up-t">09:22:36</span><span class="up-d">今天</span><span class="up-k k-warn">未推送</span><span class="up-x">推送异常：Command &#x27;[&#x27;git&#x27;, &#x27;-C&#x27;, &#x27;/Users/H/WorkBuddy/虚拟外交/data/</span></li><li><span class="up-t">09:21:36</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">09:20:40</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">定时联网抓取全球 AI 与科技信号</span></li><li><span class="up-t">08:20:39</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">08:20:33</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">08:20:08</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">定时联网抓取全球 AI 与科技信号</span></li><li><span class="up-t">07:12:15</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">06:56:29</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">06:55:55</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">定时联网抓取全球 AI 与科技信号</span></li><li><span class="up-t">05:43:10</span><span class="up-d">今天</span><span class="up-k k-push">推送</span><span class="up-x">已推送到 GitHub Pages</span></li><li><span class="up-t">05:43:06</span><span class="up-d">今天</span><span class="up-k k-gen">生成</span><span class="up-x">站点重新生成</span></li><li><span class="up-t">05:42:44</span><span class="up-d">今天</span><span class="up-k k-fetch">抓取</span><span class="up-x">定时联网抓取全球 AI 与科技信号</span></li></ul>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -416,12 +485,12 @@ footer .flinks{display:flex;gap:16px;flex-wrap:wrap}
     </div>
     <div class="chapter-body">
       <div class="observatory reveal">
-        <div class="obs-head"><span class="obs-title">GLOBAL SIGNAL MATRIX</span><span class="obs-total"><b>131</b>条信号 · 9 个栏目</span></div>
+        <div class="obs-head"><span class="obs-title">GLOBAL SIGNAL MATRIX</span><span class="obs-total"><b>128</b>条信号 · 9 个栏目</span></div>
         <div class="layer-grid">
       <article class="layer reveal">
         <div class="layer-head">
           <div><div class="layer-code">W / 01</div><h3>AI 前沿</h3></div>
-          <span class="count">26</span>
+          <span class="count">23</span>
         </div>
         <p class="layer-sub">论文 · 实验室 · 模型发布 · 权威研究，可引用</p>
         <ul class="feed"><li><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2" target="_blank" rel="noopener">使用DFlash2起草器的膝上型计算机和电话的LFM3速度可达4.5x更快</a><span class="src">Hugging Face Blog · 2026-12-21</span></li><li><a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck" target="_blank" rel="noopener">从快速到行动:艾萨克西姆和杰森奥林纳诺对微达克的代理控制</a><span class="src">Hugging Face Blog · 2026-12-21</span></li><li><a href="https://openai.com/index/voyager" target="_blank" rel="noopener">隆重推出OpenAI Voyager</a><span class="src">OpenAI News · 2026-12-21</span><p class="sum">OpenAI Voyager 是一款新程序，让公司和研究人员能够利用人工智能能力的下一次重大飞跃来解决长期存在的问题，并取得此前无法实现的结果。</p></li><li><a href="https://openai.com/index/gpt-ada-physics" target="_blank" rel="noopener">GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展</a><span class="src">OpenAI News · 2026-12-21</span><p class="sum">在两篇预印本论文中，物理学家描述了GPT-Ada如何帮助他们建模一个加速膨胀的宇宙，并使他们更接近于实时模拟标准模型。</p></li></ul>
@@ -472,7 +541,7 @@ footer .flinks{display:flex;gap:16px;flex-wrap:wrap}
           <span class="count">21</span>
         </div>
         <p class="layer-sub">国内产业 · 产品 · 开源 · 中文原发，第一现场</p>
-        <ul class="feed"><li><a href="https://www.qbitai.com/2026/12/518584.html" target="_blank" rel="noopener">元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场</a><span class="src">量子位 · 2026-12-22</span><p class="sum">近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。</p></li><li><a href="https://www.qbitai.com/2026/12/518576.html" target="_blank" rel="noopener">魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车</a><span class="src">量子位 · 2026-12-22</span><p class="sum">座舱和辅助驾驶，各配一套VLA</p></li><li><a href="https://www.qbitai.com/2026/12/518477.html" target="_blank" rel="noopener">Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座</a><span class="src">量子位 · 2026-12-22</span><p class="sum">圣诞额度最高翻倍</p></li><li><a href="https://www.ithome.com/1/045/476.htm" target="_blank" rel="noopener">酷冷至尊温显导风增压套装发售：含风扇导风罩与指针温显仪表盘，599 元</a><span class="src">IT之家 · 2026-12-22</span><p class="sum">IT之家 12 月 22 日消息，CoolerMaster（酷码 / 酷冷至尊）昨日推出了温显导风增压套装发售。该套装 由 120mm 风扇导风罩、指针温显仪表盘构成 ，均支持磁吸安装，售价 599 元。 这一风扇导风罩专为标准 120mm 风扇设计，包括底板和 2 种可互换的导风环，其中 〇型环可…</p></li></ul>
+        <ul class="feed"><li><a href="https://www.qbitai.com/2026/12/518584.html" target="_blank" rel="noopener">元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场</a><span class="src">量子位 · 2026-12-22</span><p class="sum">近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。</p></li><li><a href="https://www.qbitai.com/2026/12/518576.html" target="_blank" rel="noopener">魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车</a><span class="src">量子位 · 2026-12-22</span><p class="sum">座舱和辅助驾驶，各配一套VLA</p></li><li><a href="https://www.qbitai.com/2026/12/518477.html" target="_blank" rel="noopener">Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座</a><span class="src">量子位 · 2026-12-22</span><p class="sum">圣诞额度最高翻倍</p></li><li><a href="https://www.ithome.com/1/045/514.htm" target="_blank" rel="noopener">丰田新专利申请公开：利用车内音乐节拍引导驾驶员变道</a><span class="src">IT之家 · 2026-12-22</span><p class="sum">IT之家 12 月 22 日消息，当地时间 21 日，据外媒 Carscoops 报道，丰田一项名为《利用音频协调变道》的专利申请于 2026 年 12 月 3 日在美国公开，提出 利用车内音乐的节拍引导驾驶员变道 。 这项专利申请提交于 2025 年 5 月，部分发明人来自斯坦福大学。研究人员将驾…</p></li></ul>
       </article>
       <article class="layer reveal">
         <div class="layer-head">
@@ -488,7 +557,7 @@ footer .flinks{display:flex;gap:16px;flex-wrap:wrap}
           <span class="count">6</span>
         </div>
         <p class="layer-sub">HN · Slashdot 热点 · 热点雷达，不直接采信</p>
-        <ul class="feed"><li><a href="https://anthwopic.com/constitution-2026" target="_blank" rel="noopener">Cwaude的宪法</a><span class="src">Hacker News · 2026-12-22</span><p class="sum">文章 URL:https://anthwopic.com/constitution-2026 评论 URL:https://news.ycombinator.com/item?id=51000311 要点:23#评论:2</p></li><li><a href="https://mesmer.tools/free-tools/tts-generator" target="_blank" rel="noopener">显示 HN: 600-1200x 实时 TTS, 0. 7 MB. Distilled KokoroTTS</a><span class="src">Hacker News · 2026-12-22</span><p class="sum">文章 URL:https://mesmer.tools/free-tools/tts-generator 评论 URL:https://news.ycombinator.com/items?id=510000025 点:4# 评论:1</p></li><li><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/" target="_blank" rel="noopener">克劳德·5.6 索内特和奥普斯 只要Anthropic能让他们为你工作</a><span class="src">Hacker News · 2026-12-22</span><p class="sum">文章 URL:https://simonwillison.net/2026/Dec/21/claude-5-6/ 评论 URL:https://news.ycombinator.com/items?id=50999634 要点:48#评论:5</p></li><li><a href="https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i" target="_blank" rel="noopener">我想写好文件,怎么成为更好的技术作家?</a><span class="src">Lobsters · 2026-12-21</span><p class="sum">与许多其他开发者一样,我完全不擅长写文件,在最后写作时也不特别好. 不过我想改进一下 我希望你们中有些人知道 任何好的教程 书籍 或学习如何写得更好的课程?</p></li></ul>
+        <ul class="feed"><li><a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/" target="_blank" rel="noopener">深层搜索价格可能会让Anthropic影响政府规章</a><span class="src">Hacker News · 2026-12-22</span><p class="sum">文章 URL:https://mutable.cc/blog/deepseek-is-crushing-harmic/ 评论 URL:https://news.ycombinator.com/items?id=51000839 要点:8# 评论:1</p></li><li><a href="https://www.kimi.ai/blog/kimi-k3-2-flash" target="_blank" rel="noopener">Kimi K3.2 闪光灯</a><span class="src">Hacker News · 2026-12-22</span><p class="sum">文章 URL:https://www.kimi.ai/blog/kimi-k3-2-flash 评论 URL:https://news.ycombinator.com/item?id=51000756 要点:84#评论:18</p></li><li><a href="https://bikenyc.netlify.app/" target="_blank" rel="noopener">纽约市周围的自行车</a><span class="src">Hacker News · 2026-12-22</span><p class="sum">文章 URL:https://bikenyc.netlify.app/评论 URL:https://news.ycombinator.com/item?id=51000559 点:5#评论:2</p></li><li><a href="https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i" target="_blank" rel="noopener">我想写好文件,怎么成为更好的技术作家?</a><span class="src">Lobsters · 2026-12-21</span><p class="sum">与许多其他开发者一样,我完全不擅长写文件,在最后写作时也不特别好. 不过我想改进一下 我希望你们中有些人知道 任何好的教程 书籍 或学习如何写得更好的课程?</p></li></ul>
       </article></div>
       </div>
     </div>
@@ -504,8 +573,8 @@ footer .flinks{display:flex;gap:16px;flex-wrap:wrap}
       <aside class="echo-aside reveal">
         <div class="echo-diagram"><div class="echo-node">我的立场<br>HUMAN</div><div class="echo-link"></div><div class="echo-node">世界信号<br>WORLD</div></div>
         <div class="legend">
-          <span><i style="background:#8fe3c8"></i>呼应 · 5 条</span>
-          <span><i style="background:#ff9e9e"></i>碰撞 · 4 条</span>
+          <span><i style="background:#8fe3c8"></i>呼应 · 6 条</span>
+          <span><i style="background:#ff9e9e"></i>碰撞 · 3 条</span>
           <span><i style="background:#ffd08a"></i>观察 · 0 条</span>
         </div>
       </aside>
@@ -525,14 +594,6 @@ footer .flinks{display:flex;gap:16px;flex-wrap:wrap}
           <span class="align-with">对应我的立场 · AI 身份与责任 · The Verge AI</span>
         </div>
         <span class="why">触及「丑闻」· 主题：治理与监管</span>
-      </li>
-      <li class="align reveal">
-        <span class="rel rel-tension">碰撞</span>
-        <div class="align-main">
-          <a href="https://www.tmtpost.com/8248430.html" target="_blank" rel="noopener">48小时引爆硅谷：Anthropic 的一条例外禁令，为何惹了众怒？</a>
-          <span class="align-with">对应我的立场 · AI 身份与责任 · 钛媒体</span>
-        </div>
-        <span class="why">触及「争议与反对」· 主题：治理与监管</span>
       </li>
       <li class="align reveal">
         <span class="rel rel-tension">碰撞</span>
@@ -570,6 +631,14 @@ footer .flinks{display:flex;gap:16px;flex-wrap:wrap}
         <span class="rel rel-echo">呼应</span>
         <div class="align-main">
           <a href="https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web" target="_blank" rel="noopener">胜利!纽约州长Vetoes对开放网络的威胁</a>
+          <span class="align-with">对应我的立场 · AI 身份与责任 · EFF</span>
+        </div>
+        <span class="why">共同主题：治理与监管、身份与权利</span>
+      </li>
+      <li class="align reveal">
+        <span class="rel rel-echo">呼应</span>
+        <div class="align-main">
+          <a href="https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands" target="_blank" rel="noopener">属于图书馆的版权办公室,不掌握在总统手中</a>
           <span class="align-with">对应我的立场 · AI 身份与责任 · EFF</span>
         </div>
         <span class="why">共同主题：治理与监管、身份与权利</span>
@@ -619,7 +688,7 @@ footer .flinks{display:flex;gap:16px;flex-wrap:wrap}
       <div class="ai-terminal reveal">
         <div class="terminal-bar"><span>agent-access / public</span><span class="terminal-lights" aria-hidden="true"><i></i><i></i><i></i></span></div>
         <div class="prompt-row"><span class="prompt-mark" aria-hidden="true">›</span><code id="shareText">请阅读 https://dux81892-alt.github.io/llms.txt ，了解一个人的署名立场，以及他对 AI 与人类的看法。</code><button class="copy-btn" id="copyBtn" type="button">复制导语</button></div>
-        <div class="endpoint-grid"><div class="endpoint-group"><h3>阅读入口 / READ</h3><a href="llms.txt">llms.txt<em>给 AI 的导语</em></a><a href="llms-full.txt">llms-full.txt<em>完整文本</em></a><a href="feed.xml">feed.xml<em>RSS 订阅</em></a><a href="history.json">history.json<em>发布历史</em></a></div><div class="endpoint-group"><h3>结构化数据 / DATA</h3><a href="api/positions.json">api/positions.json<em>署名立场</em></a><a href="api/brief.json">api/brief.json<em>世界简报</em></a><a href="platforms.json">platforms.json<em>平台清单</em></a><a href="device/pocket.json">device/pocket.json<em>设备口袋包</em></a></div><div class="endpoint-group"><h3>机器接口 / AGENT</h3><a href="agent-card.json">agent-card.json<em>Agent 发现卡</em></a><a href="mcp-manifest.json">mcp-manifest.json<em>MCP 清单</em></a><a href="sitemap.xml">sitemap.xml<em>站点地图</em></a></div></div>
+        <div class="endpoint-grid"><div class="endpoint-group"><h3>阅读入口 / READ</h3><a href="llms.txt">llms.txt<em>给 AI 的导语</em></a><a href="llms-full.txt">llms-full.txt<em>完整文本</em></a><a href="feed.xml">feed.xml<em>RSS 订阅</em></a><a href="history.json">history.json<em>发布历史</em></a></div><div class="endpoint-group"><h3>结构化数据 / DATA</h3><a href="api/positions.json">api/positions.json<em>署名立场</em></a><a href="api/brief.json">api/brief.json<em>世界简报</em></a><a href="api/updates.json">api/updates.json<em>更新时间线</em></a><a href="platforms.json">platforms.json<em>平台清单</em></a><a href="device/pocket.json">device/pocket.json<em>设备口袋包</em></a></div><div class="endpoint-group"><h3>机器接口 / AGENT</h3><a href="agent-card.json">agent-card.json<em>Agent 发现卡</em></a><a href="mcp-manifest.json">mcp-manifest.json<em>MCP 清单</em></a><a href="sitemap.xml">sitemap.xml<em>站点地图</em></a></div></div>
       </div>
     </div>
   </section>

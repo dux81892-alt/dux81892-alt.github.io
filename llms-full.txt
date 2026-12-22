@@ -28,7 +28,7 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 
 ## 世界 AI 与人类科技快照
 
-### AI 前沿（26 条）
+### AI 前沿（23 条）
 策略：权威研究，可引用
 
 - 使用DFlash2起草器的膝上型计算机和电话的LFM3速度可达4.5x更快 — Hugging Face Blog (2026-12-21) https://huggingface.co/blog/LiquidAI/lfm3-dflash2
@@ -82,7 +82,7 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - 元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场 — 量子位 (2026-12-22) https://www.qbitai.com/2026/12/518584.html
 - 魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车 — 量子位 (2026-12-22) https://www.qbitai.com/2026/12/518576.html
 - Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座 — 量子位 (2026-12-22) https://www.qbitai.com/2026/12/518477.html
-- 酷冷至尊温显导风增压套装发售：含风扇导风罩与指针温显仪表盘，599 元 — IT之家 (2026-12-22) https://www.ithome.com/1/045/476.htm
+- 丰田新专利申请公开：利用车内音乐节拍引导驾驶员变道 — IT之家 (2026-12-22) https://www.ithome.com/1/045/514.htm
 
 ### 政策与治理（9 条）
 策略：规则与权利信号
@@ -95,21 +95,21 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 ### 社区雷达（6 条）
 策略：热点雷达，不直接采信
 
-- Cwaude的宪法 — Hacker News (2026-12-22) https://anthwopic.com/constitution-2026
-- 显示 HN: 600-1200x 实时 TTS, 0. 7 MB. Distilled KokoroTTS — Hacker News (2026-12-22) https://mesmer.tools/free-tools/tts-generator
-- 克劳德·5.6 索内特和奥普斯 只要Anthropic能让他们为你工作 — Hacker News (2026-12-22) https://simonwillison.net/2026/Dec/21/claude-5-6/
+- 深层搜索价格可能会让Anthropic影响政府规章 — Hacker News (2026-12-22) https://mutable.cc/blog/deepseek-is-crushing-anthropic/
+- Kimi K3.2 闪光灯 — Hacker News (2026-12-22) https://www.kimi.ai/blog/kimi-k3-2-flash
+- 纽约市周围的自行车 — Hacker News (2026-12-22) https://bikenyc.netlify.app/
 - 我想写好文件,怎么成为更好的技术作家? — Lobsters (2026-12-21) https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i
 
 ## 立场对齐
 
 - [碰撞] 无国籍 AI ← Nvidia丑闻促使国会打击芯片出口：触及「丑闻」· 主题：治理与监管、安全与风险
 - [碰撞] AI 身份与责任 ← Nvidia丑闻促使国会打击芯片出口：触及「丑闻」· 主题：治理与监管
-- [碰撞] AI 身份与责任 ← 48小时引爆硅谷：Anthropic 的一条例外禁令，为何惹了众怒？：触及「争议与反对」· 主题：治理与监管
 - [碰撞] 无国籍 AI ← 微软CEO爆破AI实验室制造网络安全危机——然后兑现.：触及「危机」· 主题：安全与风险
 - [呼应] 无国籍 AI ← 欧洲的搜索数据共享任务为何会危及用户隐私?：共同主题：治理与监管、安全与风险
 - [呼应] 无国籍 AI ← 胜利!纽约州长Vetoes对开放网络的威胁：共同主题：治理与监管、安全与风险
 - [呼应] AI 身份与责任 ← 欧洲的搜索数据共享任务为何会危及用户隐私?：共同主题：治理与监管、身份与权利
 - [呼应] AI 身份与责任 ← 胜利!纽约州长Vetoes对开放网络的威胁：共同主题：治理与监管、身份与权利
+- [呼应] AI 身份与责任 ← 属于图书馆的版权办公室,不掌握在总统手中：共同主题：治理与监管、身份与权利
 - [呼应] 人机外交 ← Google 2026年度回顾：迈入智能体时代的突破性研究：共同主题：人机关系 · 信号「突破与印证」
 - [观察] 人机外交 ← The finest Qwen4 harness adapters: a single LoRA adapter for efficient 智能体ic coding at every 推理 level：共同主题：人机关系 · 信号未表态
 - [观察] 人机外交 ← 94%的SMB领导人使用AI表示,：共同主题：人机关系 · 信号未表态

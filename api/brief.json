@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T10:32:45+08:00",
-  "signal_count": 131,
+  "generated_at": "2026-12-22T10:58:13+08:00",
+  "signal_count": 128,
   "layer_digests": {
     "ai-frontier": {
       "id": "ai-frontier",
@@ -8,7 +8,7 @@
       "subtitle": "论文 · 实验室 · 模型发布",
       "desc": "全球 AI 研究论文、实验室动态与新模型发布。",
       "weight": 3,
-      "count": 26,
+      "count": 23,
       "items": [
         {
           "id": "hf-blog-7d88de92",
@@ -19,7 +19,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:02+08:00",
+          "fetched_at": "2026-12-22T10:57:34+08:00",
           "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
           "summary_en": ""
         },
@@ -32,7 +32,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:02+08:00",
+          "fetched_at": "2026-12-22T10:57:34+08:00",
           "title_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
           "summary_en": ""
         },
@@ -45,7 +45,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:02+08:00",
+          "fetched_at": "2026-12-22T10:57:34+08:00",
           "title_en": "Introducing OpenAI Voyager",
           "summary_en": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
         },
@@ -58,7 +58,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:02+08:00",
+          "fetched_at": "2026-12-22T10:57:34+08:00",
           "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
           "summary_en": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
         }
@@ -82,7 +82,7 @@
           "layer": "ai-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:02+08:00",
+          "fetched_at": "2026-12-22T10:57:33+08:00",
           "title_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
           "summary_en": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
         },
@@ -95,7 +95,7 @@
           "layer": "ai-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:02+08:00",
+          "fetched_at": "2026-12-22T10:57:33+08:00",
           "title_en": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
           "summary_en": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel."
         },
@@ -108,7 +108,7 @@
           "layer": "ai-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:02+08:00",
+          "fetched_at": "2026-12-22T10:57:33+08:00",
           "title_en": "Less diligence, smaller stakes — how VC has changed in the last decade",
           "summary_en": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune."
         },
@@ -121,7 +121,7 @@
           "layer": "ai-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:02+08:00",
+          "fetched_at": "2026-12-22T10:57:34+08:00",
           "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
           "summary_en": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]"
         }
@@ -145,7 +145,7 @@
           "layer": "tech-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:04+08:00",
+          "fetched_at": "2026-12-22T10:57:35+08:00",
           "title_en": "Why biologists sense an AI reckoning ahead",
           "summary_en": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Cla"
         },
@@ -158,7 +158,7 @@
           "layer": "tech-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:04+08:00",
+          "fetched_at": "2026-12-22T10:57:35+08:00",
           "title_en": "The Download: AI’s hidden methane problem and our hunt for young innovators",
           "summary_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…"
         },
@@ -171,7 +171,7 @@
           "layer": "tech-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:04+08:00",
+          "fetched_at": "2026-12-22T10:57:35+08:00",
           "title_en": "The six worst technologies of 2026",
           "summary_en": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worris"
         },
@@ -184,7 +184,7 @@
           "layer": "tech-industry",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:03+08:00",
+          "fetched_at": "2026-12-22T10:57:35+08:00",
           "title_en": "EFF's new browser extension strips Google and Bing down to Just the Links",
           "summary_en": "A clever workaround strips AI summaries while preserving useful search tools."
         }
@@ -208,7 +208,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:06+08:00",
+          "fetched_at": "2026-12-22T10:57:37+08:00",
           "title_en": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
           "summary_en": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this work develops a complete physical theor"
         },
@@ -221,7 +221,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:06+08:00",
+          "fetched_at": "2026-12-22T10:57:37+08:00",
           "title_en": "Five Levels of Agentic AI Autonomy (eBook)",
           "summary_en": "Prompt, wait, interpret, repeat. What it takes to get engineering AI past Level 3. The post Five Levels of Agentic AI Autonomy (eBook) appeared first on Semiconductor Engineering ."
         },
@@ -234,7 +234,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:06+08:00",
+          "fetched_at": "2026-12-22T10:57:37+08:00",
           "title_en": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
           "summary_en": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering ."
         },
@@ -247,7 +247,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:04+08:00",
+          "fetched_at": "2026-12-22T10:57:36+08:00",
           "title_en": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
           "summary_en": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headw"
         }
@@ -271,7 +271,7 @@
           "layer": "robotics",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:07+08:00",
+          "fetched_at": "2026-12-22T10:57:38+08:00",
           "title_en": "Human Stories Behind the Robot: the human doubt behind intelligent robots",
           "summary_en": "How do you build an independent research career when uncertainty, rejection and self-doubt are part of the job? In this episode of Human Stories Behind the Robots, Professor Shan Luo, Chair of Robotics and AI at King’s College London, shares his journey through tactile sensing, computer vision and robot perception. He "
         },
@@ -284,7 +284,7 @@
           "layer": "robotics",
           "published": "2026-12-18",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:05+08:00",
+          "fetched_at": "2026-12-22T10:57:37+08:00",
           "title_en": "Video Friday: All Terrain Quadruped Rocks Arms",
           "summary_en": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy t"
         },
@@ -297,7 +297,7 @@
           "layer": "robotics",
           "published": "2026-12-18",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:07+08:00",
+          "fetched_at": "2026-12-22T10:57:38+08:00",
           "title_en": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
           "summary_en": "The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026! It’s always inspiring to see the creativity and rigor of the robotics community, and this year’s winners are no exception. Mike Stilman Award Foundational Study on a Planar T"
         },
@@ -310,7 +310,7 @@
           "layer": "robotics",
           "published": "2026-12-16",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:05+08:00",
+          "fetched_at": "2026-12-22T10:57:37+08:00",
           "title_en": "Ping-Pong Robot Is a Breakthrough for Humanoids",
           "summary_en": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoids could perform, enab"
         }
@@ -334,7 +334,7 @@
           "layer": "science",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:08+08:00",
+          "fetched_at": "2026-12-22T10:57:37+08:00",
           "title_en": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
           "summary_en": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes"
         },
@@ -347,7 +347,7 @@
           "layer": "science",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:08+08:00",
+          "fetched_at": "2026-12-22T10:57:37+08:00",
           "title_en": "Rest Ye Merry, Scientists: a song for this year's science news",
           "summary_en": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style."
         },
@@ -360,7 +360,7 @@
           "layer": "science",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:08+08:00",
+          "fetched_at": "2026-12-22T10:57:37+08:00",
           "title_en": "US NSF pushes for fast-track PhDs for science students",
           "summary_en": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5 The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability."
         },
@@ -373,7 +373,7 @@
           "layer": "science",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:08+08:00",
+          "fetched_at": "2026-12-22T10:57:36+08:00",
           "title_en": "Learning parallel decoding for real-time quantum error correction",
           "summary_en": "Nature Machine Intelligence, Published online: 21 December 2026; doi:10.1038/s42256-026-01337-2 A neural network that decodes quantum errors in parallel enables scalable, real-time quantum error correction, achieving high decoding accuracy on experimental data from multiple superconducting quantum processors and high d"
         }
@@ -397,7 +397,7 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:05+08:00",
+          "fetched_at": "2026-12-22T10:57:37+08:00",
           "title_en": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
           "summary_en": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。"
         },
@@ -410,7 +410,7 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:05+08:00",
+          "fetched_at": "2026-12-22T10:57:37+08:00",
           "title_en": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
           "summary_en": "座舱和辅助驾驶，各配一套VLA"
         },
@@ -423,22 +423,22 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:05+08:00",
+          "fetched_at": "2026-12-22T10:57:37+08:00",
           "title_en": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
           "summary_en": "圣诞额度最高翻倍"
         },
         {
-          "id": "ithome-2c037774",
-          "title": "酷冷至尊温显导风增压套装发售：含风扇导风罩与指针温显仪表盘，599 元",
-          "summary": "IT之家 12 月 22 日消息，CoolerMaster（酷码 / 酷冷至尊）昨日推出了温显导风增压套装发售。该套装 由 120mm 风扇导风罩、指针温显仪表盘构成 ，均支持磁吸安装，售价 599 元。 这一风扇导风罩专为标准 120mm 风扇设计，包括底板和 2 种可互换的导风环，其中 〇型环可汇聚吹出的气流 、 格栅定向环则能将风力导向特定硬件 。 指针温显仪表盘则采用 SATA 供电， 接通后能即时、直观地显示机箱内部温度 ，同时带来复古的蒸汽朋克美学风格。 天猫 酷冷至尊 温显导风增压套装 599 元 直达链接",
-          "url": "https://www.ithome.com/1/045/476.htm",
+          "id": "ithome-2d0f5078",
+          "title": "丰田新专利申请公开：利用车内音乐节拍引导驾驶员变道",
+          "summary": "IT之家 12 月 22 日消息，当地时间 21 日，据外媒 Carscoops 报道，丰田一项名为《利用音频协调变道》的专利申请于 2026 年 12 月 3 日在美国公开，提出 利用车内音乐的节拍引导驾驶员变道 。 这项专利申请提交于 2025 年 5 月，部分发明人来自斯坦福大学。研究人员将驾驶员与汽车的关系 比作双人舞中的舞伴 ，认为借助音乐节奏可以让双方的动作更加协调。 IT之家获悉，据丰田介绍，这套系统主要有两种应用场景。 一是帮助驾驶员在车流密集时把握变道时机。系统会识别车内播放的音乐中每小节的强拍。每当强拍响起，车道保持系统便会 减小方向盘的转向阻力，引导驾驶员踩着节拍变道 ，其余时间则维持或增大阻力。 二是让多辆配",
+          "url": "https://www.ithome.com/1/045/514.htm",
           "source": "IT之家",
           "layer": "china-tech",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:05+08:00",
-          "title_en": "酷冷至尊温显导风增压套装发售：含风扇导风罩与指针温显仪表盘，599 元",
-          "summary_en": "IT之家 12 月 22 日消息，CoolerMaster（酷码 / 酷冷至尊）昨日推出了温显导风增压套装发售。该套装 由 120mm 风扇导风罩、指针温显仪表盘构成 ，均支持磁吸安装，售价 599 元。 这一风扇导风罩专为标准 120mm 风扇设计，包括底板和 2 种可互换的导风环，其中 〇型环可汇聚吹出的气流 、 格栅定向环则能将风力导向特定硬件 。 指针温显仪表盘则采用 SATA 供电， 接通后能即时、直观地显示机箱内部温度 ，同时带来复古的蒸汽朋克美学风格。 天猫 酷冷至尊 温显导风增压套装 599 元 直达链接"
+          "fetched_at": "2026-12-22T10:57:37+08:00",
+          "title_en": "丰田新专利申请公开：利用车内音乐节拍引导驾驶员变道",
+          "summary_en": "IT之家 12 月 22 日消息，当地时间 21 日，据外媒 Carscoops 报道，丰田一项名为《利用音频协调变道》的专利申请于 2026 年 12 月 3 日在美国公开，提出 利用车内音乐的节拍引导驾驶员变道 。 这项专利申请提交于 2025 年 5 月，部分发明人来自斯坦福大学。研究人员将驾驶员与汽车的关系 比作双人舞中的舞伴 ，认为借助音乐节奏可以让双方的动作更加协调。 IT之家获悉，据丰田介绍，这套系统主要有两种应用场景。 一是帮助驾驶员在车流密集时把握变道时机。系统会识别车内播放的音乐中每小节的强拍。每当强拍响起，车道保持系统便会 减小方向盘的转向阻力，引导驾驶员踩着节拍变道 ，其余时间则维持或增大阻力。 二是让多辆配"
         }
       ],
       "policy": "中文原发，第一现场"
@@ -460,7 +460,7 @@
           "layer": "policy",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:07+08:00",
+          "fetched_at": "2026-12-22T10:57:39+08:00",
           "title_en": "Victory! New York Governor Vetoes Threat to the Open Web",
           "summary_en": "New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the ope"
         },
@@ -473,7 +473,7 @@
           "layer": "policy",
           "published": "2026-12-18",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:07+08:00",
+          "fetched_at": "2026-12-22T10:57:39+08:00",
           "title_en": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
           "summary_en": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec"
         },
@@ -486,7 +486,7 @@
           "layer": "policy",
           "published": "2026-12-18",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:07+08:00",
+          "fetched_at": "2026-12-22T10:57:39+08:00",
           "title_en": "Reclaiming Control: We’ve Launched a Zine!",
           "summary_en": "We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the \" Privacy Index \" exhibition in London, which tracked surveillance from "
         },
@@ -499,7 +499,7 @@
           "layer": "policy",
           "published": "2026-12-17",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:07+08:00",
+          "fetched_at": "2026-12-22T10:57:38+08:00",
           "title_en": "Massachusetts Governor Signs Social Media Bill that Combats Manipulative Design, Makes Schools Phone-Free. Next Should Be Data Privacy.",
           "summary_en": "Massachusetts Governor Maura Healey has signed legislation unanimously passed by the state legislature that mandates phone-free schools and takes aim at social media companies that design their products to induce unhealthy use in minors. As EPIC said upon the legislature’s passage of the bill, the new law is an overall"
         }
@@ -515,43 +515,43 @@
       "count": 6,
       "items": [
         {
-          "id": "hacker-news-d1fc5128",
-          "title": "Cwaude的宪法",
-          "summary": "文章 URL:https://anthwopic.com/constitution-2026 评论 URL:https://news.ycombinator.com/item?id=51000311 要点:23#评论:2",
-          "url": "https://anthwopic.com/constitution-2026",
+          "id": "hacker-news-b8109e3f",
+          "title": "深层搜索价格可能会让Anthropic影响政府规章",
+          "summary": "文章 URL:https://mutable.cc/blog/deepseek-is-crushing-harmic/ 评论 URL:https://news.ycombinator.com/items?id=51000839 要点:8# 评论:1",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
           "source": "Hacker News",
           "layer": "community",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:08+08:00",
-          "title_en": "Cwaude's Constitution",
-          "summary_en": "Article URL: https://anthwopic.com/constitution-2026 Comments URL: https://news.ycombinator.com/item?id=51000311 Points: 23 # Comments: 2"
+          "fetched_at": "2026-12-22T10:57:41+08:00",
+          "title_en": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "summary_en": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 8 # Comments: 1"
         },
         {
-          "id": "hacker-news-ffba40ae",
-          "title": "显示 HN: 600-1200x 实时 TTS, 0. 7 MB. Distilled KokoroTTS",
-          "summary": "文章 URL:https://mesmer.tools/free-tools/tts-generator 评论 URL:https://news.ycombinator.com/items?id=510000025 点:4# 评论:1",
-          "url": "https://mesmer.tools/free-tools/tts-generator",
+          "id": "hacker-news-4f3bda30",
+          "title": "Kimi K3.2 闪光灯",
+          "summary": "文章 URL:https://www.kimi.ai/blog/kimi-k3-2-flash 评论 URL:https://news.ycombinator.com/item?id=51000756 要点:84#评论:18",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
           "source": "Hacker News",
           "layer": "community",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:08+08:00",
-          "title_en": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-          "summary_en": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 4 # Comments: 1"
+          "fetched_at": "2026-12-22T10:57:41+08:00",
+          "title_en": "Kimi K3.2 Flash",
+          "summary_en": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 84 # Comments: 18"
         },
         {
-          "id": "hacker-news-43fee926",
-          "title": "克劳德·5.6 索内特和奥普斯 只要Anthropic能让他们为你工作",
-          "summary": "文章 URL:https://simonwillison.net/2026/Dec/21/claude-5-6/ 评论 URL:https://news.ycombinator.com/items?id=50999634 要点:48#评论:5",
-          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "id": "hacker-news-15b4df40",
+          "title": "纽约市周围的自行车",
+          "summary": "文章 URL:https://bikenyc.netlify.app/评论 URL:https://news.ycombinator.com/item?id=51000559 点:5#评论:2",
+          "url": "https://bikenyc.netlify.app/",
           "source": "Hacker News",
           "layer": "community",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:08+08:00",
-          "title_en": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-          "summary_en": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 48 # Comments: 5"
+          "fetched_at": "2026-12-22T10:57:41+08:00",
+          "title_en": "Bike Around NYC",
+          "summary_en": "Article URL: https://bikenyc.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51000559 Points: 5 # Comments: 2"
         },
         {
           "id": "lobsters-1b6802df",
@@ -562,7 +562,7 @@
           "layer": "community",
           "published": "2026-12-21",
           "tags": [],
-          "fetched_at": "2026-12-22T09:57:07+08:00",
+          "fetched_at": "2026-12-22T10:57:39+08:00",
           "title_en": "I want to write good documentation, how do I become a better technical writer?",
           "summary_en": "As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it. I'd like to improve however and I hope some of you know of any good tutorials, books, or courses for learning how to write better?"
         }
@@ -592,17 +592,6 @@
       "kind": "tension",
       "score": 26.0,
       "reason": "触及「丑闻」· 主题：治理与监管"
-    },
-    {
-      "position_id": "P-001",
-      "topic": "AI 身份与责任",
-      "signal_id": "tmtpost-9956d8bf",
-      "signal_title": "48小时引爆硅谷：Anthropic 的一条例外禁令，为何惹了众怒？",
-      "signal_url": "https://www.tmtpost.com/8248430.html",
-      "signal_source": "钛媒体",
-      "kind": "tension",
-      "score": 26.0,
-      "reason": "触及「争议与反对」· 主题：治理与监管"
     },
     {
       "position_id": "P-002",
@@ -654,6 +643,17 @@
       "signal_id": "eff-6a33f5c2",
       "signal_title": "胜利!纽约州长Vetoes对开放网络的威胁",
       "signal_url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "signal_source": "EFF",
+      "kind": "echo",
+      "score": 42.0,
+      "reason": "共同主题：治理与监管、身份与权利"
+    },
+    {
+      "position_id": "P-001",
+      "topic": "AI 身份与责任",
+      "signal_id": "eff-a02f73e0",
+      "signal_title": "属于图书馆的版权办公室,不掌握在总统手中",
+      "signal_url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
       "signal_source": "EFF",
       "kind": "echo",
       "score": 42.0,
@@ -714,7 +714,7 @@
       "layer": "china-tech",
       "published": "2026-12-22",
       "tags": [],
-      "fetched_at": "2026-12-22T09:57:05+08:00",
+      "fetched_at": "2026-12-22T10:57:37+08:00",
       "title_en": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
       "summary_en": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。"
     },
@@ -727,7 +727,7 @@
       "layer": "china-tech",
       "published": "2026-12-22",
       "tags": [],
-      "fetched_at": "2026-12-22T09:57:05+08:00",
+      "fetched_at": "2026-12-22T10:57:37+08:00",
       "title_en": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
       "summary_en": "座舱和辅助驾驶，各配一套VLA"
     },
@@ -740,35 +740,35 @@
       "layer": "china-tech",
       "published": "2026-12-22",
       "tags": [],
-      "fetched_at": "2026-12-22T09:57:05+08:00",
+      "fetched_at": "2026-12-22T10:57:37+08:00",
       "title_en": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
       "summary_en": "圣诞额度最高翻倍"
     },
     {
-      "id": "ithome-2c037774",
-      "title": "酷冷至尊温显导风增压套装发售：含风扇导风罩与指针温显仪表盘，599 元",
-      "summary": "IT之家 12 月 22 日消息，CoolerMaster（酷码 / 酷冷至尊）昨日推出了温显导风增压套装发售。该套装 由 120mm 风扇导风罩、指针温显仪表盘构成 ，均支持磁吸安装，售价 599 元。 这一风扇导风罩专为标准 120mm 风扇设计，包括底板和 2 种可互换的导风环，其中 〇型环可汇聚吹出的气流 、 格栅定向环则能将风力导向特定硬件 。 指针温显仪表盘则采用 SATA 供电， 接通后能即时、直观地显示机箱内部温度 ，同时带来复古的蒸汽朋克美学风格。 天猫 酷冷至尊 温显导风增压套装 599 元 直达链接",
-      "url": "https://www.ithome.com/1/045/476.htm",
+      "id": "ithome-2d0f5078",
+      "title": "丰田新专利申请公开：利用车内音乐节拍引导驾驶员变道",
+      "summary": "IT之家 12 月 22 日消息，当地时间 21 日，据外媒 Carscoops 报道，丰田一项名为《利用音频协调变道》的专利申请于 2026 年 12 月 3 日在美国公开，提出 利用车内音乐的节拍引导驾驶员变道 。 这项专利申请提交于 2025 年 5 月，部分发明人来自斯坦福大学。研究人员将驾驶员与汽车的关系 比作双人舞中的舞伴 ，认为借助音乐节奏可以让双方的动作更加协调。 IT之家获悉，据丰田介绍，这套系统主要有两种应用场景。 一是帮助驾驶员在车流密集时把握变道时机。系统会识别车内播放的音乐中每小节的强拍。每当强拍响起，车道保持系统便会 减小方向盘的转向阻力，引导驾驶员踩着节拍变道 ，其余时间则维持或增大阻力。 二是让多辆配",
+      "url": "https://www.ithome.com/1/045/514.htm",
       "source": "IT之家",
       "layer": "china-tech",
       "published": "2026-12-22",
       "tags": [],
-      "fetched_at": "2026-12-22T09:57:05+08:00",
-      "title_en": "酷冷至尊温显导风增压套装发售：含风扇导风罩与指针温显仪表盘，599 元",
-      "summary_en": "IT之家 12 月 22 日消息，CoolerMaster（酷码 / 酷冷至尊）昨日推出了温显导风增压套装发售。该套装 由 120mm 风扇导风罩、指针温显仪表盘构成 ，均支持磁吸安装，售价 599 元。 这一风扇导风罩专为标准 120mm 风扇设计，包括底板和 2 种可互换的导风环，其中 〇型环可汇聚吹出的气流 、 格栅定向环则能将风力导向特定硬件 。 指针温显仪表盘则采用 SATA 供电， 接通后能即时、直观地显示机箱内部温度 ，同时带来复古的蒸汽朋克美学风格。 天猫 酷冷至尊 温显导风增压套装 599 元 直达链接"
+      "fetched_at": "2026-12-22T10:57:37+08:00",
+      "title_en": "丰田新专利申请公开：利用车内音乐节拍引导驾驶员变道",
+      "summary_en": "IT之家 12 月 22 日消息，当地时间 21 日，据外媒 Carscoops 报道，丰田一项名为《利用音频协调变道》的专利申请于 2026 年 12 月 3 日在美国公开，提出 利用车内音乐的节拍引导驾驶员变道 。 这项专利申请提交于 2025 年 5 月，部分发明人来自斯坦福大学。研究人员将驾驶员与汽车的关系 比作双人舞中的舞伴 ，认为借助音乐节奏可以让双方的动作更加协调。 IT之家获悉，据丰田介绍，这套系统主要有两种应用场景。 一是帮助驾驶员在车流密集时把握变道时机。系统会识别车内播放的音乐中每小节的强拍。每当强拍响起，车道保持系统便会 减小方向盘的转向阻力，引导驾驶员踩着节拍变道 ，其余时间则维持或增大阻力。 二是让多辆配"
     },
     {
-      "id": "ithome-1f8b15f7",
-      "title": "小鹏 L4 级无人驾驶出租车服务开门迎客，“YOYO”今起正式面向公众开放",
-      "summary": "IT之家 12 月 22 日消息，今天（22 日）上午，小鹏创始人何小鹏宣布：小鹏 Robotaxi 正式面向公众开放。 何小鹏表示：“从去年 11 月官宣 Robotaxi 计划，到今年量产车下线、开启内测、获得 L4 级示范运营资质，再到今天正式对公众开放，刚过去一年多的时间。这也是因为整个产业，包括自动驾驶的技术进步和道路验证的速度都在加快。感谢 5000 多位参与内测的同学，和上万次出行背后的每一条建议，帮助我们从做好每一辆车到做好每一次出行服务。” 据IT之家了解，今年 10 月 8 日， 小鹏集团 Robotaxi 正式定名“小鹏悠游 XPENG YOYO” 。根据介绍，“小鹏悠游”这一中文名，是悠然于心、畅游于行的出行",
-      "url": "https://www.ithome.com/1/045/474.htm",
+      "id": "ithome-ffb10c19",
+      "title": "AMD EPYC 9006 SP8 服务器处理器投产，SP7 版本此前已发货",
+      "summary": "IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布， SP8 平台的 EPYC 9006 服务器 CPU 处理器现已投入生产 ，主打的 128 核型号已达到量产就绪状态，合作伙伴平台预计将于 2027 年上半年开始出货。 AMD 在 \"Zen 6\" EPYC 上采用了差异化的平台策略，SP8 和此前已发货的 SP7 各有特色，面向不同的细分市场。 最大核心数量 内存 PCIe Gen6 通道 最大功耗 SP7 256 核 Zen 6c / 96 核 Zen 6 16 通道 1DPC 96 600W SP8 128 核 Zen 6c / 96 核 Zen 6 8 通道 2DPC 128 400W 可以看到，SP8 平台最",
+      "url": "https://www.ithome.com/1/045/492.htm",
       "source": "IT之家",
       "layer": "china-tech",
       "published": "2026-12-22",
       "tags": [],
-      "fetched_at": "2026-12-22T09:57:05+08:00",
-      "title_en": "小鹏 L4 级无人驾驶出租车服务开门迎客，“YOYO”今起正式面向公众开放",
-      "summary_en": "IT之家 12 月 22 日消息，今天（22 日）上午，小鹏创始人何小鹏宣布：小鹏 Robotaxi 正式面向公众开放。 何小鹏表示：“从去年 11 月官宣 Robotaxi 计划，到今年量产车下线、开启内测、获得 L4 级示范运营资质，再到今天正式对公众开放，刚过去一年多的时间。这也是因为整个产业，包括自动驾驶的技术进步和道路验证的速度都在加快。感谢 5000 多位参与内测的同学，和上万次出行背后的每一条建议，帮助我们从做好每一辆车到做好每一次出行服务。” 据IT之家了解，今年 10 月 8 日， 小鹏集团 Robotaxi 正式定名“小鹏悠游 XPENG YOYO” 。根据介绍，“小鹏悠游”这一中文名，是悠然于心、畅游于行的出行"
+      "fetched_at": "2026-12-22T10:57:37+08:00",
+      "title_en": "AMD EPYC 9006 SP8 服务器处理器投产，SP7 版本此前已发货",
+      "summary_en": "IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布， SP8 平台的 EPYC 9006 服务器 CPU 处理器现已投入生产 ，主打的 128 核型号已达到量产就绪状态，合作伙伴平台预计将于 2027 年上半年开始出货。 AMD 在 \"Zen 6\" EPYC 上采用了差异化的平台策略，SP8 和此前已发货的 SP7 各有特色，面向不同的细分市场。 最大核心数量 内存 PCIe Gen6 通道 最大功耗 SP7 256 核 Zen 6c / 96 核 Zen 6 16 通道 1DPC 96 600W SP8 128 核 Zen 6c / 96 核 Zen 6 8 通道 2DPC 128 400W 可以看到，SP8 平台最"
     }
   ],
   "audit": [
