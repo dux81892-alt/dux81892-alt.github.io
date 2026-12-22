@@ -1,7 +1,7 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-22T20:12:44+08:00",
-  "total": 906,
+  "generated_at": "2026-12-22T20:43:48+08:00",
+  "total": 934,
   "days": [
     {
       "date": "2026-12-23",
@@ -65,7 +65,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 529,
+      "count": 557,
       "items": [
         {
           "id": "aws-ml-da2efb5e",
@@ -896,6 +896,15 @@
           "summary": "浙江宣传：“人工智能+”不是简单叠加 凤凰网"
         },
         {
+          "id": "gnews-zh-ai-99445490",
+          "title": "清华大学（统计系）—光启技术物理人工智能联合研究中心成立 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5ZEZ2SHVvOGowRHFnSDN4VHlfajNVTnNnaXZXdHg0UmlzTGQwcTRiQktmSDh4VFlLQk1DUTE3S2MtSVpIX2ZSOE14MV92MTJVNTVod3M2OFdoLWRxcUh1S0pOcUw5bHc4eGNKdnR1ZzN4djIyVFVpVXpvUlhjdw?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "清华大学（统计系）—光启技术物理人工智能联合研究中心成立 新浪网"
+        },
+        {
           "id": "gnews-zh-ai-89457515",
           "title": "美国商务部将禁止中国公司远程接触人工智能算力，外交部回应 - 凤凰网",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01Q0pSZDl4Vk54ekZYY2NndGVZQ0tUNk9qYW1ULXZhWXJHbUQxYVA2b3BQcGtFMm1EVm8wWjlQM2ZZUlNLckdRZUZQQ1c?oc=5",
@@ -930,6 +939,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "考拉悠然申恒涛：世界模型是下一波 AI 浪潮，真正的核心是模拟器 | GAIR 2026 雷峰网"
+        },
+        {
+          "id": "gnews-zh-ai-bf63d287",
+          "title": "钉钉创始人陈航再创业，成立“水簇分子”瞄准AI领域 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWkYyUEN4Um9wTHk1NjNvbTRSVW1mN2F6ZlB0d1czRDkyRjJYUkpHOGw5ZG1qS3ZOUHpLWk9PZlZidGdmaWdjeDhFaEJ5Q2pXaG5CdDhLV2VvaEc5d0dZam14Z1ZJQmFjTnBiOE9DYl93N3ozcHo1ZHA5OVl2WFkwRVdR?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "钉钉创始人陈航再创业，成立“水簇分子”瞄准AI领域 新浪网"
         },
         {
           "id": "gnews-zh-ai-1f076020",
@@ -1238,6 +1256,15 @@
           "summary": "这是我开发MARK的第四个月,我的SAT解析器,与ChatGPT,DS和GIN一起开发。 今天,我有一个想法,那就是从不同的角度来处理多诺时间的问题。 我们研究了数学,写了实验代码, 并做了初步测试。我上传了工作代码,请Astra输入"
         },
         {
+          "id": "hacker-news-5569a1cd",
+          "title": "Bosch 发射官方热泵 API 供本地和远程访问",
+          "url": "https://developer.bosch-homecomfortgroup.com/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://developer.bosch-homecomfortgroup.com/ 评论 URL:https://news.ycombinator.com/item?id=51005557 要点:4# 评论:0"
+        },
+        {
           "id": "hacker-news-4f3bda30",
           "title": "Kimi K3.2 闪光灯",
           "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
@@ -1292,6 +1319,15 @@
           "summary": "文章 URL:https://xlii.space/eng/litle-gift-inboxctl/ 评论 URL:https://news.ycombinator.com/item?id=51004507 点:20# 评论:11"
         },
         {
+          "id": "hacker-news-4b65ff4a",
+          "title": "当 AI 写入所有代码时, 软件架构仍然重要",
+          "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-writs-all-the-code 注释 URL:https://news.ycombinator.com/item?id=51004292 要点:14#评论:13"
+        },
+        {
           "id": "hacker-news-142cd786",
           "title": "我要取消我的Anthropic Max订阅",
           "url": "https://news.ycombinator.com/item?id=51002983",
@@ -1299,6 +1335,15 @@
           "layer": "community",
           "published": "2026-12-22",
           "summary": "鉴于Anthropic最近对数学、研究、生物学和安全的限制,我已经决定不再能为它的收入捐款。评论 URL: https://news.ycombinator.com/roble?id=51002983 评论 点:85#评论 14"
+        },
+        {
+          "id": "hacker-news-b15b079c",
+          "title": "手建语言模型",
+          "url": "https://www.vals.ai/research/hand-built-language-model",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://www.vals.ai/research/ hand-build-language-model 评论 URL:https://news.ycombinator.com/item?id=51005287 要点:10#评论:1"
         },
         {
           "id": "hacker-news-ffba40ae",
@@ -1787,6 +1832,15 @@
           "summary": "苹果去年推出的“斜挎挂绳”可安装在特定的 Apple 手机壳上，官方定价 479 元，今年已降至 449 元。 今日京东自营“港版行貨”叠加进口税后，实付 184.4~206.2 元即可入手： 京东 Apple 斜挎挂绳 杏啡色 港版行貨 税后 184.4 元 直达链接 京东 Apple 斜挎挂绳 绿色 港版行貨 税后 184.4 元 直达链接 京东 Apple 斜挎挂绳 浅蓝色 港版行貨 税后 206.2 元 直达链接 京东 Apple 斜挎挂绳 橙色 港版行貨 税后 206.2 元 直达链接 京东 Apple 斜挎挂绳 浅灰色 港版行貨 税后 206.2 元 直达链接 京东 Apple 斜挎挂绳 黑色 港版行貨 税后 206.2"
         },
         {
+          "id": "ithome-ea0fac19",
+          "title": "60 岁以上老人来电优先转人工：拼多多宣布升级客服热线、持续推进平台适老化改造",
+          "url": "https://www.ithome.com/1/045/933.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，据新华社报道，拼多多宣布平台客服热线针对老年用户升级服务：年满 60 周岁、在拼多多 App 完成实名认证且账号信用正常的老年用户， 拨打平台客服电话后，系统将自动识别身份，简化语音导航，优先转接人工 。 拼多多此前已上线“长辈版”，官方表示，此次升级把人工客服入口做到了最浅：老年用户点击客服页面，即可看到人工客服电话，无需层层翻找； 拨通电话后，简化语音导航，优先接入人工客服；在线客服端同样遵循“浅入口”的逻辑，两步即可达人工客服入口 ；考虑到部分老年人打字不便，不管是求助在线客服、沟通商家客服，还是申请售后，平台都支持在聊天场景下的语音转文字输入，降低了表达和操作门槛。 此外，拼多多还预热平台将"
+        },
+        {
           "id": "ithome-e5ef3945",
           "title": "79 元七彩虹推出 iGame 灵印 S101 单 USB-C 100W 充电头：支持小米百瓦 MiPPS / PD 3.2 AVS 协议",
           "url": "https://www.ithome.com/1/045/684.htm",
@@ -1866,6 +1920,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "IT之家 12 月 22 日消息，《GTA 6》发售至今已有一个多月，但绝大多数玩家似乎并不急于推进剧情， 目前仍有近 90% 的玩家尚未完成主线故事。 从游戏成就和奖杯的解锁数据来看，无论是在 PlayStation 还是 Xbox 平台，都只有约 11% 的玩家解锁了完成主线剧情后才能获得的成就或奖杯。这意味着，大量玩家可能仍在罪恶都市四处闲逛，寻找属于自己的乐趣。 IT之家注意到，根据 PSNProfiles 的统计数据， 《GTA 6》在 PS5 平台的主线通关率为 11%，而 TrueAchievements 的数据显示，Xbox Series X/S 平台的通关率略高，为 11.77%。 至于通关《GTA 6》究竟需要多"
+        },
+        {
+          "id": "ithome-ea756217",
+          "title": "《魔兽世界》国服通报 2026 年私服打击情况：涉案总额超千万元、抓获犯罪嫌疑人 40 名",
+          "url": "https://www.ithome.com/1/045/931.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，《魔兽世界》国服运营团队今天（12 月 22 日）发文称，自 2026 年 1 月以来，国服运营团队联合多地警方，持续严厉打击非法搭建、运营及推广《魔兽世界》私服的行为。 截至目前， 共侦办私服案件 11 起；抓获犯罪嫌疑人 40 名；涉及 30 款私服及 2 个私服发布网站，涉案总金额超过 1287 万元人民币 。 官方同时随附一系列案例，IT之家整理如下： 2026 年 1 月，警方抓获“风暴魔兽”私服运营商郭某、技术人员周某、推广人员杨某等 3 人。经查，郭某伙同周某非法搭建并运营《魔兽世界》私服，并招募游戏主播进行推广牟利， 涉案金额超过 10 万元人民币 。 2026 年 1 月，警方抓获"
         },
         {
           "id": "ithome-a605299e",
@@ -2075,6 +2138,15 @@
           "summary": "IT之家 12 月 22 日消息，微星官方今日宣布，旗下首款 27 英寸喷墨打印（IJP）OLED 显示器 ——PRO MAX OLED 271UPJW12 正式开售，首发价 4999 元（京东自营需要叠加国补）。 京东 微星（MSI）PRO MAX OLED 271UPJW12 27 英寸 4K 120Hz IJP 印刷 OLED 显示器 4998.9 元 直达链接 该产品最早于今年 7 月发布，面板由 TCL 华星供应。在此之前已经有部分第三方店铺上架该显示器，价格同样为 4999 元，且无需国补。 其面板采用 RGB 条纹子像素排列，分辨率 3840×2160，刷新率 120Hz，像素密度约 163 至 164 PPI。 与部"
         },
         {
+          "id": "ithome-64ed5f00",
+          "title": "微软 Win11 工具集 PowerToys 更新 0.103.3551 版：性能监视器全面改版，文件搜索大幅改进",
+          "url": "https://www.ithome.com/1/045/932.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，据外媒 neowin 报道，微软官方为 Win11 系统开发的工具集 PowerToys 现已更新 0.103.3551 版本，带来大量 Bug 修复、性能提升和体验更新。 IT之家从原报道获悉， 本次更新将命令面板的性能监视器进行重新设计 ，所有性能指标均更新了卡片设计，搭配更详细的历史曲线图。 本次更新还让文件搜索功能迎来大幅改进，搜索结果将按照 Windows 索引、PowerToys 和 Windows 设置等来源分类显示。用户点击系统托盘中的命令面板图标后，将弹出一个精简版浮窗，内含支持完全自定义的快捷操作按钮。 此外，本次更新提升了 PowerToys 的运行速度，减少卡死和崩溃现象。高"
+        },
+        {
           "id": "ithome-4ed85e22",
           "title": "手游《三国志：王道天下》开启预下载：PC / 安卓 / iOS / 鸿蒙四端同步互通、12 月 24 日公测",
           "url": "https://www.ithome.com/1/045/812.htm",
@@ -2120,6 +2192,15 @@
           "summary": "IT之家 12 月 22 日消息，欧洲央行（ECB）监管委员会成员安妮莉 · 图奥米宁近日表示，今年针对欧洲金融机构的网络攻击翻了一番，强大的 AI 工具使黑客能发动数量更高、速度更快的网络攻击。 这名官员表示，Anthropic 旗下 Claude Mythos 模型对黑客来说是“改变游戏规则”的工具。各大银行必须快速修复漏洞，普通民众也得采取预防措施。 她说道：“正如一些政府部门已经给出的建议那样， 民众应在家中储备少量应急现金 ， 以便银行服务中断时仍能正常付款 。” 图奥米宁表示，尽管民众无需担心自己的钱会凭空消失，但必须为更频繁的服务延迟和中断做好准备。今年，各大银行向欧洲央行报告了 90 起网络安全事件，相比 2025 "
         },
         {
+          "id": "ithome-615611f7",
+          "title": "消息称京东注资追觅“经中间人牵线”，投资金额约 20 亿元",
+          "url": "https://www.ithome.com/1/045/930.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，今天京东集团发布声明称， 决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性 。 据蓝鲸新闻报道，此次注资并非追觅方面直接接触京东集团，而是经中间人牵线，直接对接刘强东本人；这笔投资大约在半个月前就已敲定。至于具体投资金额，该 媒体援引知情人士称“大概约为 20 亿元” 。 IT之家获悉，追觅主营业务市场主要在海外。追觅称，其海外收入占比近 80%，截至今年 7 月，追觅扫地机器人、洗地机、吸尘器三大智能清洁品类全球累计出货量突破 4000 万台。截至今年 8 月，追觅洗地机全球累计出货量突破 1000 万台，在近 20 个国家取得市场份额第一。"
+        },
+        {
           "id": "ithome-1656f64c",
           "title": "消息称追觅至少从上月起就在接触京东，后者“以折扣价回收追觅国内库存”",
           "url": "https://www.ithome.com/1/045/866.htm",
@@ -2154,6 +2235,24 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "IT之家 12 月 22 日消息，据“超角度”报道，有网友透露，追觅科技创始人兼 CEO 俞浩于前天下午现身北京机场，现场画面显示其独自一人出行，身边未见随行人员。 IT之家注意到，此次现身正值追觅战略调整的敏感时期，今天有消息称 追觅正在与京东接洽融资事项，不过当前“京东仍在谨慎考虑” 。 目前，俞浩的社交媒体账号已长时间停更。其微博、抖音的最后一次更新停留在 2026 年 6 月 1 日，小红书自 8 月 5 日之后也未再更新。 另据鞭牛士报道，前不久俞浩还在公司内部群聊中喊话，内容为“干活了！大家加油！”"
+        },
+        {
+          "id": "ithome-4f4f43e4",
+          "title": "美国“超级智能”工作组梳理四类 SI 风险：涉及儿童保护、金融犯罪和网络攻击，要求联邦机构加强执法",
+          "url": "https://www.ithome.com/1/045/935.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，当地时间 12 月 22 日，美国白宫发布了一份备忘录，梳理了现有联邦法律法规在“超级智能”（Super Intelligence）时代的适用范围，明确要求联邦机构利用现有法律权限，加强对人工智能相关风险的监管和执法，以保护美国及民众的合法权益。 据美联社报道，这份备忘录共 19 页，由美国联邦贸易委员会（FTC）主席安德鲁・弗格森牵头撰写（IT之家注：弗格森同时担任白宫 SI 工作组副主席），司法部等多个联邦机构参与了相关工作。 备忘录指出，现有联邦法律法规已经为应对多种人工智能相关风险提供了法律依据，涵盖个人权利保护、人身安全以及人工智能模型和相关应用可能造成的损害。文件要求各联邦机构将现有法律"
+        },
+        {
+          "id": "ithome-7b3bc244",
+          "title": "腾讯《王者荣耀》安全团队协助警方成功抓获知名“miss”外挂售卖团伙",
+          "url": "https://www.ithome.com/1/045/936.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，腾讯《王者荣耀》官方今日宣布，在《王者荣耀》安全团队的协助下，高坪公安分局网安大队成功抓获一外挂销售团伙。 据介绍， 该团伙通过境外渠道取得“miss”外挂一级代理权 ，形成完整且隐蔽的长线销售黑链， 成为外挂圈内知名售卖团伙 。游戏官方表示，仍在密切关注案件进展，将顺藤摸瓜、持续打击销售链上的涉案团伙和合作组织。 IT之家从《王者荣耀》官方了解到，近期游戏还针对盗号、黑灰产和外挂行为开展了一次集中打击，先对有疑似作弊或被盗风险的账号进行“安全冻结”。其中， 7 天及以内的安全限制属于临时冻结 ，而并非封号，游戏官方会在冻结期间开展细致复核，尽快解冻无风险账号、封禁违规账号。 相关阅读： 《 腾讯〈"
         },
         {
           "id": "ithome-5f391391",
@@ -2498,6 +2597,15 @@
           "summary": "访问佛罗里达奥兰多国际机场的游客可以通过Artemis II号宇航员在“月亮欢乐”中的眼睛体验月球,这是美国航天局的一个新摄影展,展出由机组人员和宇航员挑选的图像。伴随着他们个人的反思。 美国航天局宇航员Reid Wiseman、Victor Glover和Christina Koch,"
         },
         {
+          "id": "nature-e7f538f2",
+          "title": "修复脊椎动物进化的洞",
+          "url": "https://www.nature.com/articles/d41586-026-04097-6",
+          "source": "Nature",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "自然,在线发布:2026年12月22日; doi:10.1038/d41586-026-04097-6 脊椎垂体腺分泌激素并影响面部发育.化石数据揭示了这种图案化角色是如何演化的,以给早期的下颚鱼以面部."
+        },
+        {
           "id": "nature-5e87205f",
           "title": "工作满意度趋势需要仔细研究",
           "url": "https://www.nature.com/articles/d41586-026-04182-w",
@@ -2532,6 +2640,33 @@
           "layer": "science",
           "published": "2026-12-22",
           "summary": "Nature,在线发布:2026年12月22日; doi:10.1038/d41586-026-04183-9 科学责任不至于出版."
+        },
+        {
+          "id": "nature-mi-7e5b30e4",
+          "title": "FLARE 使光谱和分子表达值能够进行精细调整,以加强代谢物注释",
+          "url": "https://www.nature.com/articles/s42256-026-01366-x",
+          "source": "Nature Machine Intelligence",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "Nature Machine Intelligence,在线发布:2026年12月22日; doi:10.1038/s4256/026-01366-x 陈等.现FLARE,一种人工智能模型,通过将单个光谱峰值映射到特定的分子亚结构,从质谱学数据中识别代谢物."
+        },
+        {
+          "id": "nature-mi-70707374",
+          "title": "利用潜在特征采样解锁多种分子绑定模式",
+          "url": "https://www.nature.com/articles/s42256-026-01352-3",
+          "source": "Nature Machine Intelligence",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "自然机器情报,在线发布:2026年12月22日; doi:10.1038/s4256/0266-01352-3 莱等人.DynaHelix是一个框架,它利用生物分子结构预测模型的潜在特征来指导不同绑定模式的取样。这种方法提高了抗体的结构精度。"
+        },
+        {
+          "id": "nature-mi-1b31f4b2",
+          "title": "物理启发神经网络能够实现高效的图色",
+          "url": "https://www.nature.com/articles/s42256-026-01360-3",
+          "source": "Nature Machine Intelligence",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "Nature Machine Intelligence,在线发布:2026年12月22日;doi:10.1038/s42256/026-01360-3 A物理启发神经网络解决了具有挑战性的图色问题,为连接的节点分配了不同的颜色. 它的性能超过了测试的神经方法,处理的图表比它的训练量大20倍 e"
         },
         {
           "id": "osnews-691972f5",
@@ -2588,6 +2723,24 @@
           "summary": "一个联合研究小组开发了下一代智能视觉传感器,即光二极管,既能探测光线,又能处理传感器本身内的视觉信息.研究结果发表在高级科学杂志上。"
         },
         {
+          "id": "phys-ai-88fb4a89",
+          "title": "亚马逊公司在第一时间 向外部AI开放网站",
+          "url": "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
+          "source": "Phys.org AI",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "亚马逊星期一宣布与人工智能启动Instinct达成协议,允许其代理商连接到电子商务平台,这是美国巨头的第一个交易."
+        },
+        {
+          "id": "phys-ai-06a6c43b",
+          "title": "思考中的伙伴:AI帮助人类通过记忆搜索",
+          "url": "https://techxplore.com/news/2026-12-partners-thought-ai-humans-memory.html",
+          "source": "Phys.org AI",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "想象一下,两个孩子弯曲在一堆LEGO砖块上,一个孩子不寻常地放置了翼片,给另一个孩子一个太空船的主意。 或者两个爵士乐演奏家互相吹嘘着即兴演奏。千年来,这种精神舞蹈是人类互相做的。但是在《普罗西报》上发表的一篇论文"
+        },
+        {
           "id": "phys-tech-be9cf327",
           "title": "Anthropic更新了克劳德的规则,以更好地警察AI",
           "url": "https://techxplore.com/news/2026-12-anthropic-claude-police-ai.html",
@@ -2615,6 +2768,15 @@
           "summary": "亚马逊星期一宣布与人工智能启动Instinct达成协议,允许其代理商连接到电子商务平台,这是美国巨头的第一个交易."
         },
         {
+          "id": "phys-tech-344207ed",
+          "title": "减少重型运输的排放需要关于成本、效益和实际限制的实际数据。",
+          "url": "https://techxplore.com/news/2026-12-emissions-heavy-duty-requires-real.html",
+          "source": "Phys.org Technology",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "芬兰瓦萨大学的工业管理博士论文研究了运输中的能源过渡和重型道路运输的去碳化.克拉拉·拉贾莱托的研究表明,电力,沼气和可再生柴油(HVO)都可以具有竞争力."
+        },
+        {
           "id": "phys-tech-d0b12ca9",
           "title": "可穿戴感应器显示肌肉在做什么, 而不是它们拉得有多用力",
           "url": "https://techxplore.com/news/2026-12-wearable-sensor-muscles-hard.html",
@@ -2631,6 +2793,15 @@
           "layer": "science",
           "published": "2026-12-22",
           "summary": "在电池中,\"寄生反应\"是可引起各种问题的电化学过程,电池制造者一般努力将这些问题降到最低. David Kwabi教授正在利用它们制造一个更高的电压电池. 结果发表在ACS Energy Letters上."
+        },
+        {
+          "id": "phys-tech-58772a81",
+          "title": "对超快动能规划的研究为机器人提供了令人振奋的机会",
+          "url": "https://techxplore.com/news/2026-12-ultrafast-kinodynamic-opportunities-robotics.html",
+          "source": "Phys.org Technology",
+          "layer": "science",
+          "published": "2026-12-22",
+          "summary": "机器人随时间而运动受其动力学的支配,这些动力学往往源于物理学定律. 因此,必须确保为机器人计划的任何运动都是动态可行的,以便能够安全和准确地操作。"
         },
         {
           "id": "phys-tech-06a6c43b",
@@ -3020,6 +3191,15 @@
           "summary": "Madison Mills / Axios: AI 业界来源:Anthropic通过拖延AI预训来“加快边境”的承诺基本上是空洞的,“毫无意义的”,因为它自己的RSI工作仍在继续——Anthropic关于减缓边境的承诺。AI开发并没有真正让公司减速,十几个人接近行业领袖"
         },
         {
+          "id": "techmeme-6af89320",
+          "title": "AI评价员Vals详细使用200个运行GPT-Ada的Codex代理在73小时内手动构建100M参数语言模型Loch Ericht,无需经过培训(Geby Jaff/Vals AI).",
+          "url": "https://www.techmeme.com/261222/p24#a261222p24",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "Geby Jaff / Vals AI:AI评价者Vals 详细使用运行GPT-Ada的200个Codex代理在73小时内手动建造100M参数语言模型Loch Ericht,没有经过训练——问题——你的大多数语言模型已经用同样的方式训练过。权重被优化使用..."
+        },
+        {
           "id": "techmeme-d29e2dc1",
           "title": "ASML表示,MATCH法案并没有引发即时的操作变化,而是威胁到其在中国服务工具的能力,造成IP和供应链风险(ASML).",
           "url": "https://www.techmeme.com/261222/p9#a261222p9",
@@ -3072,6 +3252,15 @@
           "layer": "tech-industry",
           "published": "2026-12-22",
           "summary": "Debby Wu / Bloomberg: Moonshot AI 揭晓了Kimi K3.2 Flash,这是它的第一个Flash模型,它用推波助澜的手法来推波助澜,降低了成本,改进了文件处理,研究和视频编辑——中国的Moonshot AI和 Tencent控股有限公司.揭开了AI模型,在华盛顿时强调成本效率.."
+        },
+        {
+          "id": "techmeme-4cc9be3f",
+          "title": "Nvidia,AMD,Broadcom,SK Hynix,三星,TSMC,ASML等芯片股票在众议院通过新的芯片控制器后跌落;NVDA从十月高峰(金融时报)跌落40QQ.",
+          "url": "https://www.techmeme.com/261222/p23#a261222p23",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "金融时报:Nvidia、AMD、Broadcom、SK Hynix、三星、TSMC、ASML等芯片股票在众议院通过新的芯片控制后下跌;NVDA从10月的高峰降到了40 % — 星期一通过的立法有可能重新点燃华盛顿和北京之间的贸易紧张局势。"
         },
         {
           "id": "techmeme-f65a0e2d",
@@ -3171,6 +3360,15 @@
           "layer": "tech-industry",
           "published": "2026-12-22",
           "summary": "程冷/金融时报:来源:中国国家计委上周召见CXMT和YMTC,评估在美国新的出口管制中,他们持有的DUV平面印刷设备和零部件——CXMT和YMTC呼吁 关于立法所针对的关键芯片制造设备库存情况的报告"
+        },
+        {
+          "id": "techmeme-8f75c750",
+          "title": "欧盟,日本,中国批评美国芯片出口法案;乌苏拉·冯·德莱延敦促美国和欧洲在法律实施前\"找到共同点\"(纽约时报).",
+          "url": "https://www.techmeme.com/261222/p22#a261222p22",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "纽约时报:欧盟,日本,中国批评美国芯片出口票据;乌苏拉·冯·德莱延敦促美国和欧洲在法律实施前“找到共同立场 ” —— 等待川普总统批准的立法将使各国更难购买美国先进技术."
         },
         {
           "id": "techmeme-e9bac8aa",
@@ -3326,6 +3524,15 @@
           "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday"
         },
         {
+          "id": "theverge-71dc1608",
+          "title": "惊喜中的危险",
+          "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+          "source": "The Verge",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "卡利·奥弗斯在得知一个拘留中心要来镇上时,坐在校车上.overs),之后是戴萨尔高中的一位高年级生,以及她在\"惊喜\"的同学亚利桑那州,在1月下旬消息破灭时,他们正准备前往全州学生会会议.国土安全部正在计划..."
+        },
+        {
           "id": "theverge-603f120b",
           "title": "美国航天局的火星奥德赛轨道飞行器的 最终图像包括探索的陨石坑好奇心",
           "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
@@ -3461,6 +3668,15 @@
           "summary": "开发商“Emberian”或Ember向GitHub发布新工具, 该工具Swarmholler允许用户搜索被丢弃和备份的档案数据库,尽管由于法律麻烦,该数据库最近已经下线."
         },
         {
+          "id": "tomshw-976b6e22",
+          "title": "用加密的4K MrBeast视频和GPS追踪器解密疑似中国特工的暗算硬盘——5个月的刺伤解开了长达数月的信号尖端线劫持事件.",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "中国情报人员成功锁定了《拦截》的秘密情报服务, 据贺华网调查, 据信中国特工控制了报纸的信号提示 林"
+        },
+        {
           "id": "venturebeat-1d9e41f7",
           "title": "Agentic AI正在重写AI基础设施的经济学",
           "url": "https://venturebeat.com/infrastructure/agentic-ai-is-rewriting-the-economics-of-ai-infrastructure",
@@ -3504,6 +3720,15 @@
           "layer": "tech-industry",
           "published": "2026-12-22",
           "summary": "今年,这些是科技爱好者在愿望清单上所必须的。"
+        },
+        {
+          "id": "wired-bc494f32",
+          "title": "6 2026年最佳安卓板:三星,TCL,亚马逊,和更多",
+          "url": "https://www.wired.com/story/the-best-android-tablets/",
+          "source": "Wired",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "无论你需要便携式的, 周围的娱乐中心 或者一个全装的笔记本电脑替换, 这是最好的Android平板电脑。"
         },
         {
           "id": "wired-ec31f6c9",
@@ -4226,6 +4451,15 @@
           "summary": "爱情、诗歌与纪念 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
         },
         {
+          "id": "ifanr-135d0458",
+          "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
+          "url": "https://www.ifanr.com/1703729?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "在减法中做加法 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+        },
+        {
           "id": "ifanr-67af6d91",
           "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
           "url": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -4514,6 +4748,15 @@
           "summary": "新增产能如何消化待解"
         },
         {
+          "id": "tmtpost-048f27ed",
+          "title": "中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知",
+          "url": "https://www.tmtpost.com/8249679.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "15万条亚马逊用户评价里，只有3条提到水面清洁。泳池机器人厂商为什么花了100多天验证这个需求？"
+        },
+        {
           "id": "tmtpost-4315f9e9",
           "title": "五粮液年轻化：跳出宴席，奔赴年轻人的生活现场",
           "url": "https://www.tmtpost.com/8248992.html",
@@ -4584,6 +4827,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "卖车的想留住客户，卖电的想让谁都进来"
+        },
+        {
+          "id": "tmtpost-da312629",
+          "title": "硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？",
+          "url": "https://www.tmtpost.com/8249438.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "Claude 5.6双模型发布，为何反遭全网退订？"
         },
         {
           "id": "tmtpost-327a863a",
