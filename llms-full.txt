@@ -42,7 +42,7 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - 微软CEO爆破AI实验室制造网络安全危机——然后兑现. — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/
 - 这个来自Syitren的反光蓝牙扬声器是我最喜欢的新桌面附属设备 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/
 - 勤勉程度低,利害关系较小——《公约》在过去十年中的变化 — TechCrunch (2026-12-21) https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/
-- Anthropic 首演新模式,对AI研究有争议限制 — The Verge AI (2026-12-21) https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
+- Nvidia丑闻促使国会打击芯片出口 — The Verge AI (2026-12-21) https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
 
 ### 科技产业（18 条）
 策略：媒体视角，多元参考
@@ -58,7 +58,7 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - 超低价CMOS电路中能源-可靠性权衡,用于AI推论(MIT) — Semiconductor Engineering (2026-12-21) https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/
 - 五级智能体 AI自主(eBook) — Semiconductor Engineering (2026-12-21) https://semiengineering.com/five-levels-of-agentic-ai-autonomy/
 - 在 3DHI 高级包装中模拟和优化 RF 电路 — Semiconductor Engineering (2026-12-21) https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/
-- 2027年美国制造业不顾成本压力,为增长注资 — EE Times (2026-12-21) https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/
+- 美国-加拿大半导体走廊增加成员作为跨界推力 遇到关税头风 — EE Times (2026-12-21) https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/
 
 ### 机器人与具身（6 条）
 策略：工程进展，可参考
@@ -79,10 +79,10 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 ### 中文科技（21 条）
 策略：中文原发，第一现场
 
+- 澳大利亚接连遭遇黑客攻击，网络安全部长警告该国未来数月恐迎 AI 诈骗潮 — IT之家 (2026-12-22) https://www.ithome.com/1/045/441.htm
+- 纯电版终于尘埃落定，保时捷全新 718 Boxster 明年 2 月 23 日首秀 — IT之家 (2026-12-22) https://www.ithome.com/1/045/440.htm
 - darktable 5.8.0 释出 — Solidot (2026-12-22) https://www.solidot.org/story?sid=86226
-- 砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027 — 量子位 (2026-12-21) https://www.qbitai.com/2026/12/518444.html
-- 参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了 — 量子位 (2026-12-21) https://www.qbitai.com/2026/12/518393.html
-- AI圈爆火的Coding Video，LibTV100积分一条无限玩 — 量子位 (2026-12-21) https://www.qbitai.com/2026/12/518369.html
+- Edge AI Daily 早报（12月22日） — 钛媒体 (2026-12-22) https://www.tmtpost.com/8248688.html
 
 ### 政策与治理（9 条）
 策略：规则与权利信号
@@ -95,9 +95,9 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 ### 社区雷达（6 条）
 策略：热点雷达，不直接采信
 
-- Affine 转化的不合理效力 — Hacker News (2026-12-21) https://liorpachter.wordpress.com/2026/12/21/affine-transformations/
-- 据称梅塔通过安娜档案馆 传出82部盗版图书 — Hacker News (2026-12-21) https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months
-- 光标、反重力和易在文件夹打开时零点击的 RCE — Hacker News (2026-12-21) https://pluto.security/blog/ai-ides-zero-click-rce/
+- Opus 5.6 无法写一个标语符 — Hacker News (2026-12-21) https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
+- GameMaker 团队的更新 — Hacker News (2026-12-21) https://gamemaker.io/en/blog/gamemaker-team-update
+- 会计师协会理事会关于AI和开放密码学研究前景的声明 — Hacker News (2026-12-21) https://iacr.org/policy/ai_statement.html
 - 我想写好文件,怎么成为更好的技术作家? — Lobsters (2026-12-21) https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i
 
 ## 立场对齐
@@ -106,20 +106,20 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - [观察] 无国籍 AI ← 研究塑造AI的未来:微软 at NeurIPS 2026：语义相关：工作, 正的, 真正
 - [观察] 无国籍 AI ← NVIDIA 加速计算、加速生产力的计算机运行：语义相关：工作, 平台, 用户
 - [观察] 无国籍 AI ← 可穿戴感应器显示肌肉在做什么, 而不是它们拉得有多用力：语义相关：不是, 是它, 用户
-- [观察] 无国籍 AI ← 苹果 macOS 27.3.1 正式版发布：语义相关：不会, 用户, 问题
 - [观察] 人机外交 ← NASA 扩大月球基地开发合同：语义相关：基础, 础设, 设施
 - [观察] AI 身份与责任 ← Anthropic 首演新模式,对AI研究有争议限制：语义相关：出了, 可能
 - [观察] AI 身份与责任 ← OSNews需要你的支持和捐助才能生存下去：语义相关：不是, 需要
 - [观察] AI 身份与责任 ← James Webb的神秘小红点可能不是我们所想的那样：语义相关：不是, 可能
 - [观察] AI 身份与责任 ← AI在不到一分钟的时间里就能发现阿尔茨海默症的早期征兆。：语义相关：可能, 能在
-- [观察] AI 身份与责任 ← 苹果 macOS 27.3.1 正式版发布：语义相关：可能, 需要
 - [观察] 无国籍 AI ← AuroRUA:将VLMs训练为具有反射精度的开源机器人使用智能体：语义相关：的问, 问题
 - [观察] 无国籍 AI ← 隆重推出OpenAI Voyager：语义相关：的问, 问题
 - [观察] 无国籍 AI ← GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展：语义相关：的问, 问题
 - [观察] 无国籍 AI ← 下载:AI隐藏的甲烷问题和我们寻找年轻创新者的问题：语义相关：的问, 问题
 - [观察] 无国籍 AI ← OSNews需要你的支持和捐助才能生存下去：语义相关：不是, 工作
 - [观察] 无国籍 AI ← 屏蔽旗舰假说 留下电脑科学家：语义相关：的问, 问题
-- [观察] 无国籍 AI ← 微软晒 Win11 今年改进：8GB 内存 PC 多任务提速 40%、任务栏支持四边贴靠等：语义相关：用户, 负责
+- [观察] 无国籍 AI ← 日本智能手机竞争法生效一年之后佣金下降：语义相关：平台, 用户
+- [观察] 无国籍 AI ← AI 辅助论文中的引用错误在 2026 年显著减少：语义相关：平台, 问题
+- [观察] 无国籍 AI ← 零下40℃见真章，启境双智能旗舰驰骋漠河：语义相关：用户, 自由
 
 ## 机器端点
 
