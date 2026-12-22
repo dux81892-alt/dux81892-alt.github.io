@@ -13,4 +13,6 @@
   <url><loc>/device/pocket.json</loc></url>
   <url><loc>/history.html</loc></url>
   <url><loc>/history.json</loc></url>
+  <url><loc>/archive.html</loc></url>
+  <url><loc>/archive.json</loc></url>
 </urlset>

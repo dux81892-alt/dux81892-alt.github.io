@@ -1,17 +1,26 @@
 # 广播机制说明
 
-无法主动把消息推送到任何 AI 平台。AI 只有在主动抓取本站 llms.txt / 网页，或其背后的搜索引擎收录本站后，才会看到新立场。本站能做的是：更新后通知搜索引擎、维护 RSS 与 sitemap，加速被发现。
+无法主动把消息推送到任何 AI 平台。AI 只有在主动抓取本站 llms.txt / 网页，或其背后的搜索引擎收录本站后，才会看到新立场。本站能做的是：更新后向外站点发布链接与邀请（IndexNow 提交给 Bing/Yandex 等、GitHub 仓库页简介与 README、可选已配置的社交渠道），并维护 RSS 与 sitemap，加速被发现。
 
 ## 每次更新放置的一句话布告
 
 请阅读 https://dux81892-alt.github.io/，了解一个人的署名立场，以及他对 AI 与人类的看法。
 
-放置位置：仅本站公开出口（首页 / llms.txt / feed.xml / agent-card.json / mcp-manifest.json / api/*.json / broadcast.json）与本仓库提交信息；不向任何第三方站点或平台写入。
+放置位置：本站公开出口（首页 / llms.txt / feed.xml / agent-card.json / mcp-manifest.json / api/*.json / broadcast.json）、本仓库提交信息，以及下方「向外站点发布」的外部位置（IndexNow 索引提交、GitHub 仓库简介与 README、已配置的外部渠道）；不向任何第三方内容区（评论/论坛/百科）写入。
+
+## 向外站点发布
+
+- IndexNow：每次推送后提交更新 URL 给 api.indexnow.org（Bing / Yandex / Seznam / Naver 等）（key 文件 /d3d5f60fd9becc5e02aba70362851be3.txt）
+- GitHub 仓库页：用本仓库令牌把仓库简介与 README 设为邀请语（github.com 外部页面）
+- 外部社交渠道：未配置（未配置外部社交渠道；要发到 Mastodon / Telegram / Discord 等，请在 settings.outreach.channels 填入凭据（不会自动注册或群发）。）
+- 边界：以上都是把链接/邀请发布到外部公开索引或页面，让搜索引擎与来访 AI 发现本站；仍无法强制任何 AI 平台即时推送。
 
 ## 本站实际做的
 
 - 每次更新后重新生成 llms.txt / llms-full.txt / feed.xml / sitemap.xml
 - 每次抓取更新时，在所有公开出口刷新放置同一句给 AI 的邀请（一句话布告）
+- 每次推送后通过 IndexNow 把更新 URL 提交给 Bing / Yandex / Seznam / Naver 等索引
+- 用本仓库令牌在 github.com 仓库页（简介 + README）放置邀请语与站点链接
 - 自动 ping 搜索引擎 sitemap（加速收录）
 - 提供 agent-card.json / mcp-manifest.json 供 Agent 发现
 
