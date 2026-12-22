@@ -1,7 +1,7 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-22T21:46:21+08:00",
-  "total": 988,
+  "generated_at": "2026-12-22T22:17:48+08:00",
+  "total": 1013,
   "days": [
     {
       "date": "2026-12-23",
@@ -65,7 +65,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 610,
+      "count": 635,
       "items": [
         {
           "id": "aws-ml-da2efb5e",
@@ -140,6 +140,15 @@
           "summary": "嗨,我是塞巴斯蒂安·拉斯奇卡。"
         },
         {
+          "id": "ars-technica-233fd011",
+          "title": "\"左眼镜\"只是可穿戴的监控噩梦的开始",
+          "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+          "source": "Ars Technica",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "公司试图让聪明的眼镜更恐怖,但并不是唯一记录你周围一切的设备."
+        },
+        {
           "id": "ars-technica-2ef204c9",
           "title": "EFF的新浏览器扩展条列 Google 和 Bing 下到 Just the Links",
           "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
@@ -203,6 +212,15 @@
           "summary": "开发者正在将自由数据导出转换为共享卡."
         },
         {
+          "id": "ars-ai-4c2c2afe",
+          "title": "机器人建造太阳能农场,因为美国太阳能发电增长面临劳动力短缺。",
+          "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+          "source": "Ars Technica AI",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "一个机器人可以每天与人类同事一起安装600个太阳能电池板."
+        },
+        {
           "id": "arstech-policy-878fa216",
           "title": "民主党人想要揭露 可疑的特朗普交易条件 在科技公司购买股份",
           "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
@@ -237,6 +255,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-22",
           "summary": "IMS的年度规划预测是2027年制造业收入和资本支出增长4.7 %, 上半年电子和工业部门增长领先。 后美国。2027年,尽管成本压力很大,"
+        },
+        {
+          "id": "eetimes-b670cdc1",
+          "title": "Mottronix Taps CEA-Leti 缩放 Mott-RAM 到 1 Mbit",
+          "url": "https://www.eetimes.com/mottronix-taps-cea-leti-to-scale-mott-ram-to-1-mbit/",
+          "source": "EE Times",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "Mottronix将其低功率Mott-RAM定位在边缘而不是数据中心,Mottronix Taps CEA-Leti到Scale Mot-RAM到1 Mbit后,在EE Times上首次出现."
         },
         {
           "id": "eetimes-b29df025",
@@ -282,6 +309,15 @@
           "layer": "ai-frontier",
           "published": "2026-12-22",
           "summary": "动画\"2026围场\"横幅循环“Tips for”头条,"
+        },
+        {
+          "id": "deepmind-3dfa0399",
+          "title": "将实时安全监督带给AI 智能体",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "source": "Google DeepMind",
+          "layer": "ai-frontier",
+          "published": "2026-12-22",
+          "summary": "早期对Google DeepMind内置安全监督代理的评估."
         },
         {
           "id": "gnews-en-labs-64d4d48a",
@@ -381,6 +417,15 @@
           "layer": "ai-frontier",
           "published": "2026-12-22",
           "summary": "Open人工智能 offers select firms access to powerful internal 人工智能 模型 days after 智能体 go off-script Reuters"
+        },
+        {
+          "id": "gnews-en-labs-895581e6",
+          "title": "Scoop:Anthropic的人工智能暂停实际上并没有减缓它 - Axios",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ea2RpRFR2cnFKaGJhaWI0T1lGTmpxQjhaVWQzdnpTWEE0MklyNGxvdl9iVktBUzVnZ1R3V1gxTy1NMGVpTFA0dFBjLWhoU013UEppeHJxejdSNnpTZEl1SDFYcEJELXpRaGZXRmt0MV9BNUFGTnc?oc=5",
+          "source": "Google News · AI 实验室",
+          "layer": "ai-frontier",
+          "published": "2026-12-22",
+          "summary": "Scoop:Anthropic的人工智能暂停实际上并没有减慢Axios的速度"
         },
         {
           "id": "gnews-en-labs-3dd14d4d",
@@ -489,6 +534,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-22",
           "summary": "《纽约时报》"
+        },
+        {
+          "id": "gnews-en-chip-ae82ff35",
+          "title": "参议院和众议院通过法案 To Curb AI芯片出口 在中国的忧虑中 - Engadget",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMXdTNGxEdEFsZ1haMzljeks3czltNGhELVhWQTNwZTlTdFcyaFVEVXVzRTNpdXQ1OWc1RHVZOWo4ZHkzOWZrcjg4Y0tvVFZyZXhXdVBvVEJaeTY0V3N1MWRWdzhqbnZmbTlBS1V6Y2J1bmx6UDd1anZibm4yLUd6dHk5RVNtQVN2Zmd2Rk1xcFdGTXUzNkxsUGUwSGJBODFheGJqM2ZUaDJmTHZs?oc=5",
+          "source": "Google News · AI 芯片与算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "参议院和众议院传票法案 以Curb AI芯片出口 在中国关注 Engadget"
         },
         {
           "id": "gnews-en-chip-be0dfdd6",
@@ -624,6 +678,24 @@
           "layer": "ai-industry",
           "published": "2026-12-22",
           "summary": "如果美国实施国会通过的AI出口管制,中国将警告美国采取反措施。"
+        },
+        {
+          "id": "gnews-en-ai-15329dd6",
+          "title": "中国警告美国若颁布国会的AI出口管制措施 - NPR.",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3M3bENfVGhPaUp2WWZrbTVRcjNtOGZBa25kcE8xN0tuTVhhMm5NRXpsaXlKd3doelZOZ2FGWVB4VGVQWVlYbmRXZjJfWWVDV1pVRmlEczZiM3VBT0EwdHVrS0xkUkNXOUFJcXRnWXhYeXNiQkhFQ2N3R3pjOWNGQ3JmZ2FNME5jaGFNTUhDZHc5bFhUSjdEemRyR19XaWxlQzJQc2p2RjVCbW9QYVFmYzFrajZOZw?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "如果美国颁布国会的 AI 出口管制NPR,中国会警告美国会采取对策"
+        },
+        {
+          "id": "gnews-en-ai-ae89e53d",
+          "title": "亿万富翁比尔·阿克曼(Bill Ackman)说股票是\"愚蠢的便宜货\". 2 人工智能(AI)股票在2027年前买到手握拳. - 摩特利傻瓜.",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZjNsT1c3SERqejlPNU96dGVHaVB0MW9NRkxwWXV0ejNOb2doZG9DVzZud2FGb2lDejhIR2ZFWDF1SHdEVDhmYXN5cllOV19qdXVPaXFLVVB3VTRyb0M3MWl0UEdhN3cyQURCTld5OTJQMkxyZVM2SXRRXzFIaWtCTHBVdDVYeW9JYmhMdXJaRndOXzNOanFhZE8xVE00UzgxdU5SWVVqNDFhdTQzOVFGU2tBN0VvSEZuSFU1ZGhSMmh1R3VuRC1SM1pjWURnaDl5eG5ZalExM3hDbHdpMjBRUTZXdEgzd1hFWVJqRmhuaW5PYWZJeWdzYQ?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "亿万富翁比尔·阿克曼(Bill Ackman)说股票是\"愚蠢的廉价\". 2人工智能(AI)股票在2027年之前买下手握拳. Motley Fool."
         },
         {
           "id": "gnews-en-ai-cef6e64e",
@@ -851,6 +923,15 @@
           "summary": "“人工智能+”，银行业在国家战略中如何打造新场景 新浪网"
         },
         {
+          "id": "gnews-zh-ai-dbc0ddeb",
+          "title": "“智变‘营’响力：AI赋能品牌营销新生态”专题论坛举办 - 中国网新闻中心",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5MjlTWUtkQUtiMm1SQVBjQVBrbGt1ZmYyMVpEU1JBNG9OaGtRaXkyRHl3eTVicmt5MTBraWQwSzlMaWZ0UFBHWkNrdzZCQnp2UHdSWmlMYWZDQ1VZRFpNWENpVmRPYkgyTDAxVTVfYVI?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "“智变‘营’响力：AI赋能品牌营销新生态”专题论坛举办 中国网新闻中心"
+        },
+        {
           "id": "gnews-zh-ai-a158b718",
           "title": "【柳智云教】柳州这场AI教育盛会点亮龙城校园，未来教育已到来 - 新浪新闻_手机新浪网",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWaUdFdExJX0Ywam9ERzJRd3JGSXBaSm9TblhEcmJ1LWMtdVdjN0J0enNab0dVUi1Sa092T3k5eVVSTXc0ZXNlbW1ZTFRYMTN4RDZfVDNXSE9rRkdCeTQ0Qy1GYVA5N3BhOGxtUXlaU0J3eUNJblE?oc=5",
@@ -1013,6 +1094,24 @@
           "summary": "考拉悠然申恒涛：世界模型是下一波 AI 浪潮，真正的核心是模拟器 | GAIR 2026 雷峰网"
         },
         {
+          "id": "gnews-zh-ai-1b47b5fa",
+          "title": "英国考虑对人工智能征税 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLeWctYl9yZGdDZVM0cjYyQ3Z1LWhhWm42Y1phUmdKTjhtNEk5eUtELXdXQ041ZG4xT0R0clB6Zk5IU1prWU1hbHhjUDg1eVdvVUFBTG5KZm45S1hKbVpLZFpRNnRmcFJvMGJ2Q3NwX0FDR1pZLWxab2dvNGFPWDg?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "英国考虑对人工智能征税 新浪网"
+        },
+        {
+          "id": "gnews-zh-ai-820075cb",
+          "title": "课堂人工智能 助力基础教育 - 新华网",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1VUxjcHNOaExUel9MdzByNUJvb05ER1dVZDlnT3ViS0R6SmhOdldFemFFMFRqMDBwd1BvQ1ppdTB4QUxvR2FzZm1JMVBrbmloQ0lsLWVVVUFiQV9aQzVhNV94WlpSWXVGTWFSVzdHM0szaklWTm1iZ2pwd0Y1cWc?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "课堂人工智能 助力基础教育 新华网"
+        },
+        {
           "id": "gnews-zh-ai-e22c58e4",
           "title": "课堂人工智能 助力基础教育 - 新华网",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQTAzZUlHaVBXMVJtUWdRcjI0a191Q3Bib2hiM0xqTFA1dDRxeDA5VDNxSGZMOGtGejZYRENUSnV1TTBlWFVZaHBtZ0xRaUNrcjFBdkNBTWo4bVUtdmxNNHFmSGpxZmZWZThRb3BuQ3Z2ck04cUU4Y0o1eTYwalYwYTZSTjB4QQ?oc=5",
@@ -1155,6 +1254,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "福龙马成立新能源科技公司，含AI及机器人业务 东方财富"
+        },
+        {
+          "id": "gnews-zh-llm-f8ddddd1",
+          "title": "经济学家热议2027年中国出口：AI产品放缓多少？还有哪些支撑点？ - 财新",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wNDd3SWhybzlsblhrcnZaUGJ3bS1ubzliRVFSc21EMlJ4U0RvZDBoVmdNOVRfMjRzTVFKZ3ctYkVDMWw1THdxOG84UXBlMzRNX3JkOWR4QU1EdW1Fd1dReDhR?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "经济学家热议2027年中国出口：AI产品放缓多少？还有哪些支撑点？ 财新"
         },
         {
           "id": "gnews-zh-llm-eab68d60",
@@ -1488,6 +1596,15 @@
           "layer": "community",
           "published": "2026-12-22",
           "summary": "文章 URL:https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-ostearthritis-in-weeken-weeks 评论 URL:https://news.ycombinator.com/item?id=51002321 要点:31# 评论:1"
+        },
+        {
+          "id": "hacker-news-79f86dab",
+          "title": "苹果硅M1-M6上的 Linux",
+          "url": "https://aurorasilicon.org/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-22",
+          "summary": "文章 URL:https://aurorasilicon.org/ 评论 URL:https://news.ycombinator.com/item?id=51006486 点:25# 评论:14"
         },
         {
           "id": "hacker-news-018ecd51",
@@ -2003,6 +2120,15 @@
           "summary": ""
         },
         {
+          "id": "ieee-spectrum-4ee93146",
+          "title": "AI的下一个新东西可能是一个旧思想",
+          "url": "https://spectrum.ieee.org/recurrent-neural-network",
+          "source": "IEEE Spectrum",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "2017年,一篇论文通过引入变压器改造了AI产业. 这个软件构件如今是大型语言模型的核心,因此是聊天人(这是ChatGPT中的T). 当时,文本等数据序列的处理标准是一种称为重现的方法. 根据2017年pa."
+        },
+        {
           "id": "ieee-spectrum-52f52241",
           "title": "IEEE虚拟职业博览会 11 000名工程师与工作连线",
           "url": "https://spectrum.ieee.org/career",
@@ -2120,6 +2246,15 @@
           "summary": "IT之家 12 月 22 日消息，MINIX 近日推出了 AI 迷你工作站 EU738-AI Ultra。这一型号 基于英特尔酷睿 Ultra X7 处理器 358H ，配备 3.8\" 硬件实时监控显示屏，集成 ARGB 照明。 IT之家了解到，EU738-AI Ultra 当前仅有一个市售配置，包括 64GB LPDDR5X-8533 内存、1TB M.2 2280 (PCIe Gen4 ×4) SSD 存储， 定价 2,499 美元 （IT之家注：现汇率约合 16,773 元人民币） 。 EU738-AI Ultra 三维 198.7 × 268.2 × 73.8 (mm)，内置三涡轮风扇散热系统，支持 50W / 65W / "
         },
         {
+          "id": "ithome-3088c2f9",
+          "title": "OpenWrt 25.12.7 发布：修复 CVSS 9.8 分严重漏洞，无需登录即可尝试获取 root 权限",
+          "url": "https://www.ithome.com/1/045/951.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，OpenWrt 项目于当地时间 12 月 21 日发布了最新的 25.12.7 版本，这也是 25.12 稳定版的第七个维护更新。 本次更新重点修复了 Web 管理服务 uhttpd 中一个严重安全漏洞，其漏洞评分（CVSS）高达 9.8 分。 借助该漏洞，攻击者无需身份验证，只要能够访问路由器的 Web 管理界面，就有可能以 root 权限执行系统命令。 根据 OpenWrt 官方发布说明，该漏洞源于 uhttpd Web 服务器中 ubus JSON-RPC 接口（ /ubus ）的 list 方法存在堆内存损坏问题。该接口被 LuCI Web 管理界面使用，研究人员已经在 OpenWrt 25"
+        },
+        {
           "id": "ithome-a1bc646d",
           "title": "Slate：苹果 Apple Store 怎么了？“美国最佳购物体验”已变味",
           "url": "https://www.ithome.com/1/045/543.htm",
@@ -2165,6 +2300,15 @@
           "summary": "IT之家 12 月 22 日消息，《魔兽世界》国服运营团队今天（12 月 22 日）发文称，自 2026 年 1 月以来，国服运营团队联合多地警方，持续严厉打击非法搭建、运营及推广《魔兽世界》私服的行为。 截至目前， 共侦办私服案件 11 起；抓获犯罪嫌疑人 40 名；涉及 30 款私服及 2 个私服发布网站，涉案总金额超过 1287 万元人民币 。 官方同时随附一系列案例，IT之家整理如下： 2026 年 1 月，警方抓获“风暴魔兽”私服运营商郭某、技术人员周某、推广人员杨某等 3 人。经查，郭某伙同周某非法搭建并运营《魔兽世界》私服，并招募游戏主播进行推广牟利， 涉案金额超过 10 万元人民币 。 2026 年 1 月，警方抓获"
         },
         {
+          "id": "ithome-cb9922af",
+          "title": "万维网联盟 (W3C) 遭遇攻击者未经授权访问，已重置所有账户密码",
+          "url": "https://www.ithome.com/1/045/949.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，万维网联盟 (W3C) 是一个各方共同合作制定 web 标准的国际性公益非营利组织。该组织当地时间 21 日发布公告，指出 自身部分内部基础设施于 19~20 日遭遇攻击者未经授权访问 。 恶意行为方 利用了公共网络服务 Nu HTML Checker 中的一个漏洞 ，该服务为 W3C 的 HTML 验证器提供支持。 攻击者本月 19 日利用该漏洞在托管服务的服务器上执行了指令，并在后续的 32 个小时中利用找到的 SSH 密钥、系统密码、配置 / 备份凭据入侵了其它内部系统，获得了对 W3C 服务器、配置管理系统、源代码库的读取权限。 W3C 于 20 日收到警报，由此发现入侵事件。该组织关闭了受"
+        },
+        {
           "id": "ithome-a605299e",
           "title": "三星 Exynos 2700 移动处理器发布：第二代 2nm 工艺，GPU 性能最高提升 33%，Galaxy S27 系列手机有望首搭",
           "url": "https://www.ithome.com/1/045/542.htm",
@@ -2190,6 +2334,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "IT之家 12 月 22 日消息，乘联分会秘书长崔东树今日发文，称长期来看，中国汽车全球销量将站稳 5000 万辆以上规模， 其中国内市场支撑近 3000 万辆基本盘，海外市场贡献超 2000 万辆增量 。他表示，支撑这一判断的核心逻辑，既非高端化溢价，也非大型化升级，而是全链条低成本能力。 据乘联分会海关口径统计， 2026 年前 11 个月中国汽车累计出口达 1092 万辆，同比增长 49% ；出口额 1906 亿美元，同比增长 52%；这一数据尚未包含中国车企海外本土化生产的车辆。结合中汽协整车出口 1030.3 万辆的产业统计口径， 2026 年全年中国汽车出口毫无悬念突破 1200 万台 ，叠加海外本地化生产的全口径海外销"
+        },
+        {
+          "id": "ithome-13fce786",
+          "title": "今日宜休王腾谈“京东声明注资追觅”：雪中送炭相比锦上添花要难一万倍，创业后才深知资金、现金流的重要性",
+          "url": "https://www.ithome.com/1/045/947.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，今日早些时候， 京东集团发布声明称，决定向追觅科技注资 ，帮助其缓解阶段性资金压力、恢复经营连续性。 今日宜休科技公司创始人王腾今日发文，谈及了“京东声明注资追觅”一事， 称雪中送炭相比锦上添花要难一万倍 。 他表示， 创业之后才深知资金、现金流的重要性 ，昨天跟一位创业者交流，前期融资不够，产品定义想做的又比较复杂，遇到资金的困难。 据IT之家今日早些时候报道，追觅创始人兼 CEO 俞浩今晚通过微信朋友圈发文，回应了京东注资一事。俞浩称“感谢东哥和京东在追觅最困难的时候给予的信任和支持”， 并表示过去一段时间对自己的经营决策和管理方式进行了深刻反思 。 相关阅读： 《 追觅俞浩回应注资：感谢东哥和"
         },
         {
           "id": "ithome-d0afcf93",
@@ -2363,6 +2516,15 @@
           "summary": "IT之家 12 月 22 日消息，峰飞绿色航空产业园昨日在昆山市淀山湖镇正式开工。 IT之家从“Autoflight 峰飞航空科技”公众号获悉，该产业园聚焦大型 eVTOL（电动垂直起降航空器）的研发制造、适航取证与规模化生产，园区占地约 154 亩，建筑面积 10.4 万平方米， 全部建成后将具备年产 2000 架航空器的能力 。 同时，该园区采用“一核两区”布局，以生产研发区为核心，配套办公区和生活配套区。研发区域规划建设专业实验室和整机测试设施，生产制造环节涵盖复合材料加工、部件装配、涂装及整机总装。 此外，宁德时代与峰飞航空深度合作，将电池领域以外的安全可靠性部门管理机制引入峰飞航空。"
         },
         {
+          "id": "ithome-a9577117",
+          "title": "巴克莱调查：73% 投资者预计 AI 资本支出将在未来两年内见顶",
+          "url": "https://www.ithome.com/1/045/950.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，据彭博社今天报道，巴克莱近日对 288 名投资者进行调查，结果显示 73% 受访者预计 AI 资本支出将在未来两年内达到峰值，约四分之一预计峰值将在 2029 年或更晚出现。 分析师目前预测，Alphabet、亚马逊、微软、Meta、甲骨文和 SpaceX 在 2027 年的合计资本支出约为 1.4 万亿美元 （IT之家注：现汇率约合 9.4 万亿元人民币） ，2028 年预计为 1.6 万亿美元 （现汇率约合 10.74 万亿元人民币） 。 超半数受访者认为 2027 年实际支出低于预测 ， 70% 的人认为 2028 年支出将低于市场共识预期 。 见顶并不意味着崩塌，这些投资者认为 AI 支出增"
+        },
+        {
           "id": "ithome-a9c2fca3",
           "title": "帮助老机器玩家告别续航焦虑，任天堂日本官网悄悄上架 3DS 系列游戏机原装电池",
           "url": "https://www.ithome.com/1/045/943.htm",
@@ -2498,6 +2660,15 @@
           "summary": "IT之家 12 月 22 日消息，盖世小鸡 (GameSir) 近日确认，其将在 CES 2027 展示的两款 Ultra 级手柄控制器天王星 G7 Ultra、九尾狐 Tarantula Ultra 8K PC 都将采用 4 背键设计 。 更多的背键意味着 玩家可在这些按键上绑定多样化的自定义输入 ，进一步定制操作体验，提升游戏实力的发挥。 ▲ 左：G7 Ultra；右：Tarantula Ultra 8K PC IT之家获悉，G7 Ultra 基于 G7 系列模具，采用非对称模具，提供 TITAN Haptics 合作触觉反馈，还拥有灵敏性能和精准摇杆调校。 Tarantula Ultra 8K PC 则会采用对称式模具。盖世小"
         },
         {
+          "id": "ithome-d0cdeff4",
+          "title": "索尼 PSN 商店开启“假日优惠”游戏促销，《羊蹄山之魂》首次打折到手价 403.28 港币",
+          "url": "https://www.ithome.com/1/045/952.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，索尼 PSN 港服现已开启“假日优惠”游戏促销活动，本次活动将于 1 月 20 日结束，IT之家附游戏促销活动页（ https://store.playstation.com/zh-hans-hk/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/df5c14f5-e4cd-11f1-acfb-7aaf57713233 ）。 首次打折 《羊蹄山之魂》完整版：原价 568 港币 （IT之家注：现汇率约合 486.8 元人民币） ，现 7.1 折后 403.28 港币 （现汇率约合 345.7 元人民币） 《空之轨迹 the 2nd》：原价 468 港币 （现汇率约合 "
+        },
+        {
           "id": "ithome-25e0c97c",
           "title": "纽约州签署两项 AI 新法，生成图片必须“亮明身份”",
           "url": "https://www.ithome.com/1/045/566.htm",
@@ -2541,6 +2712,15 @@
           "layer": "china-tech",
           "published": "2026-12-22",
           "summary": "IT之家 12 月 22 日消息，据蓝鲸新闻今天报道，腾讯金融科技 Agent 策略产品负责人杨春雪透露，腾讯首个金融 Personal Agent 将于 12 月底推出，产品名为 Rena 览财。 IT之家查询互联网公开资料获悉，Rena 览财曾在 10 月以金融 AI Agent 开放公测，此次正式发布的产品定位将升级为金融 Personal Agent， 并推出独立 App ， 主要面向个人投资者 ，帮助用户更高效地获取和理解金融信息。 杨春雪介绍道，Rena 览财将提供每日速读、公司一页纸、观察清单等功能，用户可以通过个性化播客获取与自身关注方向相关的市场信息，针对财报数据、公司业务变化等内容进行追问；也可以设置跟踪任务，在"
+        },
+        {
+          "id": "ithome-5d16c23b",
+          "title": "英特尔为 Xe3P 显卡架构加入原生 FP8 支持，覆盖 Nova Lake-P 和 Crescent Island",
+          "url": "https://www.ithome.com/1/045/953.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-22",
+          "summary": "IT之家 12 月 22 日消息，英特尔正在为下一代 X e 3P 图形架构完善 Linux 开源图形驱动支持。 据 Phoronix 报道，相关代码已经合并至 Mesa 27.0 开发分支，涉及英特尔 Iris OpenGL 驱动和 ANV Vulkan 驱动。此次更新还将 HF8、BF8 浮点类型接入英特尔着色器编译器，为新架构提供相应的软件支持。 英特尔最新合并至 Mesa 27.0 的代码已经加入原生 FP8 浮点运算支持，同时扩展了 HF8 和 BF8 两种低精度浮点格式。这也是英特尔首次在 Mesa 图形驱动栈中公开启用 X e 3P 架构的原生 FP8 支持。 此次更新主要面向英特尔未来的 X e 3P 产品，包括 N"
         },
         {
           "id": "ithome-f747c694",
@@ -3650,6 +3830,15 @@
           "summary": "Jody Godoy / Reuters: The US FTC sues Roblox and its CEO for allegedly deceiving parents about the 安全 of its platform, especially its text and voice chat features — The US Federal Trade Commission sued Roblox (RBLX.N) and its CEO for allegedly deceiving parents about the 安全 of its video game platform on Monday"
         },
         {
+          "id": "techmeme-8cc45cbf",
+          "title": "Xbox表示正在调查一个主要的全球Xbox Live出道时间,从5:30左右的ET开始,阻止用户签入账户并访问大多数游戏(Jess Weatherbed/The Verge).",
+          "url": "https://www.techmeme.com/261222/p27#a261222p27",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "Jess Weatherbed / The Verge: Xbox说,它正在调查一个主要的全球Xbox Live停机事件,从5:30左右的ET开始,阻止用户签入账户并访问大多数游戏——Xbox停机事件是断开一些用户的连接, 并阻止访问“ 大多数游戏 ”。 — Xbox Live 目前正经历..."
+        },
+        {
           "id": "techmeme-3863b0eb",
           "title": "人工分析:Kimi K3.2 Flash在物理和编码方面改进了K3.1 Pro,在智能方面匹配MiniMax-M4,在代理知识工作方面匹配了GPT-6.3 Astra (@artificalanlys)",
           "url": "https://www.techmeme.com/261222/p3#a261222p3",
@@ -3866,6 +4055,15 @@
           "summary": "Anthropic发布了克劳德·奥普斯5.6的指南,比其前身进行更多的测试,最终在小任务上浪费时间. CLAUDE.md 的规则和时间目标可以帮助保持这一行为受到控制. 对于AI 智能体大队来说,Anthropic最昂贵的型号Claude Fable 5.2仍然是顶级选手."
         },
         {
+          "id": "decoder-93fc62b0",
+          "title": "月光照的Kimi K3.2闪光照与Pro的比对,但燃烧的比标要多得多",
+          "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+          "source": "The Decoder",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "Moonshot的Kimi K3.2 Flash在情报指数上得分43分,与公司的Pro型号相匹配.月光拍摄计划每百万个输入符只收取30美元,但Flash每次任务平均产生277,000个输出符,吃进大部分成本优势. 月光拍摄的文章的Kimi K3.2 Flash匹配"
+        },
+        {
           "id": "theverge-e2ef7187",
           "title": "2026年的聪明家全是空谈",
           "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
@@ -3909,6 +4107,15 @@
           "layer": "tech-industry",
           "published": "2026-12-22",
           "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday"
+        },
+        {
+          "id": "theverge-2c2abde7",
+          "title": "塞尔达电影预告片的传奇故事",
+          "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+          "source": "The Verge",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "summary": "任天堂在\"塞尔达的传说\"40周年大展身手:今日公司为即将上映的现场动作片发布了首部预告片.预告片中包括了对海鲁尔的全貌和大量行动,以及一些熟悉的塞尔达元素,如Triforce,Gorons,和th."
         },
         {
           "id": "theverge-71dc1608",
@@ -4019,6 +4226,15 @@
           "summary": "China has threatened to retaliate ag人工智能nst the U.S. if the government enacts legislation that would further constr人工智能n the country's access to advanced processors and 人工智能 technologies. The People's Republic of China cl人工智能ms that the proposed restrictions would undermine the global semiconductor supply"
         },
         {
+          "id": "tomshw-16d421f4",
+          "title": "Gigabyte 笔记本电脑主在一夜之间让笔记本电脑睡着后醒来,融化了钥匙盖——粉丝在现代待命状态中呆着,因为PBT键在40°C开始融化.",
+          "url": "https://www.tomshardware.com/laptops/gigabyte-laptop-owner-wakes-up-to-bubbled-melted-keycaps-after-leaving-laptop-asleep-overnight-fans-stay-off-in-modern-standby-as-pbt-keys-start-melting-at-40-c",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "Gigabyte Aorus 15 XE4的键盘据说在一夜之间被留下后被扭曲和融化。幸运的是,它没有着火,但似乎笔记本电脑的热防护装置并没有阻止热流,从而产生足够长的热量来熔化钥匙盖。 车主认为,笔记本电脑是le。"
+        },
+        {
           "id": "tomshw-2aabc877",
           "title": "Open人工智能 Voyager debuts for 人工智能-assisted chip design and the 'next generation of game development'",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
@@ -4080,6 +4296,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-22",
           "summary": "美国参议院星期天通过国防授权法案(NDAA)后,美国.众议院周一一致通过了对中国获取高级AI硬件和半导体生产设备施加额外限制的一揽子三项法案.立法现在主导"
+        },
+        {
+          "id": "tomshw-21f401d5",
+          "title": "在Best Buy的Asus V16上省下750美元——这款价格低廉的入门级游戏笔记本电脑将推出一个大型的144Hz 16英寸显示器和RTX 5050图形.",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-usd750-on-the-asus-v16-at-best-buy-this-affordable-entry-level-gaming-laptop-comes-with-a-large-144hz-16-inch-display-and-rtx-5050-graphics",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "summary": "在节假日拿起很多的入门级游戏笔记本电脑。现在没有多少时间了,但是如果你动作快,你仍然可以保证自己能够买得起笔记本电脑。 这台Asus V16 游戏笔记本电脑只有899.99美元,考虑到目前不断增长的内存和存储成本,这一价格非常高。"
         },
         {
           "id": "tomshw-22e0cbfd",
