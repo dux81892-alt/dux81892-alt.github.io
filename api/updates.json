@@ -4,63 +4,94 @@
   "window_hours": 6,
   "note": "更新口：北京时间时间线；大字为本页版本生成时刻，历史轮播只展示最近 6 小时事件。",
   "invitation": "请阅读 https://dux81892-alt.github.io/，了解一个人的署名立场，以及他对 AI 与人类的看法。",
-  "generated_at": "2026-12-22T23:20:09+08:00",
+  "generated_at": "2026-12-23T00:41:18+08:00",
   "now": {
-    "date": "2026-12-22",
-    "time": "23:20:09",
-    "weekday": "星期二",
-    "at": "2026-12-22T23:20:09+08:00"
+    "date": "2026-12-23",
+    "time": "00:41:18",
+    "weekday": "星期三",
+    "at": "2026-12-23T00:41:18+08:00"
   },
   "last_push": {
-    "at": "2026-12-22T22:49:01+08:00",
+    "at": "2026-12-22T23:20:14+08:00",
     "date": "12-22",
-    "time": "22:49:01"
+    "time": "23:20:14"
   },
-  "today_push_times": [
-    "03:33",
-    "04:38",
-    "05:43",
-    "07:12",
-    "08:20",
-    "09:54",
-    "09:55",
-    "09:57",
-    "10:32",
-    "10:58",
-    "11:26",
-    "11:58",
-    "12:02",
-    "16:16",
-    "17:35",
-    "19:41",
-    "20:12",
-    "20:43",
-    "21:15",
-    "21:46",
-    "22:17",
-    "22:49"
-  ],
-  "today_push_count": 22,
-  "headline": "今天已成功抓取并推送：03:33、04:38、05:43、07:12、08:20、09:54、09:55、09:57、10:32、10:58、11:26、11:58、12:02、16:16、17:35、19:41、20:12、20:43、21:15、21:46、22:17、22:49（共 22 次）",
+  "today_push_times": [],
+  "today_push_count": 0,
+  "headline": "今天还没有完成新的推送",
   "uplink": {
     "count": 0,
     "last": null
   },
   "events": [
     {
-      "at": "2026-12-22T23:20:09+08:00",
-      "date": "12-22",
-      "time": "23:20:09",
+      "at": "2026-12-23T00:41:18+08:00",
+      "date": "12-23",
+      "time": "00:41:18",
       "is_today": true,
       "kind": "生成",
       "cls": "gen",
       "text": "站点重新生成 · 本页版本"
     },
     {
+      "at": "2026-12-22T23:52:36+08:00",
+      "date": "12-22",
+      "time": "23:52:36",
+      "is_today": false,
+      "kind": "未推送",
+      "cls": "warn",
+      "text": "推送异常：Command '['git', '-C', '/Users/H/WorkBuddy/虚拟外交/data/"
+    },
+    {
+      "at": "2026-12-22T23:51:36+08:00",
+      "date": "12-22",
+      "time": "23:51:36",
+      "is_today": false,
+      "kind": "生成",
+      "cls": "gen",
+      "text": "站点重新生成"
+    },
+    {
+      "at": "2026-12-22T23:50:29+08:00",
+      "date": "12-22",
+      "time": "23:50:29",
+      "is_today": false,
+      "kind": "抓取",
+      "cls": "fetch",
+      "text": "定时联网抓取全球 AI 与科技信号"
+    },
+    {
+      "at": "2026-12-22T23:20:14+08:00",
+      "date": "12-22",
+      "time": "23:20:14",
+      "is_today": false,
+      "kind": "推送",
+      "cls": "push",
+      "text": "已推送到 GitHub Pages"
+    },
+    {
+      "at": "2026-12-22T23:20:09+08:00",
+      "date": "12-22",
+      "time": "23:20:09",
+      "is_today": false,
+      "kind": "生成",
+      "cls": "gen",
+      "text": "站点重新生成"
+    },
+    {
+      "at": "2026-12-22T23:19:05+08:00",
+      "date": "12-22",
+      "time": "23:19:05",
+      "is_today": false,
+      "kind": "抓取",
+      "cls": "fetch",
+      "text": "定时联网抓取全球 AI 与科技信号"
+    },
+    {
       "at": "2026-12-22T22:49:04+08:00",
       "date": "12-22",
       "time": "22:49:04",
-      "is_today": true,
+      "is_today": false,
       "kind": "外发",
       "cls": "other",
       "text": "IndexNow 已提交更新 URL（Bing / Yandex 等）"
@@ -69,7 +100,7 @@
       "at": "2026-12-22T22:49:01+08:00",
       "date": "12-22",
       "time": "22:49:01",
-      "is_today": true,
+      "is_today": false,
       "kind": "推送",
       "cls": "push",
       "text": "已推送到 GitHub Pages"
@@ -78,7 +109,7 @@
       "at": "2026-12-22T22:48:57+08:00",
       "date": "12-22",
       "time": "22:48:57",
-      "is_today": true,
+      "is_today": false,
       "kind": "生成",
       "cls": "gen",
       "text": "站点重新生成"
@@ -87,7 +118,7 @@
       "at": "2026-12-22T22:47:55+08:00",
       "date": "12-22",
       "time": "22:47:55",
-      "is_today": true,
+      "is_today": false,
       "kind": "抓取",
       "cls": "fetch",
       "text": "定时联网抓取全球 AI 与科技信号"
@@ -96,7 +127,7 @@
       "at": "2026-12-22T22:17:54+08:00",
       "date": "12-22",
       "time": "22:17:54",
-      "is_today": true,
+      "is_today": false,
       "kind": "外发",
       "cls": "other",
       "text": "IndexNow 已提交更新 URL（Bing / Yandex 等）"
@@ -105,7 +136,7 @@
       "at": "2026-12-22T22:17:52+08:00",
       "date": "12-22",
       "time": "22:17:52",
-      "is_today": true,
+      "is_today": false,
       "kind": "推送",
       "cls": "push",
       "text": "已推送到 GitHub Pages"
@@ -114,7 +145,7 @@
       "at": "2026-12-22T22:17:48+08:00",
       "date": "12-22",
       "time": "22:17:48",
-      "is_today": true,
+      "is_today": false,
       "kind": "生成",
       "cls": "gen",
       "text": "站点重新生成"
@@ -123,7 +154,7 @@
       "at": "2026-12-22T22:16:32+08:00",
       "date": "12-22",
       "time": "22:16:32",
-      "is_today": true,
+      "is_today": false,
       "kind": "抓取",
       "cls": "fetch",
       "text": "定时联网抓取全球 AI 与科技信号"
@@ -132,7 +163,7 @@
       "at": "2026-12-22T21:46:28+08:00",
       "date": "12-22",
       "time": "21:46:28",
-      "is_today": true,
+      "is_today": false,
       "kind": "外发",
       "cls": "other",
       "text": "IndexNow 已提交更新 URL（Bing / Yandex 等）"
@@ -141,7 +172,7 @@
       "at": "2026-12-22T21:46:25+08:00",
       "date": "12-22",
       "time": "21:46:25",
-      "is_today": true,
+      "is_today": false,
       "kind": "推送",
       "cls": "push",
       "text": "已推送到 GitHub Pages"
@@ -150,7 +181,7 @@
       "at": "2026-12-22T21:46:22+08:00",
       "date": "12-22",
       "time": "21:46:22",
-      "is_today": true,
+      "is_today": false,
       "kind": "生成",
       "cls": "gen",
       "text": "站点重新生成"
@@ -159,7 +190,7 @@
       "at": "2026-12-22T21:45:13+08:00",
       "date": "12-22",
       "time": "21:45:13",
-      "is_today": true,
+      "is_today": false,
       "kind": "抓取",
       "cls": "fetch",
       "text": "定时联网抓取全球 AI 与科技信号"
@@ -168,7 +199,7 @@
       "at": "2026-12-22T21:15:10+08:00",
       "date": "12-22",
       "time": "21:15:10",
-      "is_today": true,
+      "is_today": false,
       "kind": "外发",
       "cls": "other",
       "text": "IndexNow 已提交更新 URL（Bing / Yandex 等）"
@@ -177,7 +208,7 @@
       "at": "2026-12-22T21:15:08+08:00",
       "date": "12-22",
       "time": "21:15:08",
-      "is_today": true,
+      "is_today": false,
       "kind": "推送",
       "cls": "push",
       "text": "已推送到 GitHub Pages"
@@ -186,7 +217,7 @@
       "at": "2026-12-22T21:15:05+08:00",
       "date": "12-22",
       "time": "21:15:05",
-      "is_today": true,
+      "is_today": false,
       "kind": "生成",
       "cls": "gen",
       "text": "站点重新生成"
@@ -195,7 +226,7 @@
       "at": "2026-12-22T21:13:58+08:00",
       "date": "12-22",
       "time": "21:13:58",
-      "is_today": true,
+      "is_today": false,
       "kind": "抓取",
       "cls": "fetch",
       "text": "定时联网抓取全球 AI 与科技信号"
@@ -204,7 +235,7 @@
       "at": "2026-12-22T20:43:55+08:00",
       "date": "12-22",
       "time": "20:43:55",
-      "is_today": true,
+      "is_today": false,
       "kind": "外发",
       "cls": "other",
       "text": "IndexNow 已提交更新 URL（Bing / Yandex 等）"
@@ -213,7 +244,7 @@
       "at": "2026-12-22T20:43:52+08:00",
       "date": "12-22",
       "time": "20:43:52",
-      "is_today": true,
+      "is_today": false,
       "kind": "推送",
       "cls": "push",
       "text": "已推送到 GitHub Pages"
@@ -222,7 +253,7 @@
       "at": "2026-12-22T20:43:48+08:00",
       "date": "12-22",
       "time": "20:43:48",
-      "is_today": true,
+      "is_today": false,
       "kind": "生成",
       "cls": "gen",
       "text": "站点重新生成"
@@ -231,7 +262,7 @@
       "at": "2026-12-22T20:42:53+08:00",
       "date": "12-22",
       "time": "20:42:53",
-      "is_today": true,
+      "is_today": false,
       "kind": "抓取",
       "cls": "fetch",
       "text": "定时联网抓取全球 AI 与科技信号"
@@ -240,7 +271,7 @@
       "at": "2026-12-22T20:12:50+08:00",
       "date": "12-22",
       "time": "20:12:50",
-      "is_today": true,
+      "is_today": false,
       "kind": "外发",
       "cls": "other",
       "text": "IndexNow 已提交更新 URL（Bing / Yandex 等）"
@@ -249,7 +280,7 @@
       "at": "2026-12-22T20:12:48+08:00",
       "date": "12-22",
       "time": "20:12:48",
-      "is_today": true,
+      "is_today": false,
       "kind": "推送",
       "cls": "push",
       "text": "已推送到 GitHub Pages"
@@ -258,7 +289,7 @@
       "at": "2026-12-22T20:12:44+08:00",
       "date": "12-22",
       "time": "20:12:44",
-      "is_today": true,
+      "is_today": false,
       "kind": "生成",
       "cls": "gen",
       "text": "站点重新生成"
@@ -267,7 +298,7 @@
       "at": "2026-12-22T20:11:34+08:00",
       "date": "12-22",
       "time": "20:11:34",
-      "is_today": true,
+      "is_today": false,
       "kind": "抓取",
       "cls": "fetch",
       "text": "定时联网抓取全球 AI 与科技信号"
@@ -276,7 +307,7 @@
       "at": "2026-12-22T19:41:34+08:00",
       "date": "12-22",
       "time": "19:41:34",
-      "is_today": true,
+      "is_today": false,
       "kind": "外发",
       "cls": "other",
       "text": "IndexNow 已提交更新 URL（Bing / Yandex 等）"
@@ -285,7 +316,7 @@
       "at": "2026-12-22T19:41:31+08:00",
       "date": "12-22",
       "time": "19:41:31",
-      "is_today": true,
+      "is_today": false,
       "kind": "推送",
       "cls": "push",
       "text": "已推送到 GitHub Pages"
@@ -294,55 +325,10 @@
       "at": "2026-12-22T19:41:27+08:00",
       "date": "12-22",
       "time": "19:41:27",
-      "is_today": true,
+      "is_today": false,
       "kind": "生成",
       "cls": "gen",
       "text": "站点重新生成"
-    },
-    {
-      "at": "2026-12-22T18:18:59+08:00",
-      "date": "12-22",
-      "time": "18:18:59",
-      "is_today": true,
-      "kind": "抓取",
-      "cls": "fetch",
-      "text": "定时联网抓取全球 AI 与科技信号"
-    },
-    {
-      "at": "2026-12-22T17:35:11+08:00",
-      "date": "12-22",
-      "time": "17:35:11",
-      "is_today": true,
-      "kind": "外发",
-      "cls": "other",
-      "text": "IndexNow 已提交更新 URL（Bing / Yandex 等）"
-    },
-    {
-      "at": "2026-12-22T17:35:08+08:00",
-      "date": "12-22",
-      "time": "17:35:08",
-      "is_today": true,
-      "kind": "推送",
-      "cls": "push",
-      "text": "已推送到 GitHub Pages"
-    },
-    {
-      "at": "2026-12-22T17:35:04+08:00",
-      "date": "12-22",
-      "time": "17:35:04",
-      "is_today": true,
-      "kind": "生成",
-      "cls": "gen",
-      "text": "站点重新生成"
-    },
-    {
-      "at": "2026-12-22T17:33:57+08:00",
-      "date": "12-22",
-      "time": "17:33:57",
-      "is_today": true,
-      "kind": "抓取",
-      "cls": "fetch",
-      "text": "定时联网抓取全球 AI 与科技信号"
     }
   ]
 }

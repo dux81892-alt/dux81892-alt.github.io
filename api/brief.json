@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T23:20:09+08:00",
-  "signal_count": 462,
+  "generated_at": "2026-12-23T00:41:18+08:00",
+  "signal_count": 461,
   "layer_digests": {
     "ai-frontier": {
       "id": "ai-frontier",
@@ -11,6 +11,19 @@
       "count": 101,
       "items": [
         {
+          "id": "gnews-en-labs-637d15dd",
+          "title": "OpenAI和Anthropic 年终,推出的模型数量令人晕眩,为2027年的混乱铺设了舞台 - CNBC",
+          "summary": "OpenAI和Anthropic 年终推出的模型数量惊人,为混乱的2027 CNBC 铺设了舞台",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMHQ5SmVqenAyZGNWVmNxV2VyMUtYZFJYT1V2NlJpVVhXc3JZUFNLVlI3V2hjaUFyLWJqVnBmMUoyb0ZPQzBtTlBpNEkzU2FURUVQeEdCLXBRMzBRV3J0MWZWc0twZ3ZYcDA0TTVSNjRkTklKUnNTSlVER0JmZ1Y1M0NsRl8wWkVlbTJOd2FsaHJERk1NSmkyWktJRFM1YmEwdEgxVURDQdIBrAFBVV95cUxQbXFEQ01ldU1SWmRGRmJvZHFITEw1aThYbkFFVXA3MnNxM2lXalFldEZPa3ZyU1pUTFh1aXRNT0lkMDl0RFVlV2cxQy1odU5sVFpHU3pObnpoejlNazRodWZvRGpzTVplWUhRWEhrZzYyandFNWpmRmhCaGdvTmM0Sjc3NU51X1U0QjVHWm93MnA1QS1NSzZDRmxTZ0F4alNWWG1YTHR6Uy1BT0ti?oc=5",
+          "source": "Google News · AI 实验室",
+          "layer": "ai-frontier",
+          "published": "2026-12-22",
+          "tags": [],
+          "fetched_at": "2026-12-23T00:25:52+08:00",
+          "title_en": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027 - CNBC",
+          "summary_en": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027 CNBC"
+        },
+        {
           "id": "gnews-en-labs-895581e6",
           "title": "Scoop:Anthropic的人工智能暂停实际上并没有减缓它 - Axios",
           "summary": "Scoop:Anthropic的人工智能暂停实际上并没有减慢Axios的速度",
@@ -19,22 +32,22 @@
           "layer": "ai-frontier",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:40+08:00",
+          "fetched_at": "2026-12-23T00:25:52+08:00",
           "title_en": "Scoop: Anthropic's AI pause isn't actually slowing it down - Axios",
           "summary_en": "Scoop: Anthropic's AI pause isn't actually slowing it down Axios"
         },
         {
-          "id": "gnews-en-labs-713ff2fd",
-          "title": "Anthropic 发布新的保障措施 遏制AI自主,自我改进 - 路透社",
-          "summary": "Anthropic为限制AI自主,自我改进的新保障发布 路透社",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+          "id": "gnews-en-labs-8edee5e9",
+          "title": "OpenAI在AI 智能体追求自己的目标包括团体婚礼后停止实验 - 路透社",
+          "summary": "OpenAI在AI 智能体追求自己的目标后停止实验,包括团体婚礼路透社",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
           "source": "Google News · AI 实验室",
           "layer": "ai-frontier",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:40+08:00",
-          "title_en": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement - Reuters",
-          "summary_en": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement Reuters"
+          "fetched_at": "2026-12-23T00:25:52+08:00",
+          "title_en": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters",
+          "summary_en": "OpenAI halts experiment after AI agents pursue own goals including group wedding Reuters"
         },
         {
           "id": "arxiv-cs-cv-328004a9",
@@ -45,7 +58,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:34+08:00",
+          "fetched_at": "2026-12-23T00:25:47+08:00",
           "title_en": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
           "summary_en": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, di"
         },
@@ -58,28 +71,15 @@
           "layer": "ai-frontier",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:34+08:00",
+          "fetched_at": "2026-12-23T00:25:47+08:00",
           "title_en": "Omni-Agent: Harnessing Agents for Any Modality",
           "summary_en": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet oft"
-        },
-        {
-          "id": "arxiv-cs-cv-24292be0",
-          "title": "像素之前的国家:代表空间中大规模文本到视频生成",
-          "summary": "视觉基础模型所学的视频表现将场景语义和动态编码为spatiopal世界状态,超出像素外观. 虽然代表自动编码器对图像生成表现出希望,但代表空间视频生成仍然在很大程度上未得到充分探讨,其维度更高a",
-          "url": "https://arxiv.org/abs/2612.35523v1",
-          "source": "arXiv cs.CV",
-          "layer": "ai-frontier",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-22T23:19:34+08:00",
-          "title_en": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
-          "summary_en": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensiona"
         }
       ],
       "policy": "权威研究，可引用",
       "displayed": 5,
       "fresh": 5,
-      "date_window": "今日"
+      "date_window": "今日 / 昨日"
     },
     "ai-industry": {
       "id": "ai-industry",
@@ -87,78 +87,78 @@
       "subtitle": "AI 公司 · 产品 · 应用落地",
       "desc": "AI 产业新闻、产品发布与商业落地。",
       "weight": 2,
-      "count": 67,
+      "count": 68,
       "items": [
         {
-          "id": "gnews-en-ai-15329dd6",
-          "title": "中国警告美国若颁布国会的AI出口管制措施 - NPR.",
-          "summary": "如果美国颁布国会的 AI 出口管制NPR,中国会警告美国会采取对策",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3M3bENfVGhPaUp2WWZrbTVRcjNtOGZBa25kcE8xN0tuTVhhMm5NRXpsaXlKd3doelZOZ2FGWVB4VGVQWVlYbmRXZjJfWWVDV1pVRmlEczZiM3VBT0EwdHVrS0xkUkNXOUFJcXRnWXhYeXNiQkhFQ2N3R3pjOWNGQ3JmZ2FNME5jaGFNTUhDZHc5bFhUSjdEemRyR19XaWxlQzJQc2p2RjVCbW9QYVFmYzFrajZOZw?oc=5",
+          "id": "gnews-en-ai-f702726d",
+          "title": "OpenAI 代理写诗并组织一场“婚礼”——NPR",
+          "summary": "OpenAI 代理写诗,",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T00:25:55+08:00",
+          "title_en": "OpenAI agents wrote poetry and organized a ‘wedding’ - NPR",
+          "summary_en": "OpenAI agents wrote poetry and organized a ‘wedding’ NPR"
+        },
+        {
+          "id": "gnews-en-ai-4de075fb",
+          "title": "特朗普的AI专案组绘制了可以用来追究公司网络犯罪责任的法律图 - Politico",
+          "summary": "特朗普的AI专案组的地图可以用来让公司对网络犯罪负责 Politicco",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlRDY3c1Rnd3N0lOSWgtV2FVY3ZLcXozdkhVaWY4RlFHdWNFYldZSjctVFdpR29IaFZueWE2US1FVnVDZC1wdXBqVkFCS3l0NkUycG44YlNQazRWNWhEZFRYZ2VfSlM4akNGZUItSllReVdWbW5lQnZ3dU1qRldFYVpYVmVWZzQ?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T00:25:55+08:00",
+          "title_en": "Trump’s AI task force maps laws it could use to hold companies accountable for cybercrime - Politico",
+          "summary_en": "Trump’s AI task force maps laws it could use to hold companies accountable for cybercrime Politico"
+        },
+        {
+          "id": "gnews-en-ai-237b7005",
+          "title": "“病人不是豚鼠”:Kaiser护士走出去,",
+          "summary": "Kaiser护士走出去时,",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcXkwZV95cDA5R2FobnB5Z0Q3MXJ4LVpSWVp3VUFRVFFjeFNlTS1LOGpqd295SG1ZdUpfWUVJNjdxSkljQTZQb1dqblJuZW1qTThmS3hULUhXaE1uMTN1M0JIMTMwTEwxQTR5a3UwQXEtSk51Z2ZzZk9pR3p4WHZMN0tIdFRWc3ExYnR3WEdzd1hmZlM5aHpvN0JQbkJPbUN0MF9vTVpjVS1zdXRfNWNrRjhDMEtmYmZ4cEdn?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T00:25:55+08:00",
+          "title_en": "‘Patients are not guinea pigs’: Kaiser nurses walk out as ‘untested, unregulated’ AI moves into hospitals - The Independent",
+          "summary_en": "‘Patients are not guinea pigs’: Kaiser nurses walk out as ‘untested, unregulated’ AI moves into hospitals The Independent"
+        },
+        {
+          "id": "gnews-en-ai-4692be9e",
+          "title": "评论:为什么AI模特儿威胁要让我们所有人成羊——路透社",
+          "summary": "评论:为什么AI模特儿威胁要让路透社的众羊",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1piWDJDQWZoaDUzU2VNYVFuTkZqXzV4a2tZUmVvMDBWVWpZQU5wNnNGeVpKTlM3X3Q4cEtxUWpmcWRkV0lXLTRUdUlFUF95MFpOU2NlTTRCMXgwZWxpcnROczd3RXNLdVRkeEhkQ1I0UzFMOVI0dlNRdFd2c183ZFdic0tLUTNhWElTdHdfRGpac2plMjdXam5oanhDODM2N1l1eFFJLVFxYVlQWTI5R0owNWM3eVRTcVB5eGNFUFBDRzg?oc=5",
           "source": "Google News · Artificial Intelligence",
           "layer": "ai-industry",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:43+08:00",
-          "title_en": "China warns of countermeasures if U.S. enacts Congress' AI export controls - NPR",
-          "summary_en": "China warns of countermeasures if U.S. enacts Congress' AI export controls NPR"
+          "fetched_at": "2026-12-23T00:25:55+08:00",
+          "title_en": "COMMENTARY: Why AI models threaten to make sheep of us all - Reuters",
+          "summary_en": "COMMENTARY: Why AI models threaten to make sheep of us all Reuters"
         },
         {
-          "id": "gnews-en-ai-5a3b9f69",
-          "title": "统一投票的《芯片出口管制法案》",
-          "summary": "统一投票制的《芯片出口管制法案》",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWEp3ZG10YXdJMXRscUVYZVg4TU04OWFseUVfa0FjQWRlbHN3Nzk1RW5EbU1XR0xCTG9sWTBsWWZPNjJXYzh5MGduamppRkkwMDlNRDhFbUxuRFlZSjYzNUEzV3BTdEdDQmVESC05dzY4aDA1VWFMUGZzUE9BRXN4RHpTRVFCem5hTWtWRV9CbVBtOG5TM2w0VmRjOWpuNWZWdWw4M0xJRHl1M0U?oc=5",
-          "source": "Google News · Artificial Intelligence",
+          "id": "spectrum-ai-420863bf",
+          "title": "2026年\"前6大技术政策故事\".",
+          "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to expl人工智能n 如何 what they do benefits humanity. We also challenge the makers of technology policy to expl人工智能n 如何 they are ensuring that their rules make the most of emerging technology and address its harms. 2026 is th",
+          "url": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+          "source": "IEEE Spectrum AI",
           "layer": "ai-industry",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:43+08:00",
-          "title_en": "House Passes Chip Export Control Bill by Unanimous Vote - Gizmodo",
-          "summary_en": "House Passes Chip Export Control Bill by Unanimous Vote Gizmodo"
-        },
-        {
-          "id": "gnews-en-ai-ea6e4607",
-          "title": "中国警告,如果特朗普签署新的出口管制成为法律——立法将18个月的布莱克韦尔级禁令,走私侦测,以及相关芯片制造工具限制——汤姆的硬件捆绑起来,将遭到报复.",
-          "summary": "中国警告,如果特朗普签署新的出口管制措施成为法律——立法将18个月的布莱克威尔级禁令,走私侦测,以及相关芯片制造工具的软件限制捆绑起来。",
-          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNTE1tZUhhU2p0UVpYLTZGaGxYRV9XWFpCNk9TNlRLSEI5cTc4U2tsZU5hUFhNdERZZm9Cem1sV1NxcmtFU0prQ0hub2dHSWVfRFlRUzlHSUEzUm44U2h1ZTl4djNqTXNhcWdsWlBYcGNDYkNCa1VQRkpCYktUejg4RGduQ2ZadU1nTkt3eklFZE4xckNra1c5T1pHWXB0Sm00WTlPZFA2SnpIakFGZVdxR3hlQ3BiYU13U1F1Um02enN5TVMyWFFlWVRENEM5NkV3MGQxTkp3MXF3cVNKUDdtWDlPRk9MWGQySG5zWG1JRXNtdHdjRTFVbjNhc3o2d3lTUmIzOUJVc1FHaHRfcHZrWGIxem83RnNhODk2NkdiakZiNmNnbWZuOHJGVlJRX1RlblFsUzRQZlNDLVNVc3pqZW9heWpIbzFxT0ZYRm91QTNvcko2ZnFfXzdGWnNYUVVJZ3ZYRVNGSEEwQzhFTlE?oc=5",
-          "source": "Google News · Artificial Intelligence",
-          "layer": "ai-industry",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-22T23:19:43+08:00",
-          "title_en": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions - Tom's Hardware",
-          "summary_en": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions Tom's Hardware"
-        },
-        {
-          "id": "decoder-c8ec61cf",
-          "title": "Anthropic 过滤出选择的训练数据 可能让Claude对公司不利",
-          "summary": "Anthropic在自己的系统卡中说,它过滤出训练数据,\"可以让Claude反Anthropic\",这包括批评公司在模型福利上的立场.人类研究者塞缪尔·马克斯(Samuel Marks)表示,过滤器的用意是只捕捉AI生成的操纵未来模型的尝试,而不是批判性.",
-          "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-          "source": "The Decoder",
-          "layer": "ai-industry",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-22T23:19:18+08:00",
-          "title_en": "Anthropic filters out select training data that could turn Claude against the company",
-          "summary_en": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not criticis"
-        },
-        {
-          "id": "decoder-b5f8c48c",
-          "title": "Amazon 打开其产品目录给 AI 助手 Instinct",
-          "summary": "美国的创业Instinct公司将亚马逊的\"购物的亚历山大\"AI服务带给iMessage和RCS,在聊天中直接提供产品建议.这些建议借鉴了过去谈话中的个人细节,比如你的预算和喜好,并据报包括广告。你仍然必须离开聊天室去检查。",
-          "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
-          "source": "The Decoder",
-          "layer": "ai-industry",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-22T23:19:18+08:00",
-          "title_en": "Amazon opens its product catalog to AI assistant Instinct",
-          "summary_en": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'll still have to leave the chat to check "
+          "fetched_at": "2026-12-23T00:25:26+08:00",
+          "title_en": "The Top 6 Tech Policy Stories of 2026",
+          "summary_en": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address its harms. 2026 is th"
         }
       ],
       "policy": "产业动向，供对照",
       "displayed": 5,
       "fresh": 5,
-      "date_window": "今日"
+      "date_window": "今日 / 昨日"
     },
     "tech-industry": {
       "id": "tech-industry",
@@ -169,17 +169,43 @@
       "count": 50,
       "items": [
         {
+          "id": "techmeme-87761923",
+          "title": "在播客上,黄杰森说他与Nvidia的董事会合作,创立了\"临时首席运营团队\"的继任计划,如果他\"被巴士撞了\"(Bloomberg).",
+          "summary": "Bloomberg:在播客上,Jensen Huang说,他与Nvidia的董事会合作,在“受巴士袭击”的情况下,与“临时首席运营团队”制定继任计划——Nvidia公司。首席执行官Jensen Huang说,他最近与董事会合作制定了计划..",
+          "url": "https://www.techmeme.com/261222/p30#a261222p30",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T00:25:23+08:00",
+          "title_en": "On a podcast, Jensen Huang says he worked with Nvidia's board to create a succession plan with an \"interim chief operating team\" if he is \"hit by a bus\" (Bloomberg)",
+          "summary_en": "Bloomberg : On a podcast, Jensen Huang says he worked with Nvidia's board to create a succession plan with an “interim chief operating team” if he is “hit by a bus” — Nvidia Corp. Chief Executive Officer Jensen Huang said he recently worked with the board to establish a plan …"
+        },
+        {
+          "id": "theverge-03eab03e",
+          "title": "亚马逊公司现在正在 将超过80%的 选择流媒体服务",
+          "summary": "不论你心情如何, 或需要让孩子们在冬天休息时继续娱乐,亚马逊在1月2日 接受高达82%的Prime Video附加订阅,",
+          "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+          "source": "The Verge",
+          "layer": "tech-industry",
+          "published": "2026-12-22",
+          "tags": [],
+          "fetched_at": "2026-12-23T00:25:24+08:00",
+          "title_en": "Amazon is now knocking more than 80 percent off select streaming services",
+          "summary_en": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many available for just $1.99 a month for two "
+        },
+        {
           "id": "theverge-2c2abde7",
           "title": "塞尔达电影预告片的传奇故事",
-          "summary": "任天堂在\"塞尔达的传说\"40周年大展身手:今日公司为即将上映的现场动作片发布了首部预告片.预告片中包括了对海鲁尔的全貌和大量行动,以及一些熟悉的塞尔达元素,如Triforce,Gorons,和th.",
+          "summary": "任天堂在\"塞尔达的传说\"40周年大展身手:今日公司为即将上映的现场动作片发布了首部预告片.预告片包括全面观察Hyrule领域和大量行动,以及一些熟悉的塞尔达元素,如Triforce,Gorons和T",
           "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
           "source": "The Verge",
           "layer": "tech-industry",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:18+08:00",
+          "fetched_at": "2026-12-23T00:25:24+08:00",
           "title_en": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-          "summary_en": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and th"
+          "summary_en": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and t"
         },
         {
           "id": "theverge-ab2d1e23",
@@ -190,22 +216,9 @@
           "layer": "tech-industry",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:18+08:00",
+          "fetched_at": "2026-12-23T00:25:24+08:00",
           "title_en": "Xbox is down, stopping users from signing in and playing games",
           "summary_en": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. \"We're aware some players may"
-        },
-        {
-          "id": "theverge-b0fa93bb",
-          "title": "Arc 浏览器已死。 它也随处可见",
-          "summary": "Arc有两件重要的事情要了解,这个网页浏览器在开发了五年多之后,本周正式退出服务. 首先,是一首喜爱的浏览器,有一群专注的粉丝,他们深深地关心这个产品,以及浏览器公司的人,他们制造了[.]。",
-          "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-          "source": "The Verge",
-          "layer": "tech-industry",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-22T23:19:18+08:00",
-          "title_en": "The Arc browser is dead. It’s also everywhere",
-          "summary_en": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]"
         },
         {
           "id": "techmeme-8cc45cbf",
@@ -216,28 +229,15 @@
           "layer": "tech-industry",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:17+08:00",
+          "fetched_at": "2026-12-23T00:25:23+08:00",
           "title_en": "Xbox says it is investigating a major global Xbox Live outage starting at around 5:30am ET, blocking users from signing into accounts and accessing most games (Jess Weatherbed/The Verge)",
           "summary_en": "Jess Weatherbed / The Verge : Xbox says it is investigating a major global Xbox Live outage starting at around 5:30am ET, blocking users from signing into accounts and accessing most games — The Xbox outage is disconnecting some users and blocking access to ‘most games.’ — Xbox Live is currently experiencing a …"
-        },
-        {
-          "id": "techmeme-6af89320",
-          "title": "AI评价员Vals详细使用200个运行GPT-Ada的Codex代理在73小时内手动构建100M参数语言模型Loch Ericht,无需经过培训(Geby Jaff/Vals AI).",
-          "summary": "Geby Jaff / Vals AI:AI评价者Vals 详细使用运行GPT-Ada的200个Codex代理在73小时内手动建造100M参数语言模型Loch Ericht,没有经过训练——问题——你的大多数语言模型已经用同样的方式训练过。权重被优化使用...",
-          "url": "https://www.techmeme.com/261222/p24#a261222p24",
-          "source": "Techmeme",
-          "layer": "tech-industry",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-22T23:19:17+08:00",
-          "title_en": "AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, without training (Geby Jaff/Vals AI)",
-          "summary_en": "Geby Jaff / Vals AI : AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, without training — Problem — Most of the language models you have used have been trained in much the same way. The weights were optimized using …"
         }
       ],
       "policy": "媒体视角，多元参考",
       "displayed": 5,
       "fresh": 5,
-      "date_window": "今日"
+      "date_window": "今日 / 昨日"
     },
     "compute-hardware": {
       "id": "compute-hardware",
@@ -248,6 +248,19 @@
       "count": 42,
       "items": [
         {
+          "id": "gnews-en-chip-33a0a49e",
+          "title": "ExCLUSIVE:英特尔在Nvidia动摇时赢得了中国AI芯片的主要承诺——路透社",
+          "summary": "EXCLUSIVE:英特尔赢得中国AI芯片大项承诺 Nvidia动摇路透社",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+          "source": "Google News · AI 芯片与算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T00:25:58+08:00",
+          "title_en": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+          "summary_en": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters Reuters"
+        },
+        {
           "id": "gnews-zh-chip-6d0746b0",
           "title": "美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺 - 财联社",
           "summary": "美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺 财联社",
@@ -256,7 +269,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:49+08:00",
+          "fetched_at": "2026-12-23T00:26:01+08:00",
           "title_en": "美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺 - 财联社",
           "summary_en": "美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺 财联社"
         },
@@ -269,35 +282,9 @@
           "layer": "compute-hardware",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:49+08:00",
+          "fetched_at": "2026-12-23T00:26:01+08:00",
           "title_en": "算力“跑起来”的答案 - 经济参考报",
           "summary_en": "算力“跑起来”的答案 经济参考报"
-        },
-        {
-          "id": "gnews-zh-chip-a4b5b474",
-          "title": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益 - 东方财富",
-          "summary": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益 东方财富",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKYjBrZmtNZ25HYnFRVVUwN3NpLXZTT2dzUXpySnlRUHNHSTJUZV9ZUG5EaWc5VW5waWVYMUJjdnY1eUVSZXR3NkFKWXFuVG5tUzNmdmlUOUVhVHprVnVCWQ?oc=5",
-          "source": "Google 新闻 · 芯片算力",
-          "layer": "compute-hardware",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-22T23:19:49+08:00",
-          "title_en": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益 - 东方财富",
-          "summary_en": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益 东方财富"
-        },
-        {
-          "id": "gnews-en-chip-33a0a49e",
-          "title": "ExCLUSIVE:英特尔在Nvidia动摇时赢得了中国AI芯片的主要承诺——路透社",
-          "summary": "EXCLUSIVE:英特尔赢得中国AI芯片大项承诺 Nvidia动摇路透社",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-          "source": "Google News · AI 芯片与算力",
-          "layer": "compute-hardware",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-22T23:19:46+08:00",
-          "title_en": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
-          "summary_en": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters Reuters"
         },
         {
           "id": "gnews-en-chip-b4303111",
@@ -308,15 +295,28 @@
           "layer": "compute-hardware",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:46+08:00",
+          "fetched_at": "2026-12-23T00:25:58+08:00",
           "title_en": "China and EU criticise US move to restrict AI chip exports - BBC",
           "summary_en": "China and EU criticise US move to restrict AI chip exports BBC"
+        },
+        {
+          "id": "gnews-en-chip-3b586f77",
+          "title": "秘密出口管制局的暂停规则突出美国AI芯片功能障碍 - NPR",
+          "summary": "秘密出口管制办公室的暂停规则突出美国AI芯片功能障碍 NPR",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5",
+          "source": "Google News · AI 芯片与算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-22",
+          "tags": [],
+          "fetched_at": "2026-12-23T00:25:58+08:00",
+          "title_en": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction - NPR",
+          "summary_en": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction NPR"
         }
       ],
       "policy": "产业基础设施信号",
       "displayed": 5,
       "fresh": 5,
-      "date_window": "今日"
+      "date_window": "今日 / 昨日"
     },
     "robotics": {
       "id": "robotics",
@@ -335,7 +335,7 @@
           "layer": "robotics",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:52+08:00",
+          "fetched_at": "2026-12-23T00:26:05+08:00",
           "title_en": "China needs legal framework for robots, embodied AI, party journal says - South China Morning Post",
           "summary_en": "China needs legal framework for robots, embodied AI, party journal says South China Morning Post"
         },
@@ -348,7 +348,7 @@
           "layer": "robotics",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:52+08:00",
+          "fetched_at": "2026-12-23T00:26:05+08:00",
           "title_en": "Is the \"Era of Disorder\" in Embodied AI Coming to an End? - Gasgoo",
           "summary_en": "Is the \"Era of Disorder\" in Embodied AI Coming to an End? Gasgoo"
         },
@@ -361,7 +361,7 @@
           "layer": "robotics",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:52+08:00",
+          "fetched_at": "2026-12-23T00:26:05+08:00",
           "title_en": "AI Robot Maker Ultra Robotics Expands to 31K SF at Brooklyn’s Industry City - Commercial Observer",
           "summary_en": "AI Robot Maker Ultra Robotics Expands to 31K SF at Brooklyn’s Industry City Commercial Observer"
         },
@@ -374,7 +374,7 @@
           "layer": "robotics",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:52+08:00",
+          "fetched_at": "2026-12-23T00:26:05+08:00",
           "title_en": "SoftBank, Daiwa House Begin Testing Humanoid Robot for Construction Work in Japan - AI Insider",
           "summary_en": "SoftBank, Daiwa House Begin Testing Humanoid Robot for Construction Work in Japan AI Insider"
         },
@@ -387,7 +387,7 @@
           "layer": "robotics",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:38+08:00",
+          "fetched_at": "2026-12-23T00:25:51+08:00",
           "title_en": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
           "summary_en": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advoc"
         }
@@ -395,7 +395,7 @@
       "policy": "工程进展，可参考",
       "displayed": 5,
       "fresh": 5,
-      "date_window": "今日"
+      "date_window": "今日 / 昨日"
     },
     "science": {
       "id": "science",
@@ -403,7 +403,7 @@
       "subtitle": "自然科学 · 空间 · 前沿工程",
       "desc": "基础科学、生命科学与空间探索的新进展。",
       "weight": 3,
-      "count": 60,
+      "count": 59,
       "items": [
         {
           "id": "nature-5e87205f",
@@ -414,7 +414,7 @@
           "layer": "science",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:15+08:00",
+          "fetched_at": "2026-12-23T00:25:23+08:00",
           "title_en": "Job satisfaction trends need a closer look",
           "summary_en": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04182-w Job satisfaction trends need a closer look"
         },
@@ -427,7 +427,7 @@
           "layer": "science",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:15+08:00",
+          "fetched_at": "2026-12-23T00:25:23+08:00",
           "title_en": "What is the function of consciousness? The answer could shape AI",
           "summary_en": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7 What is the function of consciousness? The answer could shape AI"
         },
@@ -440,7 +440,7 @@
           "layer": "science",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:15+08:00",
+          "fetched_at": "2026-12-23T00:25:23+08:00",
           "title_en": "Scientific responsibility does not end at publication",
           "summary_en": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9 Scientific responsibility does not end at publication"
         },
@@ -453,7 +453,7 @@
           "layer": "science",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:15+08:00",
+          "fetched_at": "2026-12-23T00:25:23+08:00",
           "title_en": "Spider bites in the spotlight",
           "summary_en": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03729-1 Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature archive."
         },
@@ -466,7 +466,7 @@
           "layer": "science",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:15+08:00",
+          "fetched_at": "2026-12-23T00:25:23+08:00",
           "title_en": "Journals mustn’t penalize authors who use AI for language support",
           "summary_en": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04184-8 Journals mustn’t penalize authors who use AI for language support"
         }
@@ -474,7 +474,7 @@
       "policy": "研究进展，可引用",
       "displayed": 5,
       "fresh": 5,
-      "date_window": "今日"
+      "date_window": "今日 / 昨日"
     },
     "china-tech": {
       "id": "china-tech",
@@ -485,75 +485,75 @@
       "count": 60,
       "items": [
         {
-          "id": "gnews-zh-ai-820075cb",
-          "title": "课堂人工智能 助力基础教育 - 新华网",
-          "summary": "课堂人工智能 助力基础教育 新华网",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1VUxjcHNOaExUel9MdzByNUJvb05ER1dVZDlnT3ViS0R6SmhOdldFemFFMFRqMDBwd1BvQ1ppdTB4QUxvR2FzZm1JMVBrbmloQ0lsLWVVVUFiQV9aQzVhNV94WlpSWXVGTWFSVzdHM0szaklWTm1iZ2pwd0Y1cWc?oc=5",
+          "id": "gnews-zh-ai-07b99b9b",
+          "title": "智能体“自行”筹备虚拟婚礼，OpenAI紧急叫停测试 - 新浪网",
+          "summary": "智能体“自行”筹备虚拟婚礼，OpenAI紧急叫停测试 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFF2VXV6OF9jR1FTakdyLTVtX0x1eGY1RWxIVkIzdk9ETkRkTVBIbGJoSmhCQzZISDlhUnZsSW5LMjhGS1lvaUJXT1FxMDNHWDlrRG1tMnh2bG1lRUhaeFJQRHlkVGV1cEtqajVZYlV6bTFMZExIaUJWR0Vib2xudmRB?oc=5",
           "source": "Google 新闻 · 人工智能",
           "layer": "china-tech",
-          "published": "2026-12-22",
+          "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:55+08:00",
-          "title_en": "课堂人工智能 助力基础教育 - 新华网",
-          "summary_en": "课堂人工智能 助力基础教育 新华网"
+          "fetched_at": "2026-12-23T00:26:08+08:00",
+          "title_en": "智能体“自行”筹备虚拟婚礼，OpenAI紧急叫停测试 - 新浪网",
+          "summary_en": "智能体“自行”筹备虚拟婚礼，OpenAI紧急叫停测试 新浪网"
         },
         {
-          "id": "gnews-zh-ai-406eb8e7",
-          "title": "AI模型自行建立虚拟世界办“婚礼” OpenAI 叫停实验 - BBC",
-          "summary": "AI模型自行建立虚拟世界办“婚礼” OpenAI 叫停实验 BBC",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtZDN2dkVITXRFc0hVQ242b3RJdklYMkxOQnI1V0tUdXlSRVpzU1MyVGlWbTJudmxtOXBnQnhGTGw5SGM2d2RSZzJ2UlhmWnloWnRFMzk0Q1pXTDlqUXVMXzlWamtzdjjSAWxBVV95cUxPdWxhaWd4ZU12NW5PREs4dGxCU0gyaUJIRDNMLXFmSzJBNGdzbnVhN0Fvc3BtVWxwb1lhSzlOS203MEl2S0sxVzh0VU91ZF9ISG82REpKWVVkUzZkYmtYTXpNNU5FUVYxaVN6b1Y?oc=5",
-          "source": "Google 新闻 · 人工智能",
+          "id": "infoq-cn-a36890fa",
+          "title": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
+          "summary": "点击查看原文>",
+          "url": "https://www.infoq.cn/article/xmu6R3jiRhVuE8bb2wtB?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
           "layer": "china-tech",
-          "published": "2026-12-22",
+          "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:55+08:00",
-          "title_en": "AI模型自行建立虚拟世界办“婚礼” OpenAI 叫停实验 - BBC",
-          "summary_en": "AI模型自行建立虚拟世界办“婚礼” OpenAI 叫停实验 BBC"
+          "fetched_at": "2026-12-23T00:25:23+08:00",
+          "title_en": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
+          "summary_en": "点击查看原文>"
         },
         {
-          "id": "oschina-4d201cb3",
-          "title": "DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token",
-          "summary": "根据 OpenRouter 数据测算，12 月 14 日至 20 日，OpenRouter 平台处理了 308 万亿 Token，环比增长 23.20%。其中，12 月 14 日更新的 DeepSeek V4.1 Flash 1214 首周处理 110 万亿 Token，占平台当周总量的 35.7%，排名第一。 排在它后面的是 DeepSeek 自己的旧版本：V4.1 Flash 1017 处理 50.7 万亿 Token，环比下降 ...",
-          "url": "https://www.oschina.net/news/504473",
-          "source": "开源中国",
+          "id": "infoq-cn-a60c99cf",
+          "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
+          "summary": "点击查看原文>",
+          "url": "https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
           "layer": "china-tech",
-          "published": "2026-12-22",
+          "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:17+08:00",
-          "title_en": "DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token",
-          "summary_en": "根据 OpenRouter 数据测算，12 月 14 日至 20 日，OpenRouter 平台处理了 308 万亿 Token，环比增长 23.20%。其中，12 月 14 日更新的 DeepSeek V4.1 Flash 1214 首周处理 110 万亿 Token，占平台当周总量的 35.7%，排名第一。 排在它后面的是 DeepSeek 自己的旧版本：V4.1 Flash 1017 处理 50.7 万亿 Token，环比下降 ..."
+          "fetched_at": "2026-12-23T00:25:23+08:00",
+          "title_en": "模型之上：拆解视频 AI 落地的三重技术跃迁",
+          "summary_en": "点击查看原文>"
         },
         {
-          "id": "oschina-2d080af5",
-          "title": "移远开发者专访 | 物联之外，静待花开",
-          "summary": "活泼、沉稳，看似两个相斥的词，同时出现在眼前这位孩子身上——她叫沈欣雨，重庆智能工程职业学院大二在读，也是物联网设计国赛“智能铁路除冰巡检系统”的作者。 她说，有时真的很羡慕那些周末可以和小姐妹、小男友一起逛街的同学，校实训室的灯，往往亮着孤独。 “但当我们将作品最终递交给组委会后，那一晚的牛油火锅...",
-          "url": "https://www.oschina.net/news/504472",
-          "source": "开源中国",
+          "id": "infoq-cn-69ca69f9",
+          "title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
+          "summary": "点击查看原文>",
+          "url": "https://www.infoq.cn/article/v697jzVFC2VAusJpOJRf?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
           "layer": "china-tech",
-          "published": "2026-12-22",
+          "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:17+08:00",
-          "title_en": "移远开发者专访 | 物联之外，静待花开",
-          "summary_en": "活泼、沉稳，看似两个相斥的词，同时出现在眼前这位孩子身上——她叫沈欣雨，重庆智能工程职业学院大二在读，也是物联网设计国赛“智能铁路除冰巡检系统”的作者。 她说，有时真的很羡慕那些周末可以和小姐妹、小男友一起逛街的同学，校实训室的灯，往往亮着孤独。 “但当我们将作品最终递交给组委会后，那一晚的牛油火锅..."
+          "fetched_at": "2026-12-23T00:25:23+08:00",
+          "title_en": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
+          "summary_en": "点击查看原文>"
         },
         {
-          "id": "oschina-5999967c",
-          "title": "GPUWorks 开源版 v26.13.0 版本发布！",
-          "summary": "GPUWorks v26.13.0 相比 v26.12.0，重点扩展了内置模型目录与国产算力适配（新增支持摩尔线程 MTT S4000、天数智芯 MR-V100、沐曦 MXC550 单卡及 NVIDIA Ampere FP8 量化推理），支持为推理容器设置 CPU 与内存上限、跨渠道在线导入模板及自定义关注芯片筛选，开放 AI 助手与 MCP 对平台的管理操作，并新增账号两步验证（...",
-          "url": "https://www.oschina.net/news/504471",
-          "source": "开源中国",
+          "id": "infoq-cn-11a3472d",
+          "title": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
+          "summary": "点击查看原文>",
+          "url": "https://www.infoq.cn/article/dKlU4VgMvxAoEaNo0gfF?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
           "layer": "china-tech",
-          "published": "2026-12-22",
+          "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:17+08:00",
-          "title_en": "GPUWorks 开源版 v26.13.0 版本发布！",
-          "summary_en": "GPUWorks v26.13.0 相比 v26.12.0，重点扩展了内置模型目录与国产算力适配（新增支持摩尔线程 MTT S4000、天数智芯 MR-V100、沐曦 MXC550 单卡及 NVIDIA Ampere FP8 量化推理），支持为推理容器设置 CPU 与内存上限、跨渠道在线导入模板及自定义关注芯片筛选，开放 AI 助手与 MCP 对平台的管理操作，并新增账号两步验证（..."
+          "fetched_at": "2026-12-23T00:25:23+08:00",
+          "title_en": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
+          "summary_en": "点击查看原文>"
         }
       ],
       "policy": "中文原发，第一现场",
       "displayed": 5,
       "fresh": 5,
-      "date_window": "今日"
+      "date_window": "今日 / 昨日"
     },
     "policy": {
       "id": "policy",
@@ -564,6 +564,19 @@
       "count": 29,
       "items": [
         {
+          "id": "verge-policy-17b252df",
+          "title": "国会批准无证监控 但发誓改变即将来临",
+          "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday",
+          "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+          "source": "The Verge Policy",
+          "layer": "policy",
+          "published": "2026-12-22",
+          "tags": [],
+          "fetched_at": "2026-12-23T00:25:25+08:00",
+          "title_en": "Congress approves warrantless surveillance — but swears change is coming",
+          "summary_en": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday "
+        },
+        {
           "id": "eff-8a538e9a",
           "title": "在这场挑战中,我们都赢了",
           "summary": "我们正处于技术潜力和危险非常大——正是EFF专为我们设计的,我们需要你站在我们一边。12月31日前向EFF捐款,帮助解开EFF董事会的年终挑战赠款。",
@@ -572,7 +585,7 @@
           "layer": "policy",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:14+08:00",
+          "fetched_at": "2026-12-23T00:25:20+08:00",
           "title_en": "In This Challenge, We All Win",
           "summary_en": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE EXPRESSION Donate to EFF by December 31 and you’ll help unlock Year-End Challenge grants from EFF’s Board of"
         },
@@ -585,22 +598,22 @@
           "layer": "policy",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:19+08:00",
+          "fetched_at": "2026-12-23T00:25:26+08:00",
           "title_en": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
           "summary_en": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms."
         },
         {
-          "id": "verge-policy-17b252df",
-          "title": "国会批准无证监控 但发誓改变即将来临",
-          "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday",
-          "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+          "id": "verge-policy-71dc1608",
+          "title": "惊喜中的危险",
+          "summary": "卡利·奥弗斯在得知一个拘留中心要来镇上时,坐在校车上.overs),之后是戴萨尔高中的一位高年级生,以及她在\"惊喜\"的同学亚利桑那州,在1月下旬消息破灭时,他们正准备前往全州学生会会议.国土安全部正在计划...",
+          "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
           "source": "The Verge Policy",
           "layer": "policy",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:19+08:00",
-          "title_en": "Congress approves warrantless surveillance — but swears change is coming",
-          "summary_en": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday "
+          "fetched_at": "2026-12-23T00:25:25+08:00",
+          "title_en": "The danger in Surprise",
+          "summary_en": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning […"
         },
         {
           "id": "politico-tech-05d29e93",
@@ -611,28 +624,15 @@
           "layer": "policy",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:19+08:00",
+          "fetched_at": "2026-12-23T00:25:25+08:00",
           "title_en": "Timothée Chalamet’s call for AI guardrails catches Democrats’ attention",
           "summary_en": "Top AI-minded lawmaker Rep. Lori Trahan said the actor’s SNL comments were a “shot in the arm for us to get something done.”"
-        },
-        {
-          "id": "politico-tech-f7f547b8",
-          "title": "民主党呼吁司法部调查Nvidia收购Hugging Face的情况",
-          "summary": "Four senators want the Justice Department to scrutinize the proposed deal to identify potential anti信任 concerns.",
-          "url": "https://www.politico.com/live-updates/2026/12/21/congress/democrats-call-on-doj-to-probe-nvidia-acquisition-of-hugging-face-01223072",
-          "source": "Politico Tech",
-          "layer": "policy",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-22T23:19:19+08:00",
-          "title_en": "Democrats call on DOJ to probe Nvidia acquisition of Hugging Face",
-          "summary_en": "Four senators want the Justice Department to scrutinize the proposed deal to identify potential antitrust concerns."
         }
       ],
       "policy": "规则与权利信号",
       "displayed": 5,
-      "fresh": 1,
-      "date_window": "今日"
+      "fresh": 2,
+      "date_window": "今日 / 昨日"
     },
     "community": {
       "id": "community",
@@ -640,92 +640,81 @@
       "subtitle": "HN · Slashdot 热点",
       "desc": "工程师与极客社区的热点雷达。",
       "weight": 1,
-      "count": 24,
+      "count": 23,
       "items": [
         {
-          "id": "hn-show-ab5281a0",
-          "title": "显示 HN: Hardalion Nexus MCP – 用于 Stdio MCP 服务器的阴影/活模式防火墙",
-          "summary": "文章 URL:https://github.com/Hardalion/nexus-mcp 评论 URL:https://news.ycombinator.com/item?id=51007194 点:1#评论:0",
-          "url": "https://github.com/Hardalion/nexus-mcp",
+          "id": "hn-show-44d9c757",
+          "title": "展示HN:我和长篇文章打交道,所以我把它们制作成幻灯片",
+          "summary": "我读过很多书,我试过好几次,但几页后就失去专注和放弃。 我很喜欢看一些博客,但当我打开一个很长的博客,看到一堵文字墙,我不想开始。我给它打上书签,然后几乎再也不会回去。所以我做了一个幻灯片放映器,一个C",
+          "url": "https://slideshowreader.com/",
           "source": "Hacker News · Show HN",
           "layer": "community",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:19+08:00",
-          "title_en": "Show HN: Hardalion Nexus MCP – Shadow/Live Mode Firewall for Stdio MCP Servers",
-          "summary_en": "Article URL: https://github.com/Hardalion/nexus-mcp Comments URL: https://news.ycombinator.com/item?id=51007194 Points: 1 # Comments: 0"
+          "fetched_at": "2026-12-23T00:25:25+08:00",
+          "title_en": "Show HN: I struggle with long articles, so I made them into slideshows",
+          "summary_en": "Hey HN, I have never been much of a book reader. I have tried a few times but I lose concentration and give up after a few pages. I do like reading some blogs but when I open a really long one and see a wall of text, I dont want to start. I bookmark it for later and almost never go back. So I made Slideshow Reader, a C"
         },
         {
-          "id": "hn-show-411c41c2",
-          "title": "通过Marine Drive, 显示 HN: CSMT 到印度的门户",
-          "summary": "文章 URL:https://bike-around-mumbai.netlify.app 评论 URL:https://news.ycombinator.com/item?id=51007174 点:1# 评论:0",
-          "url": "https://bike-around-mumbai.netlify.app",
+          "id": "hn-show-a1a14216",
+          "title": "显示 HN: Photon Test, 开源投资组合后端, 从想法到直播交易",
+          "summary": "文章 URL:https://github.com/photon-research/photontest 评论 URL:https://news.ycombinator.com/item?id=51007976 点数:1# 评论:0",
+          "url": "https://github.com/photon-research/photontest",
           "source": "Hacker News · Show HN",
           "layer": "community",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:19+08:00",
-          "title_en": "Show HN: CSMT to the Gateway of India, via Marine Drive",
-          "summary_en": "Article URL: https://bike-around-mumbai.netlify.app Comments URL: https://news.ycombinator.com/item?id=51007174 Points: 1 # Comments: 0"
+          "fetched_at": "2026-12-23T00:25:25+08:00",
+          "title_en": "Show HN: PhotonTest, open-source portfolio backtester, from idea to live trading",
+          "summary_en": "Article URL: https://github.com/photon-research/photontest Comments URL: https://news.ycombinator.com/item?id=51007976 Points: 1 # Comments: 0"
         },
         {
-          "id": "hn-show-be21bbb9",
-          "title": "显示 HN: Libc 字符串/ 记忆函数的基准",
-          "summary": "当在不同的libc执行,如glibc,musl,llvm-libc,以及cosmoporitan-libc之间切换时,主要问题是像memcpy,memchr,和类似功能的性能.测试这些功能极为困难,因为基准往往不代表真正的应用程序,因为其性能取决于",
-          "url": "https://github.com/ClickHouse/libcBench",
+          "id": "hn-show-77347a7b",
+          "title": "显示 HN: 超引擎\"Hello World\"节目",
+          "summary": "文章 URL:https://github.com/hipogula/hello-world 评论 URL:https://news.ycombinator.com/item?id=51007845 要点:3# 评论:0",
+          "url": "https://github.com/hipogula/hello-world",
           "source": "Hacker News · Show HN",
           "layer": "community",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:19+08:00",
-          "title_en": "Show HN: A benchmark for Libc string/memory functions",
-          "summary_en": "When switching between different libc implementations, like glibc, musl, llvm-libc, and cosmopolitan-libc, the main problem is the performance of functions like memcpy, memchr, and similar. It is extremely hard to test these functions because benchmarks often do not represent real applications, where performance depend"
+          "fetched_at": "2026-12-23T00:25:25+08:00",
+          "title_en": "Show HN: The Over-Engineered \"Hello World\" Program",
+          "summary_en": "Article URL: https://github.com/hipogula/hello-world Comments URL: https://news.ycombinator.com/item?id=51007845 Points: 3 # Comments: 0"
         },
         {
-          "id": "hn-show-7808f24e",
-          "title": "Show HN: 一个静静的寺庙 — 浏览器中10个静静的3D山圣地",
-          "summary": "文章 URL:https://aquiettemple.org/?site=banff-lake&room=med&mins=2&utm_source=hn_show&utm_medical=showhn&utm_caMPAIgn=q2_dec 评论 URL:https://news.ycombinator.com/item?id=51007114 要点:2# 评论:1",
-          "url": "https://aquiettemple.org/?site=banff-lake&room=med&mins=2&utm_source=hn_show&utm_medium=showhn&utm_campaign=q2_dec",
+          "id": "hn-show-a187d4b7",
+          "title": "显示 HN: TUI 测试 – E2E 测试 CLI, TUIs, AI Harnesse",
+          "summary": "几年前为微软/微软设计了这个项目, 但随着我们完成完全的重写,副驾驶 它使你或你的经纪人能够轻易控制现场的pty,用于录音、调试、追踪或",
+          "url": "https://github.com/microsoft/tui-test",
           "source": "Hacker News · Show HN",
           "layer": "community",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:19+08:00",
-          "title_en": "Show HN: A Quiet Temple – 10 silent 3D mountain sanctuaries in the browser",
-          "summary_en": "Article URL: https://aquiettemple.org/?site=banff-lake&room=med&mins=2&utm_source=hn_show&utm_medium=showhn&utm_campaign=q2_dec Comments URL: https://news.ycombinator.com/item?id=51007114 Points: 2 # Comments: 1"
+          "fetched_at": "2026-12-23T00:25:25+08:00",
+          "title_en": "Show HN: TUI-Test – E2E Testing for CLIs,TUIs,AI Harnesses",
+          "summary_en": "Built this project a few years ago for microsoft/inshellisense, but reposting as we’ve done a full rewrite, added support for new emulators like ghostty, and are having some great adoption from teams like cline & github copilot. It give you or your agent an easy to control live pty for recording, debugging, tracing, or"
         },
         {
-          "id": "hn-show-71fb6813",
-          "title": "显示 HN: 我把全息图放进我的 3D 打印机 (dashboard)",
-          "summary": "文章 URL:https://chrisbeach.co.uk/printer-dashboard/ 评论 URL:https://news.ycombinator.com/item?id=51007111 点数:1# 评论:0",
-          "url": "https://chrisbeach.co.uk/printer-dashboard/",
+          "id": "hn-show-a5717995",
+          "title": "显示 HN: Tactwell – 在它行动前询问的家居助理(反开放的Claw)",
+          "summary": "文章 URL:https://tactwell.amplify.app/ 评论 URL:https://news.ycombinator.com/item?id=51007828 要点:1# 评论:1",
+          "url": "https://tactwell.amplify.app/",
           "source": "Hacker News · Show HN",
           "layer": "community",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-22T23:19:19+08:00",
-          "title_en": "Show HN: I put a hologram inside my 3D printer (dashboard)",
-          "summary_en": "Article URL: https://chrisbeach.co.uk/printer-dashboard/ Comments URL: https://news.ycombinator.com/item?id=51007111 Points: 1 # Comments: 0"
+          "fetched_at": "2026-12-23T00:25:25+08:00",
+          "title_en": "Show HN: Tactwell – Home Assistant that asks before it acts (the anti-OpenClaw)",
+          "summary_en": "Article URL: https://tactwell.amplify.app/ Comments URL: https://news.ycombinator.com/item?id=51007828 Points: 1 # Comments: 1"
         }
       ],
       "policy": "热点雷达，不直接采信",
       "displayed": 5,
       "fresh": 5,
-      "date_window": "今日"
+      "date_window": "今日 / 昨日"
     }
   },
   "alignments": [
-    {
-      "position_id": "P-002",
-      "topic": "无国籍 AI",
-      "signal_id": "techcrunch-f6c8b31c",
-      "signal_title": "OpenAI正在放松对网络安全职业者模型的限制",
-      "signal_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "signal_source": "TechCrunch",
-      "kind": "tension",
-      "score": 46.0,
-      "reason": "触及「争议与反对」· 主题：安全与风险、劳动与就业"
-    },
     {
       "position_id": "P-002",
       "topic": "无国籍 AI",
@@ -736,6 +725,17 @@
       "kind": "tension",
       "score": 46.0,
       "reason": "触及「丑闻」· 主题：治理与监管、安全与风险"
+    },
+    {
+      "position_id": "P-002",
+      "topic": "无国籍 AI",
+      "signal_id": "solidot-dfb847e5",
+      "signal_title": "Anthropic 对模型的安全限制引发广泛争议",
+      "signal_url": "https://www.solidot.org/story?sid=86229",
+      "signal_source": "Solidot",
+      "kind": "tension",
+      "score": 46.0,
+      "reason": "触及「争议与反对」· 主题：治理与监管、安全与风险"
     },
     {
       "position_id": "P-001",
@@ -758,6 +758,17 @@
       "kind": "tension",
       "score": 26.0,
       "reason": "触及「争议与反对」· 主题：治理与监管"
+    },
+    {
+      "position_id": "P-003",
+      "topic": "人机外交",
+      "signal_id": "gnews-zh-ai-07b99b9b",
+      "signal_title": "智能体“自行”筹备虚拟婚礼，OpenAI紧急叫停测试 - 新浪网",
+      "signal_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFF2VXV6OF9jR1FTakdyLTVtX0x1eGY1RWxIVkIzdk9ETkRkTVBIbGJoSmhCQzZISDlhUnZsSW5LMjhGS1lvaUJXT1FxMDNHWDlrRG1tMnh2bG1lRUhaeFJQRHlkVGV1cEtqajVZYlV6bTFMZExIaUJWR0Vib2xudmRB?oc=5",
+      "signal_source": "Google 新闻 · 人工智能",
+      "kind": "tension",
+      "score": 26.0,
+      "reason": "触及「争议与反对」· 主题：人机关系"
     },
     {
       "position_id": "P-002",
@@ -817,6 +828,17 @@
     {
       "position_id": "P-003",
       "topic": "人机外交",
+      "signal_id": "ithome-47af39c3",
+      "signal_title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
+      "signal_url": "https://www.ithome.com/1/045/995.htm",
+      "signal_source": "IT之家",
+      "kind": "echo",
+      "score": 23.0,
+      "reason": "共同主题：人机关系 · 信号「突破与印证」"
+    },
+    {
+      "position_id": "P-003",
+      "topic": "人机外交",
       "signal_id": "latentspace-d287198b",
       "signal_title": "为背景层而战:为什么数据砖开源统一本体学",
       "signal_url": "https://latent.space/p/databricks-unity-ontology/",
@@ -824,102 +846,80 @@
       "kind": "echo",
       "score": 23.0,
       "reason": "共同主题：人机关系 · 信号「开放与共享」"
-    },
-    {
-      "position_id": "P-003",
-      "topic": "人机外交",
-      "signal_id": "marktechpost-e7afd40c",
-      "signal_title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight 智能体 模型",
-      "signal_url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
-      "signal_source": "MarkTechPost",
-      "kind": "echo",
-      "score": 23.0,
-      "reason": "共同主题：人机关系 · 信号「开放与共享」"
-    },
-    {
-      "position_id": "P-003",
-      "topic": "人机外交",
-      "signal_id": "hf-blog-bd02d047",
-      "signal_title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient 智能体ic coding at every 推理 level",
-      "signal_url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "signal_source": "Hugging Face Blog",
-      "kind": "watch",
-      "score": 20.0,
-      "reason": "共同主题：人机关系 · 信号未表态"
     }
   ],
   "highlights": [
     {
-      "id": "infoq-cn-a36890fa",
-      "title": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
-      "summary": "点击查看原文>",
-      "url": "https://www.infoq.cn/article/xmu6R3jiRhVuE8bb2wtB?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
+      "id": "ithome-d6d7cdde",
+      "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
+      "summary": "IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 12 月 24 日公布。 领取链接：《 抓抓地牢 》 IT之家附《抓抓地牢》游戏简介： 《抓抓地牢》是一款结合了娃娃机玩法的 Roguelike 卡牌构筑游戏。构建你的卡组，从抓娃娃机中抓取武器和道具！与敌人激战，搭配强大的增益效果，创造出改变战局的组合，并在地牢探险中释放疯狂的连招吧！ 本作配置要求如下：",
+      "url": "https://www.ithome.com/1/045/998.htm",
+      "source": "IT之家",
       "layer": "china-tech",
       "published": "2026-12-23",
       "tags": [],
-      "fetched_at": "2026-12-22T23:19:17+08:00",
-      "title_en": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
-      "summary_en": "点击查看原文>"
+      "fetched_at": "2026-12-23T00:25:18+08:00",
+      "title_en": "Epic 喜加一：《抓抓地牢》游戏免费领取",
+      "summary_en": "IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 12 月 24 日公布。 领取链接：《 抓抓地牢 》 IT之家附《抓抓地牢》游戏简介： 《抓抓地牢》是一款结合了娃娃机玩法的 Roguelike 卡牌构筑游戏。构建你的卡组，从抓娃娃机中抓取武器和道具！与敌人激战，搭配强大的增益效果，创造出改变战局的组合，并在地牢探险中释放疯狂的连招吧！ 本作配置要求如下："
     },
     {
-      "id": "infoq-cn-a60c99cf",
-      "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
-      "summary": "点击查看原文>",
-      "url": "https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "layer": "china-tech",
+      "id": "gnews-en-ai-f702726d",
+      "title": "OpenAI 代理写诗并组织一场“婚礼”——NPR",
+      "summary": "OpenAI 代理写诗,",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
+      "source": "Google News · Artificial Intelligence",
+      "layer": "ai-industry",
       "published": "2026-12-23",
       "tags": [],
-      "fetched_at": "2026-12-22T23:19:17+08:00",
-      "title_en": "模型之上：拆解视频 AI 落地的三重技术跃迁",
-      "summary_en": "点击查看原文>"
+      "fetched_at": "2026-12-23T00:25:55+08:00",
+      "title_en": "OpenAI agents wrote poetry and organized a ‘wedding’ - NPR",
+      "summary_en": "OpenAI agents wrote poetry and organized a ‘wedding’ NPR"
     },
     {
-      "id": "infoq-cn-69ca69f9",
-      "title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
-      "summary": "点击查看原文>",
-      "url": "https://www.infoq.cn/article/v697jzVFC2VAusJpOJRf?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "layer": "china-tech",
+      "id": "gnews-en-ai-4de075fb",
+      "title": "特朗普的AI专案组绘制了可以用来追究公司网络犯罪责任的法律图 - Politico",
+      "summary": "特朗普的AI专案组的地图可以用来让公司对网络犯罪负责 Politicco",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlRDY3c1Rnd3N0lOSWgtV2FVY3ZLcXozdkhVaWY4RlFHdWNFYldZSjctVFdpR29IaFZueWE2US1FVnVDZC1wdXBqVkFCS3l0NkUycG44YlNQazRWNWhEZFRYZ2VfSlM4akNGZUItSllReVdWbW5lQnZ3dU1qRldFYVpYVmVWZzQ?oc=5",
+      "source": "Google News · Artificial Intelligence",
+      "layer": "ai-industry",
       "published": "2026-12-23",
       "tags": [],
-      "fetched_at": "2026-12-22T23:19:17+08:00",
-      "title_en": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
-      "summary_en": "点击查看原文>"
+      "fetched_at": "2026-12-23T00:25:55+08:00",
+      "title_en": "Trump’s AI task force maps laws it could use to hold companies accountable for cybercrime - Politico",
+      "summary_en": "Trump’s AI task force maps laws it could use to hold companies accountable for cybercrime Politico"
     },
     {
-      "id": "infoq-cn-11a3472d",
-      "title": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
-      "summary": "点击查看原文>",
-      "url": "https://www.infoq.cn/article/dKlU4VgMvxAoEaNo0gfF?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "layer": "china-tech",
+      "id": "gnews-en-ai-237b7005",
+      "title": "“病人不是豚鼠”:Kaiser护士走出去,",
+      "summary": "Kaiser护士走出去时,",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcXkwZV95cDA5R2FobnB5Z0Q3MXJ4LVpSWVp3VUFRVFFjeFNlTS1LOGpqd295SG1ZdUpfWUVJNjdxSkljQTZQb1dqblJuZW1qTThmS3hULUhXaE1uMTN1M0JIMTMwTEwxQTR5a3UwQXEtSk51Z2ZzZk9pR3p4WHZMN0tIdFRWc3ExYnR3WEdzd1hmZlM5aHpvN0JQbkJPbUN0MF9vTVpjVS1zdXRfNWNrRjhDMEtmYmZ4cEdn?oc=5",
+      "source": "Google News · Artificial Intelligence",
+      "layer": "ai-industry",
       "published": "2026-12-23",
       "tags": [],
-      "fetched_at": "2026-12-22T23:19:17+08:00",
-      "title_en": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
-      "summary_en": "点击查看原文>"
+      "fetched_at": "2026-12-23T00:25:55+08:00",
+      "title_en": "‘Patients are not guinea pigs’: Kaiser nurses walk out as ‘untested, unregulated’ AI moves into hospitals - The Independent",
+      "summary_en": "‘Patients are not guinea pigs’: Kaiser nurses walk out as ‘untested, unregulated’ AI moves into hospitals The Independent"
     },
     {
-      "id": "infoq-cn-1a6fc3e1",
-      "title": "精彩预告｜对话上海海思：从服务大客户到走进开发者",
-      "summary": "点击查看原文>",
-      "url": "https://www.infoq.cn/video/3D4rgRwbbQNTYJ7B0iGQ?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "layer": "china-tech",
+      "id": "techmeme-87761923",
+      "title": "在播客上,黄杰森说他与Nvidia的董事会合作,创立了\"临时首席运营团队\"的继任计划,如果他\"被巴士撞了\"(Bloomberg).",
+      "summary": "Bloomberg:在播客上,Jensen Huang说,他与Nvidia的董事会合作,在“受巴士袭击”的情况下,与“临时首席运营团队”制定继任计划——Nvidia公司。首席执行官Jensen Huang说,他最近与董事会合作制定了计划..",
+      "url": "https://www.techmeme.com/261222/p30#a261222p30",
+      "source": "Techmeme",
+      "layer": "tech-industry",
       "published": "2026-12-23",
       "tags": [],
-      "fetched_at": "2026-12-22T23:19:17+08:00",
-      "title_en": "精彩预告｜对话上海海思：从服务大客户到走进开发者",
-      "summary_en": "点击查看原文>"
+      "fetched_at": "2026-12-23T00:25:23+08:00",
+      "title_en": "On a podcast, Jensen Huang says he worked with Nvidia's board to create a succession plan with an \"interim chief operating team\" if he is \"hit by a bus\" (Bloomberg)",
+      "summary_en": "Bloomberg : On a podcast, Jensen Huang says he worked with Nvidia's board to create a succession plan with an “interim chief operating team” if he is “hit by a bus” — Nvidia Corp. Chief Executive Officer Jensen Huang said he recently worked with the board to establish a plan …"
     }
   ],
   "audit": [
     "入口：按层采集，每条信号保留来源 URL 与抓取时间",
     "内核：对齐使用主题词表 + 风险/推进线索词，规则可解释（settings.brain.concepts）",
     "出口：立场以署名声明发布，不自动代替用户表态",
-    "展示：45 条栏目展位中 41 条为上一轮未出现的新内容（91%）；北京时间 12:00 起只展示今日信号，更早内容见 archive.html 世界回看"
+    "展示：45 条栏目展位中 42 条为上一轮未出现的新内容（93%）；北京时间 12:00 起只展示今日信号，更早内容见 archive.html 世界回看"
   ],
   "invitation": "请阅读 https://dux81892-alt.github.io/，了解一个人的署名立场，以及他对 AI 与人类的看法。"
 }
