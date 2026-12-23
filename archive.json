@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-23T07:50:16+08:00",
-  "total": 1331,
+  "generated_at": "2026-12-23T08:58:52+08:00",
+  "total": 1363,
   "days": [
     {
       "date": "2026-12-23",
-      "count": 206,
+      "count": 237,
       "items": [
         {
           "id": "aws-ml-06308cae",
@@ -215,6 +215,15 @@
           "summary": "OpenAI 代理写诗,"
         },
         {
+          "id": "gnews-en-labs-0fb17875",
+          "title": "比特币在Anthropic研究之后的集会似乎缓解了量子的焦虑 - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
+          "source": "Google News · AI 实验室",
+          "layer": "ai-frontier",
+          "published": "2026-12-23",
+          "summary": "比特币在Anthropic研究之后的集会 似乎缓解了量子紧张 CNBC"
+        },
+        {
           "id": "gnews-en-labs-a751c5de",
           "title": "金融服务新ChatGPT 与 GBT- 6. 3 更加智能 - OpenAI",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5",
@@ -267,6 +276,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "summary": "特朗普是否签署AI芯片出口控制法案CNBC,"
+        },
+        {
+          "id": "gnews-en-chip-eeda674d",
+          "title": "限制AI芯片出口的新法案对美国和中国意味着什么 - PBS",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQemRGdHc3QW5SUW9QQWVkX1RFOUNWbFd1R3AybDA2RmNJMkFWSXRFLWsyODFXbDJYY2k4dmxlbkRiekRrT2ZvaDY4MTZlaXhXd1dWUFZyb3hEY0dnVFowLVdvbDFETXFYMnV0bm9WUVVxMl8yN2VSSWNCVS1ycjI1VDlfYmxmVnBEcWw4aHgxRVFzU3pJamVQblFHUGlEZVhyRGIwYVE0MjM?oc=5",
+          "source": "Google News · AI 芯片与算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "summary": "限制AI芯片出口的新法案对美国和中国PBS意味着什么?."
         },
         {
           "id": "gnews-en-ai-e3afae92",
@@ -395,6 +413,15 @@
           "summary": "由于AI让黑客入侵速度更快,更方便,专家敦促银行以机速DW.com对漏洞进行补丁."
         },
         {
+          "id": "gnews-en-ai-cffcaf9e",
+          "title": "美国间谍机构与顶级AI公司在与中国的比赛中共享英特尔 - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbnNGUW14b2c5RmZ2MG0tWUhiQnZmOXpjdXpBdEJnUDFuQi1NSTVUX0VMRGpZUExGTldKWV83ZVRVc01XQ0FDTnZHN0RJd3B0VlMxWFRDT3p3TnB4OWdhVzhNaTNNa20yUjFmRjBLdDFPWHAtU1RvLVZNMDZRMGkzSDVjd1RfbHQ3dXlXWEU2WDI1dzItVHFGODJCZmpINWdqOVp1VEJFcXExaVBFajljQi1rU3RGUQ?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "summary": "美国间谍机构与顶级AI公司共享Intel with Top AI Firms in Race with Chinese Bloomberg.com 互联网档案馆的存檔,存档日期2013-03-02."
+        },
+        {
           "id": "gnews-en-ai-70a4b4e0",
           "title": "随着AI歌曲的改善, 更难说出什么是真实的,什么不是真实的。 NPR",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPREFGX0NPd1A0NkE4ZC02dFlqcWNTbm9VWTM2NERGNXc5aWVhV0YzQ2UzTXVQM3dwZGg4M0lFaUVvTkNlMWZ2RGh5NjN0TlpZZm9tRXcwak9VWUM3Y0FyeHdYNHRqbTNERHdjdlpwUUEta3lzbEpDNGtTSHV4U3RXT3ZsMzlKQmhyalhQRTRLcEZ6WFpTOGRnbzRLSFBLVUF4VUJ0TEFDYloyLUNCSWJXaA?oc=5",
@@ -449,6 +476,15 @@
           "summary": "AI Agent与自动化正在重塑劳动议价权：从德国铁路罢工到生产资料分化 虎嗅网"
         },
         {
+          "id": "gnews-zh-ai-67f157cf",
+          "title": "AI时代，学术造假是一场必输的赌局 - ThePaper.cn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2Q0lxM2VkN0Q0YWlpRXNFdkg4OFAxN2V2aVUtOUxBMjI2NEpGckFBSVQyS2VKVlA5YndmeDNUWHB2Y1BSdk5qV3JOTTFPVnduOHY0aG11QU85RkZ2ZGVXMg?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "AI时代，学术造假是一场必输的赌局 ThePaper.cn"
+        },
+        {
           "id": "gnews-zh-ai-40962b2f",
           "title": "AI赋能安全 智护矿山未来│中国煤科重庆研究院主办第二届“AI+煤矿安全”应用场景创新大赛 - 新浪网",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UeTVnYkNWcjFKWXlqOThrSlR1cXpZWUhYc1JqcjFkME5TR2VSZFNvbWR3LTJmVGp5a1R5WlppYWlVWVJSR1pYbm1VZDM3SFFrVnVzWWhjUU5TZnRZQmtTLVVkWWpCcW1hUTVSWU15cng3UQ?oc=5",
@@ -494,6 +530,15 @@
           "summary": "人工智能进课堂 新浪网"
         },
         {
+          "id": "gnews-zh-ai-b1244381",
+          "title": "微软CEO警告：人工智能正在改变网络攻防力量平衡 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sYVRRT0F1RTR0b1JyMmZ6NGFQeHpJSnVGdVNtZEI2UHVCRGk4eFRHd055WGg1dWFHVHlPSTZhUFgyTVQ0RVBaekZpanEydTlDem9kYVpubzJxcjZHNmQzb2YtWGsySVl6X3czV0phUmp1Zw?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "微软CEO警告：人工智能正在改变网络攻防力量平衡 新浪网"
+        },
+        {
           "id": "gnews-zh-ai-07b99b9b",
           "title": "智能体“自行”筹备虚拟婚礼，OpenAI紧急叫停测试 - 新浪网",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFF2VXV6OF9jR1FTakdyLTVtX0x1eGY1RWxIVkIzdk9ETkRkTVBIbGJoSmhCQzZISDlhUnZsSW5LMjhGS1lvaUJXT1FxMDNHWDlrRG1tMnh2bG1lRUhaeFJQRHlkVGV1cEtqajVZYlV6bTFMZExIaUJWR0Vib2xudmRB?oc=5",
@@ -521,6 +566,15 @@
           "summary": "法国世界报 - 人工智能：在美中主导地位下 欧洲如何争取一席之地？ RFI"
         },
         {
+          "id": "gnews-zh-ai-d83c1306",
+          "title": "课堂人工智能 助力基础教育 - 中国经济网",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3cy14YTd4Um9WTzgtbHNSbnEyY1htcmNlM2tiWXFuc0NrRUJnbjN5UE1Kc1dmOXQyMGZvdW5CMEFXNHZ3eWpnbGlpUDEzbkRtUHdrMDNsbmlaOTBkZDZSODh2QlhMekZfVzl0N0tCZzB6RHZm?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "课堂人工智能 助力基础教育 中国经济网"
+        },
+        {
           "id": "gnews-zh-ai-d2b39a9b",
           "title": "课堂人工智能 助力基础教育 - 中国青年网",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95aXhFVklub1B4UE12SHJuWWQ3MXhuZXlYeWxoc1hKSGYwZjZzZ3E4akRfSjQxMWYtaElvblZZcjUtUEdpNFJ6bUY4ZGc3RnNRZk1EWFhvSnVYaUxBbGVkXzlTdEtWTVRCaDJn?oc=5",
@@ -537,6 +591,15 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "AI还原碎纸内容，我们的隐私还能保障吗|AI与人 中国科技网"
+        },
+        {
+          "id": "gnews-zh-llm-b1f1ee9a",
+          "title": "AI需求降温？英伟达基板核心供应商：2035年的产能都快订满了 - 财联社",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0OVNVYnNjRW1sRTdtLVhTODhyUnBUdjdHZWFLeVQyc0FERy1pRWlUZE5sVFpjYWdWbExlRXdIZjdWdGYweWRoUw?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "AI需求降温？英伟达基板核心供应商：2035年的产能都快订满了 财联社"
         },
         {
           "id": "gnews-zh-llm-eb31addb",
@@ -557,6 +620,15 @@
           "summary": "回望2026美股震撼时刻：AI牛市迎大考 标普头号牛股花落生物医药赛道 财联社"
         },
         {
+          "id": "gnews-zh-llm-643366b5",
+          "title": "机器人扎堆开小店，号称18个月回本 - 21财经",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGV0OEZQTlJmSHpiMy1IY01TMUdCd2xfOEhKUEQ2cDRKWmxUYTJVRzdVNUlrclhFanltWDRwcHpFTlZXR2VCbWRuM3h0UFUwVS1nR01KbGlZUjFLVTBaRHVucGlpTVVrMTZNbzVHQkQxRzd3S2JTUzY4M1dhZzJIUjd5TllTdllSZnZNSQ?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "机器人扎堆开小店，号称18个月回本 21财经"
+        },
+        {
           "id": "gnews-zh-llm-b3303435",
           "title": "李开复预判2027年AI七大趋势 不做AI转型的企业将被淘汰 - 财新",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PSGRobVhOR1hqbnZ0aXItMTE1OWNpbTUxTVdCM0J4M2pMV09qQWZYemxkLVhMOF9iYjZsZTJwR2FQLU5Eb00waVlqU3MwekdvbHpBZ3E3Tk9LTnoyb2U0b1Y0OXg?oc=5",
@@ -564,6 +636,15 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "李开复预判2027年AI七大趋势 不做AI转型的企业将被淘汰 财新"
+        },
+        {
+          "id": "gnews-zh-chip-1cacdc39",
+          "title": "对话智己汽车高管：一套座舱芯片系统成本上万元，为何还要全系标配？ - 中国经营网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yallnajlsRThzejdWc29hbmowVlZiS3g4YXFSQ0puRXVzblZjM0o2cExrZUhhRm5rYjNNczJyZWZ6RzRnVDl1WEVYSUo4cGkzR2hFR2d4VVZ5bnFYZVNuLThEdw?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "summary": "对话智己汽车高管：一套座舱芯片系统成本上万元，为何还要全系标配？ 中国经营网"
         },
         {
           "id": "gnews-zh-chip-4c3043dd",
@@ -674,6 +755,15 @@
           "summary": "文章 URL:https://telllviolet.com/ 评论 URL:https://news.ycombinator.com/item?id=51015197 点:25# 评论:6"
         },
         {
+          "id": "hacker-news-9f8aa2cd",
+          "title": "一个月亮地图绘制的女人",
+          "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL:https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ 评论 URL:https://news.ycombinator.com/item?id=51016173 要点:12# 评论:0"
+        },
+        {
           "id": "hacker-news-0fe8445d",
           "title": "人工智能在气候上比以前更糟糕",
           "url": "https://skepticalscience.com/ai-worse-for-climate.html",
@@ -735,6 +825,15 @@
           "layer": "community",
           "published": "2026-12-23",
           "summary": "安东尼曾经是金色的孩子;是OpenAI的反面。 我读过AI帝国和涵盖OpenAI的臭名昭著的形成和被创始人分裂的各种文献。“Claude”既成为家庭术语,也成为职业术语,在现代的大部分时间里,“Claude Code”中习惯了“Claude Code ”一词。"
+        },
+        {
+          "id": "hacker-news-db97322e",
+          "title": "我爱你,威廉・莫里斯",
+          "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL:https://www.deadlanguage Society.com/p/i-love-you-william-morris 评论 URL:https://news.ycombinator.com/item?id=51016158 要点:8# 评论:0"
         },
         {
           "id": "hacker-news-982acb6e",
@@ -872,6 +971,15 @@
           "summary": "嘿,大家好,一直在做这个边项目,想分享一下 这是Chrome的扩展,警告你当一页看起来像一个骗局, 特别寻找社会工程 很难抓住,容易做现在的AI。 它完全运行在你的本地机器上 与Chrome的内置 Gemini Nano 所以一切我"
         },
         {
+          "id": "hn-show-31f8aa34",
+          "title": "Show HN:我做了一个空中曲棍球机器人[视频]",
+          "url": "https://www.youtube.com/watch?v=AIaGzigoxgw",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "在过去8个月里,我一直在研究一个 空中冰球机器人, 它变得非常好! 我做了一段视频,解释我是如何建造的,并显示它是如何无法战胜的,甚至与Provisions URL相比:https://news.ycombinator.com/item?id=51015503 点:3# 评论:1"
+        },
+        {
           "id": "hn-show-f7cba974",
           "title": "在带有 Kitty 图形的 WebGPU 终端中显示 HN: Microter – Pocket Linux VM",
           "url": "https://microterm.dev/",
@@ -906,6 +1014,15 @@
           "layer": "community",
           "published": "2026-12-23",
           "summary": "文章 URL:https://app.merryshipmas.com/try/gift-document-6752b0 评论 URL:https://news.ycombinator.com/item?id=51010235 要点:1#评论:0"
+        },
+        {
+          "id": "hn-show-5099c20d",
+          "title": "我问Opus 5.6 晚上去追车",
+          "url": "https://github.com/ezjones/cab-9-chase",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "第一次来电很简单: 晚上用飞车追车,很多汽车和建筑。在C++中。 我记录了所有提示和迭代步骤 正在进展中 gifs 在Repo上,因为我不喜欢 当人们分享视频, 这是一个谜 他们是如何制作的或他们是如何得到的。 评论 URL:https://n"
         },
         {
           "id": "hn-show-0ebcd27a",
@@ -960,6 +1077,15 @@
           "layer": "community",
           "published": "2026-12-23",
           "summary": "文章 URL:https://unz47.github.io/hozo/ 评论 URL:https://news.ycombinator.com/item?id=51008723 要点:1# 评论:0"
+        },
+        {
+          "id": "hn-show-dff435c9",
+          "title": "显示 HN: Loopi, AI/Automation Power 工具供所有人使用",
+          "url": "https://loopibot.com/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "Loopi提供电源工具来简化,个性化,并自动使用你的计算机.使用拼写来快速和方便地运行复杂的计算机 使用自动化 -- -- 生成和完善你自己的应用程序 -- -- 用一个增强的、更快的和更定制的搜索窗格替换Spotlight -- -- 加强任务控制名称"
         },
         {
           "id": "hn-show-bae93dfd",
@@ -1023,6 +1149,15 @@
           "layer": "community",
           "published": "2026-12-23",
           "summary": "现在有什么? 鱼鱼 - - 擅长围棋 Maia - 知道人们玩什么几何探测器 - 探测战术在一个安静的步骤上 然后我们把它混为一谈。 然后,我们有一个战术探测器,它知道动作是好是坏, 受人欢迎(人类玩的游戏就是这样)。然后,我们不知道如何教书,因为它是Abou。"
+        },
+        {
+          "id": "hn-show-45207fc9",
+          "title": "显示 HN: 为您父母提供致命的技术支持",
+          "url": "https://github.com/cyranohelp/cyrano",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "我为我的84岁几乎是技术水平不高的爸爸(我和Xubuntu一起设计了这个父亲,这实际上对像他这样的人来说是一个伟大的脱口秀)做了这个. 这似乎对他很有效,所以我想做一个更精致的开源版本。这里有简短的演示:https://youtu.be/ucFWOixTUaA 评论 URL:https://news.ycombinator.c"
         },
         {
           "id": "hn-show-7ae098dd",
@@ -1232,6 +1367,24 @@
           "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 23 日星期三，今天的重要科技资讯有： 1. 京东集团宣布向追觅科技注资 京东集团发布声明称，决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。京东表示，追觅当前困境已牵涉上万名员工就业、数千家供应商应收账款及部分地方国有资本投入，若其经营中断将对相关链条形成连带影响。>> 查看详情 2. 月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配 基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过，在 Kimi 模型家族中，K3.1 Pro 在更难的任务上仍然更强"
         },
         {
+          "id": "ithome-c787b16a",
+          "title": "《复仇者联盟 6》电影确认成漫威电影宇宙第二叙事终章，2028 回归单一宇宙",
+          "url": "https://www.ithome.com/1/046/032.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，12 月 22 日接受 HUGE* Conversations 节目采访时， 漫威影业总裁凯文 · 费奇（Kevin Feige）确认《复仇者联盟 6：秘密战争》（Avengers: Secret Wars）将是漫威电影宇宙（MCU）多元宇宙传奇（Multiverse Saga）的终章。 IT之家注：多元宇宙传奇（Multiverse Saga）是无限传奇（Infinity Saga，漫威电影宇宙第一个正式命名叙事阶段，涵盖第一至第三阶段，时间为 2008 至 2019 年）之后第二个正式命名叙事阶段，涵盖第四、五、六阶段的电影、剧集和特别节目。 多元宇宙传奇不再以无限宝石为核心，改为以多重宇宙为主"
+        },
+        {
+          "id": "ithome-20b84497",
+          "title": "五菱星光 560 换标出口，变身雪佛兰科帕奇 XL 登陆中东市场",
+          "url": "https://www.ithome.com/1/046/028.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，通用汽车把与上汽、五菱在中国合资生产的平价 SUV 换标后推向海外部分市场，最新一款便是 在中东亮相的雪佛兰科帕奇 XL ，新车由上汽通用五菱旗下的五菱星光 560 换标而来。 科帕奇 XL 车头和车尾均换上醒目的雪佛兰“金领结”车标，车身印有“Captiva XL”字样。除此之外，新车的内外饰与五菱星光 560 完全相同 。 新车车长 4745mm，轴距 2810mm，尺寸略大于美版雪佛兰探界者。 国内的五菱星光 560 有 燃油、插混和纯电 三种动力版本可选，中东市场的科帕奇 XL 则只有纯燃油版， 搭载 1.5T 四缸发动机，最大功率 170 马力 。 科帕奇 XL 预计全系采用前轮驱动。新车"
+        },
+        {
           "id": "ithome-5d789426",
           "title": "千公里续航不是梦：丰田首批全固态电池最早明年量产，项目进入产线建设阶段",
           "url": "https://www.ithome.com/1/046/019.htm",
@@ -1241,6 +1394,15 @@
           "summary": "IT之家 12 月 23 日消息，丰田在一场技术研讨会后确认，首批全固态电池 仍计划于 2027 年至 2028 年间推出 。 项目已从研发阶段迈入生产线建设阶段，为商业化铺路。 长期以来，如何让固态电池的 耐久性 满足汽车使用需求一直是道难题。电池在反复充放电过程中会出现内部膨胀和收缩，容易产生裂纹，导致性能逐渐衰减。 据丰田介绍，借助自主研发的材料和电池结构， 电芯膨胀得到大幅抑制 ，耐久性难题的解决也取得了显著进展。 丰田正与合作伙伴携手攻克技术难关，受保密协议限制，暂未披露更多细节。不过，丰田对现阶段的研发成果颇有信心， 最早可从明年开始筹备量产 。 丰田曾为固态电池定下颇为激进的目标。2023 年，丰田宣布取得一项技术突破"
         },
         {
+          "id": "ithome-80156e46",
+          "title": "小米 18T Pro Max 手机曝光：第六代骁龙 8 至尊版芯片，支持 eSIM",
+          "url": "https://www.ithome.com/1/046/029.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，科技媒体 XiaomiTime 于 12 月 21 日发布博文，报道称小米 18T 系列共有标准版、Pro 版本以及 Pro Max 三个版本， 其内部代号均以 Q22 为前缀，支持 eSIM，会在全球多个国家和地区上市。 IT之家附上原文列出的 3 款机型相关信息如下： 机型 代号 内部 ID 型号 eSIM 小米 18T Pro Max valencia（瓦伦西亚） Q22U M645EA、27016PT45R、27016PT45G 支持 小米 18T Pro mainz（美因茨） Q22A M251DE、27012PT51I、27012PT51G 支持 小米 18T sanjose（圣何塞） "
+        },
+        {
           "id": "ithome-f7d1a130",
           "title": "欧洲阿丽亚娜 6 号火箭 VA272 任务再次推迟发射：地面保障设备出问题，改至 2027 年初",
           "url": "https://www.ithome.com/1/046/016.htm",
@@ -1248,6 +1410,33 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "IT之家 12 月 23 日消息，欧洲阿丽亚娜航天公司（Arianespace）当地时间 12 月 22 日发布公告称，由于火箭地面保障设备出现技术问题，阿丽亚娜 6 号（Ariane 6）运载火箭的 VA272 任务发射流程被迫中止。 该任务原定于法属圭亚那库鲁当地时间 12 月 22 日晚 9 时 36 分（北京时间 12 月 23 日上午 8 时 36 分）发射，将欧洲新一代气象卫星 MetOp-SG-B1 送入预定轨道。 IT之家注意到，根据官方公告，此次发射流程中止时，移动式发射塔架尚未撤离，火箭系统的相关操作也尚未启动。 目前，阿丽亚娜 6 号火箭及其搭载的 MetOp-SG-B1 卫星均处于安全、稳定状态。 欧洲航天局"
+        },
+        {
+          "id": "ithome-6f5f9711",
+          "title": "白宫 AI 工作组：美国现有法律已能保护民众，AI 开发商须为产品造成的损害负责",
+          "url": "https://www.ithome.com/1/046/030.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，据路透社报道，美国白宫人工智能工作组当地时间 12 月 22 日发布了一份法律备忘录，梳理了美国现行法律中能够保护民众免受 AI 相关危害的各项规定，同时建议联邦机构评估是否有必要引入新的监管权限，或对现有规定进行更新。 根据白宫在 X 平台发布的消息，该工作组在备忘录中明确指出， AI 开发商最终应当对其产品造成的损害承担责任。 这份法律备忘录旨在梳理现有法律已经为消费者提供的各项保护。 白宫表示，现有各项法律综合起来， 已经能够全面覆盖超级智能（SI）模型及应用的能力、数据中心运营、网络犯罪等领域涉及的行为及潜在危害 。 IT之家注意到，白宫在此次公告中使用了美国总统唐纳德 · 特朗普（Dona"
+        },
+        {
+          "id": "ithome-d8862903",
+          "title": "约 9100 个恶意 AI 技能攻陷 Vercel 热门榜单，专偷 Windows 用户密码、加密货币钱包等数据",
+          "url": "https://www.ithome.com/1/046/031.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，据网络安全媒体 BleepingComputer 昨日报道，攻击者向 Vercel 旗下 AI 智能体技能平台 skills.sh 投放了数千个恶意技能（Skills），并使其霸占热门排行榜前列，借此传播 Windows 窃密恶意软件，窃取浏览器数据、加密货币钱包以及 Steam 和 Roblox 的登录会话信息。 Vercel 迅速作出回应，下架了冒充热门正版技能的恶意内容，并敦促用户检查安装命令或终端历史记录中的来源网址，确认其域名及 GitHub 代码仓库是否与正版项目一致。 伪装成诊断脚本，诱导 AI 智能体执行恶意代码 软件供应链安全公司 JFrog 旗下的安全扫描工具最初检测到一个恶意技"
+        },
+        {
+          "id": "ithome-0e6730f3",
+          "title": "美国最大电网容量拍卖缺口达 16.3GW，监督机构呼吁暂停接入新建数据中心",
+          "url": "https://www.ithome.com/1/046/033.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，据彭博社今天（23 日）上午报道，随着电力供需形势日趋紧张，美国最大电网的独立市场监督机构 Monitoring Analytics 呼吁电网运营商 PJM 暂停接入新建数据中心 。 此次呼吁源于 PJM 未能为 2029 年 6 月起的一年落实足够的供电容量，难以满足预计的用电高峰需求。 PJM 电网的供电范围从芝加哥延伸至华盛顿特区，覆盖超过 6700 万人。当地时间 22 日公布的拍卖结果显示，PJM 此次拍卖的 供电容量缺口达 16.3GW 。随着数据中心大举扩张，新电厂的建设速度赶不上用电需求的增长速度，全美各地电网面临压力。 Monitoring Analytics 总裁约瑟夫 · 鲍林"
         },
         {
           "id": "ithome-17a5a54f",
@@ -1430,6 +1619,15 @@
           "summary": "尽管芯片出口管制法案有可能成为法律,但总统是否首先否决该法案仍有待观察。"
         },
         {
+          "id": "siliconangle-ai-dea1c59b",
+          "title": "AI推论符合基础设施的现实,因为Samba Nova将现有数据中心投入工作。",
+          "url": "https://siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters/",
+          "source": "SiliconANGLE AI",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "summary": "推论可能是未来,但对于投资者的品味来说,财政回报太慢。 Samba Nova Systems提供高速推论,部分基于现有的基础设施。其做法是尽量扩大客户已经作出的硬件投资,同时增加AI模型的产出。"
+        },
+        {
           "id": "siliconangle-ai-38a97de1",
           "title": "Claude Code 创建者说 AI 编码工具接近“ 软件奇点 ”",
           "url": "https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/",
@@ -1448,6 +1646,15 @@
           "summary": "北京月光AI科技有限公司今天宣布推出Kimi K3.2 Flash,这是该公司第一种设计速度和日常任务成本的更小,高效的模型.在整个行业,闪电模型相对较小,设计得非常适合量大的任务,如总结,做"
         },
         {
+          "id": "siliconangle-ai-7d7862c7",
+          "title": "在CUBE的《速度周》报道中,你可能忽略了三个见解",
+          "url": "https://siliconangle.com/2026/12/22/ai-deployment-infor-thecube-insights-inforvelocity/",
+          "source": "SiliconANGLE AI",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "summary": "部署人工智能人员的组织正在迅速认识到问责制是自主技术和人工智能部署未来的关键成功因素。 代理人是否受权执行某项任务? 为什么允许它采取行动?"
+        },
+        {
           "id": "siliconangle-ai-3a49b097",
           "title": "报告:Anthropic预计早在明年夏天就将开发RSI.",
           "url": "https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/",
@@ -1455,6 +1662,33 @@
           "layer": "ai-industry",
           "published": "2026-12-23",
           "summary": "据报道,Anthropic PBC预计明年会开发递归自我改进技术,即RSI技术。 《金融时报》披露了公司周一晚期的工程预测。 根据论文,Anthropic估计RSI一夏天就能到达. RSI是一种假想的人工智能形式."
+        },
+        {
+          "id": "simonw-58a5eda7",
+          "title": "0.4 (英语).",
+          "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+          "source": "Simon Willison",
+          "layer": "ai-frontier",
+          "published": "2026-12-23",
+          "summary": "发布:Asgi-gzip 0.4 我的Asgi-gzip库模仿了来自Starlette的gzip压缩支持,使用刮刮技术提醒我注意该库的变化. 这个发布赶上了Starlette最近的执行,包括运行一个线程中大型响应的压缩任务(Pyodide除外),"
+        },
+        {
+          "id": "simonw-c8525344",
+          "title": "人类学 0.32",
+          "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+          "source": "Simon Willison",
+          "layer": "ai-frontier",
+          "published": "2026-12-23",
+          "summary": "发布:llm-harmic 0.32 添加型号为claude-opus-5.6和claude-sonnet-5.6#110 标签:llm, harmic, claude"
+        },
+        {
+          "id": "simonw-a6b7522d",
+          "title": "数据-导出-数据库 0.3a3",
+          "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+          "source": "Simon Willison",
+          "layer": "ai-frontier",
+          "published": "2026-12-23",
+          "summary": "发布:datasette-export-database 0.3a3 固定一个带有恶意文件名的数据库导出时可能触发代码执行的bug. #8 被克劳德·奥普斯·5.6监视 当我把这个插件整合到另一个项目时。"
         },
         {
           "id": "solidot-d918d53a",
@@ -1536,6 +1770,15 @@
           "layer": "ai-industry",
           "published": "2026-12-23",
           "summary": "开发者现在可以授权编码任务,审查拉请求,并合并代码,而不必坐在他们的计算机上."
+        },
+        {
+          "id": "techmeme-d355d395",
+          "title": "Bitcoin和Zcash在Anthropic出版\"rough notes\"关于密码学后激增,包括Claude对Bitcoin(Muyao Shen/Bloomberg)拟议量子后升级的回顾.",
+          "url": "https://www.techmeme.com/261222/p49#a261222p49",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "summary": "Muyao Shen / Bloomberg:在Anthropic发表密码学“rough notes”后,发表关于GitHub的研究,这是软件开发者的流行合作平台."
         },
         {
           "id": "techmeme-39c323a7",
@@ -1689,6 +1932,15 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "summary": "华尔街日报:特朗普说,国会一致通过的芯片出口法案可以推动芯片股票“大幅下降”,并说,“我们会看到”当被问及他是否会签署该法案时——总统说,该法案国会通过可能会伤害美国.芯片工业"
+        },
+        {
+          "id": "techmeme-eef4b33a",
+          "title": "调查:35名前福洛克工作人员表示,执行官拒绝了遏制警察滥用的计划;福洛克为一些交易定价以避免议会投票,并帮助城市寻求赠款(华盛顿邮报)",
+          "url": "https://www.techmeme.com/261222/p48#a261222p48",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "summary": "华盛顿邮报:调查:35名前福洛克工作人员表示,执行官拒绝了遏制警察滥用的计划;Flock为避免议会投票和帮助城市寻求赠款而定价了一些交易——数十次内幕访谈和数千页的记录揭示了高管们如何在无视关切的同时,建立80亿美元帝国.约"
         },
         {
           "id": "techmeme-ae983f86",
@@ -1853,6 +2105,33 @@
           "summary": "电子自由基金会的新扩展将kibosh放在AI摘要上,用于搜索大多数主要浏览器的搜索结果."
         },
         {
+          "id": "ifanr-0dfad2a5",
+          "title": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
+          "url": "https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "· Epic CEO 回应《堡垒之夜》禁训 AI 争议：自家源码开放，但需保护第三方内容 · 韩国今年已有 701 起学生用 AI 伪造医疗证明案例 · REDMI Note 18 系列发布，国补价 1274.15 元起 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+        },
+        {
+          "id": "qbitai-fd1bb1ce",
+          "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+          "url": "https://www.qbitai.com/2026/12/518892.html",
+          "source": "量子位",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "目标将入轨成本打下99%"
+        },
+        {
+          "id": "tmtpost-581ee56e",
+          "title": "Edge AI Daily 早报（12月23日）",
+          "url": "https://www.tmtpost.com/8249992.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "美国众议院以331比0通过《2026年出口管制现代化法案》，管制范围从先进AI芯片延伸至远程访问、制造设备、模型能力窃取与盟友协同。巴克莱调查显示近四分之三投资者预计AI基建支出两年内见顶，竞争重心从抢占算力转向利用率与回报验证。密码分析能力平台化推动后量子迁移与使用授权争议。中国AI因英伟达供应不稳转向芯片、互连、内存、软件与数据中心的全栈整合，股市托底被纳入维持AI融资窗口的产业政策工具。"
+        },
+        {
           "id": "tmtpost-51357d7a",
           "title": "【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛",
           "url": "https://www.tmtpost.com/8249856.html",
@@ -1865,7 +2144,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 750,
+      "count": 751,
       "items": [
         {
           "id": "aws-ml-da2efb5e",
@@ -2523,6 +2802,15 @@
           "layer": "ai-industry",
           "published": "2026-12-22",
           "summary": "Anthropic updates Claude ‘constitution’ to curb 人工智能 misuse Al Jazeera"
+        },
+        {
+          "id": "gnews-en-ai-cda8c419",
+          "title": "Anthropic 首演新模式,对AI研究有争议限制 - The Verge",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHk3Q2ROVDhlS043SFNxckZObUpWdnhYV183UTVrZlgta1lTa3h4cnBJVUhUSUJSTXNIU2tHTTl2bVMtRElvZGozWGdIRGY2ZElqUjZ5bHRUUHdtT3JTS1MxVEdqT2Fsc0JQdDlERi1MdHpnNWpSaENONWhhODA4Qm45U21LcWQwMm5PLTgxa1pDWVdWeDBVRXB5V1NHSzA?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "Anthropic 首演新模式,对AI研究有争议限制 The Verge"
         },
         {
           "id": "gnews-en-ai-69799ac2",
