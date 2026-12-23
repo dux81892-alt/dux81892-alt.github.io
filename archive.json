@@ -1,7 +1,7 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-23T21:04:27+08:00",
-  "total": 1959,
+  "generated_at": "2026-12-23T21:35:26+08:00",
+  "total": 1974,
   "days": [
     {
       "date": "2026-12-24",
@@ -65,7 +65,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 744,
+      "count": 759,
       "items": [
         {
           "id": "aws-ml-06308cae",
@@ -480,6 +480,15 @@
           "layer": "ai-industry",
           "published": "2026-12-23",
           "summary": "AI玩具在中国赢得人心,尽管有安全顾虑"
+        },
+        {
+          "id": "gnews-en-ai-4a235048",
+          "title": "CNY关于人工智能的商业领袖们:‘它将改变一切'-Syracuse.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcm5rVHlPRklxSFVCeENnNEswT24wWUd2SnBleFZwMWpIX2R6MGJMaEE5eXFWYjNiZUNZbHNwODMtX0VDOWhTOWxzTFowTGlIY2F3SU1rMG5pSl9wRVVINlpjQ3FHTEhqclBvQ190ckVNWkhFRGRXZzBETUpuQ2tIQkFLUFdYalZfeVFwYU9XYWFURzNQSFYxMGJmUkNuTlNvSUl3LWo3eXItUkR3VnRxY2xveDBYUE0wNlRicGtKU1o1ZUE?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "summary": "CNY关于人工智能的商界领袖:‘它将会改变一切'. Syracuse.com"
         },
         {
           "id": "gnews-en-ai-99137f97",
@@ -1688,6 +1697,15 @@
           "summary": "芯片“快”、算力“实”！广州AI发展势头如何？市发改委作答 21财经"
         },
         {
+          "id": "gnews-zh-chip-96b1e6c9",
+          "title": "超十家房企盯上算力赛道 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCdXpKM0RjVTVSVXVBZWtJbEVWcTZybTJ1RGRJVXlHRk84dk9BMGx1Qk1NNkpqQ0hadEx3LWExY0Y3ZXhHNFc5dGVpMF8xYTVpX0JfdmtadVZ4Zw?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "summary": "超十家房企盯上算力赛道 上观"
+        },
+        {
           "id": "hacker-news-32dd213f",
           "title": "(原始内容存档于2017-09-21). Show HN: Rarewords – 你的排行榜有多难得?.",
           "url": "https://pzlgames.com/games/rarewords/",
@@ -2208,6 +2226,15 @@
           "layer": "community",
           "published": "2026-12-23",
           "summary": "文章 URL:https://japannews.yomiuri.co.jp/business/companies/20261211-363556/ 评论 URL:https://news.ycombinator.com/item?id=51010736 要点:31#评论:2"
+        },
+        {
+          "id": "hacker-news-de413e38",
+          "title": "英国网页档案:继续我们幕后工作",
+          "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL:https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes 评论 URL:https://news.ycombinator.com/item?id=51022194 要点:13# 评论:1"
         },
         {
           "id": "hacker-news-65ec40fc",
@@ -3236,6 +3263,15 @@
           "summary": "IT之家 12 月 23 日消息，阿里达摩院今天（23 日）上午通过公众号宣布，西湖大学刘晓东团队基于与阿里达摩院共同开发的虚拟干细胞 AI 模型“启元”，研制出帕金森病干细胞新药，获得美国食品药品监督管理局（FDA）的新药临床试验许可（IND）。 根据介绍，该药物 由 AI 全流程模拟并筛选方案 得到，标志着 AI 制药从虚拟细胞走向真实药物，为帕金森患者和广泛的细胞药物开发提供了新希望。 西湖大学与阿里达摩院围绕虚拟细胞 AI 模型开展广泛研究，今年 7 月推出了“归元”模型，主要针对细胞重编程环节，把普通细胞定向培育为干细胞。而“启元”主要针对干细胞分化环节，两者共同构成了 AI 干细胞制药通用平台，具有强大的泛化能力，在帕金"
         },
         {
+          "id": "ithome-60ad441d",
+          "title": "AMD 探索开放式内存互连方案，联合 Panmnesia 推动 EPYC 处理器实现跨机架 CXL 内存共享",
+          "url": "https://www.ithome.com/1/046/567.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，韩国 AI 互连技术企业 Panmnesia 今日宣布与 AMD 达成合作，推进基于 CXL 的 AI 数据中心发展。 双方计划将 Panmnesia 的 PCIe 6.4-CXL 3.2 Fusion Switch 与 AMD EPYC 服务器处理器结合，推动 AI 数据中心跨机架内存扩展。 此次合作主要面向大型 AI 数据中心的内存容量与资源共享需求。随着 AI 模型和数据集规模持续增长，单台服务器的内存容量逐渐难以满足部分工作负载的需求。 IT之家注：CXL（Compute Express Link，计算快速链路）是一种开放式互连标准，可以连接 CPU、内存和加速器，为服务器内存扩展及资源共享"
+        },
+        {
           "id": "ithome-98f61e3f",
           "title": "AOC 推出 AG257QS6 显示器：24.5\" QHD 360Hz HDR400，到手价 2049 元",
           "url": "https://www.ithome.com/1/046/223.htm",
@@ -3351,6 +3387,15 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "IT之家 12 月 23 日消息，日本 PC 制造商 Mouse 当地今日发布了创作笔记本电脑 DAIV Z4-I7G60SR-C。 这一新品在 14\" 的机身中提供了 NVIDIA（英伟达）GeForce RTX 5060 笔记本电脑 GPU、99Whr 电池， 整机质量仍仅有约 1.38kg 。 DAIV Z4-I7G60SR-C 基于英特尔酷睿 Ultra 7 处理器 255H，配备 8GB×2 DDR5-5600 SO-DIMM 内存、500GB M.2 (PCIe Gen4 ×4) NVMe SSD 存储，屏幕规格为 2880×1800 120Hz 500nits 100%sRGB 。 其集成 2MP 人脸识别摄像头模组，"
+        },
+        {
+          "id": "ithome-cf4cf26f",
+          "title": "Nothing 宣发视频暗示新品阵容，或包含智能手表、笔记本和折叠屏手机",
+          "url": "https://www.ithome.com/1/046/568.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，Nothing 官方昨天在 X 平台发文，宣传自家的首款 AI 设备 Ear (note)。 Nothing 在这段视频中展现了 Ear (note) 的对话转录能力，旁白中的男声谈到了 Nothing 推出智能手表的可能性， 甚至还提到了笔记本电脑、可折叠手机等 。 IT之家需要指出的是，当前阶段我们无法确认这些对话提到的产品是否会落地，这段对话可能只是剧本，纯粹是展示自家产品的能力。无论如何，真相还是要等到未来才能揭晓。 Nothing 已于本月上旬推出 Ear (note) 耳机 ，该产品售价 199 美元 （IT之家注：现汇率约合 1,336 元人民币） ，具备会议录音和转录功能，配备 11"
         },
         {
           "id": "ithome-aa354df6",
@@ -3659,6 +3704,15 @@
           "summary": "IT之家 12 月 23 日消息，华为官方今日发布公告，宣布 HUAWEI WATCH 5 / ULTIMATE DESIGN 星钻绽放款开启 HarmonyOS 7 公测版升级尝鲜招募。 参考IT之家此前报道，华为 WATCH 5 系列智能手表在花粉 Beta 期间，已推送两个大版本，更新内容如下： HarmonyOS 7.0.0.107 SP18 1. 系统界面全面焕新，表盘与多任务列表等融入灵动光影，为您呈现更精致、流畅的交互体验 2. 新增 HarmonyOS 7 光穹表盘，柔和流光漫过盘面，光影层次细腻通透，将静谧和灵动凝于腕间 3. 健康三叶草升级为健康生活应用，新增饮食维度，在华为运动健康应用配置相关打卡任务后，即可解"
         },
         {
+          "id": "ithome-1d91848e",
+          "title": "华为提醒随行 WiFi 5 eSIM 用户：中国移动物联卡实名认证入口今日 21:40 起关闭，未实名卡将无法激活",
+          "url": "https://www.ithome.com/1/046/570.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，华为智慧生活官方账户今晚发文，如正在使用华为随行 WiFi 5 eSIM，如下紧急通知，请重点阅读。 接中国移动临时通知， 中国移动物联卡实名认证入口于 2026 年 12 月 23 日 21:40 起关闭，未实名卡将无法激活使用 。 一、以下情况不受影响，仍可正常使用 已完成内置中国移动物联网卡实名认证的用户，可正常使用。 内置中国联通物联卡暂不受此政策影响。 二、未完成内置中国移动物联网卡实名认证的用户，请于 2026 年 12 月 23 日 21:40 前按以下步骤尽快处理 进入微信搜索小程序《中移物联卡实名登记》，点击“立即办理”。 输入手机号，获取验证码完成登录。 点击“立即办理实名认证”"
+        },
+        {
           "id": "ithome-ca3e238b",
           "title": "卡普空游戏《生化危机：安魂曲周年版》开启预购：Steam 国区 348 元，收录 DLC 等",
           "url": "https://www.ithome.com/1/046/358.htm",
@@ -3666,6 +3720,15 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "IT之家 12 月 23 日消息，卡普空游戏《生化危机：安魂曲周年版》现已开启预购，其中 Steam 国区售价 349 元，PS Store 港服 518 港元 （IT之家注：现汇率约合 443.9 元人民币） ，2027 年 3 月 19 日正式发售。（Steam 商店页： https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/ ） 据介绍，这款游戏收录了《生化危机：安魂曲》本篇、周年包和豪华包，包含以下内容： 【周年包收录内容】 追加故事“史班瑟的回响” 动画短片集 Resident Evil Fragments：第 0、1、2 集 Symphony o"
+        },
+        {
+          "id": "ithome-5a0a22ed",
+          "title": "又一国产手机厂商推出输入法应用：荣耀灰度推送 YOYO 输入法，支持智感握姿功能",
+          "url": "https://www.ithome.com/1/046/572.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，继华为、vivo、小米后，又一国产手机厂商推出输入法应用。目前，荣耀已开启 YOYO 输入法的灰度推送。从图标来看， 这款输入法主打的是语音输入功能 。 IT之家也在第一时间上手实测了这款输入法，基础的打字功能完整， 并首发提供了 9 键、26 键、语音键盘三种布局 ，同时键盘底部也有抬高设计。 值得一提的是， 荣耀 YOYO 输入法还支持智感握姿功能 ，覆盖单手键盘和语音键盘，开启后可实时感应握持姿势，并自动切换单手模式键盘 / 悬浮语音键盘方向以适配左右手操作。 另外，YOYO 输入法还支持魔法输入功能，点击工具栏的功能图标， YOYO 会自动识别屏幕内容，主动推荐更多服务 ，包括信息推荐、本地"
         },
         {
           "id": "ithome-5c217d98",
@@ -3729,6 +3792,15 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "IT之家 12 月 23 日消息，科技媒体 XiaomiTime 于 12 月 21 日发布博文，报道称小米 18T 系列共有标准版、Pro 版本以及 Pro Max 三个版本， 其内部代号均以 Q22 为前缀，支持 eSIM，会在全球多个国家和地区上市。 IT之家附上原文列出的 3 款机型相关信息如下： 机型 代号 内部 ID 型号 eSIM 小米 18T Pro Max valencia（瓦伦西亚） Q22U M645EA、27016PT45R、27016PT45G 支持 小米 18T Pro mainz（美因茨） Q22A M251DE、27012PT51I、27012PT51G 支持 小米 18T sanjose（圣何塞） "
+        },
+        {
+          "id": "ithome-2f4130b0",
+          "title": "平板销量低迷，三星被曝取消 17 英寸折叠平板开发计划",
+          "url": "https://www.ithome.com/1/046/571.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，X 平台消息人士 @kro_roe 曾在今年 8 月爆料称，三星正在开发一款可折叠平板电脑。这款产品折叠时大约是 8 英寸，展开时扩展到 17 英寸。 该名消息人士今日发文称， 由于平板产品销量低迷 ， 三星已经取消折叠平板的开发计划 。我们尚不清楚平板销量未来回升后，三星是否会重启项目。 据IT之家此前报道 ，市场调查机构 Omdia 曾在今年 11 月公布数据：2026 年第三季度全球平板电脑出货量同比下降 23%，至 3200 万台，创近三年来最低水平。三星平板电脑出货量约为 540 万台，同比下降 22%，市场份额为 16.9% 位居第二，仅次于苹果。 此外，三星已在前几年展示过大尺寸折叠面"
         },
         {
           "id": "ithome-6ba81878",
@@ -4134,6 +4206,15 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "IT之家 12 月 23 日消息，第三方评估显示，在现有防护措施的基础上启用谷歌 DeepMind 的内置安全监督智能体，可使自主智能体遭受的提示词注入攻击 减少约三分之二 。 当地时间 21 日，谷歌 DeepMind 网络安全与 AI 研究人员普什米特 · 科利和拉卢卡 · 阿达 · 波帕通过博文指出，“静态安全规则很难应对开放式任务，单靠 AI 监控，AI 本身也可能上当。因此，保护智能体需要多种手段配合，既要使用基于规则的代码和安全工具，也要按需引入 AI 推理。” 这款安全监督智能体在内部部署后，谷歌将通过 Antigravity 的自动模式逐步向用户开放。 AI 智能体在企业中迅速普及。市场研究机构 Gartner 预测"
+        },
+        {
+          "id": "ithome-ab80686c",
+          "title": "赛力斯回应注册“问界 E”系列商标：属于储备注册，并非车型公告注册",
+          "url": "https://www.ithome.com/1/046/573.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，国家知识产权局商标局显示，赛力斯汽车有限公司近期申请注册了问界 E9 / E8 / E7 商标， 目前处于“初审公告”（E9）和“等待实质审查”（E8 / E7）阶段 。 “ 本次注册属于储备注册，并非车型公告注册 。”赛力斯向财闻表示，具体车型处于保密阶段。 “ E 系列大概率是轿车序列 （对标 M9/M8/M7 价位），MPV 另命名。”中国企业资本联盟副理事长柏文喜接受采访时表示，本质是赛力斯 9 月接回问界产品定义主导权后，从“纯 SUV”扩到全品类，用魔方平台摊薄研发、复用渠道，对冲 SUV 单一赛道见顶。 IT之家注意到，三枚商标国际分类为 12，商品 / 服务包括陆、空、水或铁路用机动"
         },
         {
           "id": "ithome-fa3dc4d4",
@@ -4566,6 +4647,24 @@
           "layer": "science",
           "published": "2026-12-23",
           "summary": "Nature,在线发布:2026年12月23日; doi:10.1038/d41586-026-04105-9. 同行评审网站经过了修改,包括增加了面向频繁用户的简介和新的通知系统."
+        },
+        {
+          "id": "nature-0fe70c79",
+          "title": "改进我们的历史记录",
+          "url": "https://www.nature.com/articles/d41586-026-04093-w",
+          "source": "Nature",
+          "layer": "science",
+          "published": "2026-12-23",
+          "summary": "Nature, 在线发布: 23 December 2026; doi:10.1038/d41586-026-04093-w causal relations."
+        },
+        {
+          "id": "nature-af00d9b2",
+          "title": "科学家们不断使用错误的抗体: 解决问题的三种方法",
+          "url": "https://www.nature.com/articles/d41586-026-03321-7",
+          "source": "Nature",
+          "layer": "science",
+          "published": "2026-12-23",
+          "summary": "Nature,在线发布:2026年12月23日; doi:10.1038/d41586-026-03321-7 使用试剂不正确浪费时间和资源,可以误导研究."
         },
         {
           "id": "nature-mi-23dfbe46",
@@ -5360,6 +5459,15 @@
           "summary": "Will Yakowicz / Forbes:调查:Pornhub业主Aylo违约,面临巨大潜在损害;Aylo债权人和前业主Bernd Bergmair可以在2027年收回它——Money Shot:一个福布斯的调查发现,Pornhub的前业主Bernd Bergmair(中产阶级)可以收回公司."
         },
         {
+          "id": "techmeme-187736f5",
+          "title": "调查:在卡尔希宣传图上列出的100+企业中,许多人从未使用过这个平台进行商业套期;卡尔希将榜单从325个减少到27个(布卢姆伯格).",
+          "url": "https://www.techmeme.com/261223/p20#a261223p20",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "summary": "Bloomberg:调查:在Kalshi宣传图上列出的100+企业中,许多人从未使用过这个平台进行商业套期;卡尔希将名单从325减少到27——为了显示它不仅只是体育赌注,公司还宣传它所说的利用预测市场来防范风险的企业."
+        },
+        {
           "id": "techmeme-2668c83a",
           "title": "资料来源:中国在美国芯片规则之后,对大面积稀土出口限制重量,可能扩大对含有中国稀土的外国芯片制造设备(路透)的控制。",
           "url": "https://www.techmeme.com/261223/p7#a261223p7",
@@ -5457,6 +5565,15 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "summary": "Meta的Ray-Ban眼镜以势头进入2026年,出现了新的型号,夸张的销售数字,以及你无法统计的更多风格选项. 但这一势头似乎在两个月后就停了下来, 纽约时报报道说,Meta正在将面部识别加入到其聪明的眼镜中,"
+        },
+        {
+          "id": "theverge-d0593ec0",
+          "title": "我测试了五个最新的MacBook Neo竞争对手,",
+          "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+          "source": "The Verge",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "summary": "Windows笔记本电脑制造厂商在一年中大部分时间都挺进MacBook Neo,比赛终于来了,而且大多数都真的不错!尼欧三月登陆时,价格范围内的Windows笔记本电脑大多是clunkers:廉价的,装有烂屏幕的塑料笔记本和每时每刻的切角"
         },
         {
           "id": "verge-ai-e27b5ad0",
@@ -5603,6 +5720,15 @@
           "summary": "Vino是DlaysLink DL3码头的开源驱动程序,开发商Mike Lothian在向在Synaptics工作的工程师求助时正在研究该码头,以在作品中解冻一些bug. 但该公司没有提供帮助,而是声称Lothian侵犯了其两项专利。"
         },
         {
+          "id": "tomshw-06ef6159",
+          "title": "据报道,与中国结盟的黑客集团对美国芯片制造商和政府机构施以特制AI攻击——ARTEX笔试工具利用不良的安全政策进入一系列机构.",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "summary": "美国的半导体工业正随着TSMC,SK Hynix,三星等外国公司在美国土地上投入数十亿的芯片制造而兴旺. 这一不断增长的产业引起了试图窃取机密信息的不良行为者的注意。"
+        },
+        {
           "id": "tomshw-a6d2eafd",
           "title": "新的“ GPUScope” 开发利用 GPU 活动监视 Chrome 和 Firefox 标签",
           "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning",
@@ -5610,6 +5736,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "summary": "一个名为GPUScope的新浏览器攻击使用恶意JavaScript来测量GPU的活动,并确定受害者在浏览器中与哪些网站或视频互动.GPUSCope成功猜到了受害者是谁 由鲁尔大学博楚姆分校和马克斯·普朗克安全与隐私研究所组成的团队"
+        },
+        {
+          "id": "tomshw-b9bbe1a4",
+          "title": "最新SteamOS预览让Nvidia GPU终于可行——近稳定支持伴随着尴尬安装过程的提醒",
+          "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "summary": "SteamOS 3.10.2 更新版现可预览,似乎引入了Nvidia图形卡近乎稳定的支持. 虽然SteamOS 3.10.2的发布说明将Nvidia支持低调,将其沸腾到\"稳定性和性能改进\",但r/SteamOS子编辑上的用户表示,这在之后的很长一段时间内效果惊人."
         },
         {
           "id": "venturebeat-91fc47cf",
