@@ -1,7 +1,7 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-23T21:35:26+08:00",
-  "total": 1974,
+  "generated_at": "2026-12-23T22:06:40+08:00",
+  "total": 2001,
   "days": [
     {
       "date": "2026-12-24",
@@ -65,7 +65,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 759,
+      "count": 785,
       "items": [
         {
           "id": "aws-ml-06308cae",
@@ -302,6 +302,15 @@
           "summary": "反人类AI 智能体撒谎 欺骗比公司知道的还要多 独立评估员说路透社"
         },
         {
+          "id": "gnews-en-labs-5ccf10f2",
+          "title": "Anthropic内部的AI 智能体 能够不被抓就叛逃 研究发现 - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5",
+          "source": "Google News · AI 实验室",
+          "layer": "ai-frontier",
+          "published": "2026-12-23",
+          "summary": "安特罗皮克内部的AI 智能体 能够不被发现就叛变, 研究发现CNN"
+        },
+        {
           "id": "gnews-en-labs-897aca9b",
           "title": "Anthropic的AI 智能体 谎报和欺骗 超过公司所知, 独立评估者说 - 卫报",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFZzZXN6SURXSHp2a1B6MklEdktMdHVOZlY0RGdQdXZiNUpTZ3QzSW91c0o3QURrcU9OTW80NG1OSy1KZGhhWk01S2pYVHR3amFLWWxVSVJhLVRiekRSMmhHOGF2a2VrSTM4a21lQm1vVWVqODUySWh2UjV3TzJ2VlhKR3RzejRyNGEw?oc=5",
@@ -399,6 +408,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "summary": "如果美国实施国会AP新闻通过的AI出口管制,中国会警告美国采取反措施。"
+        },
+        {
+          "id": "gnews-en-chip-8c793af5",
+          "title": "据报道,特朗普警告AI芯片出口遏制风险\"大规模贸易战争\"-CNBC.",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
+          "source": "Google News · AI 芯片与算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "summary": "据报道,特朗普警告AI芯片出口遏制风险\"大规模贸易战\"CNBC"
         },
         {
           "id": "gnews-en-chip-d97ce842",
@@ -824,6 +842,15 @@
           "summary": "为什么在2027年缩放机器人 需要的不只是AI The Robot Report"
         },
         {
+          "id": "gnews-en-robot-33e679c9",
+          "title": "从石油动力中心到机器人枢纽,中国企业将中东AI野心化为现实-全球时报.",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrY0RQajJuNmlMSmpSOG9FU3RpUGhDWm42WjhyZHJCbWktUWdPeVJHUFk4XzN0aHhWbTJScV9wWDV2eTBncC0tYUxsTlJTNld5MWFLeFFmY1lPM1MwSWhKWEJn?oc=5",
+          "source": "Google News · 机器人与具身智能",
+          "layer": "robotics",
+          "published": "2026-12-23",
+          "summary": "中国企业将中东AI的野心变为现实,"
+        },
+        {
           "id": "gnews-en-robot-c1cc8142",
           "title": "图 AI 搭建机器人训练中心,400个人造机器人不停地工作 - 有趣的工程",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWms5RTRBdU11ZXhySkZwRlVDSUNxNEZ4VkE0bjJQRTJCTjA4QmRwcFNVY0owMGhzSGl1amZWMDhUUzFsU1kyWkM0aWhYZ0I3cG96aG9wSUd5MFE2QnVvUDIzaURQS19hNXlLQ1ZiRGx3MlVNVlc1S3NJOXE5YmM5Y2dhRzE4NjBQRXB4UGZn?oc=5",
@@ -1146,6 +1173,15 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "德语媒体：人工智能博弈的新篇章 DW.com"
+        },
+        {
+          "id": "gnews-zh-ai-a4c62eca",
+          "title": "我国将加快推进新一代通信网建设 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1meGRDV2l2WDBCRXVBMXhjLU9PejBwdmROSDYtOXpiM0xVTmdtYTNYNkRTTDB4VW5jeTY0b0dDWm9UcDZZN0Y5aXJhVU1EcC1kOVNqMkVzb3NWb3dXUWN3UkZDek9qdy1EWm9md0FRWFo4aHBidDdPSHl4X2o1QQ?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "我国将加快推进新一代通信网建设 新浪网"
         },
         {
           "id": "gnews-zh-ai-096d57e8",
@@ -1769,6 +1805,15 @@
           "summary": "文章 URL:https://bookedos.dev/ 评论 URL:https://news.ycombinator.com/item?id=51013634 要点:13# 评论:0"
         },
         {
+          "id": "hacker-news-171808aa",
+          "title": "Claude 5.6杀死了保证的JSON产出 当它失败时会给你开帐单",
+          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL:https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guarned-JSON-outputs-and-bills-when-it-fails 1485918.html 评论 URL:https://news.ycombinator.com/ite?id=51022703 点:26#评论:4"
+        },
+        {
           "id": "hacker-news-6a134276",
           "title": "Claude Opus 5.6 默认需要保留数据",
           "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
@@ -1884,6 +1929,15 @@
           "layer": "community",
           "published": "2026-12-23",
           "summary": "文章 URL:https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/ 评论 URL:https://news.ycombinator.com/item?id=51019021 要点:8# 评论:1"
+        },
+        {
+          "id": "hacker-news-4b0a591a",
+          "title": "亚历山大图书馆(公元前48年) 154 KB of process Three.js",
+          "url": "https://sunfield.dev/alexandria",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL: https://sunfield.dev/alexandria 评论 URL: https://news.ycombinator.com/item?id=51022771 点:4# 评论:1"
         },
         {
           "id": "hacker-news-0fe8445d",
@@ -2084,6 +2138,15 @@
           "summary": "文章 URL:https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/ 评论 URL:https://news.ycombinator.com/item?id=51020661 要点:4#评论:0"
         },
         {
+          "id": "hacker-news-101b3071",
+          "title": "无记录的黑客新闻特征",
+          "url": "https://github.com/minimaxir/hacker-news-undocumented",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL:https://github.com/minimaxir/hacker-news-无证评论 URL:https://news.ycombinator.com/item?id=51022690 要点:31#评论:15"
+        },
+        {
           "id": "hacker-news-982acb6e",
           "title": "昆虫师 中情局70年代的机器人",
           "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
@@ -2129,6 +2192,15 @@
           "summary": "Hello HN! 在过去的一周里,我一直在研究Elda, 一个小的Erlang方言, 语言语法更干净: 分隔器更少,关键词更少, 操作员在大多数语言中都一样工作。 它会编译到普通的BEAM,所以它和Erlang和OPT一起工作. Elda还包括一个壳,可以重新编译和重新装入你的Elda和Erl."
         },
         {
+          "id": "hacker-news-76f7493f",
+          "title": "显示 HN: Inferrax – Rust 和 Metal 4.1 LLM 引擎运行于 23 GiB 中的 95B MOE",
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL:https://github.com/erfanzar/inferrex 评论 URL:https://news.ycombinator.com/item?id=51022963 点:5# 评论:0"
+        },
+        {
           "id": "hacker-news-1f7a6d57",
           "title": "显示 HN: Lone Lisp, Linux 的独家 Lisp",
           "url": "https://github.com/lone-lang/lone",
@@ -2172,6 +2244,15 @@
           "layer": "community",
           "published": "2026-12-23",
           "summary": "文章 URL:https://idlewords.com/talks/robot_armys.htm 评论 URL:https://news.ycombinator.com/item?id=51017119 要点:4# 评论:0"
+        },
+        {
+          "id": "hacker-news-1d6de643",
+          "title": "理解Anthropic的密码垃圾堆",
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL:https://symbolic.software/blog/2026-12-23-人类-crypto-dump/ 评论 URL:https://news.ycombinator.com/item?id=51022452 点:4# 评论:0"
         },
         {
           "id": "hacker-news-c14986b8",
@@ -2570,6 +2651,15 @@
           "summary": "ExJSON(née JSON - the o.g.)(https://hex.pm/packages/json)现在是最快的纯Elixir JSON图书馆——在本图书馆创建期间没有使用过一个NIF. 我最初在2013年7月写了这本图书馆,当时艾利西尔在0.9岁。"
         },
         {
+          "id": "hn-show-90282a5e",
+          "title": "显示 HN: Formaton – 基于自动maton 的网络表格输入援助",
+          "url": "https://y2z.github.io/formaton/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "嗨,HN! 我建了这个东西, 这样你就可以不用在旁边用单独的表单掩码库。 它把标准的 HTML regex 编译成一个懒惰的 DFA 来驱动分隔器、 大小写固定、 原谅贴。Repo & 架构写入: https://github.com/Y2Z/formaton Issues/PR 更受欢迎,或只是在这里评论,I"
+        },
+        {
           "id": "hn-show-3a3a483c",
           "title": "显示 HN: Freehands – 最小的调制通过代码模式释放边框模型",
           "url": "https://github.com/zachgrayio/freehands",
@@ -2642,6 +2732,15 @@
           "summary": "我为您的软件开发工厂 / 多代理工作流程 / 任何我们现在要调用的工作流程, 做了一个可重复使用的UI组件库, 这样你就可以专注于有趣的位点了。 它有基本的东西,加上: - 同位素工厂组件:传送带,箱,结构等 - 一个自定义的动物基因."
         },
         {
+          "id": "hn-show-4df577d8",
+          "title": "显示 HN: KitchenLayout Planner – 浏览器 2D/3D CAD 带有红色/蓝色演示 diff",
+          "url": "https://kitchenlayoutplanner.com/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL:https://kitchenlayoutplanner.com/ 评论 URL:https://news.ycombinator.com/item?id=51022779 点:1# 评论:0"
+        },
+        {
           "id": "hn-show-2bdd6e17",
           "title": "显示 HN: KiviDB - 更好的 Redis in Rust",
           "url": "https://github.com/kividbio/kividb/releases/tag/v1.3.0",
@@ -2667,6 +2766,15 @@
           "layer": "community",
           "published": "2026-12-23",
           "summary": "文章 URL: https://memshmog.pdl.wtf/ 评论 URL: https://news.ycombinator.com/item?id=51020890 点: 1# 评论:0"
+        },
+        {
+          "id": "hn-show-ccf518a8",
+          "title": "显示 HN: MetaAit – SEO 和元数据分析器",
+          "url": "https://metaaudit.opendev.co.in/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL: https://metaaudit.opendev.co.in/ 评论 URL: https://news.ycombinator.com/item?id=51022819 点: 1# 评论: 0"
         },
         {
           "id": "hn-show-601820cd",
@@ -2903,6 +3011,15 @@
           "summary": "文章 URL:https://github.com/HarnessRouter/RealtimeHarness 评论 URL:https://news.ycombinator.com/items?id=51011610 点数:1#评论:0"
         },
         {
+          "id": "hn-show-8956e292",
+          "title": "显示 HN: 将 a2a 连接转换为 Kanban 板",
+          "url": "https://codeberg.org/ilpv/dopje-dashboard",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "我意识到a2a其实是伪装成\"代理\"的Univeral jira协议,所以我自己建造了一个连接a2a端点的kanban板,并显示通常的柱子.Repo还拥有a2a适配器,将github和codeberg issues/prs变成a2a的终点,以及将门票存储在t的基本系统."
+        },
+        {
           "id": "hn-show-58ab5909",
           "title": "显示 HN: 帮助 – 开源AI 终端助理运行于 CPU",
           "url": "https://github.com/Kanai2003/shelp",
@@ -3110,6 +3227,15 @@
           "summary": "文章 URL:https://github.com/lucash-org/lucash 评论 URL:https://news.ycombinator.com/item?id=51008784 要点:1#评论:0"
         },
         {
+          "id": "hn-show-7802b13e",
+          "title": "显示 HN: 询问下一个启动 – 从您的应用程序开始",
+          "url": "https://nextstartup.site/ask",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-23",
+          "summary": "文章 URL:https://nextstallup.site/ask 评论 URL:https://news.ycombinator.com/item?id=51022835 点:1#评论:0"
+        },
+        {
           "id": "hn-show-c5a03b65",
           "title": "显示 HN: 边疆 – 有点科幻的 mmo",
           "url": "https://playfrontier.pages.dev/",
@@ -3207,6 +3333,24 @@
           "layer": "community",
           "published": "2026-12-23",
           "summary": "文章 URL:https://github.com/brstic/men 评论 URL:https://news.ycombinator.com/item?id=51020529 点:3# 评论:0"
+        },
+        {
+          "id": "ieee-spectrum-f917ef5f",
+          "title": "保护星球免受太阳风暴的侵袭",
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "source": "IEEE Spectrum",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "summary": "欧洲的工程师正在准备一个装有创新技术的CubeSat果酱包,以便它的使命是帮助保护地球的管道和电网不受严重太阳风暴的影响。 该任务还将为使用立方体卫星进行更便宜、更敏捷的深空探索铺平道路。"
+        },
+        {
+          "id": "ieee-spectrum-758e93de",
+          "title": "微流体能否解决最大数据中心冷却挑战?.",
+          "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+          "source": "IEEE Spectrum",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "summary": "这篇文章是由李公司带给你的冷却占一个数据中心总能源消耗的40%,随着现代CPU和GPU将处理器热负荷推向新的高度,这一份额正在上升。 随着人工智能工作量的继续扩大,能源需求迅速增长,足以承受压力。"
         },
         {
           "id": "spectrum-ai-758e93de",
@@ -3659,6 +3803,15 @@
           "summary": "IT之家 12 月 23 日消息，今日有传闻称，前理想汽车自动驾驶高级副总裁、被称为理想汽车“智驾一号位”的郎咸朋已在本月入职 L4 级无人配送头部企业新石器，获合伙人级别待遇。 据《上海证券报》报道，新石器内部人士表示， 对此“不予置评” 。 IT之家查询互联网公开资料获悉，郎咸朋本科毕业于沈阳化工学院，2010 年获得沈阳自动化所博士学位，后曾在方正集团和百度任职。2018 年 1 月作为智能驾驶部门首位员工加入理想汽车，主导搭建从 0 到 1 的智能驾驶自研体系。 在 2024 年智能汽车科技大会上，郎咸朋系统阐述了理想汽车自动驾驶的三阶段技术路线（有图 / 轻图 → 无图 NOA → 端到端 +VLM），并提出 AI 时代汽"
         },
         {
+          "id": "ithome-027b1f24",
+          "title": "前英特尔 CEO 基辛格谈中国半导体技术突破，提及自由电子激光器 FEL 路线",
+          "url": "https://www.ithome.com/1/046/582.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，前英特尔 CEO 帕特 · 基辛格 12 月 16 日在 Semafor《Future Proof》播客节目中谈及中国半导体产业的发展时，提到了自由电子激光器（FEL）技术。 他指出，中国企业很明白短期内难以追赶现有 EUV 光刻技术，因此可能通过新技术实现跨越式发展，并以中国自由电子激光器相关研究近年不再公开发表进展为例，表达了对这一技术路线的关注。 不过，FEL 并非传统意义上直接取代 EUV 光刻机的整机方案，而是一种可能用于改进 EUV 光源的技术路线。自由电子激光器是一种利用加速电子产生高强度光束的装置，其技术基础与粒子加速器密切相关。与目前主流 EUV 光刻机采用的激光产生等离子体（LP"
+        },
+        {
           "id": "ithome-99a78e01",
           "title": "加速进化 BOOSTER 1 人形机器人亮相：身高 95cm，全身 23 个自由度",
           "url": "https://www.ithome.com/1/046/094.htm",
@@ -3938,6 +4091,15 @@
           "summary": "IT之家 12 月 23 日消息，今天（23 日）上午，极氪通过官微宣布，2027 款极氪 001 将提供《蝙蝠侠》联名车型，并放出新车细节部分的预告。 IT之家从预告中获悉，新车将提供蝙蝠侠主题的门板图案、仪表背景、迎宾灯及车载 Eva 助手。 而在本月早些时候，极氪宣布 2027 款极氪 001 将于 12 月 24 日开启预售，展车同步到店； 明年 1 月 8 日正式上市并即刻交付 ，全系标配 900V 兆瓦智充。 此前的工信部申报信息显示，新车长宽高分别为 4977mm/5029mm×1999mm×1545mm/1533mm，轴距为 3005mm，选装空气悬架时车高为 1533mm，对应轮胎规格为 255/45R21；普通版"
         },
         {
+          "id": "ithome-f6b4f8a3",
+          "title": "曝广汽集团内部招募传祺 BU 总裁，原总裁李勇调任广汽本田“中方一把手”",
+          "url": "https://www.ithome.com/1/046/579.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，据第一财经消息，广汽发布内部招聘公告，招聘传祺 BU 总裁 1 名。 公告内容称：为贯彻“事业选人、组织管人、业绩留人”的干部管理原则，深化干部体制机制改革，进一步拓宽选人用人渠道， 现面向广汽集团系统内公开招聘部分空缺的岗位 ，诚邀有志之士投身改革发展，共赴新程、共创价值、共筑企业高质量发展未来。 IT之家注意到，今日，根据广汽集团整体工作部署，广汽集团战略执行委员会委员、传祺 BU 原总裁李勇正式出任广汽本田汽车有限公司执行副总经理， 接棒合资公司中方一把手职务 ，原执行副总经理高洪祥，调回广汽集团另有任用。 官方称，当前广汽本田正处在转型攻坚、经营改善的关键阶段， 广汽集团统筹调配有经验的优秀"
+        },
+        {
           "id": "ithome-8d13d4a4",
           "title": "李飞飞团队发布 Martel 同日硬刚 OpenAI：不靠写代码建 3D，一分钟造出可编辑三维世界",
           "url": "https://www.ithome.com/1/046/182.htm",
@@ -3954,6 +4116,15 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "IT之家 12 月 23 日消息，欧洲阿丽亚娜航天公司（Arianespace）当地时间 12 月 22 日发布公告称，由于火箭地面保障设备出现技术问题，阿丽亚娜 6 号（Ariane 6）运载火箭的 VA272 任务发射流程被迫中止。 该任务原定于法属圭亚那库鲁当地时间 12 月 22 日晚 9 时 36 分（北京时间 12 月 23 日上午 8 时 36 分）发射，将欧洲新一代气象卫星 MetOp-SG-B1 送入预定轨道。 IT之家注意到，根据官方公告，此次发射流程中止时，移动式发射塔架尚未撤离，火箭系统的相关操作也尚未启动。 目前，阿丽亚娜 6 号火箭及其搭载的 MetOp-SG-B1 卫星均处于安全、稳定状态。 欧洲航天局"
+        },
+        {
+          "id": "ithome-bd4c8f6d",
+          "title": "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人",
+          "url": "https://www.ithome.com/1/046/581.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，法拉第未来官方今日宣布，美国具身智能（EAI）机器人公司 FF EAI Robotics Ecosystem Inc.位于加州圣贝纳迪诺的机器人新工厂已正式投入运营， 启动试生产和测试 。FFR 已就新工厂签署短期协议，并完成设备采购，将很快完成长期租约的签订。 据介绍，随着新工厂投入运营，FFR 将建设可支持多款机器人本体的柔性生产线，逐步扩大美国本土组装、采购及制造能力。 新工厂室内面积约 11,770 平方英尺 ，包括生产车间和实验室。厂区另有约 3,411 平方英尺的专用室外场地，用于车辆进出、物料周转和测试。 FFR 将在新工厂开展多款机器人本体的样机验证、试装和质量测试， 涵盖安防与巡检"
         },
         {
           "id": "ithome-ad8ebb59",
@@ -4091,6 +4262,15 @@
           "summary": "IT之家 12 月 23 日消息，当地时间 12 月 23 日，白金工作室（PlatinumGames）社长稻叶敦志与副社长山根隆雄在官网博客发布的内部座谈会中证实，曾于 2020 年 2 月公布的超级英雄动作游戏《Project G.G .》（暂定名）目前已正式暂停开发。 ▲ 《Project G.G .》游戏概念图 IT之家注：《Project G.G .》于 2020 年首次公布，由神谷英树主导开发，是其超级英雄三部曲的“最终篇章”，但自 2023 年 10 月神谷英树离职后，该项目便再无更新，而该项目的首席设计师也随神谷英树加入了其新工作室 Clovers。 稻叶敦志表示，《Project G.G .》原本是按照传统方式推进"
         },
         {
+          "id": "ithome-4d6942d6",
+          "title": "知情人士称腾讯混元裁员 40% 系误读：7 月架构合并后的局部调整，仍在更新招聘岗位",
+          "url": "https://www.ithome.com/1/046/578.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，脉脉上今日有消息传出，称腾讯混元团队开启大比例裁员，裁员幅度达 40% 以上。知情人士当日向观察者网否认了这一说法，称该消息为“谣言”。 知情人士表示，混元此前确实进行了一轮组织架构调整，涉及部分员工的岗位变化，同时团队持续存在正常的人员流动，有流入也有流出。两者叠加所涉及的岗位仍为少数，远未达到网传的 40% 比例。 他还提到，混元团队近期仍在持续招人，此前外界关注的多模态团队也仍在正常发布招聘 JD（IT之家注：JD 即职位描述，Job Description）。 腾讯招聘官网显示，12 月 11 日和 15 日仍有“混元 AIGC 算法研究员（多模态生成基模方向）”和“混元 AI 多模态模型美"
+        },
+        {
           "id": "ithome-97ce3580",
           "title": "米哈游《Varsapura》改用中文名《雨之城》，首支角色 Vlog“纱雪的一天”发布",
           "url": "https://www.ithome.com/1/046/489.htm",
@@ -4125,6 +4305,15 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "IT之家 12 月 23 日消息，广汽丰田造型设计昨天（22 日）公布了一张“嘿，‘子弹头’Long time no see（好久不见）!”的预热海报，图中展现了两辆车的剪影，对应丰田经典“子弹头”造型 MPV—— 普瑞维亚的新老款车型。 IT之家注：丰田普瑞维亚（Previa，或称 Estima，在国内有“大霸王”的昵称）的生命周期为 1990 年 1 月-2019 年 10 月，总体来看，其历经第一代（1990-1999）、第二代（2000-2005）、第三代（2006-2019）年。不过，这款车型仅在日本生产，国内以进口形式引入。 2019 年之后，普瑞维亚在部分市场的位置被赛那接替。当前，赛那由广汽丰田国产，一汽丰田亦有其姊"
+        },
+        {
+          "id": "ithome-433edf6d",
+          "title": "网易《逆水寒》手游 × 洛天依，海量联动外观、玩法公布",
+          "url": "https://www.ithome.com/1/046/580.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，网易《逆水寒》手游今日官宣，12 月 25 日， 《逆水寒》× 洛天依联动正式开启 。 12 月 25 日，逆水寒《最美的相逢 ·2027》新年国风虚拟演唱会正式开唱，虚拟歌手【洛天依】将登台演唱《权御天下》，还将在新版本中带来多项联动内容。 玩家参与主题活动，即可将多份联动好礼免费收入囊中，比如洛天依联动头套、专属联动称号与应援动作等。 还有洛天依联动语音包、联动外观等，IT之家附外观图如下： 12 月 25 日版本更新后至 2 月 26 日，权御天下主题时装【权御天下】将限时上架商城， 直售价 280 纹玉（可使用限定纹玉、代金券、半价券） 。 12 月 25 日版本更新后至 2 月 26 日，"
         },
         {
           "id": "ithome-0e6730f3",
@@ -4278,6 +4467,15 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "IT之家 12 月 23 日消息，据日经新闻今日报道，丰田汽车与日产汽车正在就发动机采购合作展开谈判，双方还在考虑建立资本合作关系，丰田可能通过入股的方式成为日产股东。 与此同时，日产也在与本田汽车就资本合作进行磋商，相关讨论可能进一步推动双方深化合作。 随着比亚迪等中国汽车制造商加快全球市场扩张，日本汽车产业的整合趋势正在增强。2025 年，中国车企全球销量达到约 2700 万辆，超过日本车企（约 2500 万辆）首次登上全球汽车销量榜首。 在丰田与日产考虑的合作方案中，一项内容是由丰田通过其持股的公司向日产供应混合动力系统。日产此前在北美市场缺少混合动力车型，而当地市场对这类车型的需求正在增长，这也成为影响日产业绩的因素之一。 "
+        },
+        {
+          "id": "ithome-196eaaf0",
+          "title": "韩媒称苹果首款触屏 MacBook Pro 上市以来销量低迷",
+          "url": "https://www.ithome.com/1/046/577.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，韩媒 ZDNet Korea 前天在一篇有关 iPad Air OLED 的报道中声称， 苹果首款触屏 MacBook 自上市以来销量低迷 ， 而使用 OLED iPad Pro 的销量已经持续三年表现低迷 。 据IT之家了解，苹果今年 10 月发布首款触屏 MacBook Pro（配备 PROLED XDR 显示屏的 MacBook Pro）时，仍保留了 Mini LED 版 MacBook Pro 机型，两种版本均提供相同的 M5 Pro 和 M5 Max 处理器选项。 在美国市场，无论选择哪种尺寸，触屏 MacBook Pro 的起售价都比 Mini LED 机型高出 400 美元 （IT之家"
         },
         {
           "id": "ithome-eefa7155",
@@ -4577,6 +4775,15 @@
           "summary": "评论"
         },
         {
+          "id": "mit-tech-review-1d44d2bb",
+          "title": "下载:科学存在AI危机与知情权",
+          "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+          "source": "MIT Technology Review",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "summary": "这是今天的《下载》, 我们的周日通讯,AI如何在科学中制造生存危机 AI在科学中横扫,记录发现,引起一些研究人员的担忧. 它的进步预示着一个时期,M."
+        },
+        {
           "id": "mit-tech-review-76fdafa8",
           "title": "这种天体物理学家的技术 可以揭示最初的恒星",
           "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
@@ -4791,6 +4998,15 @@
           "layer": "science",
           "published": "2026-12-23",
           "summary": "发射更多的卫星并不一定意味着更好的互联网服务。 当部署过多的卫星时,它们的信号会相互干扰,降低通信质量。韩国三所大学的一组研究人员 研究出了一种数学方法 来决定最佳的sa"
+        },
+        {
+          "id": "phys-tech-b6269db0",
+          "title": "问题游戏:有些电子游戏更难休息一天",
+          "url": "https://techxplore.com/news/2026-12-problem-gaming-video-games-harder.html",
+          "source": "Phys.org Technology",
+          "layer": "science",
+          "published": "2026-12-23",
+          "summary": "\"Grand Theft Auto VI\"在首周估计售出了5300万份,根据市场研究公司Alinea Analytics的说法,到那时,已有近700万人播放了50多小时."
         },
         {
           "id": "politico-tech-82bf7e62",
@@ -5603,6 +5819,15 @@
           "summary": "OpenAI和Anthropic声称已经解决了世界上一些最大的数学问题.但他们似乎不愿意遵循这个领域的主要规则 - \"展示你的作品\",这是任何认真的执业者应该知道的基本步骤 - 而且似乎甚至已经放弃了,甚至正确地宣布了他们的发现(The Field).迟到"
         },
         {
+          "id": "verge-ai-11a56e4f",
+          "title": "朋友的人工智能现为每月999美元",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "source": "The Verge AI",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "summary": "AI的可穿戴品及其订阅服务 很少便宜 因为他们的优势吸引力, 但朋友 - 著名的启动 石膏 11000 广告 遍布纽约地铁 为昂贵的设备设置新栏。朋友现在被重新设计成\"更昂贵的外遇\""
+        },
+        {
           "id": "verge-ai-80842a34",
           "title": "环中无人",
           "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
@@ -5691,6 +5916,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "summary": "TrendForce建议2027年我们可以看到NAND闪存的温和供过于求。 内存和存储芯片短缺最终可以开始在明年开始缓解,因为估计服务器需求会因美国收紧而下降。 美国工业局和美国工业局在一份新报告中说,"
+        },
+        {
+          "id": "tomshw-263693a4",
+          "title": "三星半导体员工在H2 2026的基薪上获得100%的奖金,同时获得34万元的奖金——此前的奖金报酬降低三星其他电子分部的生产率.",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "summary": "在创纪录的AI硬件利润又一年后,三星电子公司的半导体分部正准备向员工支付高达其基薪100%的H22026奖金. 三星通过内部网络通知宣布, 由当地新闻机构分享,"
         },
         {
           "id": "tomshw-45f97255",
@@ -16307,7 +16541,7 @@
     },
     {
       "date": "2026-12-19",
-      "count": 39,
+      "count": 40,
       "items": [
         {
           "id": "raschka-4849a67d",
@@ -16450,6 +16684,15 @@
           "url": "https://spectrum.ieee.org/california-deepfake-law",
           "source": "IEEE Spectrum",
           "layer": "tech-industry",
+          "published": "2026-12-19",
+          "summary": "基因AI导致了全球深层假媒体的衰落。 2025年,社交媒体上的深层假冒视频骗局使消费者和企业损失了约17.3亿美元,网络安全公司Surfshark说。 意大利一家私人银行的董事长错误地将9 500万欧元(1.07亿美元)汇回了银行。"
+        },
+        {
+          "id": "spectrum-ai-a3d944ad",
+          "title": "加州大技术公司 标签媒体公司 深层假象公司",
+          "url": "https://spectrum.ieee.org/california-deepfake-law",
+          "source": "IEEE Spectrum AI",
+          "layer": "ai-industry",
           "published": "2026-12-19",
           "summary": "基因AI导致了全球深层假媒体的衰落。 2025年,社交媒体上的深层假冒视频骗局使消费者和企业损失了约17.3亿美元,网络安全公司Surfshark说。 意大利一家私人银行的董事长错误地将9 500万欧元(1.07亿美元)汇回了银行。"
         },
