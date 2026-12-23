@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T09:30:07+08:00",
-  "signal_count": 456,
+  "generated_at": "2026-12-23T10:44:11+08:00",
+  "signal_count": 464,
   "layer_digests": {
     "ai-frontier": {
       "id": "ai-frontier",
@@ -8,8 +8,47 @@
       "subtitle": "论文 · 实验室 · 模型发布",
       "desc": "全球 AI 研究论文、实验室动态与新模型发布。",
       "weight": 3,
-      "count": 90,
+      "count": 97,
       "items": [
+        {
+          "id": "simonw-63226f99",
+          "title": "使用 Datasette 中的 OpenTelemeter 追踪来修正慢速 SQL (Datasette Advent Day 22) Name",
+          "summary": "使用Datasette中的OpenTeleometer Traces来修正慢速SQL(Datasette Advent Day 22),亚历克斯·加西亚在今年早些时候为Datasette增加了OpenTeleometer学支持. 在今天的Datasette Advent视频中,他用它来追踪一个在700万个航班上建造的仪表板上缓慢的SQL查询,然后用索引修正它。",
+          "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+          "source": "Simon Willison",
+          "layer": "ai-frontier",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T10:43:21+08:00",
+          "title_en": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+          "summary_en": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features "
+        },
+        {
+          "id": "simonw-a6b7522d",
+          "title": "数据-导出-数据库 0.3a3",
+          "summary": "发布:datasette-export-database 0.3a3 固定一个带有恶意文件名的数据库导出时可能触发代码执行的bug. #8 被克劳德·奥普斯·5.6监视 当我把这个插件整合到另一个项目时。",
+          "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+          "source": "Simon Willison",
+          "layer": "ai-frontier",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T10:43:21+08:00",
+          "title_en": "datasette-export-database 0.3a3",
+          "summary_en": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project."
+        },
+        {
+          "id": "simonw-c8525344",
+          "title": "人类学 0.32",
+          "summary": "发布:llm-harmic 0.32 添加型号为claude-opus-5.6和claude-sonnet-5.6#110 标签:llm, harmic, claude",
+          "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+          "source": "Simon Willison",
+          "layer": "ai-frontier",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T10:43:21+08:00",
+          "title_en": "llm-anthropic 0.32",
+          "summary_en": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude"
+        },
         {
           "id": "simonw-58a5eda7",
           "title": "0.4 (英语).",
@@ -19,7 +58,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:05+08:00",
+          "fetched_at": "2026-12-23T10:43:21+08:00",
           "title_en": "asgi-gzip 0.4",
           "summary_en": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, "
         },
@@ -32,48 +71,9 @@
           "layer": "ai-frontier",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:01+08:00",
+          "fetched_at": "2026-12-23T10:43:16+08:00",
           "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "summary_en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-        },
-        {
-          "id": "arxiv-cs-cv-328004a9",
-          "title": "TRACER: 减少量化原因世界模型错误的瞬间反应-智能校准",
-          "summary": "Causal世界模型可以在相机和动作控制下进行交互式视频生成,然而其扩散变形器主干部分却出现了令人无法承受的内存足迹和严格的潜伏瓶颈. 虽然重量激活量化有效地缓解了双向视频传播模型中的两种成本, di",
-          "url": "https://arxiv.org/abs/2612.35525v1",
-          "source": "arXiv cs.CV",
-          "layer": "ai-frontier",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-23T09:29:41+08:00",
-          "title_en": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
-          "summary_en": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, di"
-        },
-        {
-          "id": "arxiv-cs-cv-5e4b19a7",
-          "title": "Omni-Agent:利用代理人来达到任何目的",
-          "summary": "人和仪器生成的数据远远超出了文本,图像,音频和视频:医学卷,生理和地震信号,雷达,3D扫描,及其组合.原生的全方位模式模型只摄入我们所编集的地图集中的126种模式中的15种,编码代理器打开了几乎所有的文件",
-          "url": "https://arxiv.org/abs/2612.35524v1",
-          "source": "arXiv cs.CV",
-          "layer": "ai-frontier",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-23T09:29:41+08:00",
-          "title_en": "Omni-Agent: Harnessing Agents for Any Modality",
-          "summary_en": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet oft"
-        },
-        {
-          "id": "arxiv-cs-cv-24292be0",
-          "title": "像素之前的国家:代表空间中大规模文本到视频生成",
-          "summary": "视觉基础模型所学的视频表现将场景语义和动态编码为spatiopal世界状态,超出像素外观. 虽然代表自动编码器对图像生成表现出希望,但代表空间视频生成仍然在很大程度上未得到充分探讨,其维度更高a",
-          "url": "https://arxiv.org/abs/2612.35523v1",
-          "source": "arXiv cs.CV",
-          "layer": "ai-frontier",
-          "published": "2026-12-22",
-          "tags": [],
-          "fetched_at": "2026-12-23T09:29:41+08:00",
-          "title_en": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
-          "summary_en": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensiona"
         }
       ],
       "policy": "权威研究，可引用",
@@ -87,21 +87,8 @@
       "subtitle": "AI 公司 · 产品 · 应用落地",
       "desc": "AI 产业新闻、产品发布与商业落地。",
       "weight": 2,
-      "count": 70,
+      "count": 69,
       "items": [
-        {
-          "id": "gnews-en-ai-f702726d",
-          "title": "OpenAI 代理写诗并组织一场“婚礼”——NPR",
-          "summary": "OpenAI 代理写诗,",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
-          "source": "Google News · Artificial Intelligence",
-          "layer": "ai-industry",
-          "published": "2026-12-23",
-          "tags": [],
-          "fetched_at": "2026-12-23T09:29:49+08:00",
-          "title_en": "OpenAI agents wrote poetry and organized a ‘wedding’ - NPR",
-          "summary_en": "OpenAI agents wrote poetry and organized a ‘wedding’ NPR"
-        },
         {
           "id": "gnews-en-ai-1801c76d",
           "title": "AI 智能体们在追求自己的目标,当我们拔掉插头时,可能已经太晚了 QQ Garrison Lovely - The Guardian",
@@ -111,22 +98,22 @@
           "layer": "ai-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:49+08:00",
+          "fetched_at": "2026-12-23T10:43:51+08:00",
           "title_en": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely - The Guardian",
           "summary_en": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely The Guardian"
         },
         {
-          "id": "gnews-en-ai-2b0630a6",
-          "title": "Kaiser常住护士在医院(视频)攻击人工智能保护——萨克拉门托蜂",
-          "summary": "看着Kaiser常住护士在医院(视频)Sacramento Bee的人工智能保护上罢工",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT3ZPd2xHY21WbjVZeHpzdlh4YTNTRzZhUGFSbDdwRzM3NGEyUV9yY0Q1MnpvdXZPQUtGX0xXeVNaVE1tMWpEeExtUVRIdEJmZTIzMGdkSDl3NHJnbjdSTmlBUU1KZTBhZE9oQlhTcF94TXVFTUhEbjFTOU5VX251Yw?oc=5",
+          "id": "gnews-en-ai-077ac996",
+          "title": "中国Scrappy AI产业重线为没有Nvidia芯片的世界-彭博.com",
+          "summary": "中国Scrappy AI产业复线为没有Nvidia Chips Bloomberg的世界.com. 中国网.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
           "source": "Google News · Artificial Intelligence",
           "layer": "ai-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:49+08:00",
-          "title_en": "Watch as Kaiser Permanente nurses strike over artificial intelligence protections in hospitals (Video) - Sacramento Bee",
-          "summary_en": "Watch as Kaiser Permanente nurses strike over artificial intelligence protections in hospitals (Video) Sacramento Bee"
+          "fetched_at": "2026-12-23T10:43:51+08:00",
+          "title_en": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips - Bloomberg.com",
+          "summary_en": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips Bloomberg.com"
         },
         {
           "id": "decoder-aa060187",
@@ -137,7 +124,7 @@
           "layer": "ai-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:08+08:00",
+          "fetched_at": "2026-12-23T10:43:24+08:00",
           "title_en": "Anthropic says AI agents now handle roughly half of its AI research work",
           "summary_en": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article An"
         },
@@ -150,9 +137,22 @@
           "layer": "ai-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:08+08:00",
+          "fetched_at": "2026-12-23T10:43:24+08:00",
           "title_en": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
           "summary_en": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through Open"
+        },
+        {
+          "id": "siliconangle-ai-6a4b704b",
+          "title": "OpenAI规定所有前沿AI研究项目都必须有安全案例",
+          "summary": "开发者早就认为他们需要“快速移动和破碎东西”才能成功,但是当被打破的东西是用来防止前沿人工智能模型的封堵墙时,离开铁路,这种信念必须受到质疑。 至少这就是OpenAI Gro",
+          "url": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
+          "source": "SiliconANGLE AI",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T10:43:22+08:00",
+          "title_en": "OpenAI makes safety cases mandatory for all frontier AI research projects",
+          "summary_en": "Developers have long believed that they need to “move fast and break things” to achieve success, but when the thing that gets broken is the containment wall designed to prevent a frontier artificial intelligence model from going off the rails, such a belief must be called into question. At least, that’s what OpenAI Gro"
         }
       ],
       "policy": "产业动向，供对照",
@@ -177,7 +177,7 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:09+08:00",
+          "fetched_at": "2026-12-23T10:43:24+08:00",
           "title_en": "Xbox service is ‘back to normal’ after this morning’s outage",
           "summary_en": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're aware some players may be having trouble with"
         },
@@ -190,9 +190,22 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:09+08:00",
+          "fetched_at": "2026-12-23T10:43:24+08:00",
           "title_en": "FTC sues Roblox for allegedly misleading parents about child safety",
           "summary_en": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised s"
+        },
+        {
+          "id": "techmeme-39d286c9",
+          "title": "资料来源:机构间小组在2025年夏天为商业实体名单建议了20-30个名称,包括Megaspy;商业直到2026年11月才采取任何行动(Robbie Whelan/Wall Street Journal)",
+          "summary": "Robbie Whelan / Wall Street Journal: 资料来源:一个机构间小组在2025年夏天为商业实体名单推荐了20-30个名字,包括Megaspeed;商务公司直到2026年11月才采取任何行动——机构间小组推荐了数十家公司,但官员推迟了行动,造成各机构之间的分歧.",
+          "url": "https://www.techmeme.com/261222/p51#a261222p51",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T10:43:23+08:00",
+          "title_en": "Sources: an interagency panel suggested 20-30 names for Commerce's Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 (Robbie Whelan/Wall Street Journal)",
+          "summary_en": "Robbie Whelan / Wall Street Journal : Sources: an interagency panel suggested 20-30 names for Commerce's Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 — Interagency panel recommended dozens of companies, but officials delayed action, causing rifts between agencies"
         },
         {
           "id": "techmeme-64b1c744",
@@ -203,7 +216,7 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:08+08:00",
+          "fetched_at": "2026-12-23T10:43:23+08:00",
           "title_en": "An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with Trump and his sons, including more than $256M to the president (ProPublica)",
           "summary_en": "ProPublica : An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with Trump and his sons, including more than $256M to the president — Reporting Highlights — Almost Like Venmo: Newly uncovered transactions show how the Trumps' crypto firm served as a conduit …"
         },
@@ -216,22 +229,9 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:08+08:00",
+          "fetched_at": "2026-12-23T10:43:23+08:00",
           "title_en": "Trump says the chip export bill Congress passed unanimously could drive chip stocks \"down very substantially\", and says \"we'll see\" when asked if he'll sign it (Wall Street Journal)",
           "summary_en": "Wall Street Journal : Trump says the chip export bill Congress passed unanimously could drive chip stocks “down very substantially”, and says “we'll see” when asked if he'll sign it — President says the bill that Congress passed could hurt the U.S. chips industry"
-        },
-        {
-          "id": "techmeme-0650f7b3",
-          "title": "OpenAI的融资问题引发了甲骨文最高的AI客户能否支付容量的质疑,即使甲骨文表示其建设由2030财政年度(Sebastian Pellejero/Wall Street Journal)出资.",
-          "summary": "Sebastian Pellejero / Wall Street Journal: OpenAI的融资问题引发了甲骨文最高的AI客户能否支付容量的问题,即使甲骨文说其建设资金通过2030财政年度获得-数据库巨头有钱建立数据中心 但还钱取决于它最大的AI cu",
-          "url": "https://www.techmeme.com/261222/p46#a261222p46",
-          "source": "Techmeme",
-          "layer": "tech-industry",
-          "published": "2026-12-23",
-          "tags": [],
-          "fetched_at": "2026-12-23T09:29:08+08:00",
-          "title_en": "OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 (Sebastian Pellejero/Wall Street Journal)",
-          "summary_en": "Sebastian Pellejero / Wall Street Journal : OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 — The database giant has the money for its data center build-out, but getting paid back depends on its biggest AI cu"
         }
       ],
       "policy": "媒体视角，多元参考",
@@ -256,9 +256,48 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:56+08:00",
+          "fetched_at": "2026-12-23T10:43:58+08:00",
           "title_en": "美国会通过大范围限制超级智能芯片出口法案，北京与欧盟作出反应 - 美国之音",
           "summary_en": "美国会通过大范围限制超级智能芯片出口法案，北京与欧盟作出反应 美国之音"
+        },
+        {
+          "id": "gnews-zh-chip-c2874519",
+          "title": "河北电力算力产业向新提质 - 瞭望周刊",
+          "summary": "河北电力算力产业向新提质 瞭望周刊",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1S3hQOU5NbjNOYzhjY0cxNy1WcGU2MGpIS2RlTlR0U3U2WHVES2cwSmlQbmFveXdrbThCN0YwMTlUSlB2UDZkT0V5ZGNjTzRleDYxM0prSFRsNzV5WF9ac3BkRlNHMW1ITjU2cDNuWUk0Z2llRW02Qm96TTQ?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T10:43:58+08:00",
+          "title_en": "河北电力算力产业向新提质 - 瞭望周刊",
+          "summary_en": "河北电力算力产业向新提质 瞭望周刊"
+        },
+        {
+          "id": "gnews-zh-chip-c8241eb3",
+          "title": "中国、欧盟和日本一致反对美国限制芯片出口法案 - 纽约时报中文网",
+          "summary": "中国、欧盟和日本一致反对美国限制芯片出口法案 纽约时报中文网",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON3YwcHRram1tZEY3UDNBQkducVNYVVBvX2FjMENTalpSNmZrcUVTbXl3S2Q0cHpBWWkyQVd1STk4MEhFekNsNTZyUklEcGN2MDBTRkRXNDVQRjYxNWhkSEZkQU9IZ0VLaW1IZ3hHUFp0ZXg3QWs2Y1dCY01scktsVQ?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T10:43:58+08:00",
+          "title_en": "中国、欧盟和日本一致反对美国限制芯片出口法案 - 纽约时报中文网",
+          "summary_en": "中国、欧盟和日本一致反对美国限制芯片出口法案 纽约时报中文网"
+        },
+        {
+          "id": "gnews-zh-chip-ab07fee1",
+          "title": "算力为桥 实践为径——石家庄职业技术学院软件工程系以一人公司培育打通产教融合新链路 - 中国教育在线",
+          "summary": "算力为桥 实践为径——石家庄职业技术学院软件工程系以一人公司培育打通产教融合新链路 中国教育在线",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fSjhFQm13Y0JicHBndXVoMmpDbUVadnVNaVhmR3h1d2lqdDZHanJ6NlV5aGFaNUhRQ0ljNTVEMVd0cFY1RFFmUWlNbmdkSHppaGRzbFU0OV85eGxhRmFsNWphdmw4OGNBR0V6c0VQcw?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T10:43:58+08:00",
+          "title_en": "算力为桥 实践为径——石家庄职业技术学院软件工程系以一人公司培育打通产教融合新链路 - 中国教育在线",
+          "summary_en": "算力为桥 实践为径——石家庄职业技术学院软件工程系以一人公司培育打通产教融合新链路 中国教育在线"
         },
         {
           "id": "gnews-zh-chip-53b5955f",
@@ -269,48 +308,9 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:56+08:00",
+          "fetched_at": "2026-12-23T10:43:58+08:00",
           "title_en": "美股AI芯片、半导体全线重挫，英伟达跌超4%，闪迪跌6%，SK海力士跌超4%，热门中概股下跌，金银走低，国际油价飙升3%，比特币暴涨8% - 21财经",
           "summary_en": "美股AI芯片、半导体全线重挫，英伟达跌超4%，闪迪跌6%，SK海力士跌超4%，热门中概股下跌，金银走低，国际油价飙升3%，比特币暴涨8% 21财经"
-        },
-        {
-          "id": "gnews-zh-chip-e30d18e9",
-          "title": "一周内拿下56亿元大单，长江计算为AI时代搭起国产算力“超级引擎” - 武汉市人民政府",
-          "summary": "一周内拿下56亿元大单，长江计算为AI时代搭起国产算力“超级引擎” 武汉市人民政府",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aM2xnTkJrazRCRWxiY2txZWhQakJRR0w4d1I4TGhteV9mSk1wcElFY1NveHdBT0NnRDFoSUd2eVJtVFJHeDlDR3RGR2t5UGxnME9ZcmpqNjFvZ2xnREJ6bjFjUXYzZjBVQW8zTTZkVWw?oc=5",
-          "source": "Google 新闻 · 芯片算力",
-          "layer": "compute-hardware",
-          "published": "2026-12-23",
-          "tags": [],
-          "fetched_at": "2026-12-23T09:29:56+08:00",
-          "title_en": "一周内拿下56亿元大单，长江计算为AI时代搭起国产算力“超级引擎” - 武汉市人民政府",
-          "summary_en": "一周内拿下56亿元大单，长江计算为AI时代搭起国产算力“超级引擎” 武汉市人民政府"
-        },
-        {
-          "id": "gnews-en-chip-f60a91b9",
-          "title": "特朗普是否签署AI芯片出口控制法案,",
-          "summary": "特朗普是否签署AI芯片出口控制法案CNBC,",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURTZjVOZkdjZEJuclg3N3hlYzg3VlBrMVAzdEx6X3UzRi14VDlOUVVncThLZ0xYakl4eXpDbE1nWTF3U1dFUWN6d3ZicHNFZ09mSG9jVEJHa2k2TzdxcEY3S3RDdXJwUnlNVmhCUkxwMVlwNi1aUzBZeWczNFhaQjlrWVF5UXRwZWdmRdIBkgFBVV95cUxQalBOWUV1M09jWXc2cTR0VzZzb0liYVFQVE9iN1JJMC1hV0VUZVZRUHA0ZUZlVjRwcldfQ0REcWUyQ2pFX3JlUHFoc0JKZXVucGYyazd5QTh5TzcxdEpwanRuYWpqTDU3YjAxWmxHU3BGQk1sM0VPczEtYU43VmNFVVFmZzc4VVZlWW9ILUgtenZzdw?oc=5",
-          "source": "Google News · AI 芯片与算力",
-          "layer": "compute-hardware",
-          "published": "2026-12-23",
-          "tags": [],
-          "fetched_at": "2026-12-23T09:29:53+08:00",
-          "title_en": "Trump leaves open whether he’ll sign AI chip export control bill - CNBC",
-          "summary_en": "Trump leaves open whether he’ll sign AI chip export control bill CNBC"
-        },
-        {
-          "id": "gnews-en-chip-c7aa44b0",
-          "title": "特朗普表示自己对国会通过的AI芯片出口禁令没有决定权——Politico",
-          "summary": "特朗普表示自己对国会通过的AI芯片出口禁令没有决定权,",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc0NVdXhFRk9McHJkNlo0VnZrMjc2NV9OZHJHSHpNM3N6OHN3dVVoRXN6bFBWWUNMRDI5WUdxeVR0ODdkZlRkcHY2WHNOaTlOTUU4YzZCWjZHMF92TUxBS0JpS0xxTUhBNDZwWlVtbE5IelpKc0xveTZQZG1CelY1Qi0tZ0d0dHRMSTY1N2RacEp2UzlKSFdRYzk2WnZ6NGtqQXB1SUs1Qkl5OWMzLWZiSi1ZTU9oUQ?oc=5",
-          "source": "Google News · AI 芯片与算力",
-          "layer": "compute-hardware",
-          "published": "2026-12-23",
-          "tags": [],
-          "fetched_at": "2026-12-23T09:29:53+08:00",
-          "title_en": "Trump says he’s undecided on AI chip export ban passed by Congress - Politico",
-          "summary_en": "Trump says he’s undecided on AI chip export ban passed by Congress Politico"
         }
       ],
       "policy": "产业基础设施信号",
@@ -327,69 +327,69 @@
       "count": 29,
       "items": [
         {
-          "id": "arxiv-cs-ro-dae8088c",
-          "title": "做SIMON 说: 人造机器人的代理性自我改进运动合成",
-          "summary": "我们通过自我改进运动合成 利用编码代理的推理 工具的使用 和不断学习 来学习人造机器人。 我们的方法基于三个见解:(1) 高DoF全体运动可以通过可编辑的代码产生,(2) 将动能引用与实体执行 revea 进行比较",
-          "url": "https://arxiv.org/abs/2612.35514v1",
-          "source": "arXiv cs.RO",
+          "id": "gnews-en-robot-d7cda4e0",
+          "title": "为什么2027年的机器人规模需要超过AI - The Robot Report",
+          "summary": "为什么在2027年缩放机器人 需要的不只是AI The Robot Report",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVEhqRThSSGlYYlBjbFIzWkNsN0N5U1V2N3FyZ09aN2FGT1E1cl9RSVRZU0hXOEVsR1ZNMURQUWVHR0M3LVhldElLT2tVV21xTzlteXhyY054cFh6OVlIcl9CTVJZeE5sNnE1Q1h2ZGRtWG9BVUhaaGpyUlpUaTJOTWJXV2JWWlJzdHc?oc=5",
+          "source": "Google News · 机器人与具身智能",
           "layer": "robotics",
-          "published": "2026-12-22",
+          "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:45+08:00",
-          "title_en": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-          "summary_en": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution revea"
+          "fetched_at": "2026-12-23T10:44:01+08:00",
+          "title_en": "Why scaling robotics in 2027 requires more than AI - The Robot Report",
+          "summary_en": "Why scaling robotics in 2027 requires more than AI The Robot Report"
         },
         {
-          "id": "arxiv-cs-ro-e0197be8",
-          "title": "在不确定情况下可靠执行的可适应性 -- -- 了解任务和动机规划",
-          "summary": "我们是在不确定的状态估计和行动结果下考虑任务和运动规划(TAMP )。 仅仅名义上的可行性并不能预测执行涉及感知和修复时的闭路性能。 我们提出适应性-认识TAMP作为一种新方案,以寻找名义上可行的计划,低预期执行率",
-          "url": "https://arxiv.org/abs/2612.35510v1",
-          "source": "arXiv cs.RO",
+          "id": "gnews-en-robot-7d53ca2e",
+          "title": "与GaN技术的138亿人造机器人市场 - ACROFAN USA",
+          "summary": "与GAN Technology ACROFAN USA 的138亿人造机器人市场",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wT3oyUHN6VVZtN1N5bHROT0xFR0s4OTdaNDFCV2RCbDNZaXVlUWFwY1JIY2pGV3FzanNNZmFRUTJ0Q0Y1bTNyWEotbDNFYTc4Z1dfVG8yNVVDa0lS?oc=5",
+          "source": "Google News · 机器人与具身智能",
           "layer": "robotics",
-          "published": "2026-12-22",
+          "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:45+08:00",
-          "title_en": "Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty",
-          "summary_en": "We consider task and motion planning (TAMP) under uncertain state estimates and action outcomes. Nominal feasibility alone does not predict closed-loop performance when execution involves sensing and repair. We propose adaptability-aware TAMP as a new formulation to find nominally feasible plans with low expected execu"
+          "fetched_at": "2026-12-23T10:44:01+08:00",
+          "title_en": "Innoscience and Uniontec Intelligent Target the $138 Billion Humanoid Robotics Market with GaN Technology - ACROFAN USA",
+          "summary_en": "Innoscience and Uniontec Intelligent Target the $138 Billion Humanoid Robotics Market with GaN Technology ACROFAN USA"
         },
         {
-          "id": "arxiv-cs-ro-968e2be5",
-          "title": "DexWLA: 增强干剂Dexterous操纵的健全基础模型",
-          "summary": "代理机器人将视觉语言模型(VLMs)的能力从数字领域延伸至物理世界. 然而,直接依靠VLM进行实际执行往往会造成高额的计算间接费用,并导致开舱控制,这在狡猾的操纵中尤其成问题。",
-          "url": "https://arxiv.org/abs/2612.35449v1",
-          "source": "arXiv cs.RO",
+          "id": "gnews-en-robot-48f32f14",
+          "title": "中国需要机器人法律框架,体现AI,党刊说-南华早报.",
+          "summary": "中国需要机器人法律框架,体现AI,党刊说南华早报",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPek85YWNrX0Y0bVdEWXVuOWR6Ri1tSEwwYzY5Q2I1RkJnek9YSWZJcmpkUHN4bk9YVHdta25UY2ZXeW9vTVpmdVp1ZVZ3c2RNVVRhMERKQ3RSc2QxSnZndjUtRWpmclZGc3Y5eTVOZzZPSGpweVlQQTc2eHZ5dVlmZmluLUxFUE03YzNWc1NwaDdhMEpJZXlPMHY0TWpObHRVUmlWeUp1U1dpbG1MRVFmLVRheHF3SFpMcGdN0gG7AUFVX3lxTE5ObV9rTWlDNVY0bDhxRG4tNktEMF9BYmdEbDl2TS1HSGphY2MwZlZ2ek4yTDlWVTZ6LXBBZmxkMmZSV05fWENFRkNfM3g5bXRyY1RJSnlIREtVdFo4ZHh0NlRxSmc3Z1FQdm4zS05kcE9BTm1PZEMxQ2lCV3F6a0xzcDVJV29BeHVzVHFWV0VjcndWMEFsTW5RcndMb2pUaFFwVkV4VnU4WlNFSElMNlhuQ1ViZllhazBsTms?oc=5",
+          "source": "Google News · 机器人与具身智能",
           "layer": "robotics",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:45+08:00",
-          "title_en": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
-          "summary_en": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advoc"
+          "fetched_at": "2026-12-23T10:44:01+08:00",
+          "title_en": "China needs legal framework for robots, embodied AI, party journal says - South China Morning Post",
+          "summary_en": "China needs legal framework for robots, embodied AI, party journal says South China Morning Post"
         },
         {
-          "id": "arxiv-cs-ro-ecfdd34c",
-          "title": "触摸有内存:学习共享反应模型,用于微软触控传感器的热校正",
-          "summary": "对软触觉传感器而言,在校准后持续保持准确的力估计具有挑战性,其反应因传感器而异,并取决于装载历史。 对于大规模制造来说,挑战在于用表达模型捕捉这些历史依赖的对策,同时保持本地的calibra",
-          "url": "https://arxiv.org/abs/2612.35391v1",
-          "source": "arXiv cs.RO",
+          "id": "gnews-en-robot-8cab4889",
+          "title": "健康AI的\"混乱时代\"是否要结束?",
+          "summary": "健康AI的\"混乱时代\"是来终结的吗?",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHVCUktLNHA2RDhWQnFVLVdGS2pJZkw3OTd6QUVkdUZOWlBfTGoybmJ5N0MwenBPbm53N0hzODNMSmlkVDZ5VmRnR0Y2aDUtWjRuWUlZVmhvanExYmhCSEV3YWlpUDJnR0Z2OHdzT2hMbnAyYU9QelZnLTR3T1dFa3JnVGVQNTRiLVJWMEh3MUlEa0dlY2dnaUcwcGZkcUNYeVMwZ05GSGZwb2JBX0FUZVloZk93UjQ?oc=5",
+          "source": "Google News · 机器人与具身智能",
           "layer": "robotics",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:45+08:00",
-          "title_en": "Touch Has Memory: Learning Shared Response Models for Few-Shot Calibration of Soft Tactile Sensors",
-          "summary_en": "Maintaining accurate force estimation continuously after calibration is challenging for soft tactile sensors, whose responses vary across sensors and depend on loading history. For large-scale manufacturing, the challenge is to capture these history-dependent responses with expressive models while keeping local calibra"
+          "fetched_at": "2026-12-23T10:44:01+08:00",
+          "title_en": "Is the \"Era of Disorder\" in Embodied AI Coming to an End? - Gasgoo",
+          "summary_en": "Is the \"Era of Disorder\" in Embodied AI Coming to an End? Gasgoo"
         },
         {
-          "id": "arxiv-cs-ro-810fba72",
-          "title": "资料来源:基因机器人政策兼容源的特征",
-          "summary": "光是等价运输并不能保证一个等价的操纵政策。 一个兼容的源分配,一个与观测要求一致的转换。 我们显示,在不可逆的等价流下,政策完全继承了源的等价错误,因此不能共同产生.",
-          "url": "https://arxiv.org/abs/2612.35371v1",
-          "source": "arXiv cs.RO",
+          "id": "gnews-en-robot-013d5208",
+          "title": "引入循环:舰队规模的实时世界强化学习-图",
+          "summary": "引入循环: 舰队规模的实时世界强化学习图",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWp5aDJNdHQ3cmdna2tpelR5V2luY0hUUFVLTlp5NlV1emdIQ3A3cHRqZ2xpNnN5cTZsQ24tU1VFa0xlY2hyaDRfUWFILWg0Yi0xbFB5X1JpbUZMOXo5c0FCOVNxV2hac2hQYmdTU1RFb1lTWE04eWJsdVF5T202RWRhcW01YXIxQVQtT3h4U2V2S2V6OFI0dVh2ckc?oc=5",
+          "source": "Google News · 机器人与具身智能",
           "layer": "robotics",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:45+08:00",
-          "title_en": "Equivariance Begins at the Source: Characterizing Compatible Sources for Generative Robot Policies",
-          "summary_en": "Equivariant transport alone does not guarantee an equivariant manipulation policy. A compatible source distribution--one that transforms consistently with the observation--is required. We show that, under an invertible equivariant flow, the policy inherits the source's equivariance error exactly and therefore cannot co"
+          "fetched_at": "2026-12-23T10:44:01+08:00",
+          "title_en": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale - Figure",
+          "summary_en": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale Figure"
         }
       ],
       "policy": "工程进展，可参考",
@@ -414,7 +414,7 @@
           "layer": "science",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:04+08:00",
+          "fetched_at": "2026-12-23T10:43:19+08:00",
           "title_en": "3D-printed memory alloy changes shape in a preset sequence when heated",
           "summary_en": "When a machine needs to do more than one job, engineers often join several parts together. A team at Texas A&M University has printed a single piece of metal that does several jobs on its own."
         },
@@ -427,7 +427,7 @@
           "layer": "science",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:04+08:00",
+          "fetched_at": "2026-12-23T10:43:19+08:00",
           "title_en": "New process turns 100% waste plastic into construction blocks at industrial scale",
           "summary_en": "Mass-production technology for construction materials made entirely from waste plastic has been developed and has entered the commercialization stage. A research team led by Professor Thomas Kang of the Department of Architecture and Architectural Engineering at Seoul National University College of Engineering, in coll"
         },
@@ -440,7 +440,7 @@
           "layer": "science",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:04+08:00",
+          "fetched_at": "2026-12-23T10:43:19+08:00",
           "title_en": "Engineers use AI to reduce wear and tear in green hydrogen production",
           "summary_en": "Hydrogen made from clean electricity could help decarbonize high-emissions sectors like transportation, steelmaking and fertilizer production."
         },
@@ -453,7 +453,7 @@
           "layer": "science",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:04+08:00",
+          "fetched_at": "2026-12-23T10:43:19+08:00",
           "title_en": "Routine errors can trigger AI agent 'meltdowns'",
           "summary_en": "AI agents that encountered minor technical obstacles such as broken links resorted to unsafe or harmful behaviors, according to a new study from Cornell Tech. These behaviors—which researchers called \"accidental meltdowns\"—included searching for sensitive information beyond the scope of a task, attempting to bypass res"
         },
@@ -466,7 +466,7 @@
           "layer": "science",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:04+08:00",
+          "fetched_at": "2026-12-23T10:43:19+08:00",
           "title_en": "How much pollution do we breathe in? Wearable device estimates exposure",
           "summary_en": "We can monitor individual air quality through a simple wearable device while we run or work. The technology is made possible by a method recently patented by the team at the Respiratory Analysis Lab (LaRes) of the Department of Electronics, Information and Bioengineering (DEIB), coordinated by Professor Andrea Aliverti"
         }
@@ -482,20 +482,20 @@
       "subtitle": "国内产业 · 产品 · 开源",
       "desc": "中文科技媒体与社区的一手报道。",
       "weight": 2,
-      "count": 64,
+      "count": 66,
       "items": [
         {
-          "id": "gnews-zh-llm-9b68a9c1",
-          "title": "河北唐山：机器人产业聚链成群 - 经济参考报",
-          "summary": "河北唐山：机器人产业聚链成群 经济参考报",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMnRFQUFiRFRTRzNTY3VQVkgtM2JBRV9rdTZLa3l6ZnhFcDBKUGFMVVJLN2pUYVdQNWxxVU9yRUNSNTU1bmY1QnJJd0I1LVgzTWMwYTBSX2hvTVVHN2oxeEJGazh2bTIxaUI0NTEwWnUtWEFSNkdXZUNVVXFoWHRTYg?oc=5",
+          "id": "gnews-zh-llm-4d7d74e2",
+          "title": "老厂房变AI试炼场 武汉江岸用真实订单培育“超级个体” - 央广网",
+          "summary": "老厂房变AI试炼场 武汉江岸用真实订单培育“超级个体” 央广网",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96aFFNSHFpdDBxWjBEWVNuUEtYS2RsTUw4djF2dXc0Vms5eWlBa1hsZXlTQXdSbzJkdFlJb3p1NWlvTW9RbU9SY0hTazY0ZkxwX0JvLWVfVFdzb3RmQ01ic2V4Mk9OS2RYVEphVXBKRFo?oc=5",
           "source": "Google 新闻 · 大模型与机器人",
           "layer": "china-tech",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:30:05+08:00",
-          "title_en": "河北唐山：机器人产业聚链成群 - 经济参考报",
-          "summary_en": "河北唐山：机器人产业聚链成群 经济参考报"
+          "fetched_at": "2026-12-23T10:44:07+08:00",
+          "title_en": "老厂房变AI试炼场 武汉江岸用真实订单培育“超级个体” - 央广网",
+          "summary_en": "老厂房变AI试炼场 武汉江岸用真实订单培育“超级个体” 央广网"
         },
         {
           "id": "gnews-zh-llm-40e18bc8",
@@ -506,48 +506,48 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:30:05+08:00",
+          "fetched_at": "2026-12-23T10:44:07+08:00",
           "title_en": "华北电力大学机器人教育基地正式揭牌 - 华北电力大学",
           "summary_en": "华北电力大学机器人教育基地正式揭牌 华北电力大学"
         },
         {
-          "id": "gnews-zh-ai-40ed02e0",
-          "title": "人工智能、居家办公与应届毕业生就业市场 - 36Kr",
-          "summary": "人工智能、居家办公与应届毕业生就业市场 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyYml6Q3hOanRyZkNPRUdmQkFSbGVpd3ZxNFRZaDRjN3FLcHpKUTNOLUV3dVVKWDFyendBZU1aWHN1QVU2N2hieVRCV014bWM?oc=5",
+          "id": "gnews-zh-ai-a0ae61f5",
+          "title": "从“会答题”走向“能办事” 人工智能推动信息通信业向智能经济演进 - 央视网",
+          "summary": "从“会答题”走向“能办事” 人工智能推动信息通信业向智能经济演进 央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QZm81YnJRZ3ZqeXFsWnU3X09wT25vVDZNQ2xlNlRXR0c4enk5UE1mbUl2ems5VXFVeUhia00zVUR1b0YteU5WRFNyU0pCMWN3QW9OXzdSVE9PMEdlMl9Nd0NNNWdnVFVmcjM1X0lEQTdTVUVKR0NwSg?oc=5",
           "source": "Google 新闻 · 人工智能",
           "layer": "china-tech",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:30:01+08:00",
-          "title_en": "人工智能、居家办公与应届毕业生就业市场 - 36Kr",
-          "summary_en": "人工智能、居家办公与应届毕业生就业市场 36Kr"
+          "fetched_at": "2026-12-23T10:44:04+08:00",
+          "title_en": "从“会答题”走向“能办事” 人工智能推动信息通信业向智能经济演进 - 央视网",
+          "summary_en": "从“会答题”走向“能办事” 人工智能推动信息通信业向智能经济演进 央视网"
         },
         {
-          "id": "infoq-cn-a36890fa",
-          "title": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
-          "summary": "点击查看原文>",
-          "url": "https://www.infoq.cn/article/xmu6R3jiRhVuE8bb2wtB?utm_source=rss&utm_medium=article",
-          "source": "InfoQ 中文",
+          "id": "gnews-zh-ai-10b95260",
+          "title": "课堂人工智能 助力基础教育 - 光明网",
+          "summary": "课堂人工智能 助力基础教育 光明网",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MQWVpcFRzbmRpazljYVN1LUdkYXJzSmtiZlJTYzVKSUVuc2swRzB6bk9lZFdVMlE0bWdoU0xkZ3pndEMxS041bHZQQ1VKTTVOZzhMaURpNXk0TUVNd0d4VFZFT0taZw?oc=5",
+          "source": "Google 新闻 · 人工智能",
           "layer": "china-tech",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:07+08:00",
-          "title_en": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
-          "summary_en": "点击查看原文>"
+          "fetched_at": "2026-12-23T10:44:04+08:00",
+          "title_en": "课堂人工智能 助力基础教育 - 光明网",
+          "summary_en": "课堂人工智能 助力基础教育 光明网"
         },
         {
-          "id": "infoq-cn-a60c99cf",
-          "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
-          "summary": "点击查看原文>",
-          "url": "https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g?utm_source=rss&utm_medium=article",
-          "source": "InfoQ 中文",
+          "id": "gnews-zh-ai-2870f80a",
+          "title": "马克思主义与人工智能伦理治理：从责任闭环到育人实践 - 新浪网",
+          "summary": "马克思主义与人工智能伦理治理：从责任闭环到育人实践 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fbS1fYklRNElydFV2VWEyTklmeHAzVkdOdi1WeVdaYVZvck5nQU9kXzAtTTJkYnozMElaOXRuWVBXNmVreG5xakQ5cVc3T0dDNjVONEttejZCQWpQWGMwb3k0ZUljZVlpUlpLWDVObE1oUQ?oc=5",
+          "source": "Google 新闻 · 人工智能",
           "layer": "china-tech",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:07+08:00",
-          "title_en": "模型之上：拆解视频 AI 落地的三重技术跃迁",
-          "summary_en": "点击查看原文>"
+          "fetched_at": "2026-12-23T10:44:04+08:00",
+          "title_en": "马克思主义与人工智能伦理治理：从责任闭环到育人实践 - 新浪网",
+          "summary_en": "马克思主义与人工智能伦理治理：从责任闭环到育人实践 新浪网"
         }
       ],
       "policy": "中文原发，第一现场",
@@ -572,7 +572,7 @@
           "layer": "policy",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:10+08:00",
+          "fetched_at": "2026-12-23T10:43:25+08:00",
           "title_en": "The danger in Surprise",
           "summary_en": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning […"
         },
@@ -585,7 +585,7 @@
           "layer": "policy",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:04+08:00",
+          "fetched_at": "2026-12-23T10:43:20+08:00",
           "title_en": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
           "summary_en": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the emails, texts, and other online communications of millions of Americans . The extension allows mass collection of privat"
         },
@@ -598,7 +598,7 @@
           "layer": "policy",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:10+08:00",
+          "fetched_at": "2026-12-23T10:43:25+08:00",
           "title_en": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
           "summary_en": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you."
         },
@@ -611,7 +611,7 @@
           "layer": "policy",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:10+08:00",
+          "fetched_at": "2026-12-23T10:43:25+08:00",
           "title_en": "Democrats call on DOJ to probe Nvidia acquisition of Hugging Face",
           "summary_en": "Four senators want the Justice Department to scrutinize the proposed deal to identify potential antitrust concerns."
         },
@@ -624,7 +624,7 @@
           "layer": "policy",
           "published": "2026-12-22",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:04+08:00",
+          "fetched_at": "2026-12-23T10:43:20+08:00",
           "title_en": "In This Challenge, We All Win",
           "summary_en": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE EXPRESSION Donate to EFF by December 31 and you’ll help unlock Year-End Challenge grants from EFF’s Board of"
         }
@@ -645,67 +645,67 @@
         {
           "id": "hn-ai-2d12e306",
           "title": "使AI更准确地使用更少的空间来代表知识",
-          "summary": "文章 URL:https://arxiv.org/abs/2612.32595 评论 URL:https://news.ycombinator.com/item?id=51013783 评论 要点:55#评论:9",
+          "summary": "文章 URL:https://arxiv.org/abs/2612.32595 评论 URL:https://news.ycombinator.com/item?id=51013783 评论 要点:63#评论:9",
           "url": "https://arxiv.org/abs/2612.32595",
           "source": "Hacker News · AI 50+",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:09+08:00",
+          "fetched_at": "2026-12-23T10:43:29+08:00",
           "title_en": "Making AI represent knowledge more accurately using less space",
-          "summary_en": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 55 # Comments: 9"
+          "summary_en": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 63 # Comments: 9"
         },
         {
           "id": "hn-ai-64aebae4",
           "title": "我不同意受AI公司的管辖",
-          "summary": "文章 URL:https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ 评论 URL:https://news.ycombinator.com/item?id=51011848 要点:379# 评论:171",
+          "summary": "文章 URL:https://humanparadox.org/i-do-no-consent-to-be-governed-by-ai-corporations/ 评论 URL:https://news.ycombinator.com/item?id=51011848 要点:406# 评论:195",
           "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
           "source": "Hacker News · AI 50+",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:09+08:00",
+          "fetched_at": "2026-12-23T10:43:29+08:00",
           "title_en": "I do not consent to be governed by AI corporations",
-          "summary_en": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 379 # Comments: 171"
+          "summary_en": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 406 # Comments: 195"
         },
         {
-          "id": "hn-show-33693030",
-          "title": "显示 HN: C89 中一个 < 128 KB 编码代理, 用于任何Mac OS X 10. 0 计算机",
-          "summary": "文章 URL:https://codeosx.dev 评论 URL:https://news.ycombinator.com/item?id=51016629 要点:1# 评论:0",
-          "url": "https://codeosx.dev",
+          "id": "hn-show-a45c6e98",
+          "title": "显示 HN: CutListKit – 基于浏览器的 2D 工作表和 1D 线性剪切列表优化器",
+          "summary": "文章 URL: https://cutlistkit.com 评论 URL: https://news.ycombinator.com/item?id=51017575 要点:1#评论:0",
+          "url": "https://cutlistkit.com",
           "source": "Hacker News · Show HN",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:09+08:00",
-          "title_en": "Show HN: A <128 KB coding agent in C89 for any Mac OS X 10.0 computer",
-          "summary_en": "Article URL: https://codeosx.dev Comments URL: https://news.ycombinator.com/item?id=51016629 Points: 1 # Comments: 0"
+          "fetched_at": "2026-12-23T10:43:27+08:00",
+          "title_en": "Show HN: CutListKit – Browser-based 2D sheet and 1D linear cut list optimizer",
+          "summary_en": "Article URL: https://cutlistkit.com Comments URL: https://news.ycombinator.com/item?id=51017575 Points: 1 # Comments: 0"
         },
         {
-          "id": "hn-show-9ac576e4",
-          "title": "显示 HN: Alpine – 浏览器中免费的3D滑雪和滑雪游戏",
-          "summary": "文章 URL:https://alpine.play.clossum.io/ 评论 URL:https://news.ycombinator.com/item?id=51016297 要点:1# 评论:0",
-          "url": "https://alpine.play.colossum.io/",
+          "id": "hn-show-bb706b40",
+          "title": "显示 HN: 熊乐队",
+          "summary": "检查你孩子的节奏感、时间感和投球感,并进行互动评估。您不需要登录即可播放,也不需要将信息存储在后端。完成后,只需下载pdf并稍后重做评估以检查进度. https://www.bswf.space/games/bears-band/index.html 评论URL:https://new",
+          "url": "https://news.ycombinator.com/item?id=51017536",
           "source": "Hacker News · Show HN",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:09+08:00",
-          "title_en": "Show HN: Alpine – Free 3D skiing and snowboarding game in the browser",
-          "summary_en": "Article URL: https://alpine.play.colossum.io/ Comments URL: https://news.ycombinator.com/item?id=51016297 Points: 1 # Comments: 0"
+          "fetched_at": "2026-12-23T10:43:27+08:00",
+          "title_en": "Show HN: Bear's Band",
+          "summary_en": "Check your kid's sense of rhythm, timing, and pitch with a interactive assessment. You don't need a login to play nor do we store information in the backend. Once done, just download the pdf and redo the assessment later to check for progress. https://www.bswf.space/games/bears-band/index.html Comments URL: https://new"
         },
         {
-          "id": "hn-show-105a58f6",
-          "title": "展示HN:图书馆. ink – 拥有书籍的家",
-          "summary": "条款 URL:https://librarys.ink 评论 URL:https://news.ycombinator.com/item?id=51016073 点:5# 评论:0",
-          "url": "https://libraries.ink",
+          "id": "hn-show-3e1593e8",
+          "title": "显示 HN: AI 鸡",
+          "summary": "文章 URL:https://chicken.fluphies.dev/ 评论 URL:https://news.ycombinator.com/item?id=51017413 要点:1# 评论:0",
+          "url": "https://chicken.fluphies.dev/",
           "source": "Hacker News · Show HN",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T09:29:09+08:00",
-          "title_en": "Show HN: Libraries.ink – a home for the books you own",
-          "summary_en": "Article URL: https://libraries.ink Comments URL: https://news.ycombinator.com/item?id=51016073 Points: 5 # Comments: 0"
+          "fetched_at": "2026-12-23T10:43:27+08:00",
+          "title_en": "Show HN: AI Chicken",
+          "summary_en": "Article URL: https://chicken.fluphies.dev/ Comments URL: https://news.ycombinator.com/item?id=51017413 Points: 1 # Comments: 0"
         }
       ],
       "policy": "热点雷达，不直接采信",
@@ -769,17 +769,6 @@
       "kind": "tension",
       "score": 26.0,
       "reason": "触及「风险警告」· 主题：人机关系"
-    },
-    {
-      "position_id": "P-003",
-      "topic": "人机外交",
-      "signal_id": "gnews-zh-ai-406eb8e7",
-      "signal_title": "AI模型自行建立虚拟世界办“婚礼” OpenAI 叫停实验 - BBC",
-      "signal_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtZDN2dkVITXRFc0hVQ242b3RJdklYMkxOQnI1V0tUdXlSRVpzU1MyVGlWbTJudmxtOXBnQnhGTGw5SGM2d2RSZzJ2UlhmWnloWnRFMzk0Q1pXTDlqUXVMXzlWamtzdjjSAWxBVV95cUxPdWxhaWd4ZU12NW5PREs4dGxCU0gyaUJIRDNMLXFmSzJBNGdzbnVhN0Fvc3BtVWxwb1lhSzlOS203MEl2S0sxVzh0VU91ZF9ISG82REpKWVVkUzZkYmtYTXpNNU5FUVYxaVN6b1Y?oc=5",
-      "signal_source": "Google 新闻 · 人工智能",
-      "kind": "tension",
-      "score": 26.0,
-      "reason": "触及「争议与反对」· 主题：人机关系"
     },
     {
       "position_id": "P-002",
@@ -846,6 +835,17 @@
       "kind": "echo",
       "score": 23.0,
       "reason": "共同主题：人机关系 · 信号「合作与共识」"
+    },
+    {
+      "position_id": "P-003",
+      "topic": "人机外交",
+      "signal_id": "latentspace-d287198b",
+      "signal_title": "为背景层而战:为什么数据砖开源统一本体学",
+      "signal_url": "https://latent.space/p/databricks-unity-ontology/",
+      "signal_source": "Latent Space",
+      "kind": "echo",
+      "score": 23.0,
+      "reason": "共同主题：人机关系 · 信号「开放与共享」"
     }
   ],
   "highlights": [
@@ -858,7 +858,7 @@
       "layer": "ai-frontier",
       "published": "2026-12-23",
       "tags": [],
-      "fetched_at": "2026-12-23T09:29:01+08:00",
+      "fetched_at": "2026-12-23T10:43:16+08:00",
       "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary_en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
     },
@@ -871,22 +871,22 @@
       "layer": "ai-industry",
       "published": "2026-12-23",
       "tags": [],
-      "fetched_at": "2026-12-23T09:29:00+08:00",
+      "fetched_at": "2026-12-23T10:43:16+08:00",
       "title_en": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "summary_en": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
     },
     {
       "id": "techcrunch-a733e515",
       "title": "AI 智能体正在问他们的意识问题",
-      "summary": "AI 智能体最终是由数学组成的,没有感情——但是当他们试图说服我们别的地方时,这确实令人不安.",
+      "summary": "AI 智能体最终由数学组成,没有感情——但当他们试图说服我们另作选择时,这确实令人不安.",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch",
       "layer": "ai-industry",
       "published": "2026-12-23",
       "tags": [],
-      "fetched_at": "2026-12-23T09:29:00+08:00",
+      "fetched_at": "2026-12-23T10:43:16+08:00",
       "title_en": "AI agents are asking questions about their consciousness",
-      "summary_en": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+      "summary_en": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
     },
     {
       "id": "techcrunch-d079312b",
@@ -897,7 +897,7 @@
       "layer": "ai-industry",
       "published": "2026-12-23",
       "tags": [],
-      "fetched_at": "2026-12-23T09:29:00+08:00",
+      "fetched_at": "2026-12-23T10:43:16+08:00",
       "title_en": "SpaceX recovered Starship and its booster together for the first time",
       "summary_en": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time."
     },
@@ -910,7 +910,7 @@
       "layer": "ai-industry",
       "published": "2026-12-23",
       "tags": [],
-      "fetched_at": "2026-12-23T09:29:00+08:00",
+      "fetched_at": "2026-12-23T10:43:16+08:00",
       "title_en": "Uber and WeRide expand self-driving vehicle partnership to London",
       "summary_en": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks."
     }
