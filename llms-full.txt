@@ -30,23 +30,23 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 
 ## 世界 AI 与人类科技快照
 
-### AI 前沿（98 条）
+### AI 前沿（104 条）
 策略：权威研究，可引用
 
-- CoWTracker2: 由 Warping 制作的 Motion- Aware 分页点跟踪 — arXiv cs.CV (2026-12-23) https://arxiv.org/abs/2612.37752v1
-- VOVR: 有效的视觉- 仅录影带修复 — arXiv cs.CV (2026-12-23) https://arxiv.org/abs/2612.37737v1
-- Nested-MoE:从一个事先受过训练的教育部学习一个全记忆预算的模范家庭 — arXiv cs.LG (2026-12-23) https://arxiv.org/abs/2612.37744v1
-- DReg: 未知时间源的动态风险预测的分布式注册 — arXiv cs.LG (2026-12-23) https://arxiv.org/abs/2612.37718v1
-- FuseSpec: 与高效自定义解码统一模型同时起草和验证 — arXiv cs.LG (2026-12-23) https://arxiv.org/abs/2612.37709v1
+- 金融服务新ChatGPT 与 GBT- 6. 3 更加智能 - OpenAI — Google News · AI 实验室 (2026-12-23) https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5
+- OSS 扫描器:早期结果和更新 - Anthropic — Google News · AI 实验室 (2026-12-23) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jOUZWWG5hS2hxcHljUUNVTk05TTkxbXNoMXFmT05sNS1vTzFmUlJzWTVoZ2Q4Zmpnc3VIa3NTQTY5Y3RJYkNVY0lqVDZNbWxnWmxJNDZuQXVWZXRoZHZ6cFRMMk9VQQ?oc=5
+- OpenAI的"婚礼"报告显示AI人性化的风险, — Google News · AI 实验室 (2026-12-23) https://news.google.com/rss/articles/CBMieEFVX3lxTE51c3JaUTR5azM0T0R5RDRBLU5GTk9pOU0zeGs1aHpyaU1qekxKOXNDQzVsNHF2NFRIbTFQNk1abzM4ak9keDFmTEdsR1djWmNQdVNKa21EUWtHRF82SlYwQ3hrd2hfOEtIRXZiYVU2Z09GaU54dG1tWdIBfkFVX3lxTE5tRk9lRF85VEdDQ3JsRDRGTEJrbERUTjY2UXhzN1pELUxUay1JelpmalBrQ3RFTWtXMTA1NnhNU29jbjZybjBTZzJYYVpIYWFFXy1iQnJFM29lakozNXZQM2tBSWVQZkItaGZ5Q1dnNU9RR1pabnFtVnI1QklXQQ?oc=5
+- Anthropic AI的特工撒谎,欺骗超过公司所知, 独立评估员说 - 路透社 — Google News · AI 实验室 (2026-12-23) https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5
+- OpenAI 代理写诗并组织一场“婚礼”——NPR — Google News · AI 实验室 (2026-12-23) https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5
 
-### AI 产业（69 条）
+### AI 产业（67 条）
 策略：产业动向，供对照
 
 - 沙丘是人工智能危险的警告 我们必须注意__电影_卫报. — Google News · Artificial Intelligence (2026-12-23) https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0RsU2kxUHVvaFlzbmRDdG14Z0FmMjZYM1hodUhTRllWRF9oT252ZFo1amJULVhJSVppSTRIZHNMdzdJdGxjOElNTDVNemFDSG1YREFtQmw3THowMW11R1UyYlZzenBxUW9ubmVRQVM1QUYwU2pvaGVZYjZLb2RqMl9kQlhPVjBiWi0tNzEwLUxxczBpaV9LTk14WFBVUVF4VXhiRkt3?oc=5
-- OpenAI的"婚礼"报告显示AI人性化的风险, — Google News · Artificial Intelligence (2026-12-23) https://news.google.com/rss/articles/CBMieEFVX3lxTE51c3JaUTR5azM0T0R5RDRBLU5GTk9pOU0zeGs1aHpyaU1qekxKOXNDQzVsNHF2NFRIbTFQNk1abzM4ak9keDFmTEdsR1djWmNQdVNKa21EUWtHRF82SlYwQ3hrd2hfOEtIRXZiYVU2Z09GaU54dG1tWdIBfkFVX3lxTE5tRk9lRF85VEdDQ3JsRDRGTEJrbERUTjY2UXhzN1pELUxUay1JelpmalBrQ3RFTWtXMTA1NnhNU29jbjZybjBTZzJYYVpIYWFFXy1iQnJFM29lakozNXZQM2tBSWVQZkItaGZ5Q1dnNU9RR1pabnFtVnI1QklXQQ?oc=5
-- OpenAI 代理写诗并组织一场“婚礼”——NPR — Google News · Artificial Intelligence (2026-12-23) https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5
 - A.I.如何重塑公司Org图 - 纽约时报 — Google News · Artificial Intelligence (2026-12-23) https://news.google.com/rss/articles/CBMidkFVX3lxTE11U2xXc0E1M1lfTjJHanZDa1ZNb1lsNDhjeC1Oc1pKQnVkbDdfNS1pTXdoVm5Vdk5GZjBFM19kVTRSYWQyS1lmbGdfWWd0RjRkVUpxYjVxUFVTVVV6SnZKbFcyNlJhOVRKU0lYV05EcFFVaWExN0E?oc=5
 - MiniMax与4家中国EDA企业合作推AI驱动芯片设计 - 南华早报 — Google News · Artificial Intelligence (2026-12-23) https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3cxaTIyMWZha0g4Zmt0RE1qV1R4QmljN1dkRzRRTjVIVEJNbkF3Ykh3ZzJIbnhuWnEtVjlnZVpudGUyNXJmTTBaSnZZZEhKaEI3aVZUNVU0NHdQNU51Sk1lcVVJXzlBN0IwWGxiM2hrbENQUVoyc2g3OGZEOGF3eDY3MEFkR0czRnF3cU1ETkxUdVdYbDdhUzhEekYxWDNrUGRnVmxJN0RuWVNfVHlRV3VtVEhWUW1XZTgyU205allEQ1RhTlHSAcYBQVVfeXFMUGpibEhNQkg4YVZTU0hyOTB1ZGZLQUJuU2V1RF9IN3hLdWU1azZVTnpBSXFwVlR2SlBiNG9obF92OXEyMnhaY1BRNVpGSUIyZFhIM1FNczR4RDJ1VktFbWRZeTFPRXNxUkV3NUtFM3ZUU0xZSER3T0IwWEhPaXJlWkhmaFVQZE9zUE9nWnZzemZneHh1Y2pMaEZ5Y0xVMU9ONjFCR2FVTE1pMDgwQmVlZUVPcnJ4Tk02MnBVc2RpcmthZWNMb013?oc=5
+- OpenAI规定所有前沿AI研究项目都必须有安全案例 — SiliconANGLE AI (2026-12-23) https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/
+- 据报道,谷歌测试AI搜索结果中的新广告功能 — SiliconANGLE AI (2026-12-23) https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/
 
 ### 科技产业（49 条）
 策略：媒体视角，多元参考
@@ -80,18 +80,18 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 
 - 例行错误可以触发AI 智能体“ meltdowns ” — Phys.org AI (2026-12-23) https://techxplore.com/news/2026-12-routine-errors-trigger-ai-agent.html
 - 当评论数量攀升时, PubPeer 支付主持人费用 — Nature (2026-12-23) https://www.nature.com/articles/d41586-026-04105-9
+- 生物知情的变异推论使可解释的细胞间皮和发现成为可能 — Nature Machine Intelligence (2026-12-23) https://www.nature.com/articles/s42256-026-01346-1
 - 命令上改变颜色的“ 秒皮肤 ”: Ultrathin 显示伸展、弯曲和呼吸 — Phys.org Technology (2026-12-23) https://techxplore.com/news/2026-12-skin-ultrathin-display.html
 - 3D 打印的内存合金在加热时以预设顺序改变形状 — Phys.org Technology (2026-12-23) https://techxplore.com/news/2026-12-3d-memory-alloy-sequence.html
-- 新工艺将100%的废塑料转化为工业规模的建筑区块 — Phys.org Technology (2026-12-23) https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html
 
-### 中文科技（60 条）
+### 中文科技（65 条）
 策略：中文原发，第一现场
 
 - 新华访谈 | 当眼见不再为“实”，如何防范AI诈骗？ - 新华网 — Google 新闻 · 大模型与机器人 (2026-12-23) https://news.google.com/rss/articles/CBMiggFBVV95cUxOMWNDc1F0aGdvemNlYlo3dmNlRUhLeWVNd0txX18tZWFQME9UWnd1eGdvWGJSRTR4am9rUmFteWZVWnhHbnpudmxNZEg5djFPbENFUGZlaXdXOWVSR2pKSDczR0VIa1NLbHl0dFpDVU9UVVBQNUJOcFRTWjFwWV9hd1d3?oc=5
 - 英伟达今年豪掷至少700亿美元押注AI行业 明年投资狂潮料将降温 - 财联社 — Google 新闻 · 大模型与机器人 (2026-12-23) https://news.google.com/rss/articles/CBMiSEFVX3lxTE10TlBnbFU2T3lTaDliTDhjUHJDeFd5clFhNXJVWWlpOU5NT2FOZ1VYTVU5X0hIYU14WjVLNW5OQVVXYWtua1FhaA?oc=5
 - 欧盟试图发展“工业AI”摆脱落后现状 - 世界互联网大会 — Google 新闻 · 大模型与机器人 (2026-12-23) https://news.google.com/rss/articles/CBMiakFVX3lxTE9tbFEzRUpxejNmYzZLQVBKRmQ1b3RpN29HRDF0c0ppR0UwT0QtZTFjNTlpSG5FTFdZQnlQZnl6YTNUdGhSX3BfakdMT2Y0d1I1OWxCVHFGTVpIcVM0Qm15b09ZOFZTR055dlE?oc=5
 - 科技巨头加码、机器人进实验室，AI制药进入闭环竞速 - 21财经 — Google 新闻 · 大模型与机器人 (2026-12-23) https://news.google.com/rss/articles/CBMijAFBVV95cUxNczNZZnRYSm9RNlYzWjZHSDBmd1BvWjBWSmhzWGpQMklNbWExN3lhSTVDa1ZJSkVoaHRYLTR0Y05kSllJMXdVZElTUlhrazJjQjM3OGxGOUJyWlRuN1Foay01aEFaNXVvV3kwQUlxbHdHRXd2U3hERnhZaVdfdUxZQjVVS2FVb2ZRenRaYg?oc=5
-- 物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代 — 雷锋网 (2026-12-23) https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html
+- 2026 广州人工智能企业年会策划机构推荐科技风舞美设计互动体验 - 新浪网 — Google 新闻 · 人工智能 (2026-12-23) https://news.google.com/rss/articles/CBMifkFVX3lxTE14bFdoRnc0bWpZc1VWb0FzelFhLVNEZ01kUnpVdmluNURzZDVEdlIxVnFsb2xlQ2diWktLb3M0Um1Rd0kzbE1wQ05aU3BZNzJMalRDQW1kWi1SdVM1dEd1VjBFcm9UdUthS0ZaZlNzbWd4RnZiTXgzU0w1cml2dw?oc=5
 
 ### 政策与治理（29 条）
 策略：规则与权利信号
@@ -101,14 +101,14 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - EFF至第八巡回审判庭:南达科他州法律将网上堕胎言论定为非法和违宪行为 — EFF (2026-12-23) https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and
 - 第702条:重新授权但仍需要要求出示证明书 — EFF (2026-12-23) https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement
 
-### 社区雷达（18 条）
+### 社区雷达（23 条）
 策略：热点雷达，不直接采信
 
-- 显示 HN: 建筑现在很容易。 了解建造的东西不是。 Shipquest 修补 — Hacker News · Show HN (2026-12-23) https://shipquest.app/
-- 显示 HN: KiviDB - 更好的 Redis in Rust — Hacker News · Show HN (2026-12-23) https://github.com/kividbio/kividb/releases/tag/v1.3.0
-- 显示 HN: 用 Rattle 写的点和永久期货交换引擎 — Hacker News · Show HN (2026-12-23) https://taipan.sh
-- 显示 HN: HimitsuShell – 如何隐藏 Kernel 追踪中的 Bash 脚本 — Hacker News · Show HN (2026-12-23) https://github.com/HimitsuShell/HimitsuShell
-- 显示HN:我给了Claude代码一个长期记忆和一个下巴 — Hacker News · Show HN (2026-12-23) https://github.com/brstic/men
+- 问HN:AI实验室,房间里有成年人吗? — Hacker News · AI 50+ (2026-12-23) https://news.ycombinator.com/item?id=51017485
+- Cloudflare的"责任AI"页面停止说他们不训练LLMs 在你的数据上 — Hacker News · AI 50+ (2026-12-23) https://news.ycombinator.com/item?id=51016411
+- 使AI更准确地使用更少的空间来代表知识 — Hacker News · AI 50+ (2026-12-23) https://arxiv.org/abs/2612.32595
+- 人工智能在气候上比以前更糟糕 — Hacker News · AI 50+ (2026-12-23) https://skepticalscience.com/ai-worse-for-climate.html
+- 我不同意受AI公司的管辖 — Hacker News · AI 50+ (2026-12-23) https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/
 
 ## 立场对齐
 

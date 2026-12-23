@@ -1,7 +1,7 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-23T18:31:40+08:00",
-  "total": 1828,
+  "generated_at": "2026-12-23T18:34:28+08:00",
+  "total": 1834,
   "days": [
     {
       "date": "2026-12-24",
@@ -56,7 +56,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 617,
+      "count": 623,
       "items": [
         {
           "id": "aws-ml-06308cae",
@@ -912,6 +912,15 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "从“会答题”走向“能办事” 人工智能推动信息通信业向智能经济演进 央视网"
+        },
+        {
+          "id": "gnews-zh-ai-6ffabe41",
+          "title": "八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目 - 凤凰网科技",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLZXRwbG1NOXN3TGpLMko0Z2pfSVd6ZE5qQjlyUGptRUlWWEp2VFlvZXhpdFhXUFNfRFh4OTU4SGVFMHVWRzR0em9ySWo?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目 凤凰网科技"
         },
         {
           "id": "gnews-zh-ai-9d09054f",
@@ -3326,6 +3335,15 @@
           "summary": "IT之家 12 月 23 日消息，海信 (Hisense) 近日宣布将在 CES 2027 上全球首发多基色 RGB-Mini LED 技术， 将 RGBC 四基色技术同时应用于发光背光与成像面板 。 海信今年在标准 RGB-Mini LED 的基础上向 RGB 背光中引入了第四种发光芯片，补充天青色 (Cyan) 色彩，提升色彩还原度。而在 SID 显示周 2026 上，海信首次展示了 RGBC 背光 + 面板的技术样品， 从硬件底层完成了多基色显示的全链路重构 。 来到 CES 2027，海信将举行名为“色彩飞跃”(The Next Leap in Color) 的全球技术发布会， 实现多基色 RGB-Mini LED 的商业化"
         },
         {
+          "id": "ithome-1db7d52d",
+          "title": "消息称某厂万级大电池新机暂定 1 月发布：微晶玻璃、金属中框，预计归属 vivo Y 系列",
+          "url": "https://www.ithome.com/1/046/459.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "IT之家 12 月 23 日消息，博主 @数码闲聊站 今日发文透露，某厂万级大电池新机暂定 1 月发布。该机主打抗摔耐用， 屏幕不仅上了微晶玻璃，甚至给了同档唯一金属中框 。 结合评论区讨论及博主的暗示表情来看，新机品牌为 vivo。有网友询问具体归属哪个系列，博主回复称：“如果我说是 Y 系列呢？” 暗示新机归属 vivo Y 序列 。 作为参考，目前 vivo Y 系列最新推出的机型为 vivo Y600 。按照迭代规律来看， 这款新机大概率就是 vivo Y700 。 IT之家注意到，还有网友询问今年是否要回到 2022 年“金属边框少数，塑料边框当道”的时候，博主表示：“蒽， 马上子系性能机都要见到塑料中框了 ，阿蓝这个机子"
+        },
+        {
           "id": "ithome-bd22291f",
           "title": "消息称比亚迪将发布闪充新技术：特别惊艳，目前大家都没见过",
           "url": "https://www.ithome.com/1/046/357.htm",
@@ -3875,6 +3893,15 @@
           "summary": "Nature,在线发布:2026年12月23日; doi:10.1038/d41586-026-04105-9. 同行评审网站经过了修改,包括增加了面向频繁用户的简介和新的通知系统."
         },
         {
+          "id": "nature-mi-23dfbe46",
+          "title": "生物知情的变异推论使可解释的细胞间皮和发现成为可能",
+          "url": "https://www.nature.com/articles/s42256-026-01346-1",
+          "source": "Nature Machine Intelligence",
+          "layer": "science",
+          "published": "2026-12-23",
+          "summary": "Nature Machine Intelligence,在线发布:2026年12月23日; doi:10.1038/s4256/0266-01346-1 Arnoldt et al.将网络VI引入一个深层学习模型,将生物知识构建到其架构中,以整合单细胞多组学数据。它揭示了免疫细胞子状态、衰老特征和CRISPR pertu"
+        },
+        {
           "id": "openai-news-84e64b8c",
           "title": "新的金融服务ChatGPT 与 GPT-6.3 Astra 更加智能化",
           "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -4107,6 +4134,15 @@
           "layer": "ai-frontier",
           "published": "2026-12-23",
           "summary": "使用Datasette中的OpenTeleometer Traces来修正慢速SQL(Datasette Advent Day 22),亚历克斯·加西亚在今年早些时候为Datasette增加了OpenTeleometer学支持. 在今天的Datasette Advent视频中,他用它来追踪一个在700万个航班上建造的仪表板上缓慢的SQL查询,然后用索引修正它。"
+        },
+        {
+          "id": "simonw-e4a46937",
+          "title": "引用鲍里斯·切尔尼",
+          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+          "source": "Simon Willison",
+          "layer": "ai-frontier",
+          "published": "2026-12-23",
+          "summary": "当克劳德代码于2025年2月推出时,克劳德在Anthropic上写下了代码合并的低位数百分比,15个月后,它写了超过80%的代码. 今天,这几乎是100%,而且一年多来我还没有亲手写一条线。 ——鲍里斯·切尔尼,我们正在进入软件奇特性标记:编码代理。"
         },
         {
           "id": "simonw-a6b7522d",
@@ -4667,6 +4703,15 @@
           "summary": "一个名为GPUScope的新浏览器攻击使用恶意JavaScript来测量GPU的活动,并确定受害者在浏览器中与哪些网站或视频互动.GPUSCope成功猜到了受害者是谁 由鲁尔大学博楚姆分校和马克斯·普朗克安全与隐私研究所组成的团队"
         },
         {
+          "id": "wired-08c83fbb",
+          "title": "前学生骗我 纽约时报关于AI的故事 他错过了点",
+          "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+          "source": "Wired",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "summary": "围绕人工智能和高等教育的对话不应该仅仅是欺骗。"
+        },
+        {
           "id": "wired-5ad22f99",
           "title": "在Anthropic的新开放源代码补丁报告里有好消息和坏消息",
           "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
@@ -4998,6 +5043,15 @@
           "layer": "robotics",
           "published": "2026-12-23",
           "summary": "毫米波雷达通过不利的天气看到,它打破了相机和LiDAR,但前向部署从很少的角度查看一个场景,记录了稀疏的光谱返回,无法解决几何问题.旋转雷达孔径记录了数百个360度的视图。现有不同的雷达渲染器合成器"
+        },
+        {
+          "id": "sspai-f38fdb7c",
+          "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+          "url": "https://sspai.com/post/120381",
+          "source": "少数派",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "目标就是用来实现的。计划就是用来完成的。 查看全文"
         },
         {
           "id": "sspai-db61e74e",

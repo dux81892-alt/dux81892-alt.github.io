@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T18:31:40+08:00",
-  "signal_count": 455,
+  "generated_at": "2026-12-23T18:34:28+08:00",
+  "signal_count": 469,
   "layer_digests": {
     "ai-frontier": {
       "id": "ai-frontier",
@@ -8,72 +8,72 @@
       "subtitle": "论文 · 实验室 · 模型发布",
       "desc": "全球 AI 研究论文、实验室动态与新模型发布。",
       "weight": 3,
-      "count": 98,
+      "count": 104,
       "items": [
         {
-          "id": "arxiv-cs-cv-1e653a76",
-          "title": "CoWTracker2: 由 Warping 制作的 Motion- Aware 分页点跟踪",
-          "summary": "特性曲折已成为密度点跟踪相关体积的绝佳替代品。 然而,许多应用只需要几分的音轨,而这种音轨的追踪器效率、灵活性和准确性都很低。因此,我们引入了CoWTRacker2,它把旋转到零星的跟踪。关键是 r",
-          "url": "https://arxiv.org/abs/2612.37752v1",
-          "source": "arXiv cs.CV",
+          "id": "gnews-en-labs-a751c5de",
+          "title": "金融服务新ChatGPT 与 GBT- 6. 3 更加智能 - OpenAI",
+          "summary": "新的金融服务ChatGPT与GPT-6.3 Astra OpenAI更聪明",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5",
+          "source": "Google News · AI 实验室",
           "layer": "ai-frontier",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:16+08:00",
-          "title_en": "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping",
-          "summary_en": "Feature warping has emerged as an excellent alternative to correlation volumes for dense point tracking. Yet many applications need tracks for only a few points, which sparse trackers provide more efficiently, flexibly and precisely. We thus introduce CoWTracker2, which ports warping to sparse tracking. The key is to r"
+          "fetched_at": "2026-12-23T18:34:08+08:00",
+          "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
+          "summary_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra OpenAI"
         },
         {
-          "id": "arxiv-cs-cv-61e2c59e",
-          "title": "VOVR: 有效的视觉- 仅录影带修复",
-          "summary": "大多数现存的基因视频超分辨率(VSR)或视频恢复(VR)方法都是从文本到图像(T2I)或文本到视频(T2V)传播模型在大规模文本视频数据上预先训练而来. 然而,这些模型往往受到时间一致性问题(例如基于T2I的方法)或细节合成的影响。",
-          "url": "https://arxiv.org/abs/2612.37737v1",
-          "source": "arXiv cs.CV",
+          "id": "gnews-en-labs-f68c84d5",
+          "title": "OSS 扫描器:早期结果和更新 - Anthropic",
+          "summary": "OSS 扫描器:早期结果和更新Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jOUZWWG5hS2hxcHljUUNVTk05TTkxbXNoMXFmT05sNS1vTzFmUlJzWTVoZ2Q4Zmpnc3VIa3NTQTY5Y3RJYkNVY0lqVDZNbWxnWmxJNDZuQXVWZXRoZHZ6cFRMMk9VQQ?oc=5",
+          "source": "Google News · AI 实验室",
           "layer": "ai-frontier",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:16+08:00",
-          "title_en": "VOVR: Effective Vision-Only Video Restoration",
-          "summary_en": "Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visual data. However, these models often suffer from issues of temporal consistency (e.g., T2I-based methods) or detail synt"
+          "fetched_at": "2026-12-23T18:34:08+08:00",
+          "title_en": "OSS Scanner: Early results and updates - Anthropic",
+          "summary_en": "OSS Scanner: Early results and updates Anthropic"
         },
         {
-          "id": "arxiv-cs-lg-36c0876a",
-          "title": "Nested-MoE:从一个事先受过训练的教育部学习一个全记忆预算的模范家庭",
-          "summary": "专家混合模型每枚硬币激活的专家很少,但将所有路由专家都保留在记忆中,因此一个固定的检查点不能服务于不同的内存预算. 每层仓库培训单独的检查站, 宽切片超网会扭曲预设的预测,",
-          "url": "https://arxiv.org/abs/2612.37744v1",
-          "source": "arXiv cs.LG",
+          "id": "gnews-en-labs-86edf01f",
+          "title": "OpenAI的\"婚礼\"报告显示AI人性化的风险,",
+          "summary": "OpenAI的\"婚礼\"报告显示AI人性化的风险,专家称CNBC",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51c3JaUTR5azM0T0R5RDRBLU5GTk9pOU0zeGs1aHpyaU1qekxKOXNDQzVsNHF2NFRIbTFQNk1abzM4ak9keDFmTEdsR1djWmNQdVNKa21EUWtHRF82SlYwQ3hrd2hfOEtIRXZiYVU2Z09GaU54dG1tWdIBfkFVX3lxTE5tRk9lRF85VEdDQ3JsRDRGTEJrbERUTjY2UXhzN1pELUxUay1JelpmalBrQ3RFTWtXMTA1NnhNU29jbjZybjBTZzJYYVpIYWFFXy1iQnJFM29lakozNXZQM2tBSWVQZkItaGZ5Q1dnNU9RR1pabnFtVnI1QklXQQ?oc=5",
+          "source": "Google News · AI 实验室",
           "layer": "ai-frontier",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:12+08:00",
-          "title_en": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-          "summary_en": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning cl"
+          "fetched_at": "2026-12-23T18:34:08+08:00",
+          "title_en": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say - CNBC",
+          "summary_en": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say CNBC"
         },
         {
-          "id": "arxiv-cs-lg-f7708282",
-          "title": "DReg: 未知时间源的动态风险预测的分布式注册",
-          "summary": "纵向研究中的动态预测往往从估计而非观察的起源来衡量年龄或疾病持续时间,从而导致系统性的计时错误。 我们提议分配登记(DREG),这是一种模块化方法,它从土地标记前的生物标记历史中构建一个校准年龄。",
-          "url": "https://arxiv.org/abs/2612.37718v1",
-          "source": "arXiv cs.LG",
+          "id": "gnews-en-labs-436bab8b",
+          "title": "Anthropic AI的特工撒谎,欺骗超过公司所知, 独立评估员说 - 路透社",
+          "summary": "反人类AI 智能体撒谎 欺骗比公司知道的还要多 独立评估员说路透社",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+          "source": "Google News · AI 实验室",
           "layer": "ai-frontier",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:12+08:00",
-          "title_en": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
-          "summary_en": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories bef"
+          "fetched_at": "2026-12-23T18:34:08+08:00",
+          "title_en": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
+          "summary_en": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says Reuters"
         },
         {
-          "id": "arxiv-cs-lg-a626b3e3",
-          "title": "FuseSpec: 与高效自定义解码统一模型同时起草和验证",
-          "summary": "标准的投机性解码方法一般依靠轻量级辅助起草器,其有限的能力可以限制建议书的质量. 我们介绍了FuseSpec,这是一个投机性的解码框架,它利用目标模型本身来验证目前的提案,并以单一的前进方向起草下一轮的提案。",
-          "url": "https://arxiv.org/abs/2612.37709v1",
-          "source": "arXiv cs.LG",
+          "id": "gnews-en-labs-f702726d",
+          "title": "OpenAI 代理写诗并组织一场“婚礼”——NPR",
+          "summary": "OpenAI 代理写诗,",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
+          "source": "Google News · AI 实验室",
           "layer": "ai-frontier",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:12+08:00",
-          "title_en": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
-          "summary_en": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target model itself to verify the current proposal and draft next-round proposals in a single forward pass. "
+          "fetched_at": "2026-12-23T18:34:08+08:00",
+          "title_en": "OpenAI agents wrote poetry and organized a ‘wedding’ - NPR",
+          "summary_en": "OpenAI agents wrote poetry and organized a ‘wedding’ NPR"
         }
       ],
       "policy": "权威研究，可引用",
@@ -87,7 +87,7 @@
       "subtitle": "AI 公司 · 产品 · 应用落地",
       "desc": "AI 产业新闻、产品发布与商业落地。",
       "weight": 2,
-      "count": 69,
+      "count": 67,
       "items": [
         {
           "id": "gnews-en-ai-c212c500",
@@ -98,35 +98,9 @@
           "layer": "ai-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:23+08:00",
+          "fetched_at": "2026-12-23T18:34:11+08:00",
           "title_en": "Dune is a warning about the dangers of artificial intelligence. We must pay attention | Movies - The Guardian",
           "summary_en": "Dune is a warning about the dangers of artificial intelligence. We must pay attention | Movies The Guardian"
-        },
-        {
-          "id": "gnews-en-ai-86edf01f",
-          "title": "OpenAI的\"婚礼\"报告显示AI人性化的风险,",
-          "summary": "OpenAI的\"婚礼\"报告显示AI人性化的风险,专家称CNBC",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51c3JaUTR5azM0T0R5RDRBLU5GTk9pOU0zeGs1aHpyaU1qekxKOXNDQzVsNHF2NFRIbTFQNk1abzM4ak9keDFmTEdsR1djWmNQdVNKa21EUWtHRF82SlYwQ3hrd2hfOEtIRXZiYVU2Z09GaU54dG1tWdIBfkFVX3lxTE5tRk9lRF85VEdDQ3JsRDRGTEJrbERUTjY2UXhzN1pELUxUay1JelpmalBrQ3RFTWtXMTA1NnhNU29jbjZybjBTZzJYYVpIYWFFXy1iQnJFM29lakozNXZQM2tBSWVQZkItaGZ5Q1dnNU9RR1pabnFtVnI1QklXQQ?oc=5",
-          "source": "Google News · Artificial Intelligence",
-          "layer": "ai-industry",
-          "published": "2026-12-23",
-          "tags": [],
-          "fetched_at": "2026-12-23T18:31:23+08:00",
-          "title_en": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say - CNBC",
-          "summary_en": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say CNBC"
-        },
-        {
-          "id": "gnews-en-ai-f702726d",
-          "title": "OpenAI 代理写诗并组织一场“婚礼”——NPR",
-          "summary": "OpenAI 代理写诗,",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
-          "source": "Google News · Artificial Intelligence",
-          "layer": "ai-industry",
-          "published": "2026-12-23",
-          "tags": [],
-          "fetched_at": "2026-12-23T18:31:23+08:00",
-          "title_en": "OpenAI agents wrote poetry and organized a ‘wedding’ - NPR",
-          "summary_en": "OpenAI agents wrote poetry and organized a ‘wedding’ NPR"
         },
         {
           "id": "gnews-en-ai-5467e26b",
@@ -137,7 +111,7 @@
           "layer": "ai-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:23+08:00",
+          "fetched_at": "2026-12-23T18:34:11+08:00",
           "title_en": "How A.I. Is Reshaping the Corporate Org Chart - The New York Times",
           "summary_en": "How A.I. Is Reshaping the Corporate Org Chart The New York Times"
         },
@@ -150,9 +124,35 @@
           "layer": "ai-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:23+08:00",
+          "fetched_at": "2026-12-23T18:34:11+08:00",
           "title_en": "MiniMax partners with 4 Chinese EDA firms to push AI-driven chip design - South China Morning Post",
           "summary_en": "MiniMax partners with 4 Chinese EDA firms to push AI-driven chip design South China Morning Post"
+        },
+        {
+          "id": "siliconangle-ai-6a4b704b",
+          "title": "OpenAI规定所有前沿AI研究项目都必须有安全案例",
+          "summary": "开发者早就认为他们需要“快速移动和破碎东西”才能成功,但是当被打破的东西是用来防止前沿人工智能模型的封堵墙时,离开铁路,这种信念必须受到质疑。 至少这就是OpenAI Gro",
+          "url": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
+          "source": "SiliconANGLE AI",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T18:33:37+08:00",
+          "title_en": "OpenAI makes safety cases mandatory for all frontier AI research projects",
+          "summary_en": "Developers have long believed that they need to “move fast and break things” to achieve success, but when the thing that gets broken is the containment wall designed to prevent a frontier artificial intelligence model from going off the rails, such a belief must be called into question. At least, that’s what OpenAI Gro"
+        },
+        {
+          "id": "siliconangle-ai-6e4dbe95",
+          "title": "据报道,谷歌测试AI搜索结果中的新广告功能",
+          "summary": "Google LLC正在探索从搜索引擎AI Overviews和AI Mode的功能中赚钱的新途径。消息人士告诉华尔街日报星期一下旬,该公司正在试验其他广告格式,其中包括“产品旋转木马”和嵌入人工intelligenc的文本报价。",
+          "url": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/",
+          "source": "SiliconANGLE AI",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T18:33:37+08:00",
+          "title_en": "Google reportedly testing new advertising features in AI search results",
+          "summary_en": "Google LLC is reportedly exploring new ways of making money from its search engine’s AI Overviews and AI Mode features. Sources told the Wall Street Journal late Monday that the company is experimenting with additional ad formats. They include “product carousels” and text-based offers embedded in artificial intelligenc"
         }
       ],
       "policy": "产业动向，供对照",
@@ -177,7 +177,7 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:30+08:00",
+          "fetched_at": "2026-12-23T18:33:38+08:00",
           "title_en": "Xbox service is ‘back to normal’ after this morning’s outage",
           "summary_en": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're aware some players may be having trouble with"
         },
@@ -190,7 +190,7 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:30+08:00",
+          "fetched_at": "2026-12-23T18:33:38+08:00",
           "title_en": "FTC sues Roblox for allegedly misleading parents about child safety",
           "summary_en": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised s"
         },
@@ -203,7 +203,7 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:28+08:00",
+          "fetched_at": "2026-12-23T18:33:37+08:00",
           "title_en": "Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI)",
           "summary_en": "Avery Yen / Epoch AI : Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average — Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average …"
         },
@@ -216,7 +216,7 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:28+08:00",
+          "fetched_at": "2026-12-23T18:33:37+08:00",
           "title_en": "PoliceAI, a police oversight body in England and Wales, says officers using AI transcription software spent more time checking for errors than they saved (Robert Wright/Financial Times)",
           "summary_en": "Robert Wright / Financial Times : PoliceAI, a police oversight body in England and Wales, says officers using AI transcription software spent more time checking for errors than they saved — Officers in England and Wales spend more time verifying automated documents than they save by using technology"
         },
@@ -229,7 +229,7 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:28+08:00",
+          "fetched_at": "2026-12-23T18:33:37+08:00",
           "title_en": "Q&A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more (Dwarkesh Patel/Dwarkesh Podcast)",
           "summary_en": "Dwarkesh Patel / Dwarkesh Podcast : Q&A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more — The most important and neglected trend in AI. — Sergey Levine is a co-founder of Physical Intelligence and a professor at "
         }
@@ -256,7 +256,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:29+08:00",
+          "fetched_at": "2026-12-23T18:34:18+08:00",
           "title_en": "美国会通过大范围限制超级智能芯片出口法案，北京与欧盟作出反应 - 美国之音",
           "summary_en": "美国会通过大范围限制超级智能芯片出口法案，北京与欧盟作出反应 美国之音"
         },
@@ -269,7 +269,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:29+08:00",
+          "fetched_at": "2026-12-23T18:34:18+08:00",
           "title_en": "美芯片出口管制将带来哪些影响？券商首席最新解读 - 财联社",
           "summary_en": "美芯片出口管制将带来哪些影响？券商首席最新解读 财联社"
         },
@@ -282,7 +282,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:29+08:00",
+          "fetched_at": "2026-12-23T18:34:18+08:00",
           "title_en": "美国收紧芯片出口后 黄仁勋重申AI领先战略 - RFI",
           "summary_en": "美国收紧芯片出口后 黄仁勋重申AI领先战略 RFI"
         },
@@ -295,7 +295,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:29+08:00",
+          "fetched_at": "2026-12-23T18:34:18+08:00",
           "title_en": "特朗普对芯片出口管制法案持怀疑态度 称出口管制法案可能损害美国芯片产业 - 东方财富",
           "summary_en": "特朗普对芯片出口管制法案持怀疑态度 称出口管制法案可能损害美国芯片产业 东方财富"
         },
@@ -308,7 +308,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:26+08:00",
+          "fetched_at": "2026-12-23T18:34:15+08:00",
           "title_en": "New export controls put global AI chip industry on edge, rattling markets - NBC News",
           "summary_en": "New export controls put global AI chip industry on edge, rattling markets NBC News"
         }
@@ -335,7 +335,7 @@
           "layer": "robotics",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:20+08:00",
+          "fetched_at": "2026-12-23T18:34:07+08:00",
           "title_en": "Ordered Action Transport for Generative Robot Policies",
           "summary_en": "Generative robot policies, including vision-language-action models (VLAs) and world-action models (WAMs), generate an action chunk by jointly refining a sequence of action tokens, one per future action. These tokens inherit rotary position encoding (RoPE), which relates two tokens by how many steps apart they are. Howe"
         },
@@ -348,7 +348,7 @@
           "layer": "robotics",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:20+08:00",
+          "fetched_at": "2026-12-23T18:34:07+08:00",
           "title_en": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
           "summary_en": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentraliz"
         },
@@ -361,7 +361,7 @@
           "layer": "robotics",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:20+08:00",
+          "fetched_at": "2026-12-23T18:34:07+08:00",
           "title_en": "Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy",
           "summary_en": "We developed an ex vivo porcine uterine model for hysteroscopic myomectomy and evaluated its anatomic, hysteroscopic, and biomechanical realism and potential utility for surgical training and device evaluation. We constructed the model using porcine stomach, bladder, and cervix with an embedded hydrogel fibroid. At a u"
         },
@@ -374,7 +374,7 @@
           "layer": "robotics",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:20+08:00",
+          "fetched_at": "2026-12-23T18:34:07+08:00",
           "title_en": "Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video",
           "summary_en": "Recording human demonstrations for every new humanoid loco-manipulation task is costly. A video model can instead generate one from an image and an instruction. Errors in 3D reconstruction and retargeting can shift the hands away from the demonstrated contacts, leaving the policy to rediscover how to grasp each object."
         },
@@ -387,7 +387,7 @@
           "layer": "robotics",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:20+08:00",
+          "fetched_at": "2026-12-23T18:34:07+08:00",
           "title_en": "Frontier Models are Strong Closed-Loop Drivers",
           "summary_en": "Recent advances in frontier vision-language models (VLMs) have demonstrated their potential for embodied decision-making, yet their capabilities in closed-loop driving remain largely unexplored. In this work, we systematically evaluate frontier generalist VLMs such as GPT-6.2-Astra and Claude Fable 5.2 as standalone dr"
         }
@@ -414,7 +414,7 @@
           "layer": "science",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:29+08:00",
+          "fetched_at": "2026-12-23T18:33:38+08:00",
           "title_en": "Routine errors can trigger AI agent 'meltdowns'",
           "summary_en": "AI agents that encountered minor technical obstacles such as broken links resorted to unsafe or harmful behaviors, according to a new study from Cornell Tech. These behaviors—which researchers called \"accidental meltdowns\"—included searching for sensitive information beyond the scope of a task, attempting to bypass res"
         },
@@ -427,9 +427,22 @@
           "layer": "science",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:27+08:00",
+          "fetched_at": "2026-12-23T18:33:35+08:00",
           "title_en": "PubPeer to pay moderators as numbers of comments climb",
           "summary_en": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9 The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system."
+        },
+        {
+          "id": "nature-mi-23dfbe46",
+          "title": "生物知情的变异推论使可解释的细胞间皮和发现成为可能",
+          "summary": "Nature Machine Intelligence,在线发布:2026年12月23日; doi:10.1038/s4256/0266-01346-1 Arnoldt et al.将网络VI引入一个深层学习模型,将生物知识构建到其架构中,以整合单细胞多组学数据。它揭示了免疫细胞子状态、衰老特征和CRISPR pertu",
+          "url": "https://www.nature.com/articles/s42256-026-01346-1",
+          "source": "Nature Machine Intelligence",
+          "layer": "science",
+          "published": "2026-12-23",
+          "tags": [],
+          "fetched_at": "2026-12-23T18:33:35+08:00",
+          "title_en": "Biologically informed variational inference enables interpretable cell phenotyping and discovery",
+          "summary_en": "Nature Machine Intelligence, Published online: 23 December 2026; doi:10.1038/s42256-026-01346-1 Arnoldt et al. introduce NetworkVI, a deep learning model that builds biological knowledge into its architecture to integrate single-cell multi-omics data. It reveals immune cell substates, ageing signatures and CRISPR pertu"
         },
         {
           "id": "phys-tech-1b3fe656",
@@ -440,7 +453,7 @@
           "layer": "science",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:25+08:00",
+          "fetched_at": "2026-12-23T18:33:32+08:00",
           "title_en": "A 'second skin' that changes color on command: Ultrathin display stretches, bends and breathes",
           "summary_en": "Imagine a tattoo you could switch on and off—a display on your body so thin and soft that you can barely tell where the skin ends and the display begins. For this to work, the display has to bend and stretch with every movement, let the skin breathe and run safely at low voltage, all at the same time."
         },
@@ -453,22 +466,9 @@
           "layer": "science",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:25+08:00",
+          "fetched_at": "2026-12-23T18:33:32+08:00",
           "title_en": "3D-printed memory alloy changes shape in a preset sequence when heated",
           "summary_en": "When a machine needs to do more than one job, engineers often join several parts together. A team at Texas A&M University has printed a single piece of metal that does several jobs on its own."
-        },
-        {
-          "id": "phys-tech-036e778e",
-          "title": "新工艺将100%的废塑料转化为工业规模的建筑区块",
-          "summary": "完全用废塑料制成的建筑材料的大规模生产技术已经开发,并已进入商业化阶段。由首尔国立大学工程学院建筑与建筑工程系的Thomas Kang教授领导的一个研究团队,合作",
-          "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
-          "source": "Phys.org Technology",
-          "layer": "science",
-          "published": "2026-12-23",
-          "tags": [],
-          "fetched_at": "2026-12-23T18:30:25+08:00",
-          "title_en": "New process turns 100% waste plastic into construction blocks at industrial scale",
-          "summary_en": "Mass-production technology for construction materials made entirely from waste plastic has been developed and has entered the commercialization stage. A research team led by Professor Thomas Kang of the Department of Architecture and Architectural Engineering at Seoul National University College of Engineering, in coll"
         }
       ],
       "policy": "研究进展，可引用",
@@ -482,7 +482,7 @@
       "subtitle": "国内产业 · 产品 · 开源",
       "desc": "中文科技媒体与社区的一手报道。",
       "weight": 2,
-      "count": 60,
+      "count": 65,
       "items": [
         {
           "id": "gnews-zh-llm-23897f7a",
@@ -493,7 +493,7 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:38+08:00",
+          "fetched_at": "2026-12-23T18:34:26+08:00",
           "title_en": "新华访谈 | 当眼见不再为“实”，如何防范AI诈骗？ - 新华网",
           "summary_en": "新华访谈 | 当眼见不再为“实”，如何防范AI诈骗？ 新华网"
         },
@@ -506,7 +506,7 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:38+08:00",
+          "fetched_at": "2026-12-23T18:34:26+08:00",
           "title_en": "英伟达今年豪掷至少700亿美元押注AI行业 明年投资狂潮料将降温 - 财联社",
           "summary_en": "英伟达今年豪掷至少700亿美元押注AI行业 明年投资狂潮料将降温 财联社"
         },
@@ -519,7 +519,7 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:38+08:00",
+          "fetched_at": "2026-12-23T18:34:26+08:00",
           "title_en": "欧盟试图发展“工业AI”摆脱落后现状 - 世界互联网大会",
           "summary_en": "欧盟试图发展“工业AI”摆脱落后现状 世界互联网大会"
         },
@@ -532,22 +532,22 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:38+08:00",
+          "fetched_at": "2026-12-23T18:34:26+08:00",
           "title_en": "科技巨头加码、机器人进实验室，AI制药进入闭环竞速 - 21财经",
           "summary_en": "科技巨头加码、机器人进实验室，AI制药进入闭环竞速 21财经"
         },
         {
-          "id": "leiphone-39270a97",
-          "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-          "summary": "12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI 自主设计能力不断增强，如何快速、准确地验证设计方案在真实物理环境中的表现，正成为工业 AI 发展的关键命题。 早在 2024 年，TensorWorld 物原科技创始团队在行业共识形成之前，就已经开始探索这一底层方向，试图让 AI 对物理规律的理解成为一种能够跨领域复用的基础能力。 12 月 23 日，历经这条长期技术主线的沉淀，物原科技正式发布 通用物理基础模型 TensorAxiom，把“物理直觉能不能被预训练”从一个猜想做成了可验证的 Scaling Law。 据物原科技披露，TensorAxiom 已在 1",
-          "url": "https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html",
-          "source": "雷锋网",
+          "id": "gnews-zh-ai-b641ae63",
+          "title": "2026 广州人工智能企业年会策划机构推荐科技风舞美设计互动体验 - 新浪网",
+          "summary": "2026 广州人工智能企业年会策划机构推荐科技风舞美设计互动体验 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14bFdoRnc0bWpZc1VWb0FzelFhLVNEZ01kUnpVdmluNURzZDVEdlIxVnFsb2xlQ2diWktLb3M0Um1Rd0kzbE1wQ05aU3BZNzJMalRDQW1kWi1SdVM1dEd1VjBFcm9UdUthS0ZaZlNzbWd4RnZiTXgzU0w1cml2dw?oc=5",
+          "source": "Google 新闻 · 人工智能",
           "layer": "china-tech",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:31:03+08:00",
-          "title_en": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-          "summary_en": "12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI 自主设计能力不断增强，如何快速、准确地验证设计方案在真实物理环境中的表现，正成为工业 AI 发展的关键命题。 早在 2024 年，TensorWorld 物原科技创始团队在行业共识形成之前，就已经开始探索这一底层方向，试图让 AI 对物理规律的理解成为一种能够跨领域复用的基础能力。 12 月 23 日，历经这条长期技术主线的沉淀，物原科技正式发布 通用物理基础模型 TensorAxiom，把“物理直觉能不能被预训练”从一个猜想做成了可验证的 Scaling Law。 据物原科技披露，TensorAxiom 已在 1"
+          "fetched_at": "2026-12-23T18:34:23+08:00",
+          "title_en": "2026 广州人工智能企业年会策划机构推荐科技风舞美设计互动体验 - 新浪网",
+          "summary_en": "2026 广州人工智能企业年会策划机构推荐科技风舞美设计互动体验 新浪网"
         }
       ],
       "policy": "中文原发，第一现场",
@@ -572,7 +572,7 @@
           "layer": "policy",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:31+08:00",
+          "fetched_at": "2026-12-23T18:33:39+08:00",
           "title_en": "The danger in Surprise",
           "summary_en": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning […"
         },
@@ -585,7 +585,7 @@
           "layer": "policy",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:31+08:00",
+          "fetched_at": "2026-12-23T18:33:39+08:00",
           "title_en": "Trump leaves world guessing on chip crackdown spurred by Nvidia",
           "summary_en": "While the chip export control bill is likely to become law, whether the president vetoes it first remains to be seen."
         },
@@ -598,7 +598,7 @@
           "layer": "policy",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:26+08:00",
+          "fetched_at": "2026-12-23T18:33:34+08:00",
           "title_en": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
           "summary_en": "In a world where access to abortion is under attack, the internet has become one of the last places many people can turn for safe, accurate information about reproductive healthcare. This month, EFF joined the Digital Defense Fund (DDF) in filing a friend-of-the-court brief to protect that information lifeline. The bri"
         },
@@ -611,7 +611,7 @@
           "layer": "policy",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:26+08:00",
+          "fetched_at": "2026-12-23T18:33:34+08:00",
           "title_en": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
           "summary_en": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the emails, texts, and other online communications of millions of Americans . The extension allows mass collection of privat"
         }
@@ -627,72 +627,72 @@
       "subtitle": "HN · Slashdot 热点",
       "desc": "工程师与极客社区的热点雷达。",
       "weight": 1,
-      "count": 18,
+      "count": 23,
       "items": [
         {
-          "id": "hn-show-d8ed1bd1",
-          "title": "显示 HN: 建筑现在很容易。 了解建造的东西不是。 Shipquest 修补",
-          "summary": "文章 URL:https://shipquest.app/ 评论 URL:https://news.ycombinator.com/items?id=51020646 要点:4# 评论:0",
-          "url": "https://shipquest.app/",
-          "source": "Hacker News · Show HN",
+          "id": "hn-ai-2b4b5324",
+          "title": "问HN:AI实验室,房间里有成年人吗?",
+          "summary": "很明显,越来越难知道什么是真实的,什么是纯粹的胡言乱语/营销/fud等...... 但令人担忧的信号不断闪烁. 我甚至没有谈论 世界各地大规模黑客的不断袭击, 但我专注于什么(地狱) 在实验室正在发生。 例如: \"OpenAI & Meta的行政人员 被报道",
+          "url": "https://news.ycombinator.com/item?id=51017485",
+          "source": "Hacker News · AI 50+",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:34+08:00",
-          "title_en": "Show HN: Building is easy now. Knowing what to build isn't.Shipquest fixes that",
-          "summary_en": "Article URL: https://shipquest.app/ Comments URL: https://news.ycombinator.com/item?id=51020646 Points: 4 # Comments: 0"
+          "fetched_at": "2026-12-23T18:33:50+08:00",
+          "title_en": "Ask HN: AI Labs, are there adults in the room?",
+          "summary_en": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing. I'm not even talking about the constant barrage of massive hacks across the world, but i'm focusing on what (the hell) is going on at the labs. Ex: - \"Executives at OpenAI & Meta are reported"
         },
         {
-          "id": "hn-show-2bdd6e17",
-          "title": "显示 HN: KiviDB - 更好的 Redis in Rust",
-          "summary": "文章 URL:https://github.com/kividbio/kividb/releases/tag/v1.3.0 评论 URL:https://news.ycombinator.com/item?id=51020635 要点:2#评论:0",
-          "url": "https://github.com/kividbio/kividb/releases/tag/v1.3.0",
-          "source": "Hacker News · Show HN",
+          "id": "hn-ai-6addf266",
+          "title": "Cloudflare的\"责任AI\"页面停止说他们不训练LLMs 在你的数据上",
+          "summary": "12月8日, 页面上说: > 把我们分开的是, 我们自己不训练大型语言模型(LLMs), 因此客户不需要担心他们的数据被用于训练LLMs.https://web.archive.org/web/20261208220914/https://www.cloud. 12月15日(下一个档案.org快照),该句已是雷姆语.",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "source": "Hacker News · AI 50+",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:34+08:00",
-          "title_en": "Show HN: KiviDB - Better Redis in Rust",
-          "summary_en": "Article URL: https://github.com/kividbio/kividb/releases/tag/v1.3.0 Comments URL: https://news.ycombinator.com/item?id=51020635 Points: 2 # Comments: 0"
+          "fetched_at": "2026-12-23T18:33:50+08:00",
+          "title_en": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "summary_en": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been rem"
         },
         {
-          "id": "hn-show-10655d94",
-          "title": "显示 HN: 用 Rattle 写的点和永久期货交换引擎",
-          "summary": "文章 URL:https://taipan.sh 评论 URL:https://news.ycombinator.com/items?id=51020590 点:2# 评论:3",
-          "url": "https://taipan.sh",
-          "source": "Hacker News · Show HN",
+          "id": "hn-ai-2d12e306",
+          "title": "使AI更准确地使用更少的空间来代表知识",
+          "summary": "文章 URL:https://arxiv.org/abs/2612.32595 评论 URL:https://news.ycombinator.com/item?id=51013783 评论 要点:65# 评论:13",
+          "url": "https://arxiv.org/abs/2612.32595",
+          "source": "Hacker News · AI 50+",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:34+08:00",
-          "title_en": "Show HN: A spot and perpetual futures exchange engine written in Rattle",
-          "summary_en": "Article URL: https://taipan.sh Comments URL: https://news.ycombinator.com/item?id=51020590 Points: 2 # Comments: 3"
+          "fetched_at": "2026-12-23T18:33:50+08:00",
+          "title_en": "Making AI represent knowledge more accurately using less space",
+          "summary_en": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 65 # Comments: 13"
         },
         {
-          "id": "hn-show-790a8238",
-          "title": "显示 HN: HimitsuShell – 如何隐藏 Kernel 追踪中的 Bash 脚本",
-          "summary": "文章 URL:https://github.com/HimitsuShell/HimitsuShell 评论 URL:https://news.ycombinator.com/item?id=51020577 点数:1#评论:0",
-          "url": "https://github.com/HimitsuShell/HimitsuShell",
-          "source": "Hacker News · Show HN",
+          "id": "hn-ai-0fe8445d",
+          "title": "人工智能在气候上比以前更糟糕",
+          "summary": "文章 URL:https://sk怀疑科学.com/ai-worse- for-climate.html 评论 URL:https://news.ycombinator.com/item?id=51013474 点:234# 评论:158",
+          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+          "source": "Hacker News · AI 50+",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:34+08:00",
-          "title_en": "Show HN: HimitsuShell – How to Hide Bash Scripts from Kernel Tracing",
-          "summary_en": "Article URL: https://github.com/HimitsuShell/HimitsuShell Comments URL: https://news.ycombinator.com/item?id=51020577 Points: 1 # Comments: 0"
+          "fetched_at": "2026-12-23T18:33:50+08:00",
+          "title_en": "AI is worse for the climate than previously known",
+          "summary_en": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 234 # Comments: 158"
         },
         {
-          "id": "hn-show-ee2d6136",
-          "title": "显示HN:我给了Claude代码一个长期记忆和一个下巴",
-          "summary": "文章 URL:https://github.com/brstic/men 评论 URL:https://news.ycombinator.com/item?id=51020529 点:3# 评论:0",
-          "url": "https://github.com/brstic/men",
-          "source": "Hacker News · Show HN",
+          "id": "hn-ai-64aebae4",
+          "title": "我不同意受AI公司的管辖",
+          "summary": "文章 URL:https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ 评论 URL:https://news.ycombinator.com/item?id=51011848 要点:453# 评论:223",
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+          "source": "Hacker News · AI 50+",
           "layer": "community",
           "published": "2026-12-23",
           "tags": [],
-          "fetched_at": "2026-12-23T18:30:34+08:00",
-          "title_en": "Show HN: I gave Claude Code a long-term memory and a jawline",
-          "summary_en": "Article URL: https://github.com/brstic/men Comments URL: https://news.ycombinator.com/item?id=51020529 Points: 3 # Comments: 0"
+          "fetched_at": "2026-12-23T18:33:50+08:00",
+          "title_en": "I do not consent to be governed by AI corporations",
+          "summary_en": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 453 # Comments: 223"
         }
       ],
       "policy": "热点雷达，不直接采信",
@@ -845,7 +845,7 @@
       "layer": "china-tech",
       "published": "2026-12-24",
       "tags": [],
-      "fetched_at": "2026-12-23T18:30:29+08:00",
+      "fetched_at": "2026-12-23T18:33:37+08:00",
       "title_en": "智能体时代企业如何培养“超级员工”？极客时间解码AI人才培养的底层逻辑",
       "summary_en": "点击查看原文>"
     },
@@ -858,7 +858,7 @@
       "layer": "china-tech",
       "published": "2026-12-24",
       "tags": [],
-      "fetched_at": "2026-12-23T18:30:29+08:00",
+      "fetched_at": "2026-12-23T18:33:37+08:00",
       "title_en": "Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？",
       "summary_en": "点击查看原文>"
     },
@@ -871,7 +871,7 @@
       "layer": "china-tech",
       "published": "2026-12-24",
       "tags": [],
-      "fetched_at": "2026-12-23T18:30:29+08:00",
+      "fetched_at": "2026-12-23T18:33:37+08:00",
       "title_en": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
       "summary_en": "点击查看原文>"
     },
@@ -884,7 +884,7 @@
       "layer": "china-tech",
       "published": "2026-12-24",
       "tags": [],
-      "fetched_at": "2026-12-23T18:30:29+08:00",
+      "fetched_at": "2026-12-23T18:33:37+08:00",
       "title_en": "七成新车搭载 L2，辅助驾驶的下一轮技术升级在哪里",
       "summary_en": "点击查看原文>"
     },
@@ -897,7 +897,7 @@
       "layer": "china-tech",
       "published": "2026-12-24",
       "tags": [],
-      "fetched_at": "2026-12-23T18:30:29+08:00",
+      "fetched_at": "2026-12-23T18:33:37+08:00",
       "title_en": "近九成企业已在用 AI，规模化的为什么仍是少数？｜2026 AI 落地复盘",
       "summary_en": "点击查看原文>"
     }
