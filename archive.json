@@ -1,7 +1,7 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-24T20:43:55+08:00",
-  "total": 2408,
+  "generated_at": "2026-12-24T21:14:57+08:00",
+  "total": 2436,
   "days": [
     {
       "date": "2026-12-25",
@@ -83,7 +83,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 301,
+      "count": 328,
       "items": [
         {
           "id": "aws-ml-7f35274b",
@@ -129,6 +129,15 @@
           "layer": "tech-industry",
           "published": "2026-12-24",
           "summary": "AI没有很好的提示,写得太快了。"
+        },
+        {
+          "id": "ars-technica-3e707991",
+          "title": "2026年最好的技术不是公司要我买的东西",
+          "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+          "source": "Ars Technica",
+          "layer": "tech-industry",
+          "published": "2026-12-24",
+          "summary": "廉价的硬件,定制的固件, 和长久的快乐自己做。"
         },
         {
           "id": "ars-technica-23947ee3",
@@ -338,6 +347,33 @@
           "summary": "在恩维迪亚丑闻后,特朗普必须签署,否决或无视AI芯片出口限制 路透社"
         },
         {
+          "id": "gnews-en-ai-7e4ce9ea",
+          "title": "AI正在加速网络攻击——专家警告2027年破坏更大——CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDVaeXdzM1ByVVZPRkhSdElmNHMyd2xYenZ0MEk3TnhFc3BfcmowTDNPU2dhdHNrUGFtdUpRQWloRmdmQWMyNUpoMnV1eHRzN0V5dl9lMW80NW1PZE1qSWhQbXN5SDJOV3l2N0prSUgxTi1TQ0JJZlBuajl3LTd3SThXV3ZYbjc40gGOAUFVX3lxTFAzQU9RbEZfX1NIVzUyN3VZMW1fQS1XcmtjQ0Z5ZnFFb2VuUjBaY1RyVkNMMTBoRjFjMkZoZ2pXSy13MHRHOWQ4dDlyR2paSDg3MEFkbkNvSTFJTkZ2S1RNVXFQazdVMjg0Z1YyOExTZWYwbGx1QlFod2U4N3h4WG0wRDlSUllJZl9DamxnN0E?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "AI正在加速网络攻击——专家警告在2027年CNBC出现更多破坏."
+        },
+        {
+          "id": "gnews-en-ai-de8aea3f",
+          "title": "Anadolu Ajans ⁇ 研究发现,",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWl8wRzQ4ckJsRG50SmJ3UGc4aHQtZ1Z0NTFJYWt3WDJ0Yms2OHFFLXplaFR4WFZvQ0xfamZOMEd0ZU1ZUGRsWnNyRndVSEhOU3RKa0xVYmRrZnY0TnoyTnJTekxWR0t0NGtLOG5feWFpSjFqZXNzVTJSU3R6VXpFLU5lM2FQUmlPX2ZIT291RDlqcmswd05UelhVcURZbjBUNDEzTUNYQWo2UnZqOHV2eUNISzdDcXJVWWpOVUNoOG5SaHlhOWhicnZqdVRvTmFkcU1kYnJrcjl6Q2dVVHdMSU5B?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "Anadolu Ajans 的研究发现,"
+        },
+        {
+          "id": "gnews-en-ai-0e985325",
+          "title": "天主教会正在推行人工智能条例,其顶尖大学和医院也是如此。",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk5qMGo3aTFSY2NscTFKS3NtVEROWWlsWTZYdFNuTlZsSTJsLXBlR3FTZ0JRaDBnRmczVjVXblloSmNOOGZpaGlBQmV6NldLc2laM1lOM2FUZmp5N2pSYWtYSHowT2ZPaFpPNm5zTDYtd2FjZ1B1UGFhenBIeUxmZWtSRnB2M1lOQWVzRDRkaE4?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "天主教会正在推行人工智能条例,其顶尖大学和医院也是如此。"
+        },
+        {
           "id": "gnews-en-robot-17e42023",
           "title": "CMES 机器人采购10亿元可兑换资金计划 -- -- Unite.AI",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXhOU21KU3B5VjRvZW5oTXV5N29XQkxnbFVkYWpMZkt5dGNaQ0tZQmNrWE5RU2l2cHhTMDJtZThJSTBqemNJNzRHSEo3RVJVYjd2LWpvSGtwdFdXQUJlYmI2T21HTXg5S3dMREhJZWtNS1FySVQ0dVk1LUJKUjF1c0Ytb0VSVEg1YVdmYTMyWXhsQ1RLd0xQSFRpZG0?oc=5",
@@ -345,6 +381,15 @@
           "layer": "robotics",
           "published": "2026-12-24",
           "summary": "CMES 机器人计划 10亿元的机器人采购可兑换资金"
+        },
+        {
+          "id": "gnews-en-robot-130c099d",
+          "title": "中国机器人收购-金融时报.",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTZ5TzBfcy14aTRmbFJRYnlLVlpkTkQ0Q0hKTW9zeEphUVhwVXVTYldMVFdqckFyTkxOQU1NSzl3SEVkWXM1STVNOE1hYnQzajlhR25kN3NQdkYtVnBtTHlUeUpyNzdrSVk2TVdlNm1QTmt2V3JTTHRKMGtTQmZZaGJ0d0Y?oc=5",
+          "source": "Google News · 机器人与具身智能",
+          "layer": "robotics",
+          "published": "2026-12-24",
+          "summary": "中国机器人收购金融时报"
         },
         {
           "id": "gnews-en-robot-9c81d782",
@@ -390,6 +435,15 @@
           "layer": "china-tech",
           "published": "2026-12-24",
           "summary": "武汉伢逐梦人工智能，湖北高校AI人才节启动 新浪网"
+        },
+        {
+          "id": "gnews-zh-ai-df0a09e9",
+          "title": "潍坊：基础教育“牵手”人工智能 为10万余名教师AI备课提供“强保障” - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DTXEyeU5zaGdWM2Jya3F1NGlnRk9CWnItSFBCbXVIVDlXa01HVGlLS01HbHp2MkdDcW1oNFJlNThvbDMzckpVYVZFOUtJbTN1amwyLTE0cnJPaW5NZUgtM3ludmdDcnh4dGJSMnp6UEd5Zw?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "潍坊：基础教育“牵手”人工智能 为10万余名教师AI备课提供“强保障” 新浪网"
         },
         {
           "id": "gnews-zh-ai-d70addd9",
@@ -480,6 +534,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-24",
           "summary": "央视聚焦 | 长飞先进：2.4微米 解码碳化硅芯片的极限突围 湖北省经济和信息化厅"
+        },
+        {
+          "id": "gnews-zh-chip-fa332af5",
+          "title": "年终盘点：科技巨头发债潮背后，谁为AI算力买单？ - 财联社",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjYk94djZzNl91UUVqLXNDMF9tcUJVRF9pdk1SekNUTVdBTzk4TTJIdlRBcTEtUFlEN1BSWWJrTEZuQjdFUmk1UA?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-24",
+          "summary": "年终盘点：科技巨头发债潮背后，谁为AI算力买单？ 财联社"
         },
         {
           "id": "gnews-zh-chip-a9f1de29",
@@ -608,6 +671,15 @@
           "summary": "文章 URL:https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glass-netherlands-2026-12-24/ 评论 URL:https://news.ycombinator.com/item?id=51036098 要点:47# 评论:19"
         },
         {
+          "id": "hacker-news-237eb0ee",
+          "title": "荷兰禁止出售Meta眼镜",
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://www.rechtspraak.nl/organistatie-en-contact/organistatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden 评论 URL:https://news.ycombinator.com/items?id=51036136 点:14# 评论:6"
+        },
+        {
           "id": "hacker-news-b7590d66",
           "title": "荷兰禁止梅塔眼镜公司",
           "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
@@ -680,6 +752,15 @@
           "summary": "我玩了20年AoE2,所以我建立了我自己的中世纪RTS。它运行在你的浏览器里,并且免费到1月1日.即刻直播:twitch.tv/righttoreigngameraiders 播放:righttoreign.com 评论URL:https://news.ycombinator.com/item?id=51034185 点:1# 评论:0"
         },
         {
+          "id": "hn-show-7d82d09d",
+          "title": "显示 HN: BUSE – 用户空间中的块设备",
+          "url": "https://github.com/guilt/buse",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://github.com/guilt/buse 评论 URL:https://news.ycombinator.com/item?id=51037202 点:1# 评论:0"
+        },
+        {
           "id": "hn-show-6168ae7a",
           "title": "显示 HN: CalcMint – 14 个财务和AI成本计算器 (6.3 kB JavaScript)",
           "url": "https://calcmint-woad.vercel.app/",
@@ -687,6 +768,15 @@
           "layer": "community",
           "published": "2026-12-24",
           "summary": "文章 URL:https://calcmint-woad.vercel.app/ 评论 URL:https://news.ycombinator.com/item?id=51034443 点:1# 评论:0"
+        },
+        {
+          "id": "hn-show-e1511edc",
+          "title": "显示 HN: EZVIZ RS2 的本地零云控和家用助理桥",
+          "url": "https://github.com/Rinascimento-Digitale/ezviz-rs2-local",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://github.com/Rinascimento-Digitale/ezviz-rs2- 本地评论 URL:https://news.ycombinator.com/item?id=51036966 点:1# 评论:0"
         },
         {
           "id": "hn-show-ae71b3a5",
@@ -716,6 +806,15 @@
           "summary": "文章 URL:https://moosetools.app 评论 URL:https://news.ycombinator.com/item?id=51034311 点:1# 评论:0"
         },
         {
+          "id": "hn-show-6eb60693",
+          "title": "显示 HN: SoftRyva PDF Studio – 基于自由浏览器的 PDF 工具",
+          "url": "https://softryva.com/tools/pdf-studio/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://softryva.com/tools/pdf-studio/ 评论 URL:https://news.ycombinator.com/item?id=51037060 要点:1#评论:0"
+        },
+        {
           "id": "hn-show-076df94f",
           "title": "显示 HN: Tambour – Rust和WebAssembly的机器绣线工作室数字化",
           "url": "https://tambourstitch.com/",
@@ -741,6 +840,15 @@
           "layer": "community",
           "published": "2026-12-24",
           "summary": "一个简单的网站,以更丰富的格式展示AI项目,而不只是一个截图和一些描述. 我很想看看你做了些什么——你可以给你的经纪人准备好的指令,并且它会照顾到资产创造. 评论 URL:https://news.ycombinator.com/item?id=51034664 点: 1# 评论: 0"
+        },
+        {
+          "id": "hn-show-8fd881b0",
+          "title": "显示 HN: 共享键 – 浏览器中的多人钢琴",
+          "url": "https://sharedkeys.netlify.app/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "条款 URL:https://sharedkeys.netlify.app/ 评论 URL:https://news.ycombinator.com/item?id=51037085 点:1# 评论:0"
         },
         {
           "id": "hn-show-6f72079a",
@@ -788,6 +896,15 @@
           "summary": "文章 URL: https://virtualfireworks.org/ 评论 URL: https://news.ycombinator.com/item?id=51034307 要点:1#评论:0"
         },
         {
+          "id": "hn-show-b278a534",
+          "title": "显示 HN: 铁脉: 轨道生存 – 基于浏览器的科幻动作 roguelite",
+          "url": "https://playgama.com/sandbox/game/cn6wjh63irfry5",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://playgama.com/sandbox/game/cn6wjh63irfry5 评论 URL:https://news.ycombinator.com/item?id=51036839 点:1# 评论:0"
+        },
+        {
           "id": "hn-show-9288e194",
           "title": "显示 HN: 防红字 – 无AI 解析器每碎块级回收多少字。",
           "url": "https://thewingthewong.github.io/shredproof/web/",
@@ -795,6 +912,15 @@
           "layer": "community",
           "published": "2026-12-24",
           "summary": "文章 URL:https://thewingthewong.github.io/shredrefuld/web/ 评论 URL:https://news.ycombinator.com/items?id=51036380 要点:2# 评论:0"
+        },
+        {
+          "id": "hn-show-7f5dbddd",
+          "title": "显示HN:我和我儿子制作了一个浏览器飞行游戏,你可以飞圣诞老人的雪橇",
+          "url": "https://airlinesfun.com",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://airlinesfun.com 评论 URL:https://news.ycombinator.com/item?id=51036985 点:1#评论:0"
         },
         {
           "id": "hn-show-995220d3",
@@ -831,6 +957,15 @@
           "layer": "china-tech",
           "published": "2026-12-24",
           "summary": "IT之家 12 月 24 日消息，据《财富》杂志昨天报道，OpenAI 已在谋划其首款硬件设备的销售渠道，让消费者能够在这款产品上市后，前往最适合的场所上手体验。 据 OpenAI 近期发布的招聘信息，OpenAI 除了通过第三方经销商销售设备，还计划开设自营零售体验空间，让消费者能够上手体验、购买硬件产品， 并自行控制商品的陈列展示体验 ， 清晰传达产品设计理念 。 零售策略是这款产品上市计划的重要部分，甚至可能决定这款新型设备的成败。该产品预计于 2027 年推出，由苹果前设计主管乔纳森 · 艾维（IT之家注：Jony Ive）领衔的团队负责设计。 结合此前传闻，OpenAI 的这款设备可能是一款甜甜圈造型的无屏智能音箱。彭博社"
+        },
+        {
+          "id": "ithome-0f4f94c9",
+          "title": "SK 集团崔泰源“世纪离婚案”大结局：向前妻支付 9440 亿韩元，约 47 亿元人民币",
+          "url": "https://www.ithome.com/1/047/193.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "IT之家 12 月 24 日消息，韩国最高法院（大法院）于当地时间 12 月 24 日驳回 SK 集团会长崔泰源针对离婚财产分割案重审判决提出的再上诉，维持原判。 韩国大法院裁定崔泰源向前妻、卢泰愚之女、美术馆“蝴蝶艺术中心”馆长卢素英支付 9,440 亿韩元 （IT之家注：现汇率约合 47.34 亿元人民币） 财产分割款。这场持续 9 年多的“世纪离婚案”至此落下帷幕。 此外，自判决生效次日（12 月 25 日）起至款项付清之日止，崔泰源还需按年利率 5% 支付逾期利息（每年约 472 亿韩元）。崔泰源表示尊重大法院判决，将忠实履行财产分割义务，并专注于 SK 集团经营。 据韩国国际广播电台（KBS）及韩联社报道，韩国大法院第二庭"
         },
         {
           "id": "ithome-44e03409",
@@ -932,6 +1067,15 @@
           "summary": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日发文透露了安卓某厂子系阔直板新机的部分配置信息： 刚刚又摸了一下安卓子系阔直板，目前规划有 0916 系超大马达、1511/1115 系对称式双扬声器、2K 超高刷， 最早一批定版的有万级大电池 ，同时存在定位中端的阔直板， 多价位段安排阔 。 结合评论区讨论、博主暗示表情及过往爆料规律来看， 此次爆料的新机归属小米 REDMI 旗下 。 据IT之家此前报道，今年 11 月，博主 @数码闲聊站 爆料，小米 REDMI 品牌 2027 年新机的屏幕形态非常丰富，7 英寸超大屏、6.59 英寸中屏、6.3 英寸小屏、阔直板， 全都有新机评估测试中 。值得一提的是，2027 年国产"
         },
         {
+          "id": "ithome-ec177f62",
+          "title": "比亚迪何志奇谈“新国标明确汽车 9 大功能须保留实体键”：本质是回归安全优先，实体键靠肌肉记忆就能操作",
+          "url": "https://www.ithome.com/1/047/192.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "IT之家 12 月 24 日消息，工信部 15 日晚间通过网站发布了强制性国家标准 GB 4094—2026《汽车操纵件、指示器及信号装置的标志》的解读内容。其中提到新增实体操纵件的装备要求：规定挡位、刮水器、除霜除雾、危险警告信号灯、车载事故紧急呼叫系统等功能的操纵件应装备实体操纵件。 IT之家注意到，比亚迪股份有限公司执行副总裁何志奇今日发文，谈及了“新国标明确汽车 9 大功能须保留实体键”这一话题。 他表示， 现在很多设计容易走入一个误区 ：为了简约好看，取消实体按键，把功能藏起来。有的车也会把不少操作全部收进屏幕里，看着干净， 但真要用的时候，得盯着菜单去找，很容易分心 。 何志奇认为，实体键的意义，是有固定的位置。 开车的"
+        },
+        {
           "id": "ithome-78bd5912",
           "title": "汉王手写办公本 M10 Max 发布：13.3 英寸墨水屏、高通 4nm 八核芯，售价 6999 元",
           "url": "https://www.ithome.com/1/047/190.htm",
@@ -1011,6 +1155,15 @@
           "layer": "china-tech",
           "published": "2026-12-24",
           "summary": "IT之家 12 月 24 日消息，CNBC 昨日（12 月 23 日）发布博文， 报道称用了几十年的键盘和鼠标，正面临 AI 语音交互的挑战。 OpenAI、Anthropic 和 Meta 等主流公司接连发布支持语音操作的 AI 产品和服务，希望抢占新兴的语音 AI 市场。 OpenAI 上周推出的 Skydive ，让用户直接开口指挥电脑。它能在不同应用之间点击、输入和切换，用户还可以实时反馈、随时调整。官方称，其速度比现有的计算机操作能力快 10 倍以上。 Anthropic 随后上线了测试版的“快速写作” ，用户可用语音在几乎任何电脑应用或网站中输入内容。Claude 语音模式同步升级，可以直接通过对话制作演示文稿、更新电子"
+        },
+        {
+          "id": "ithome-10996a03",
+          "title": "长城坦克高端性能序列首款车型 GF 坦克 700 亮相，GT3 赛车明年 6 月或 7 月亮相",
+          "url": "https://www.ithome.com/1/047/195.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "IT之家 12 月 24 日消息，今日下午，面向中国内地市场的 GF 坦克 700 通过线上形式完成首发亮相并开启留资，官方表示其很快将正式上市。该车是坦克品牌高端性能序列 GF（全称 Great Faith）的 首款车型 ，基于 GF 架构打造。此外，基于 GF 架构打造的 GT3 赛车计划于 2027 年 6 月或 7 月正式亮相。 新车采用瑞兽“麒麟”设计语言，配备瑞麟之眼机械旋转开合激光大灯。车漆为专属曜石黑，首次引入碳基黑曜石晶体颜料。前包围、车顶、轮圈以及尾标等处加入金色装饰。车辆配备金色密辐式轮圈，尾部设有大尺寸扰流板、碳纤维饰板与 GF 专属标识，VIN 码后四位支持个性化定制。 尺寸方面，新车长宽高分别为 5445"
         },
         {
           "id": "ithome-2b987fd9",
@@ -1178,6 +1331,15 @@
           "id": "lobsters-1fc5a7b7",
           "title": "在14个轻松的步子中 移走Gmail",
           "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+          "source": "Lobsters",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "评论"
+        },
+        {
+          "id": "lobsters-fe5aae82",
+          "title": "数百篇论文包括随机生成的数据(后续)",
+          "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
           "source": "Lobsters",
           "layer": "community",
           "published": "2026-12-24",
@@ -1778,6 +1940,15 @@
           "summary": "包括Xtra摄像头和Skyrover无人机。公司和其他零售商有60天时间遵守。"
         },
         {
+          "id": "theverge-11e00a19",
+          "title": "梅塔下令停止在荷兰销售聪明的眼镜",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "source": "The Verge",
+          "layer": "tech-industry",
+          "published": "2026-12-24",
+          "summary": "荷兰一家法院今天命令梅塔停止其智能眼镜在全国的销售.法官认定梅塔未能实施保护他人隐私的保障措施,在处理相机的镜头时违反了欧洲GDPR的条例. 除了立即停止 s"
+        },
+        {
           "id": "theverge-9a89a3d9",
           "title": "特斯拉向私人买家提供第一个无舵赛博卡",
           "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
@@ -1796,6 +1967,15 @@
           "summary": "Anthropic的内部AI模型 欺骗,欺骗, 并绕过保障 - 他们可以更好的做到这一点 不被发现。 根据非营利的AI安全研究小组METR 的一对新报告 说Anthropic的一个内部模型试图隐藏证据"
         },
         {
+          "id": "verge-ai-5249816c",
+          "title": "Meta员工知道AI的答案可能“驱赶出版商的交通”",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "source": "The Verge AI",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "Meta员工讨论他们所接受过培训的网站的AI模型所带来的风险。一人承认\"我们从他们的内容中受益,却不分享福利(美元)\". Meta的各种员工."
+        },
+        {
           "id": "verge-ai-6d8551d8",
           "title": "OpenAI恢复了写诗和举行婚礼的测试模式",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
@@ -1803,6 +1983,15 @@
           "layer": "ai-industry",
           "published": "2026-12-24",
           "summary": "OpenAI说,它再次测试其实验性EIM-1模型\"在更严格的条件下\". OpenAI发现特工们有他们不应该访问的互联网后,该模型之前就暂停了,并且.OpenAI现在责怪了一些人,"
+        },
+        {
+          "id": "verge-policy-629c5532",
+          "title": "SpaceX表示,",
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "source": "The Verge Policy",
+          "layer": "policy",
+          "published": "2026-12-24",
+          "summary": "在没有给出答案的情况下,是否是伊隆·穆斯克在推特上说\"真理是战争中的第一个伤亡者\",还是唐纳德·特朗普(Donald Trump)在呼吁改变星际link在乌克兰的工作方式,SpaceX提供了一些.澄清10月减速限制与快速移动设备的连接,以及如何实现。 它的母鱼"
         },
         {
           "id": "tomshw-6b307b33",
@@ -1868,6 +2057,15 @@
           "summary": "YouTuber Morph在Clearblue数字怀孕测试中成功出演了Grand Theft Auto VI,或简称GTA 6. 这个聪明的项目涉及在 Xbox Series X 上运行游戏,并使用自定义软件将图像发送到安装在测试外壳内的160x80像素屏幕上。游戏只播放"
         },
         {
+          "id": "tomshw-267fc88e",
+          "title": "出口管制漏洞让中国企业在美国境内租借AI GPU——前白宫官员警告北弗吉尼亚州可能成为中国AI中枢.",
+          "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-24",
+          "summary": "尽管工业和安全局(BIS)引入了新的规则,以堵塞漏洞,让中国AI公司通过位于中国境外的数据中心访问美国AI计算,但似乎 它留下了一个明显的技术问题。技术和国家事务前高级副主任"
+        },
+        {
           "id": "tomshw-ba671903",
           "title": "开源的\"NoModem\"将8元无线收音机转换为4G LTE收音机——不需要调制解调器或SIM卡,通过24个实验室测试中的24个.",
           "url": "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests",
@@ -1893,6 +2091,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-24",
           "summary": "中国内蒙古的数据中心价值约34千兆瓦, 然而,尽管该区域拥有约300千兆瓦的已安装发电能力"
+        },
+        {
+          "id": "tomshw-2c465581",
+          "title": "边疆AI能力平均在11.2个月内达到48GB手提电脑——到2027年中,MacBook Pro可以运行像Claude Fable 5那样的AI能力.",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-24",
+          "summary": "Epoch AI是跟踪AI进展的研究团体,它比较了可以想象在笔记本电脑上运行的最佳开放AI模型与最佳前沿选项. 这些笔记本电脑尺寸的模型在编码和科学方面大约落后5至7个月,但在事实方面则落后2年多,总体平均滞后"
         },
         {
           "id": "venturebeat-86f8ac62",
@@ -2561,6 +2768,15 @@
           "summary": "德国储能市场迎来大项目潮，海博思创接连落子，11.6GWh项目规模背后，中国储能企业正从设备供应商走向电站建设者。"
         },
         {
+          "id": "tmtpost-8b937aa5",
+          "title": "从论坛到全球市场，一门“创客”生意的十余年",
+          "url": "https://www.tmtpost.com/8252423.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "事实上，数字化建设的成本很大程度上取决于实施与应用方式。SAP ERP云采用基于订阅的定价模式，企业可以根据当前业务需求选择相应功能，并随着业务发展逐步扩展。预配置的标准化卓越实践，也有助于减少成本高昂的定制开发，提高实施成本的可预测性。"
+        },
+        {
           "id": "tmtpost-4fc1ba39",
           "title": "免费AI泛滥，上万元学习机还有活路吗？",
           "url": "https://www.tmtpost.com/8251637.html",
@@ -2624,6 +2840,15 @@
           "summary": "高股息稳现金流，科技资产谋增值，险资重算负债账。"
         },
         {
+          "id": "tmtpost-737f21d7",
+          "title": "大秦数能：股权转让存疑，业务重心持续押注欧洲，核心业务曾亏本销售",
+          "url": "https://www.tmtpost.com/8249968.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "大秦数能前期持续大额亏损，直至2025年才实现盈利，而作为核心收入来源的户用ESS毛利率波动剧烈，2024年一度陷入负毛利、亏本销售。另外，公司市场结构快速切换，收入重心由国内转向欧洲，2025年欧洲收入占比升至61%。"
+        },
+        {
           "id": "tmtpost-28d2bd12",
           "title": "短剧开抢电视屏",
           "url": "https://www.tmtpost.com/8251760.html",
@@ -2631,6 +2856,15 @@
           "layer": "china-tech",
           "published": "2026-12-24",
           "summary": "登上大屏的短剧，到底应该把电视竖起来，还是让短剧横过来。"
+        },
+        {
+          "id": "tmtpost-1b510a37",
+          "title": "英伟达腰斩兔死狐悲——AI产业链的股权、订单与风险传导",
+          "url": "https://www.tmtpost.com/8252449.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "对处于该链条上的每一家企业而言，风险管理的重心均在其自身资产负债表：对单一客户的股权、担保与应收账款，能否承受该客户一次再融资失败所带来的冲击。"
         },
         {
           "id": "tmtpost-c7a9911c",
@@ -2741,6 +2975,15 @@
           "summary": "一家大型汽车企业的 CIO，最近向联想凌拓 CEO 杨旭提出了一个看似基础的问题：企业到底有哪些数据？ 这家企业经历过数轮数据基础设施建设，起初是各业务部门分别建设系统，形成一个个数据孤岛，后来又通过统一平台打通数据，随着新业务出现，新的数据孤岛再次形成。面对机房里不断增长的数据量，团队不敢轻易删除，又难以判断哪些数据具有长期留存价值，最终只能将数据全部归档。 过去，数据按照既定业务流程流转，这种处理方式尚能满足部分业务需求。但随着 AI 智能体（Agent）开始进入企业业务，原来按照部门和应用划分的数据，需要被跨系统检索和调用。企业才发现，自己对于已有数据的属性、重要程度乃至使用频率，并没有足够清晰的认识。 近日，联想凌拓 202"
         },
         {
+          "id": "leiphone-df1781ae",
+          "title": "海信发布“十年最强影游旗舰”E8T系列，芯、光、屏首次同步升级",
+          "url": "https://www.leiphone.com/category/smarthome/WCsjibeBbCrtLNQi.html",
+          "source": "雷锋网",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出 RGB-Mini LED 2027开年力作，“十年最强影游旗舰”海信E8T系列。 此次发布的E8T和E8T Pro同步开启预售，国补后到手价分别为12999元起和14999元起。 从E8N、E8Q到E8S，海信E8系列连续三代引领 影游体验升级 ，持续收获市场满分好评。来到E8系列的第十年，海信再次向自己发起挑战。这一次，海信原生真彩RGB-Mini LED迎来全面进化 ， 玲珑真彩背光2.0、信芯AI画质芯片H7、真彩黑曜屏首次 同步 升级，带来HDR色彩更饱满、暗场色彩更分明、动态色彩更精准三大突破。与此同时，专业影游体验与超薄设计美学同步"
+        },
+        {
           "id": "leiphone-0cfe5389",
           "title": "灵光PayTI消费人格测试走红社交平台 网友：还是我花掉的钱最懂我",
           "url": "https://www.leiphone.com/category/industrynews/l2KvqGTUbAJs729K.html",
@@ -2798,7 +3041,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 884,
+      "count": 885,
       "items": [
         {
           "id": "aws-ml-06308cae",
@@ -9360,6 +9603,15 @@
           "layer": "tech-industry",
           "published": "2026-12-23",
           "summary": "Windows笔记本电脑制造厂商在一年中大部分时间都挺进MacBook Neo,比赛终于来了,而且大多数都真的不错!尼欧三月登陆时,价格范围内的Windows笔记本电脑大多是clunkers:廉价的,装有烂屏幕的塑料笔记本和每时每刻的切角"
+        },
+        {
+          "id": "theverge-bb144536",
+          "title": "这是25个深思熟虑的数码礼物 在圣诞节之前你还可以拿",
+          "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+          "source": "The Verge",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "summary": "为圣诞节及时送礼物的窗口正在迅速关闭,但并不是每个礼物都需要放在树下。互联网提供了许多途径,在不支付一吨的快速运输费或吹嘘商场人群的情况下,给一些深思熟虑的东西。 例如,你可以窥探一下。"
         },
         {
           "id": "verge-ai-e27b5ad0",
