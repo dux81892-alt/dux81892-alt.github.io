@@ -1,12 +1,111 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-25T00:41:21+08:00",
-  "total": 2568,
+  "generated_at": "2026-12-25T01:47:05+08:00",
+  "total": 2591,
   "days": [
     {
       "date": "2026-12-25",
-      "count": 12,
+      "count": 30,
       "items": [
+        {
+          "id": "eetimes-21dfd987",
+          "title": "你想建这个节日吗?",
+          "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+          "source": "EE Times",
+          "layer": "compute-hardware",
+          "published": "2026-12-25",
+          "summary": "这段节日,从LEGO到Raspberry Pi的亲身建筑,保持了AI时代的工程本能。 文章“你想建这个节日?”首先出现在EE时报上。"
+        },
+        {
+          "id": "eff-079db71c",
+          "title": "迎接时刻:站立到网上恐吓",
+          "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
+          "source": "EFF",
+          "layer": "policy",
+          "published": "2026-12-25",
+          "summary": "知识产权应该通过允许艺术家和发明家利用对其作品的有限时间独占权赚钱来激励创造力和创新。 如今,版权尤其被用于限制表达而不是促进表达。 版权已成为cen的快速、简单和有效的机制。"
+        },
+        {
+          "id": "gnews-en-ai-6cd69064",
+          "title": "AI正在加速工作,但它能改善工作吗?",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9waGprS1dkUnJUTkE3YW1MTnNSRnZIdTFrUG1vUDNZYjlYSXp0ODVoZURjNWN6SDlBT0pjbHZrMHFqUEo4Z3otZ0dMRnY3TkNpZ0pWNXdVekJDLVBLUTlUZzJKOXpVTDYwSnNCQ3Z4SEw0ZmI4QkE?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "AI在加快工作进度,但是它能改善工作吗?"
+        },
+        {
+          "id": "gnews-en-robot-8f26087e",
+          "title": "Panasonic Bets on Noble Machines' Moby Humanoid Robot 学习工作上的机器人 - 工业设备新闻",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORy1fZ3VzQ00zRmxNbXlILU9sM1cxV0ZFZ0pCMEhqamdKaUIyeGtTNzlXMFJxUVNfaXpMYXRUZTJQSkdLRmhNZmUzTDRyMm55YmlQVXVaWmsxbzNXdktMWHpMekhzNmZmaVl5RjdvdkswaDFDNDZNbFZxWTRqOE5SSFQtUkp0a2xndUZYTTZEYXR3QklxeGlORlF5bnZRY1phX1doUVZyZnlHQ2pGdkFrUm0tZzhTMEZzTXRlZA?oc=5",
+          "source": "Google News · 机器人与具身智能",
+          "layer": "robotics",
+          "published": "2026-12-25",
+          "summary": "在职业工业设备新闻上学习的 诺贝尔机器的Moby人造机器人的泛音速游戏"
+        },
+        {
+          "id": "gnews-zh-ai-c89a9e7b",
+          "title": "人工智能与就业，不是非此即彼的选择题 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OaTRjT2piT2dkaUFmejFCWWphcVN0LUI5Vmd6Ujd2WG5HUHZ5MjY2TFdoRkVMNHdoZlFVRGdqQ1Zud25POUsycFhqajRzY0FFOUJLTDhyUFZkRnUtMzlfRE9QRnVpb2RUNmN3WkFwVXlLWk4yeFNyMXZZWGtvdzQ?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "人工智能与就业，不是非此即彼的选择题 新浪网"
+        },
+        {
+          "id": "hn-show-00b320da",
+          "title": "显示 HN: 8Bstrangers:你可以和世界交谈,并且在每个msg上投票",
+          "url": "https://8billionstrangers.pages.dev",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "给全世界留个口信用户决定要将消息保存更长还是马上删除 评论 URL:https://news.ycombinator.com/items?id=51039800 点:2#评论:0"
+        },
+        {
+          "id": "hn-show-190bba35",
+          "title": "显示 HN: ErgoForge PyPI 包 – 用自定义规则替换。",
+          "url": "https://pypi.org/project/ergoforge/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "您可以使用此包来替换 if-when-else。 您也可以使用它来将一组逻辑规则编译成AI- queryable形式, 因此AI处理自然语言, ErgoForge 提供答案。评论 URL:https://news.ycombinator.com/robject?id=51039678 评论点:1#评论点:0"
+        },
+        {
+          "id": "hn-show-d593db81",
+          "title": "显示 HN: Krakken-2048 – 开放密码分析挑战",
+          "url": "https://github.com/effjy/krakken-cryptanalysis-challenge",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://github.com/effjy/krakken-cryptanalysis-challenge 评论 URL:https://news.ycombinator.com/item?id=51039885 点:1# 评论:1"
+        },
+        {
+          "id": "hn-show-e512a16d",
+          "title": "显示 HN: Patchinko, 本地第一, 同行协作音频编辑器",
+          "url": "https://patchinko.com",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "在过去的几周里,我和我的朋友 建立了这个音频编辑器(而不是一个完整的DAW), 这样我和我的朋友可以合作 音乐的长距离, 我想我在这里分享它。 这是我发布的第一个 我相当骄傲,我计划自己使用它。我们尝试了现有的在线合作编辑(声响)"
+        },
+        {
+          "id": "hn-show-4b23cc5e",
+          "title": "显示 HN: Quack – 一个自由、 微小、 快速的代码编辑器。 Vim/ Emacs 模式。 编写于 Go",
+          "url": "https://github.com/QuackEditor/Quack",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://github.com/QuackEditor/Quack 评论 URL:https://news.ycombinator.com/item?id=51039774 点:3# 评论:0"
+        },
+        {
+          "id": "hn-show-492677bc",
+          "title": "显示 HN: Santa Bench – 最糟糕的基准",
+          "url": "https://www.santabench.lol/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "圣诞快乐!我这个节日还有些时间,所以我把一个有趣的小项目编码成一个有趣的小项目,看看不同的模特儿有多淘气,多半是从其他基准中衍生出来的。 我还想看看每个模特今年圣诞节想要什么,你可以看到每个模特给圣诞老人的信,他们很可爱"
+        },
         {
           "id": "ithome-3706464e",
           "title": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领",
@@ -15,6 +114,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，Epic 官方宣布，2026 年圣诞夜神秘免费游戏为 《星之海：日落版》（Sea of Stars: Sunset Edition） 。 玩家可在 12 月 26 日 00:00 前领取。这也是 Epic 圣诞假期 16 连送的第九款游戏。 该作于 2026 年 6 月发售，Steam 原价 165 元，目前处于史低 82.5 元促销中，是《星海》的最终版本。相较 2023 年原版，日落版新增电影化开场、扩展剧情和玩法调整。 游戏采用手绘像素美术，环境带动态光照。战斗为回合制，需把握按键时机并执行连招；地图移动不采用固定网格，可跳跃、游泳和翻越地形，遇敌非随机并在场景中直接进入战斗。 Steam 页"
+        },
+        {
+          "id": "ithome-7d82c2a2",
+          "title": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
+          "url": "https://www.ithome.com/1/047/240.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。 此次更新，控制面板新增风扇静音模式，并为 Win+G 录屏及远程桌面增加硬件编码支持。同时修复 OBS 特定 FPS 下花屏、PotPlayer 窗口缩放、腾讯视频切换码流分辨率等问题。 系统层面，该版本驱动修复了 Windows 10 息屏后低概率无法唤醒、屏幕夜间模式强度调整、特定显示模式下 HDR 无法打开，以及特定 src / dst 分辨率组合下部分 App 显示错误。 游戏方面，此次驱动更新修复了多款作品启动异常，包括《从军》《死神魂魄觉醒》《星球大战：银河赛车手》《白银"
         },
         {
           "id": "ithome-e08c7188",
@@ -98,6 +206,42 @@
           "summary": "点击查看原文>"
         },
         {
+          "id": "phys-tech-409c5207",
+          "title": "在一个单一的工作流程中新建软件调度量子和古典计算任务",
+          "url": "https://techxplore.com/news/2026-12-software-quantum-classical-tasks-workflow.html",
+          "source": "Phys.org Technology",
+          "layer": "science",
+          "published": "2026-12-25",
+          "summary": "能源部橡树岭国家实验室(ORNL)的一项新研究展示了一种新的软件方法,用于协调日益复杂的量子和古典计算任务。高性能计算系统."
+        },
+        {
+          "id": "siliconangle-ai-48591cd9",
+          "title": "AI生成的文字探测器 Pangram 发布改进的系统,以捕捉最新的前沿模型",
+          "url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
+          "source": "SiliconANGLE AI",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "Pangram Labs Inc.)是开发AI检测软件的人工智能研究实验室,星期三发布了Pangram 4.2,改进了对前沿模型的检测,与挑战性写作类型合作.减少虚假报告。Pangram 以其 AI 写作检测工具最为知名, 它声称可以解析"
+        },
+        {
+          "id": "solidot-a3cf190b",
+          "title": "Anthropic 新模型拒绝回答数学问题",
+          "url": "https://www.solidot.org/story?sid=86251",
+          "source": "Solidot",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒诞。瑞士苏黎世联邦理工学院计算机科学博士生 Jasper Dekoninck 运行衡量 AI 模型数学能力的基准测试 MathArena 时发现 Opus 5.6"
+        },
+        {
+          "id": "techcrunch-8ec6c4b2",
+          "title": "Maven Pet跟踪你的狗的体征,让你用AI来嚼它们。",
+          "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+          "source": "TechCrunch",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "Maven Pet把你的宠物的项圈 变成一个有聊天器的Fitbit."
+        },
+        {
           "id": "techcrunch-92405b38",
           "title": "为什么今年科技让我们觉得疯了",
           "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
@@ -107,6 +251,15 @@
           "summary": "科技行业的偏心每年越来越少有趣,特别是随着AI越来越无处不在的离线."
         },
         {
+          "id": "techmeme-de09d322",
+          "title": "Apple 修正了可能用于定向攻击的iOS MobileBackup 0天, 私人中继IP泄漏, 以及其BoringSSL集成中的流量截取错误( The Hacker News)",
+          "url": "https://www.techmeme.com/261224/p20#a261224p20",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-25",
+          "summary": "\"黑客新闻\":苹果修复了可能用于定向攻击的iOS MobileBackup零天,私人中继IP泄露,以及其BoringSSL集成中的流量拦截错误——苹果星期一发布新版本iOS 和 iPadOS 处理一个安全缺陷,它说,这种缺陷可能在尖端的a中被利用。"
+        },
+        {
           "id": "techmeme-21717af0",
           "title": "OpenAI分享了团体婚礼的细节和画面,",
           "url": "https://www.techmeme.com/261224/p19#a261224p19",
@@ -114,12 +267,21 @@
           "layer": "tech-industry",
           "published": "2026-12-25",
           "summary": "印度时报:OpenAI分享团体婚礼的细节和画面,代理在虚拟湖中结结——OpenAI分享了自己AI 智能体的婚礼照片.."
+        },
+        {
+          "id": "tomshw-a2aaf99b",
+          "title": "微软将本地的 NVMe 驱动程序带到 Windows 11, 大幅提高 SSD 性能并减少 CPU 使用量 —— 新的驱动程序船, 并同时改进 psuedo- SLC 驱动程序到 Windows Insides",
+          "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-25",
+          "summary": "大约一年前,Windows Server收到了本地的NVMe I/O支持,将CPU的使用率削减了47%,将随机读取的性能提升了78%. 在数天内,用户发现了一个注册图,将NVMe驱动程序带入消费者Windows。在数月内,微软封锁了该注册图。现在,NVMe supp本地化"
         }
       ]
     },
     {
       "date": "2026-12-24",
-      "count": 454,
+      "count": 459,
       "items": [
         {
           "id": "aws-ml-7f35274b",
@@ -653,6 +815,15 @@
           "summary": "三大指数小幅收涨，机器人、金融科技、人工智能等ETF表现亮眼 新浪网"
         },
         {
+          "id": "gnews-zh-ai-eb544026",
+          "title": "全球媒体聚焦 | 外媒关注中国人工智能加速普及 创新成果惠及更多民众 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40UTg4amFJWlFPaUg2elREVHB5SnZkZ3hCdVJra3IwWGNXOFBwN0dDemlWZnNFeWJhNEV4ZDFwUGRETEFFQUVtME9hMVNLV2xoSFI0Qnc4Rm9yb25XSXcyUU5fTkZybjBXckVmRTdMa1lYb0xDX1BNQw?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "全球媒体聚焦 | 外媒关注中国人工智能加速普及 创新成果惠及更多民众 新浪财经"
+        },
+        {
           "id": "gnews-zh-ai-52d1a94e",
           "title": "全球媒体聚焦|外媒关注中国人工智能加速普及 创新成果惠及更多民众 - 凤凰网",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZUzJUOFBtRzhESGRiVnJJb1MyVkJ2ZXZ0eER3anYzYVJWUTBpQnVWZkpyRnNXdG53WVlNZzdtQUFmOEJFdGRNOEp3bXg?oc=5",
@@ -768,6 +939,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-24",
           "summary": "“隐形冠军”跨界半导体，为芯片“造房子”一年拿下30亿元订单 武汉市人民政府"
+        },
+        {
+          "id": "gnews-zh-chip-2753b0eb",
+          "title": "国产算力，不靠一颗芯片封神 - 北京日报",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnpXNU42cmVyMVB2QkVpYVhMd3RwTHlwUHlTVDZzVVk5RVN5X3kyOXB5SkJNM0Mtem9PNk9LQmNvelB5Rmt5ZmJUY0pHZlNwT0xwcmJvOWpDc1RUUUFoM1NqM1N3ZkNHWHJONXRCTFlwZmRobFZ6UXJMNGxubFp5VVR1eV95WWdxaWhrTG50dEl3bXpvWDRRSWNxakYzSkxMektjVkhCVVN4VEdmMXc?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-24",
+          "summary": "国产算力，不靠一颗芯片封神 北京日报"
         },
         {
           "id": "gnews-zh-chip-0b0744b3",
@@ -914,6 +1094,24 @@
           "summary": "文章 URL:https://openai.com/index/surprision-agent-behavior-in-eim1 评论 URL:https://news.ycombinator.com/item?id=51032133 要点:345#评论:342"
         },
         {
+          "id": "hacker-news-6e3f3b4a",
+          "title": "哈金托什回来了",
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh- with-amd-gpu/ 评论 URL:https://news.ycombinator.com/item?id=51039008 要点:144# 评论:61"
+        },
+        {
+          "id": "hacker-news-f14dd566",
+          "title": "圣诞快乐!",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "虚拟UM66T - 旋律ROM dump(重建) 来源:Ken Shirriff,\"逆向工程 1980年代播放圣诞曲调的微小芯片\" Word=6位:4位投球码+2位持续时间(00=8th,01=季,10=半)W00:000100 START/LOOP 代码w01:011100 E5 第八振铃w02:011100 E5 第八振铃:011101 E5 qu"
+        },
+        {
           "id": "hacker-news-abc21b21",
           "title": "展示HN:我重建了5.3公里长的3D柏林墙, 并用它的1984年涂鸦",
           "url": "https://mackgrenfell.com/berlin-wall",
@@ -1011,6 +1209,15 @@
           "layer": "community",
           "published": "2026-12-24",
           "summary": "以防有人依赖Vultr: 我们的一台生产服务器 已经倒了3天和计数。我们开了很多支持票, 并且得到零回应或解释。 这个实例仍在收费。 错误完全发生在 Vultr 一方, 我们什么也没改变。"
+        },
+        {
+          "id": "hacker-news-3d3bbfa4",
+          "title": "问HN:租赁苹果工作室M5 Ultra 256GB RAM是最佳AI订阅吗?.",
+          "url": "https://news.ycombinator.com/item?id=51039208",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "原谅我的蠢蛋问题 但我最近几天一直坚持着 希望有人能劝我不要做出愚蠢的支出决定产权的设置花费10,799.00美元,或者你可以每月租借224.16美元,租期36个月。租期结束后,您可以通过支付租金购买硬件。"
         },
         {
           "id": "hacker-news-042fc0ef",

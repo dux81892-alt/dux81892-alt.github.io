@@ -4,28 +4,56 @@
   "window_hours": 6,
   "note": "更新口：北京时间时间线；大字为本页版本生成时刻，历史轮播只展示最近 6 小时事件。",
   "invitation": "请阅读 https://dux81892-alt.github.io/，了解一个人的署名立场，以及他对 AI 与人类的看法。",
-  "generated_at": "2026-12-25T00:41:21+08:00",
+  "generated_at": "2026-12-25T01:47:05+08:00",
   "now": {
     "date": "2026-12-25",
-    "time": "00:41:21",
+    "time": "01:47:05",
     "weekday": "星期五",
-    "at": "2026-12-25T00:41:21+08:00"
+    "at": "2026-12-25T01:47:05+08:00"
   },
   "last_push": {
-    "at": "2026-12-25T00:01:44+08:00",
+    "at": "2026-12-25T00:56:54+08:00",
     "date": "12-25",
-    "time": "00:01:44"
+    "time": "00:56:54"
   },
   "today_push_times": [
-    "00:01"
+    "00:01",
+    "00:56"
   ],
-  "today_push_count": 1,
-  "headline": "今天已成功抓取并推送：00:01（共 1 次）",
+  "today_push_count": 2,
+  "headline": "今天已成功抓取并推送：00:01、00:56（共 2 次）",
   "uplink": {
     "count": 0,
     "last": null
   },
   "events": [
+    {
+      "at": "2026-12-25T01:47:05+08:00",
+      "date": "12-25",
+      "time": "01:47:05",
+      "is_today": true,
+      "kind": "生成",
+      "cls": "gen",
+      "text": "站点重新生成 · 本页版本"
+    },
+    {
+      "at": "2026-12-25T00:56:56+08:00",
+      "date": "12-25",
+      "time": "00:56:56",
+      "is_today": true,
+      "kind": "外发",
+      "cls": "other",
+      "text": "IndexNow 已提交更新 URL（Bing / Yandex 等）"
+    },
+    {
+      "at": "2026-12-25T00:56:54+08:00",
+      "date": "12-25",
+      "time": "00:56:54",
+      "is_today": true,
+      "kind": "推送",
+      "cls": "push",
+      "text": "已推送到 GitHub Pages"
+    },
     {
       "at": "2026-12-25T00:41:21+08:00",
       "date": "12-25",
@@ -33,7 +61,16 @@
       "is_today": true,
       "kind": "生成",
       "cls": "gen",
-      "text": "站点重新生成 · 本页版本"
+      "text": "站点重新生成"
+    },
+    {
+      "at": "2026-12-25T00:35:58+08:00",
+      "date": "12-25",
+      "time": "00:35:58",
+      "is_today": true,
+      "kind": "抓取",
+      "cls": "fetch",
+      "text": "定时联网抓取全球 AI 与科技信号"
     },
     {
       "at": "2026-12-25T00:01:58+08:00",
@@ -286,51 +323,6 @@
       "kind": "抓取",
       "cls": "fetch",
       "text": "定时联网抓取全球 AI 与科技信号"
-    },
-    {
-      "at": "2026-12-24T19:45:42+08:00",
-      "date": "12-24",
-      "time": "19:45:42",
-      "is_today": false,
-      "kind": "异常",
-      "cls": "bad",
-      "text": "内核运行失败：Command '['/Users/H/.workbuddy/binaries/python/envs"
-    },
-    {
-      "at": "2026-12-24T19:25:17+08:00",
-      "date": "12-24",
-      "time": "19:25:17",
-      "is_today": false,
-      "kind": "抓取",
-      "cls": "fetch",
-      "text": "定时联网抓取全球 AI 与科技信号"
-    },
-    {
-      "at": "2026-12-24T18:55:20+08:00",
-      "date": "12-24",
-      "time": "18:55:20",
-      "is_today": false,
-      "kind": "系统",
-      "cls": "other",
-      "text": "公网网关连接恢复"
-    },
-    {
-      "at": "2026-12-24T18:55:06+08:00",
-      "date": "12-24",
-      "time": "18:55:06",
-      "is_today": false,
-      "kind": "未推送",
-      "cls": "warn",
-      "text": "push 失败：fatal: unable to access 'https://github.com/dux818"
-    },
-    {
-      "at": "2026-12-24T18:55:05+08:00",
-      "date": "12-24",
-      "time": "18:55:05",
-      "is_today": false,
-      "kind": "生成",
-      "cls": "gen",
-      "text": "站点重新生成"
     }
   ]
 }
