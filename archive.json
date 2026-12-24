@@ -1,12 +1,30 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-25T00:01:40+08:00",
-  "total": 2546,
+  "generated_at": "2026-12-25T00:41:21+08:00",
+  "total": 2568,
   "days": [
     {
       "date": "2026-12-25",
-      "count": 8,
+      "count": 12,
       "items": [
+        {
+          "id": "ithome-3706464e",
+          "title": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领",
+          "url": "https://www.ithome.com/1/047/238.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，Epic 官方宣布，2026 年圣诞夜神秘免费游戏为 《星之海：日落版》（Sea of Stars: Sunset Edition） 。 玩家可在 12 月 26 日 00:00 前领取。这也是 Epic 圣诞假期 16 连送的第九款游戏。 该作于 2026 年 6 月发售，Steam 原价 165 元，目前处于史低 82.5 元促销中，是《星海》的最终版本。相较 2023 年原版，日落版新增电影化开场、扩展剧情和玩法调整。 游戏采用手绘像素美术，环境带动态光照。战斗为回合制，需把握按键时机并执行连招；地图移动不采用固定网格，可跳跃、游泳和翻越地形，遇敌非随机并在场景中直接进入战斗。 Steam 页"
+        },
+        {
+          "id": "ithome-e08c7188",
+          "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
+          "url": "https://www.ithome.com/1/047/239.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后，民警立即对该视频开展研判核查。 经查，这段内容是视频发布者鲁某为博取网络流量，使用 AI 软件合成伪造的， 其虚构了在淮安高架快速路飙车、车速一度高达每小时 189 公里的情节 。 警方介绍，鉴于视频发布者鲁某 立即删除了 该视频，并未造成大面积传播影响，警方对其进行了严肃批评教育。 IT之家提醒，根据《互联网信息服务深度合成管理规定》《人工智能生成合成内容标识办法》，AI 生成内容严禁伪造事实误导公众，必须标注显著 AI 标识。任何组织和个人不得恶意删除、篡改、伪造、隐匿本办法规"
+        },
         {
           "id": "infoq-cn-ba93112a",
           "title": "MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡",
@@ -78,12 +96,30 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "点击查看原文>"
+        },
+        {
+          "id": "techcrunch-92405b38",
+          "title": "为什么今年科技让我们觉得疯了",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "source": "TechCrunch",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "科技行业的偏心每年越来越少有趣,特别是随着AI越来越无处不在的离线."
+        },
+        {
+          "id": "techmeme-21717af0",
+          "title": "OpenAI分享了团体婚礼的细节和画面,",
+          "url": "https://www.techmeme.com/261224/p19#a261224p19",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-25",
+          "summary": "印度时报:OpenAI分享团体婚礼的细节和画面,代理在虚拟湖中结结——OpenAI分享了自己AI 智能体的婚礼照片.."
         }
       ]
     },
     {
       "date": "2026-12-24",
-      "count": 437,
+      "count": 454,
       "items": [
         {
           "id": "aws-ml-7f35274b",
@@ -446,6 +482,15 @@
           "summary": "你认为人类正在失去对AI的控制吗?"
         },
         {
+          "id": "gnews-en-ai-4354418d",
+          "title": "你认为人类正在失去对AI的控制吗?",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNNzlaRXF1QUtVRUduU0p5VG9hd2J5Vi1FZzN3cXozd08waFl1azJhbVVZUktQT0FXLXZOZXdCYkZJcGJKVzVFWGcxOXBuTG1Ma3Q3cTZtQWk2ME10MXozeUc0bVhabkpZeV9kVHdBZW9za01WRXl2eVFQSTkwb1ZkUkVrbEkyQkRtdWFGMVdTTVQwMXpzbmtLb0lQaTZiNHltcndnTldzbFZQR202VVQ3QmdGUTVhS3JEQnFlMkFJZ2tkb0o2Mjk0NzI2TnIyVmhpNElFOG9SdE80ckNCbUlQLW1VeV9POUxzcTBMOVFiOFlfVnJlTG1IWFk5LWF2Z3BJckRQWnRycnZUcHZWRGdGV1NzMGZOcm84Z1YtQg?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "你认为人类正在失去对AI的控制吗?"
+        },
+        {
           "id": "gnews-en-ai-fd0579b8",
           "title": "大规模AI反弹的标志正在增长——未来主义",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUkhxUHM4X1Axa1o0S185UEdfRS1DNnVQY1N6N3IzeVZQTXRTN1lFQ25KSC1sMDZaU0FYLUc3QXdXSUNUT2lzaUhpbHp6eDRsaFhMUVl3TG1jbjV6ZTEyQTFMcWZreThqbWx4Mm5rWWhRRDFlYmRFZ1UyNFlDZFZFMksyVkI?oc=5",
@@ -482,6 +527,15 @@
           "summary": "没有自由AI这样的东西 www.inc.com"
         },
         {
+          "id": "gnews-en-ai-5a72a0b2",
+          "title": "纽约市官方对AI加油网络攻击的警报 - ABC新闻 - 突发新闻,最新新闻和视频",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUh6X0QtRC1Zejd4eFlZZ1ZfdVB1VUZWM1N5RmtFblU4a1QyTUJuNEU0Y1AzbzlSaVJLV1dTQWQzVHRvWXF4em9WVDVzY1MtMzk2LXRZVy1sakpQRlF6UDE2TXdGcXRNOFpBeHdlb2taSlQtbnF2UEVLcC1udXNPN0JYdEl3bXhkdWlwbldXeE1QVjB4MktMdzVYYVbSAaIBQVVfeXFMT2lKNHhYNHJHR3pmRG5mSzVocHZWM181ZTJUd1BzRDAxSUd5UzFDS2xQdlBfRjRzUU9YNHF3NGRFZzR2bGlYbFF2dU1Pc3c5NEhhREktOFltNU9vT2RXcHltd1pwRXRQamltY2dqQ1lrcHdlcjJFWEQ2VVR4cjlsZVFNbkdWNGxhc0Q1eHhMQm9XdVYxSk9rRkhCeVFyVWRaTG9B?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "纽约市官方对AI加油的网络攻击发出警报 ABC新闻 - 突发新闻,最新新闻和视频"
+        },
+        {
           "id": "gnews-en-ai-af998241",
           "title": "首席执行官对AI Chatbots的毒瘾比你想的还要严重 -- -- 未来主义",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PR3ZjZ25DSkV2Q05JeUl4WGJMQlV5emp1UHEwRThjYVhJUmYwWko5cVJPR29rNTlNOEJkLUtoRHpFZEZvVkhMQWttNUhzbHhnZXc4b2NLRlRJSDlydE5pTkxzcFZ2RHpYZGt6N0ZSX3RFSWRSTjdZ?oc=5",
@@ -507,6 +561,15 @@
           "layer": "robotics",
           "published": "2026-12-24",
           "summary": "中国机器人收购金融时报"
+        },
+        {
+          "id": "gnews-en-robot-24d067a8",
+          "title": "圣何塞机器人启动设施 400个人造机器人全天候工作 - 商报",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGdFbVEzczN6ZG9BcGdzVWdDa0o2ZHQ4bWZKcW93MXgtQTlaNk9KVVFkTHd6TlF2TXZhQ0gxcFRXS1FCdlF4blFNX0lCRG1mMVNsOGpYWU5RdjFycXVMeU5FdUx6SU05cUs2dUNiNkQ0czdqWWhWWHlqM0MtSV9ocnF4amtPR3pQWUkxcy1tWHhPYWdUUUE?oc=5",
+          "source": "Google News · 机器人与具身智能",
+          "layer": "robotics",
+          "published": "2026-12-24",
+          "summary": "San Jose 机器人启动设施,400个人造机器人24小时工作"
         },
         {
           "id": "gnews-en-robot-9c81d782",
@@ -678,6 +741,15 @@
           "layer": "china-tech",
           "published": "2026-12-24",
           "summary": "百年京张AI创新带再添新引擎，老厂房蝶变“众智”新高地 北京日报"
+        },
+        {
+          "id": "gnews-zh-llm-d70addd9",
+          "title": "美国“史上最强”AI晶片出口管制法案在东南亚的三个“不可能” - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGX2p4OGlwZmFCeXN5ZlIzZU5qdWE0cnAtVGR2Z21sb2VhU01ZQTdKam9uM3doOVJ3SUxtQ1pyWTJfQW1YSTlhYWdlUTgtbDF4ZnowYzVYbF9YQ1liSURvMGY3eGl6ME3SAWxBVV95cUxPME15ZmZoLXpXSmxlQWczWjd2d3RzaWpKYzBIektaVEQ5QmRGQW4ycEJoX0l3MWxzcGtqTmZaUER3QktLeUZ0ZlpVVmdCNVJxM3FGUHZGWlhOTHFPaHEtcnpjWnJOSlAtb2ZnUG0?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "美国“史上最强”AI晶片出口管制法案在东南亚的三个“不可能” BBC"
         },
         {
           "id": "gnews-zh-llm-36ec4c9a",
@@ -1013,6 +1085,15 @@
           "summary": "我玩了20年AoE2,所以我建立了我自己的中世纪RTS。它运行在你的浏览器里,并且免费到1月1日.即刻直播:twitch.tv/righttoreigngameraiders 播放:righttoreign.com 评论URL:https://news.ycombinator.com/item?id=51034185 点:1# 评论:0"
         },
         {
+          "id": "hn-show-cd37807c",
+          "title": "显示 HN: Aman Check – 一个使用过的 Mac 的诚实条件报告",
+          "url": "https://github.com/MidZai/aman_check",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://github.com/MidZai/aman_check 评论 URL:https://news.ycombinator.com/item?id=51038933 点数:1#评论:0"
+        },
+        {
           "id": "hn-show-929f5d91",
           "title": "显示 HN: Astra 帮助我从照片中解谜",
           "url": "https://arboretum-piece-finder.alikenectarine.chatgpt.site/",
@@ -1101,6 +1182,24 @@
           "layer": "community",
           "published": "2026-12-24",
           "summary": "文章 URL:https://tambourstitch.com/ 评论 URL:https://news.ycombinator.com/item?id=510316182 点:2# 评论:0"
+        },
+        {
+          "id": "hn-show-465129f8",
+          "title": "显示 HN: Token Gobbler, 街机游戏中你是一个AI",
+          "url": "https://tokengobbler.vercel.app/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "我做了一个临时游戏,你是一个人工智能的食用符。你飞过训练、数据中心、网络攻击和部署。你的目标是达到Singularity。这很有趣,有点讽刺。并且,还有节日特餐,控制很简单,只是上下飞翔,同时收集信物和躲避危险。"
+        },
+        {
+          "id": "hn-show-f6c16120",
+          "title": "显示 HN: 一次性 - 帮助代理从错误和校正中学习",
+          "url": "https://github.com/bcmyguest/oncebitten",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://github.com/bcmyguest/oncebitten 评论 URL:https://news.ycombinator.com/item?id=51039128 要点:1#评论:0"
         },
         {
           "id": "hn-show-f2ae6f12",
@@ -1202,6 +1301,15 @@
           "summary": "文章 URL:https://leafers.in/where/ 评论 URL:https://news.ycombinator.com/item?id=51034227 要点:1#评论:0"
         },
         {
+          "id": "hn-show-b9d8823c",
+          "title": "显示 HN: 电子表格的预设程序为 Jev",
+          "url": "https://prereasoner.com/interpretable/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://preprasoner.com/ interpretable/ 评论 URL:https://news.ycombinator.com/item?id=51039101 要点:1# 评论:1 评论:"
+        },
+        {
           "id": "hn-show-1c81fda8",
           "title": "显示 HN: 相似的. cat 按外观、 内浏览器绘制您的照片",
           "url": "https://Similar.cat",
@@ -1218,6 +1326,15 @@
           "layer": "community",
           "published": "2026-12-24",
           "summary": "我在做一些独家游戏 Dev, 在过去的一年左右里一直致力于从零开始构建一个网络层, 允许一个统一世界中数量无限的玩家.技术已经准备好开始测试了 所以我在上周制作了一个简单的浏览器游戏 两个团队在游戏中竞争"
+        },
+        {
+          "id": "hn-show-84a5c1f4",
+          "title": "显示 HN: 给人一个缠绕的圣诞灯盒",
+          "url": "https://anikalplabs.vercel.app/tangle",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://anikalplabs.vercel.app/tangle 评论 URL:https://news.ycombinator.com/item?id=51039051 点:2# 评论:1"
         },
         {
           "id": "hn-show-61ee4737",
@@ -1263,6 +1380,15 @@
           "layer": "community",
           "published": "2026-12-24",
           "summary": "文章 URL:https://thewingthewong.github.io/shredrefuld/web/ 评论 URL:https://news.ycombinator.com/items?id=51036380 要点:2# 评论:0"
+        },
+        {
+          "id": "hn-show-fd8c4567",
+          "title": "显示 HN: 雪幕, 在您的桌面上直播",
+          "url": "https://stoke.cam/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://stoke.cam/ 评论 URL:https://news.ycombinator.com/items?id=51039017 点:1# 评论:0"
         },
         {
           "id": "hn-show-7f5dbddd",
@@ -1443,6 +1569,15 @@
           "layer": "china-tech",
           "published": "2026-12-24",
           "summary": "IT之家 12 月 24 日消息，华为 nova 17 View 已于今日 12:08 开启预订。这也是华为旗下第三款阔直板手机。 IT之家注意到，目前这款新机已现身官网，披露了部分配置信息。页面显示，其将提供红、黑、白三色。其中，白色命名为零度白（其他配色暂不可选择）。 nova 17 View 还会提供 12GB+512GB 版本 （其他规格暂未显示）。 华为 nova 17 View 官图如下： 消息称华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器， 而 nova 17 View 阔直板手机疑似会首发麒麟 9015S 处理器 ，并有望采用三摄 + 长焦方案。关于该系列新机的具体的配置信息，华为"
+        },
+        {
+          "id": "ithome-4799c91f",
+          "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
+          "url": "https://www.ithome.com/1/047/237.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的 全链路打通 。 据介绍， 该方案已支持 Cosmos3-Edge、CloudRobo-WM 1.2 等世界模型 ，在保障训练精度的同时，实现端到端训练算效达到海外主流算力平台官方框架的 1.48 倍， 单样本算力租赁成本降低约 65% ，可为具身智能及物理 AI 领域提供高效、稳定、低成本、可复用的国内算力训练方案。 另外，潞晨团队以 Cosmos3-Edge 为例，在昇腾集群上验证了 Colossal-AI "
         },
         {
           "id": "ithome-3a9fccfd",
@@ -1967,6 +2102,15 @@
           "summary": "评论"
         },
         {
+          "id": "lobsters-b08325a7",
+          "title": "公布Rust 1.101.0",
+          "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+          "source": "Lobsters",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "评论"
+        },
+        {
           "id": "lobsters-1fc5a7b7",
           "title": "在14个轻松的步子中 移走Gmail",
           "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
@@ -2318,6 +2462,15 @@
           "summary": "冯·诺依曼（John von Neumann）曾写过，凡是试图用算术方法生成随机数的人，都是有罪的。原因是计算机生成的随机数并非真随机数。这些随机数是基于一个种子通过程序生成的，使用相同的种子会生成相同的随机数序列。通常如果种子足够长且复杂，那么生成的随机数是难以猜测出来的。但如果你将种子设为 42 之类的简单数字，那么“罪”显而易见的。两名科学侦探 Dan Elton 和 Derik Kauffman 展开搜索，旨在发现犯有此类“罪”的论文，他们发现了数百篇声称展现现实世界真实实验数据的论文，但相关数据似乎是通过简单的种子如 42、0 或 123 随机生成的。其中一篇论文来自诺奖得主 David Baker 的实验室。此事迫使 B"
         },
         {
+          "id": "solidot-0ed073fa",
+          "title": "时区如何影响漏洞响应速度",
+          "url": "https://www.solidot.org/story?sid=86248",
+          "source": "Solidot",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "在 AI 辅助漏洞发现的时代，安全漏洞从披露到被利用的时间间隔越来越短。以前开发漏洞利用需要耗费数天甚至更长时间，因此不同时区响应新披露安全漏洞的几小时差异并不重要。但在 AI 时代，当一个时区的工作时段披露了一个安全漏洞，另一个时区的开发者在睡醒之后可能会发现漏洞利用已经开始了。Python 软件基金会的安全开发者 Seth Larson 探讨了时区如何影响漏洞响应速度。他分析了 2026 年的 CVE 数据集，发现位于 UTC+4 到 UTC+8 时区的开发者面临明显的漏洞响应时间差异的影响。他还发现漏洞在星期几公布也很重要，一个地方是星期五，另一个地方可能已经开始过周末了。他建议尽量避免周五、周六披露漏洞。这两个日期会扩大不同"
+        },
+        {
           "id": "solidot-137c61bd",
           "title": "泰坦星发现甲亚胺",
           "url": "https://www.solidot.org/story?sid=86243",
@@ -2325,6 +2478,24 @@
           "layer": "china-tech",
           "published": "2026-12-24",
           "summary": "泰坦星是土星最大的卫星，以有浓厚大气层著称，因此被怀疑可能有生命。加州理工学院研究团队报告在其大气中探测到一种与生命起源密切相关的有机分子——甲亚胺。这种有机分子是合成氨基酸和核酸碱基的重要前体。研究表明，即使没有生命参与，泰坦上的化学反应也可能自然生成生命必需的有机物。这一发现为研究地球早期生命起源的化学过程、评估泰坦星的宜居性提供了新线索。研究团队利用位于智利阿塔卡马沙漠的阿塔卡马大型毫米波/亚毫米波阵列（ALMA），对泰坦星大气开展光谱观测。不同分子在不同转动能级之间跃迁时会发出具有特定频率的电磁波，如同各自独有的“指纹”。研究团队据此确认了甲亚胺的存在，其在大气中的含量仅为十亿分之零点一至十亿分之一。"
+        },
+        {
+          "id": "solidot-46cf50da",
+          "title": "荷兰禁售 Meta 智能眼镜",
+          "url": "https://www.solidot.org/story?sid=86250",
+          "source": "Solidot",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "荷兰阿姆斯特丹法院周四下令禁售 Meta 智能眼镜。法院认为内置摄像头的智能眼镜可能导致大规模、系统性隐私侵犯。除禁售外，法院还要求 Meta 停止为训练 AI 模型而处理或使用涉及荷兰居民的资料。如果 Meta 不遵守裁决，将从明年 1 月 18日 起面临每天 10 万欧元的罚款，最高 1000 万欧元。Meta 表示将提起上诉，不认同法庭裁决，称其智能眼镜的隐私保护措施符合欧盟 GDPR 等隐私保护法规。"
+        },
+        {
+          "id": "solidot-9198cc0a",
+          "title": "超强厄尔尼诺将于 2027 年 1 月前后达到峰值",
+          "url": "https://www.solidot.org/story?sid=86249",
+          "source": "Solidot",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "世界气象组织（WMO）最新季节预报显示，厄尔尼诺大概率将在 2027 年 1 月前后达到强度顶峰，随后逐步减弱。这场强度极高的气候事件正在改变全球多地的降雨格局、推高气温，并引发各类极端天气。厄尔尼诺对生命与生计、公共卫生、粮食与水安全、经济活动以及全球供应链造成的负面影响，很可能延续至 2027 年，陆地与海洋生态系统承受的压力也将持续。厄尔尼诺叠加气候长期变暖效应，造成 2026 年下半年全球气温异常偏高。刚刚过去的 11 月成为全球有记录以来最热的 11 月，陆地与海洋日均气温均处于极高水平。预报显示，2027年1—3月，全球几乎所有陆地地区都将出现气温偏高现象，在非洲、南欧、阿拉伯半岛、印度次大陆、东亚、热带南美洲以及海洋大"
         },
         {
           "id": "techcrunch-e3406e4f",
@@ -3596,6 +3767,15 @@
           "summary": "字节跳动的老股，又迎来一批中东买家。 12月22日，春华资本设立的一只规模约10亿美元的接续基金，获得阿布扎比投资局（ADIA）领投，专注于私募股权二级市场投资的Coller EQT共同领投。"
         },
         {
+          "id": "tmtpost-cb8ba4fd",
+          "title": "2027年值得关注的3大全球投资趋势",
+          "url": "https://www.tmtpost.com/8252577.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "继续下注，只是挑剔一点。"
+        },
+        {
           "id": "tmtpost-b0479cb6",
           "title": "2027年酒店业最大变数是不按规则出牌的外行？",
           "url": "https://www.tmtpost.com/8251578.html",
@@ -3875,6 +4055,15 @@
           "summary": "追觅现在需要救回来的，早已不是无边界的想象，是把扫地机按时造出来、卖出去、付清货款的基本能力。"
         },
         {
+          "id": "tmtpost-55c1d23b",
+          "title": "阿斯利康及另外5只值得认真关注的生物科技股票",
+          "url": "https://www.tmtpost.com/8252569.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "大型制药公司有相当大一部分销售额所依赖的专利即将到期，它们正急着寻找新的治疗方案来补上这一缺口。"
+        },
+        {
           "id": "tmtpost-e405233e",
           "title": "面壁发布MiniCPM-o 5.5，35B全模态模型跑上iPad",
           "url": "https://www.tmtpost.com/8251632.html",
@@ -4022,7 +4211,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 885,
+      "count": 886,
       "items": [
         {
           "id": "aws-ml-06308cae",
@@ -5202,6 +5391,15 @@
           "layer": "china-tech",
           "published": "2026-12-23",
           "summary": "中国AI企业“月之暗面”推出新模型 称可适配国产芯片 RFI"
+        },
+        {
+          "id": "gnews-zh-ai-8eba5925",
+          "title": "中国互联网络信息中心主任、党委书记王鹏：生成式人工智能用户增长率达18.1%，由尝鲜型体验转向常态化使用 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CcjhoLWVORFVFRWtaUGxLZk5OUGgzZUprZFM5VjdDY0ZDYWYzMUg1VUNMbnNsMVV2T1IxVksybTFRRVFLZ3pPZTRHZWIyM0JaQWZTa0czeEJCYTRwQUNnOTNfeWNqT0NlcThnbUl5ekpfR3drUFB2RDJ1eVdXb00?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-23",
+          "summary": "中国互联网络信息中心主任、党委书记王鹏：生成式人工智能用户增长率达18.1%，由尝鲜型体验转向常态化使用 新浪网"
         },
         {
           "id": "gnews-zh-ai-ab748c28",
