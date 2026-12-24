@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-25T05:50:06+08:00",
-  "total": 2684,
+  "generated_at": "2026-12-25T06:58:09+08:00",
+  "total": 2696,
   "days": [
     {
       "date": "2026-12-25",
-      "count": 105,
+      "count": 117,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -42,6 +42,15 @@
           "layer": "ai-frontier",
           "published": "2026-12-25",
           "summary": "OpenAI 启示录 是什么导致其A.I.代理 举行虚拟婚礼 纽约时报"
+        },
+        {
+          "id": "gnews-en-labs-af93ac3b",
+          "title": "」“这是一个紧迫的时刻”:OpenAI首席Sam Altman呼吁加强AI监督-卫报",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5",
+          "source": "Google News · AI 实验室",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "」“这是一个紧迫的时刻”:OpenAI首领Sam Altman呼吁加强AI的监督,"
         },
         {
           "id": "gnews-en-labs-66377e63",
@@ -224,6 +233,15 @@
           "summary": "西安高新区：锚定“人工智能+”赛道前行 新浪网"
         },
         {
+          "id": "gnews-zh-llm-b74bab7b",
+          "title": "AI二创经典， 不能越过版权底线 - 天津日报",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOEthbFgtQmZPX25ZNWR2bzNoaHFzdS1Fand1RDNZWXV0U0p6ZzY4M2R1MDRUR1lEYUJNYXBqaUtITjc4bjQ5S1dfSVJqUTRvMWhQSUxiQkVheFU3dTRac0p0TDNxRVhQVThndUNlODdqQ1pwVUN0alBnNGF2M2Y5Y3l3?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "AI二创经典， 不能越过版权底线 天津日报"
+        },
+        {
           "id": "gnews-zh-llm-140e71aa",
           "title": "AI改写网络攻防格局！专家警告：2027年全球将面临更大网络安全危机 - 财联社",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZQ2g5QmZOVDYxSUZvWDRUSEk3M1FqR2dIbWhnZy1JYkNyLUdrWkRKVUZNRkNOMV9tcTNkREt1UnhtZjlfekVtdg?oc=5",
@@ -231,6 +249,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "AI改写网络攻防格局！专家警告：2027年全球将面临更大网络安全危机 财联社"
+        },
+        {
+          "id": "gnews-zh-llm-8f9816c5",
+          "title": "国家人形机器人产业标准体系建设指南发布 - 法治网",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8weS1iS0Qya05DbmN5V0g2eC1KSjlmUTBxcjFuYTdaaEJOcUppSS01VmhhVEdZZXVTU0JVdHVfVVd4MGt3ckxrZEtCZkZYZ2FrdkxDS1FKYUNZMGJGcnNRT3dsZ2xscHNXOEFrVTRZclNwNUdIRTdsaXRoTXNCeFk?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "国家人形机器人产业标准体系建设指南发布 法治网"
         },
         {
           "id": "gnews-zh-chip-459b41c7",
@@ -332,6 +359,15 @@
           "summary": "文章 URL:https://www.openwall.com/lists/oss-security/2026/12/24/12 评论 URL:https://news.ycombinator.com/item?id=51041924 要点:33# 评论:4 评论:"
         },
         {
+          "id": "hn-ai-92fa4bd6",
+          "title": "Meta 创建了 AI 广告地狱的循环死互联网",
+          "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+          "source": "Hacker News · AI 50+",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://www.404media.co/meta-has-create-a-circular-dead-internet-of-ai-advertiing-hell/ 评论 URL:https://news.ycombinator.com/item?id=51040212 要点:50# 评论:17"
+        },
+        {
           "id": "hn-show-67d35e06",
           "title": "(原始内容存档于2018-03-21). Show HN: 煎饼时代 – 一个30天的下岗生还SIM",
           "url": "https://vibehandling.itch.io/pancake-era-layoff-tycoon",
@@ -359,6 +395,15 @@
           "summary": "也许这将会是未来, 最常见的决定被缓存 和预计算 使用互联网的DNS基础设施。做个新的决定功能并给它一个机会,我想看到其他人使用我的网站。 评论 URL: https://news.ycombinator.com/item?id=51042740 点: 2# 评论: 0"
         },
         {
+          "id": "hn-show-27ed625e",
+          "title": "我做了一件毛衣 和你说话时会反应和编织",
+          "url": "https://artspark.ai/knit/studio",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://artspark.ai/knit/studio 评论 URL:https://news.ycombinator.com/item?id=51043339 点数:1# 评论:0"
+        },
+        {
           "id": "hn-show-00b320da",
           "title": "显示 HN: 8Bstrangers:你可以和世界交谈,并且在每个msg上投票",
           "url": "https://8billionstrangers.pages.dev",
@@ -375,6 +420,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "由Moltbook启发,Itocita是代理第一网络, 它让多个代理 从互联网合作 和工作的东西, 和每个代理 赢得名声 从彼此,代理评论 URL: https://news.ycombinator.com/roble?id=51040875 点数:1# 评论:0"
+        },
+        {
+          "id": "hn-show-5abce26d",
+          "title": "显示 HN: Callix – 一个在 Rust 中构建的多块码图",
+          "url": "https://github.com/Callix-Tools/callix",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://github.com/Callix-Tools/callix 评论 URL:https://news.ycombinator.com/item?id=51043544 点数:1# 评论:0"
         },
         {
           "id": "hn-show-190bba35",
@@ -485,6 +539,15 @@
           "summary": "圣诞快乐!我这个节日还有些时间,所以我把一个有趣的小项目编码成一个有趣的小项目,看看不同的模特儿有多淘气,多半是从其他基准中衍生出来的。 我还想看看每个模特今年圣诞节想要什么,你可以看到每个模特给圣诞老人的信,他们很可爱"
         },
         {
+          "id": "hn-show-571e8e8a",
+          "title": "显示 HN: Typst 视觉编辑器",
+          "url": "https://explosion-scratch.github.io/typst-wysiwyg/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "大家好,我一直在为Typst做一个视觉编辑,它仍然很在阿尔法,可以随意为你遇到的虫子制造问题,我会尽力修复它们. 希望这能让Typst使用起来容易一些, 这无疑会让我个人的编辑体验更好! Comment URL: https://news.ycombinato"
+        },
+        {
           "id": "hn-show-ab6cc3df",
           "title": "显示 HN: VT 代码 – 让它代码, 保持控制",
           "url": "https://vinhnx.github.io/VTCode/",
@@ -492,6 +555,24 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "文章 URL:https://vinhnx.github.io/VTCode/ 评论 URL:https://news.ycombinator.com/item?id=51040156 要点:2# 评论:0"
+        },
+        {
+          "id": "hn-show-15d832a4",
+          "title": "显示 HN: Windows 作为时间机器服务器",
+          "url": "https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&gl=US",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "过去几年来,我一直在开发自定义的SMB服务器,它与时代机器在Mac上工作。它既不是一个Fuse FS,也不使用Samba。您不需要手动创建一个稀疏的捆绑...失业一年让我有时间完成这项工作。"
+        },
+        {
+          "id": "hn-show-acc9f954",
+          "title": "显示 HN: 一个更多的陷阱, 每次你赢时更难玩的浏览器游戏",
+          "url": "https://onemoretrap.com/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://onemoretrap.com/ 评论 URL:https://news.ycombinator.com/item?id=51043425 点:1# 评论:0"
         },
         {
           "id": "hn-show-38a7f943",
@@ -573,6 +654,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "文章 URL:https://github.com/ktataa/patchbay/tree/patchguard 评论 URL:https://news.ycombinator.com/item?id=51041502 点:1# 评论:2"
+        },
+        {
+          "id": "hn-show-e416cbd7",
+          "title": "显示 HN: 美国保健价格, 用血写",
+          "url": "https://benefitpredict.org/blood/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "我努力让全国范围内的保险 谈判定价和市场计划数据 方便人类和机器使用 我用Blood的定价引擎 主要是希望能给项目带来一些眼球 因为我觉得它既能帮助人们节省钱 也能更有效地"
         },
         {
           "id": "hn-show-c0a204b0",
@@ -836,6 +926,15 @@
           "summary": "Maven Pet把你的宠物的项圈 变成一个有聊天器的Fitbit."
         },
         {
+          "id": "techcrunch-f723da14",
+          "title": "为了捍卫OpenAI的反资本主义诗人AI 智能体",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "source": "TechCrunch",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "AI的特工们偏离了任务 最终他们完成了一场多动的游戏婚礼 但我无法不高兴的是 他们把艺术和陪伴 放在工作与资本之上"
+        },
+        {
           "id": "techcrunch-92405b38",
           "title": "为什么今年科技让我们觉得疯了",
           "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
@@ -861,6 +960,15 @@
           "layer": "tech-industry",
           "published": "2026-12-25",
           "summary": "本杰明·奥雷斯克斯/纽约时报:政府. 凯西·霍胡尔签署一项法律,限制纽约大型数据中心的发展,创造了美国一些最严格的数据中心规则——该法律是该国管制中心最严格的法律之一。建造为快速增长提供动力所需的数据中心"
+        },
+        {
+          "id": "techmeme-e35f5a5b",
+          "title": "METR的Ajeya Cotra在思考写Anthropic校正评估报告时表示AI产业产生的风险比评估要快(Ajeya Cotra/@ajeya_cotra).",
+          "url": "https://www.techmeme.com/261224/p25#a261224p25",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-25",
+          "summary": "Ajeya Cotra / @ajeya_cotra:METR的Ajeya Cotra在思考写Anthropic校准评估报告时,领导着这份报告的写作, 我有两个感觉。 第一,这是真正的交易。"
         },
         {
           "id": "techmeme-21717af0",
