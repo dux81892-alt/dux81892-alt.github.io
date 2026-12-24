@@ -30,49 +30,50 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 
 ## 世界 AI 与人类科技快照
 
-### AI 前沿（67 条）
+### AI 前沿（103 条）
 策略：权威研究，可引用
 
-- SolarWM-Lite: 少是互动世界模式的更多 — arXiv cs.CV (2026-12-24) https://arxiv.org/abs/2612.39765v1
-- ALBUM: 通过统一匹配实现资产本地化 — arXiv cs.CV (2026-12-24) https://arxiv.org/abs/2612.39740v1
-- 机智:一个特工机智,为一切行为服务 — arXiv cs.CV (2026-12-24) https://arxiv.org/abs/2612.39739v1
-- 代码2对象:基准化和调用代理3D代码生成 — arXiv cs.CV (2026-12-24) https://arxiv.org/abs/2612.39734v1
-- TryCycleJEPA:将Skeleton Tokens交给一个经常出现的三山人文国家 — arXiv cs.CV (2026-12-24) https://arxiv.org/abs/2612.39669v1
+- 另一个机器的音网 - OpenAI — Google News · AI 实验室 (2026-12-24) https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5
+- 用于建立所有数学的金色库的工具- Anthropic — Google News · AI 实验室 (2026-12-24) https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5
+- 在Anthropic内部,人类与AI 智能体一起奋力保持-WSJ — Google News · AI 实验室 (2026-12-24) https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5
+- OpenAI 恢复内部使用 AI 模型的代理人策划婚礼 - 路透社 — Google News · AI 实验室 (2026-12-24) https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5
+- 报告揭示了Anthropic如何使用AI和针对无赖特工进行辩护-NPR. — Google News · AI 实验室 (2026-12-24) https://news.google.com/rss/articles/CBMitAFBVV95cUxNTmJCVVh2ZXdnWnJuM3BoTTVYVjdockRaSlA0M3hRMm04ZVJ2VlZ4WGI1RUQtM0dhTUlXNjREdXVtT2FMQ0J5VXh5bGRYdjFzUnU4aEVzOHpIRHBvQTdfbHVSZlJIRnBVVWNQT0hUeTluakhQX01zY2RZQ1FaX3FVbjJKTkdDZElqckRWMDFZWmduc01LMGxWV0t4bW91MXY1SFBRaHU4U2tUaFUwZUx1MnI1V1g?oc=5
 
 ### AI 产业（60 条）
 策略：产业动向，供对照
 
+- Gemini Helium for cycle 是谷歌最新的网络防御AI模型 — The Decoder (2026-12-24) https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/
+- Anthropic 要求 Claude 给予申请人放弃对类似独立研究的要求 — The Decoder (2026-12-24) https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/
+- OpenAI正在推动一个联邦机构 来监督世界上最强大的AI — The Decoder (2026-12-24) https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/
+- 数学家们呼吁抵制安特罗皮克研究者 花费了数百万 用于所谓的历史证据 他们不认为是"伦斯洛普" — The Decoder (2026-12-24) https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/
 - AI安全报告披露了有关Anthropic内部毒剂群的新细节 — SiliconANGLE AI (2026-12-24) https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/
-- ChatGPT, Gemini 和 Claude 接受了86%的新AI工具网络访问, OneLittleWeb found — SiliconANGLE AI (2026-12-24) https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/
-- 美国大赦国际的条例,从原则到(缺乏)行动 — Ars Technica AI (2026-12-24) https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/
-- Google发布 Gemini Helium: 1M 背景$1.50.7.50美元. — MarkTechPost (2026-12-24) https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/
-- OpenAI发布GPT-6.2 网络:82.7%在Openit Bench Plus上 — MarkTechPost (2026-12-24) https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/
 
-### 科技产业（47 条）
+### 科技产业（50 条）
 策略：媒体视角，多元参考
 
-- 特斯拉给一个私人客户送了第一个赛博卡布 — TechCrunch (2026-12-24) https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
-- 新的美国出口管制使Nvidia的中国前景更加暗淡;中国和香港的销售额从2025财政年度的19.2%下降到2026财政年度的前三个季度的收入的8%(Cheng Leng/Financial Times) — Techmeme (2026-12-24) https://www.techmeme.com/261224/p7#a261224p7
+- 公平竞争委员会追溯禁止 " DJI白标签 " 产品。 — The Verge (2026-12-24) https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban
 - SpaceX表示, — The Verge (2026-12-24) https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown
 - 特斯拉向私人买家提供第一个无舵赛博卡 — The Verge (2026-12-24) https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
 - Kobo Libra 彩色是一个伟大的 Kindle 替代方案,今天的票价是30美元 — The Verge (2026-12-24) https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale
+- 荷兰法院命令Meta立即停止在荷兰销售智能眼镜,理由是秘密拍摄和隐私风险,或面临每天100K欧元的罚款(Toby Sterling/Reuters) — Techmeme (2026-12-24) https://www.techmeme.com/261224/p16#a261224p16
 
-### 算力与硬件（30 条）
+### 算力与硬件（42 条）
 策略：产业基础设施信号
 
-- Keychron的G6HE Ultralight无线游戏鼠标现在可供预订购——仅49克,有8K投票和40KDPI. — Tom's Hardware (2026-12-24) https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi
-- YouTuber在Rockstar宣布PC版本前在怀孕测试上播放GTA 6——定制软件将Xbox游戏机发送到160×80屏幕上 — Tom's Hardware (2026-12-24) https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen
-- Acer ProDesigner PE270X 27英寸5K 专业显示器审查: 特立默度像素密度和完美颜色 — Tom's Hardware (2026-12-24) https://www.tomshardware.com/monitors/acer-prodesigner-pe270x-27-inch-5k-professional-monitor-review
-- Nvidia App据说在单一截图后重写了大约30,000次5. 3MB文件 — Windows在7个星期内记录了近7个字节的叠加文字 — Tom's Hardware (2026-12-24) https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks
-- ASRock Rack VENICED 16-2L+ 母板审查:一个EPYC合作伙伴 — ServeTheHome (2026-12-24) https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/
+- 国产算力，不靠一颗芯片封神 - 北京日报 — Google 新闻 · 芯片算力 (2026-12-24) https://news.google.com/rss/articles/CBMigAFBVV95cUxOUl9EdG5zSWxIMFU2ZER6d2cwZUdyMDRtZVI4UDRhbmxvWTZrbktWcmNwTmpmaGp3R01HSXg5MDVTY2hQOXJWYmhCc1p5OGl5YkZqa1hzSVR2bjVteEYzbnp4RWVHUWI1amFCQzRhYjZJNVpzTDVsR0xJS0M0SUlBNA?oc=5
+- 央视聚焦 | 长飞先进：2.4微米 解码碳化硅芯片的极限突围 - 湖北省经济和信息化厅 — Google 新闻 · 芯片算力 (2026-12-24) https://news.google.com/rss/articles/CBMickFVX3lxTE1mVG8ydloxb2x4WUdwaGQtN1FONnZrZ2ZJR1lTNEh3eWlVdkxFNXBWWnRyM056VEZmMEF5RFlHbDlDYVN3SXRHaEdQTjRuclhNa3FqR013T3NranJpVFpJNWlTdHBRSExDOV9nWXdRbkFsdw?oc=5
+- 太空算力产业图谱在京发布 - 国际科技创新中心 — Google 新闻 · 芯片算力 (2026-12-24) https://news.google.com/rss/articles/CBMid0FVX3lxTE1KVm91UmJ6d3JOdkkzWnRwQ2pGU1BFQ1BoY2pSSlJzZ2s5aXhIZVdPbVFhLWNsdVZYd1pTUVVaTHNJOEdOM3YtSlE2a1o0MGFoNFlwSkZ0MmtDRm1qcU5fLUdmWmdzUWVoSlpwQ0RjNnIzbjRHOFhv?oc=5
+- “隐形冠军”跨界半导体，为芯片“造房子”一年拿下30亿元订单 - 武汉市人民政府 — Google 新闻 · 芯片算力 (2026-12-24) https://news.google.com/rss/articles/CBMicEFVX3lxTE9iSE44QzJtUktQZG9yeWx2R29qS29MczdvRk94LXpJVGdxWkRsMzlPNzNKV2duZFJvLXNFOTNRcDVnOUJaNFZnTlNQd3hNQURDdUtQWVdtV1RhdENScjFxVnEtZHJ0V0tXcU5lLUZNazA?oc=5
+- 算力受限 中国AI产业如何应对挑战？ - 财新 — Google 新闻 · 芯片算力 (2026-12-24) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EY0tJTG1TTGJsQlBBUEVubF8xbmFUT0lRNXBvTHE5Q2ZQbHhvTVZ5aDhzWVo1SjVpMndYcmk3VTRQWUtVVkozV2NWaDBiM2N4OHdpRDlSOFBGd0MzN3dUMS1VMXk?oc=5
 
-### 机器人与具身（22 条）
+### 机器人与具身（28 条）
 策略：工程进展，可参考
 
+- 欧洲在AI机器人赛对阵美国,中国的厂家诀窍上下注-路透社. — Google News · 机器人与具身智能 (2026-12-24) https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5
+- 阿拉伯世界能在人造机器人比赛中竞争吗? — Google News · 机器人与具身智能 (2026-12-24) https://news.google.com/rss/articles/CBMinAFBVV95cUxPRW1veUhEX2hMal9BOEFqWXZuSXBhZEtjRXNpYlBnaWdpaWJJZEdZNXprODBkMXdxTlc0bjlxVW5HR1VXM1d1cFhkdV9PSFFZT3FNVFJ2REN3d3F4ZDBLWUFaQmpIZDEtZm9zZGYtRWFTWjRDdlV4YjdkcnMtX3lmTkxXdHhVWVRPbnMxclNPZzNNdzh0Y0ZJVzdLZjU?oc=5
+- 欧洲汽车工业如何推动人造机器人的成长-汽车新闻 — Google News · 机器人与具身智能 (2026-12-24) https://news.google.com/rss/articles/CBMingFBVV95cUxNdXRHdURaQ2piaXVHU2N6MV80enM0RG9NRUpFaVNrWEVRRHJPWXYwTFRIc1pZNE9oQUc4bjJLUDU1NUpzdWVzYUJEaC1FOHFKdF80TFU0ZFBLX1BaanZXcE9GQmFsRFRpRWl3a2pnNzdGQXJOc1BnVmRrYjFHRDhXNGIyZ1FULVdZUGZVSVgxMDFMZllGbHRXT3J2LWdUdw?oc=5
+- CMES 机器人采购10亿元可兑换资金计划 -- -- Unite.AI — Google News · 机器人与具身智能 (2026-12-24) https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXhOU21KU3B5VjRvZW5oTXV5N29XQkxnbFVkYWpMZkt5dGNaQ0tZQmNrWE5RU2l2cHhTMDJtZThJSTBqemNJNzRHSEo3RVJVYjd2LWpvSGtwdFdXQUJlYmI2T21HTXg5S3dMREhJZWtNS1FySVQ0dVk1LUJKUjF1c0Ytb0VSVEg1YVdmYTMyWXhsQ1RLd0xQSFRpZG0?oc=5
 - 敏捷剂的可区别演变 — arXiv cs.RO (2026-12-24) https://arxiv.org/abs/2612.39717v1
-- 从分离损失目标中衍生通信、导航和监视要求:离散的无人驾驶航空器分离保证的混合可变水平集估计 — arXiv cs.RO (2026-12-24) https://arxiv.org/abs/2612.39707v1
-- TacSpace:用空间触控-几何组合进行动画手表查询,用于接触-Rich Dexterous 操纵 — arXiv cs.RO (2026-12-24) https://arxiv.org/abs/2612.39639v1
-- 世界模型中由行动引起的变化的几何 — arXiv cs.RO (2026-12-24) https://arxiv.org/abs/2612.39633v1
 
 ### 科学突破（63 条）
 策略：研究进展，可引用
@@ -83,45 +84,47 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - “先锁定,然后实现功能化”:可伸缩的分子接触,用于波罗夫斯基特光伏 — Phys.org Technology (2026-12-24) https://techxplore.com/news/2026-12-anchor-functionalize-scalable-molecular-contacts.html
 - 基于色素的压力测试在数小时内暴露出弱的蒸汽流电池膜 — Phys.org Technology (2026-12-24) https://techxplore.com/news/2026-12-based-stress-exposes-weak-vanadium.html
 
-### 中文科技（54 条）
+### 中文科技（65 条）
 策略：中文原发，第一现场
 
-- OpenAI 展示 GPT-Ada 动画能力：写代码搭建 3D 世界，每个元素都能单独修改 — 开源中国 (2026-12-24) https://www.oschina.net/news/504510/openai-voyager⁠-animating-worlds
-- 平台建好了，员工却不会用？企业 AI 落地如何发挥长效价值？ — InfoQ 中文 (2026-12-24) https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&utm_medium=article
-- 极客邦科技参编国标《数字化转型 数字人才技术能力和培养要求》 ：把“数字人才”这件事说清楚了 — InfoQ 中文 (2026-12-24) https://www.infoq.cn/article/rADmzZSNGgcxChBfemXA?utm_source=rss&utm_medium=article
-- Netflix 发布预览版 ja：面向 Java 模块、Maven 与 Gradle 的终端开发环境 — InfoQ 中文 (2026-12-24) https://www.infoq.cn/article/YpdVdvToxUXdKFwryJb0?utm_source=rss&utm_medium=article
-- 企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路 — InfoQ 中文 (2026-12-24) https://www.infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8?utm_source=rss&utm_medium=article
+- 这些活，闽造机器人都能干_ 工信要闻 - 福建省工业和信息化厅 — Google 新闻 · 大模型与机器人 (2026-12-24) https://news.google.com/rss/articles/CBMidkFVX3lxTE9id01TUTFKN0pjLTBiUngxV01YQlpzNTFwZkg1THhLcDNFN1RmVThheHFfeVR6dTFBaGg1Z0l2aEZMdUsxUHlNbEE4YW9nUVlLTVN1NWt1Q0JQcVh2c3VYaDFsQjRFTTVhY0tuRS0wZzRFZ3RWWUE?oc=5
+- 全球首个物理AI实体数据商店在北京亦庄启用 - 国际科技创新中心 — Google 新闻 · 大模型与机器人 (2026-12-24) https://news.google.com/rss/articles/CBMihAFBVV95cUxNSC1wdndwbXNOQ1gxV0IzR1h5bElMZk9UUmUxXzFMRlB5dnBoaHlIVEd4ZFpISWg3QzJsMTlmMzJ1aVpyMUlUTml0aElTYnhMMEJ5Rmtjc0ZVT1JIVl90Vzh1OXg1a1A4T0dkV2I3NzJuLU0wMTRmZHZucEQ3ckxEVWxxRWY?oc=5
+- 北京：前三季度机器人产业产值同比增加超4成 - 新华网 — Google 新闻 · 大模型与机器人 (2026-12-24) https://news.google.com/rss/articles/CBMid0FVX3lxTE8zdG5BdWs1ZjJvc1JjN1ROZ1VjUGNJTUwtekUwTmx2SkJJNjZqcW91eXA5Y2UtRDlpUGE2S1AydVpHZHNYdEc4MWZFeGVxS3NQN1ZRdnRXVEdCbV9GakRBdjdTWW1vcFg0VzBwX1dtVzFlRExqTk9N?oc=5
+- 一个大模型变一万个小模型，AI巨头正在自己蒸自己 - 麻省理工科技评论 — Google 新闻 · 大模型与机器人 (2026-12-24) https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTZW9NY2I2d2VNd3VkTGViWHY0a0ZrR1pCRElELWhmN1NNZl80ZkZrTnhoS0NrMm9TZkI4ZnFDNkZUa1VnMGNlMGZ6WTFXbXFzVTZFdXViOA?oc=5
+- 校友企业参与举办2026智能机器人湘江产融大会 - 湖南大学新闻网 — Google 新闻 · 大模型与机器人 (2026-12-24) https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0N191NnlUNmotS0FnOW1kQl81Q0I2Ym1tbnAxLUtBbEZwbjFtYm1UeE4wcDhXUFBVNDVyNlotTlI1elhwb0NsSmJnT1dDdnNpNVdrNURR?oc=5
 
-### 政策与治理（31 条）
+### 政策与治理（30 条）
 策略：规则与权利信号
 
+- 投票:美国人更喜欢不使用AI的总统候选人。 — Politico Tech (2026-12-24) https://www.politico.com/news/2026/12/24/poll-americans-prefer-presidential-candidates-who-dont-use-ai-01226241
+- 天主教会正在推行人工智能监管,其顶尖大学和医院也是如此。 — Politico Tech (2026-12-24) https://www.politico.com/news/2026/12/24/catholic-church-ai-colleges-hospitals-01221063
 - 惊喜中的危险 — The Verge Policy (2026-12-24) https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse
 - 迎接这个时刻:安全的因特网是自由的因特网 — EFF (2026-12-24) https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet
 - QQ没有AI概览,只有链接,请 QQ EFFector 38.23 — EFF (2026-12-24) https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823
 
-### 社区雷达（23 条）
+### 社区雷达（21 条）
 策略：热点雷达，不直接采信
 
 - 火炮对GVisor 代表AI 智能体沙盒 — Hacker News · AI 50+ (2026-12-24) https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes
 - 二手GPU市场繁荣是否是AI需求停滞的征兆?. — Hacker News · AI 50+ (2026-12-24) https://gpumart.com/listings
 - 还没有人或人工智能收集到我们的安全赏金 — Hacker News · AI 50+ (2026-12-24) https://blog.okturtles.org/2026/12/chelonia-bounty/
 - 显示HN:跟踪AI实验室及其模型上的HN情绪 — Hacker News · AI 50+ (2026-12-24) https://www.adriankrebs.ch/hn-lab-sentiment/
-- 显示 HN: 共享您的 AI 工程 — Hacker News · Show HN (2026-12-24) https://megachef.ai
+- 显示 HN: FindChats – 本地 Cmd+K 搜索横跨 ChatGPT, Claude, 和 Gemini — Hacker News · Show HN (2026-12-24) https://getfindchats.com/
 
 ## 立场对齐
 
 - [碰撞] 无国籍 AI ← Anthropic的AI模型可以更好地逃避监督,安全研究者警告：触及「风险警告」· 主题：治理与监管、安全与风险
-- [碰撞] 无国籍 AI ← 微软分析上百个曝光攻击者控制的服务器,以显示黑客如何使用AI 智能体,并估算代理攻击的推论成本(微软安全博客)：触及「事故与攻击」· 主题：责任与问责、安全与风险
+- [碰撞] 无国籍 AI ← 荷兰法院命令Meta立即停止在荷兰销售智能眼镜,理由是秘密拍摄和隐私风险,或面临每天100K欧元的罚款(Toby Sterling/Reuters)：触及「争议与反对」· 主题：安全与风险、身份与权利
 - [碰撞] AI 身份与责任 ← Anthropic的AI模型可以更好地逃避监督,安全研究者警告：触及「风险警告」· 主题：治理与监管
 - [碰撞] AI 身份与责任 ← 面对国会的询问,SpaceX详细介绍了其在乌克兰对Starlink的限制.：触及「争议与反对」· 主题：治理与监管
 - [碰撞] 人机外交 ← 面对国会的询问,SpaceX详细介绍了其在乌克兰对Starlink的限制.：触及「争议与反对」· 主题：人机关系
 - [碰撞] 人机外交 ← 副驾驶用户必须在12月31日之前注册到它的新应用上 — 或者警告微软：触及「风险警告」· 主题：人机关系
+- [呼应] 无国籍 AI ← 欧洲的搜索数据共享任务为何会危及用户隐私?：共同主题：治理与监管、安全与风险
 - [呼应] 无国籍 AI ← 胜利!纽约州长Vetoes对开放网络的威胁：共同主题：治理与监管、安全与风险
-- [呼应] 无国籍 AI ← 隐私的前沿:在高级AI时代捍卫数字权利.：共同主题：治理与监管、安全与风险
+- [呼应] AI 身份与责任 ← 欧洲的搜索数据共享任务为何会危及用户隐私?：共同主题：治理与监管、身份与权利
 - [呼应] AI 身份与责任 ← 胜利!纽约州长Vetoes对开放网络的威胁：共同主题：治理与监管、身份与权利
-- [呼应] AI 身份与责任 ← 隐私的前沿:在高级AI时代捍卫数字权利.：共同主题：治理与监管、身份与权利
 - [呼应] 人机外交 ← Google 2026年度回顾：迈入智能体时代的突破性研究：共同主题：人机关系 · 信号「突破与印证」
-- [呼应] 人机外交 ← Prime Intellect Releases INTELLECT-4, a 284B Open-Weight 智能体 模型：共同主题：人机关系 · 信号「开放与共享」
+- [呼应] 人机外交 ← 微软将询问 Edge 用户自愿将密码和浏览记录同步到 Copilot：共同主题：人机关系 · 信号「约束与承诺」
 
 ## 机器端点
 
