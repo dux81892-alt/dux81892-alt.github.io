@@ -1,7 +1,7 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-24T16:21:41+08:00",
-  "total": 2272,
+  "generated_at": "2026-12-24T16:54:59+08:00",
+  "total": 2296,
   "days": [
     {
       "date": "2026-12-25",
@@ -29,7 +29,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 176,
+      "count": 199,
       "items": [
         {
           "id": "aws-ml-7f35274b",
@@ -203,6 +203,15 @@
           "summary": "文章 URL:https://openai.com/index/surprision-agent-behavior-in-eim1 评论 URL:https://news.ycombinator.com/item?id=51032133 要点:345#评论:342"
         },
         {
+          "id": "hacker-news-642eb91d",
+          "title": "新的编程语言告诉你你现在的工作是什么",
+          "url": "https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-What-your-job-is-now 评论 URL:https://news.ycombinator.com/item?id=5103463 要点:10# 评论:0"
+        },
+        {
           "id": "hacker-news-07cd3232",
           "title": "欢迎来到NisseStyrelsen:丹麦处理小矮人问题的政府机构",
           "url": "https://nissestyrelsen.dk/en/index.html",
@@ -219,6 +228,51 @@
           "layer": "community",
           "published": "2026-12-24",
           "summary": "以防有人依赖Vultr: 我们的一台生产服务器 已经倒了3天和计数。我们开了很多支持票, 并且得到零回应或解释。 这个实例仍在收费。 错误完全发生在 Vultr 一方, 我们什么也没改变。"
+        },
+        {
+          "id": "hacker-news-042fc0ef",
+          "title": "马丁·福勒在AI 智能体时代的编码",
+          "url": "https://martinfowler.com/fragments/2026-12-21.html",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://martinfowler.com/flagments/2026-12-21.html 评论 URL:https://news.ycombinator.com/items?id=51034665 要点:11# 评论:2"
+        },
+        {
+          "id": "hn-ai-a0347349",
+          "title": "二手GPU市场繁荣是否是AI需求停滞的征兆?.",
+          "url": "https://gpumart.com/listings",
+          "source": "Hacker News · AI 50+",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://gpumart.com/ listings 评论 URL:https://news.ycombinator.com/item?id=51027798 点:60# 评论:96"
+        },
+        {
+          "id": "hn-ai-30876b90",
+          "title": "显示HN:跟踪AI实验室及其模型上的HN情绪",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "source": "Hacker News · AI 50+",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://www.adriankrebs.ch/hn-lab-sentiment/ 评论 URL:https://news.ycombinator.com/item?id=51026332 要点:428# 评论:195"
+        },
+        {
+          "id": "hn-ai-5eac95ed",
+          "title": "火炮对GVisor 代表AI 智能体沙盒",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "Hacker News · AI 50+",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://e2b.dev/resources/firecker-vs-gvisor- for-ai-agent-sandboxes 评论 URL:https://news.ycombinator.com/item?id=51028083 要点:163#评论:78"
+        },
+        {
+          "id": "hn-ai-bd34da0e",
+          "title": "还没有人或人工智能收集到我们的安全赏金",
+          "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+          "source": "Hacker News · AI 50+",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://blog.okturtles.org/2026/12/cheronia-bounty/ 评论 URL:https://news.ycombinator.com/item?id=51026753 要点:63# 评论:35"
         },
         {
           "id": "hn-show-ad30fa96",
@@ -248,6 +302,15 @@
           "summary": "文章 URL:https://moosetools.app 评论 URL:https://news.ycombinator.com/item?id=51034311 点:1# 评论:0"
         },
         {
+          "id": "hn-show-c1844089",
+          "title": "显示 HN: 共享您的 AI 工程",
+          "url": "https://megachef.ai",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "一个简单的网站,以更丰富的格式展示AI项目,而不只是一个截图和一些描述. 我很想看看你做了些什么——你可以给你的经纪人准备好的指令,并且它会照顾到资产创造. 评论 URL:https://news.ycombinator.com/item?id=51034664 点: 1# 评论: 0"
+        },
+        {
           "id": "hn-show-5bc8bb64",
           "title": "显示 HN: 提供者使用量 – AI 配额和 GPU 健康用于 DeepSeek Harness",
           "url": "https://github.com/krotname/dsh-opencode-go-usage",
@@ -266,6 +329,15 @@
           "summary": "文章 URL:https://leafers.in/where/ 评论 URL:https://news.ycombinator.com/item?id=51034227 要点:1#评论:0"
         },
         {
+          "id": "hn-show-61ee4737",
+          "title": "显示 HN: 维基百科中的相关条目: Pokemon Go",
+          "url": "https://wikimile.com/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "嘿,HN,我最近两个月都在维基百科工作, 需要维基百科的文章来协调, 把它们变成地图上的秘密卡片。 要拿到一张卡片,你必须真正走到那里去!开始于东京:我不停地走来走去,后来意识到,我经过的地方 都有伟大的故事,没有"
+        },
+        {
           "id": "hn-show-f21bb792",
           "title": "显示 HN: 虚拟烟花 – 2D 罐头物理和声乐烟花模拟器",
           "url": "https://virtualfireworks.org/",
@@ -273,6 +345,15 @@
           "layer": "community",
           "published": "2026-12-24",
           "summary": "文章 URL: https://virtualfireworks.org/ 评论 URL: https://news.ycombinator.com/item?id=51034307 要点:1#评论:0"
+        },
+        {
+          "id": "hn-show-995220d3",
+          "title": "显示HN:特工何时应停止投票? (641个痕迹,现场边界)",
+          "url": "https://brickerp.github.io/agent-progress-guard-study/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-24",
+          "summary": "文章 URL:https://brickerp.github.io/agent-progress-guard- study/ 评论 URL:https://news.ycombinator.com/item?id=51034592 要点:1# 评论:0"
         },
         {
           "id": "ithome-9c43c9ec",
@@ -320,6 +401,24 @@
           "summary": "IT之家 12 月 24 日消息，华为 nova 17 View 已于今日 12:08 开启预订。这也是华为旗下第三款阔直板手机。 IT之家注意到，目前这款新机已现身官网，披露了部分配置信息。页面显示，其将提供红、黑、白三色。其中，白色命名为零度白（其他配色暂不可选择）。 nova 17 View 还会提供 12GB+512GB 版本 （其他规格暂未显示）。 华为 nova 17 View 官图如下： 消息称华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器， 而 nova 17 View 阔直板手机疑似会首发麒麟 9015S 处理器 ，并有望采用三摄 + 长焦方案。关于该系列新机的具体的配置信息，华为"
         },
         {
+          "id": "ithome-2430118f",
+          "title": "商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费",
+          "url": "https://www.ithome.com/1/046/999.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "IT之家 12 月 24 日消息，今日，商务部举行例行新闻发布会。商务部新闻发言人黄玲介绍了明年扩内需的相关举措。 黄玲表示，商品消费方面， 商务部将加快智能产品推广应用，全链条扩大汽车消费 ，大力发展入境消费，实施零售业创新提升工程，推动商品消费持续扩容升级。服务消费方面，我们将深入实施服务消费提质惠民行动，推进新业态新模式新场景试点，加快培育银发经济、体验消费、文旅康养、家政服务等消费增长点，更好满足不同群体的消费需求。 关于消费品以旧换新政策，今年，商务部扎实有序推进， 带动相关商品销售超 2.4 万亿元，惠及超 3 亿人次 ，有效推动消费提质升级。明年，我们将会同相关部门，进一步优化实施机制，更好发挥政策效能。 IT之家查询"
+        },
+        {
+          "id": "ithome-2a39344b",
+          "title": "多款复古掌机疑似使用二手闪存，新品磨损度达 40% 以上",
+          "url": "https://www.ithome.com/1/047/000.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "IT之家 12 月 24 日消息，据科技媒体 Notebookcheck 今天报道，部分用户发现，ANBERNIC、芒米等品牌的复古掌机似乎使用了二手闪存。 IT之家从原报道获悉，一名用户反映称，他使用 FlashScope（闪存体检）应用程序检测刚买的 ANBERNIC RG DDS 掌机，结果显示 UFS 闪存磨损程度达到 40%-50%。 看到这篇帖子后，其他用户纷纷对自己手里的掌机进行检测。另一名用户表示，他的 ANBERNIC RG 476H 闪存磨损度达到了 50%-60%，另一名芒米 Air Y Pro 用户则反馈，其设备的闪存磨损度达到 30% 至 40%。 作为参考，芒米 Air Y Pro 于 2026 年 8 "
+        },
+        {
           "id": "ithome-972eda37",
           "title": "微星 DGX Spark 迷你主机 EdgeXpert 配置上新：64GB + 2TB 售 39999 元",
           "url": "https://www.ithome.com/1/046/947.htm",
@@ -327,6 +426,33 @@
           "layer": "china-tech",
           "published": "2026-12-24",
           "summary": "IT之家 12 月 24 日消息，微星 (MSI) 今日宣布为其 DGX Spark“桌面超算”迷你主机 EdgeXpert 推出 64GB + 2TB 新配置。 该规格售价 39,999 元 ，此前推出的 128GB + 4TB 配置当前价格为 55,999 元。 得益于其内置的 GB10 超级芯片，EdgeXpert 可提供 1 petaflop 的 FP4 稀疏 AI 算力， 配合 64GB 内存可本地运行 15~35B 模型 ，带来充足的本地 AI 算力。 IT之家了解到，EdgeXpert 三维 151×151×52 (mm)，质量 1.2kg；采用专利 FanDock 导流设计，配合 SSD 均热板、加高脚垫 实现 20"
+        },
+        {
+          "id": "ithome-20dbafc5",
+          "title": "我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域",
+          "url": "https://www.ithome.com/1/046/989.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "IT之家 12 月 24 日消息，据央视新闻报道，人力资源社会保障部 2027 年度新职业征集工作 今天启动，面向社会各级各类法人单位和个人开放申报，征集持续到 2027 年 1 月 21 日。 新职业征集聚焦数字经济、绿色低碳、先进制造、现代服务、康养托育，特别是人工智能等领域 。 申报的新职业，须是《中华人民共和国职业分类大典（2022 年版）》及人力资源社会保障部已发布新职业中尚未收录、已有一定规模从业人员，并具有相对独立成熟的专业和技能要求的职业；也包括虽已收录、但职业活动内涵已发生较大变化的职业。 对大典中已收录的职业，还可以申报在相应职业下增设新工种，或对现有职业、工种信息提出调整、优化、归并、整合、变更等建议。 IT之"
+        },
+        {
+          "id": "ithome-4c08bc96",
+          "title": "我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务",
+          "url": "https://www.ithome.com/1/046/977.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "IT之家 12 月 24 日消息，据央视新闻今日报道， 我国明年将组织实施八次飞行任务 ，包括： 神舟二十五号载人飞行 神舟二十六号载人飞行 天舟十一号飞行 梦舟一号飞行试验 轻舟一号飞行试验 长征十号运载火箭技术验证飞行试验 嫦娥七号飞行 揽月一号飞行试验 中国载人航天工程办公室 12 月 24 日启动 2027 年度载人航天飞行任务标识征集活动 。 征集活动按照发布公告、初步评选、网络投票、最终评选和结果公布 5 个环节组织实施。 （一）发布公告环节。 面向社会发布征集公告，2027 年 1 月 24 日 12 时截止征集。 （二）初步评选环节。 组织对征集作品进行初步审核，每次任务遴选出不超过 10 个方案入围。 （三）网络投"
+        },
+        {
+          "id": "ithome-f2161acd",
+          "title": "曝安卓某厂子系阔直板规划有 2K 高刷屏、万级大电池等配置，预计归属小米 REDMI 旗下",
+          "url": "https://www.ithome.com/1/047/001.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日发文透露了安卓某厂子系阔直板新机的部分配置信息： 刚刚又摸了一下安卓子系阔直板，目前规划有 0916 系超大马达、1511/1115 系对称式双扬声器、2K 超高刷， 最早一批定版的有万级大电池 ，同时存在定位中端的阔直板， 多价位段安排阔 。 结合评论区讨论、博主暗示表情及过往爆料规律来看， 此次爆料的新机归属小米 REDMI 旗下 。 据IT之家此前报道，今年 11 月，博主 @数码闲聊站 爆料，小米 REDMI 品牌 2027 年新机的屏幕形态非常丰富，7 英寸超大屏、6.59 英寸中屏、6.3 英寸小屏、阔直板， 全都有新机评估测试中 。值得一提的是，2027 年国产"
         },
         {
           "id": "ithome-cad1f372",
@@ -363,6 +489,15 @@
           "layer": "china-tech",
           "published": "2026-12-24",
           "summary": "IT之家 12 月 24 日消息，当地时间 12 月 23 日，据 Business Insider 分析美国劳工部 H-1B 签证申报文件，英伟达披露了各岗位基本年薪区间：部分软件工程师与研究人员底薪超过 40 万美元 （IT之家注：现汇率约合 268.5 万元人民币） （约合人民币 267.28 万元）。 H-1B 签证是美国针对特殊专业人员设立的 非移民工作签证 ，由美国公司为雇佣具有专业技能的外籍员工申请，有效期最长为 6 年，每年限额 8.5 万个。申报规模方面，2026 财年下半年（4 月 1 日至 9 月 30 日）， 美国劳工部核准英伟达近 1800 份 H-1B 申请 ，高于上半年的约 1200 份。 IT之家附申"
+        },
+        {
+          "id": "ithome-fb47b3d8",
+          "title": "荣耀 Magic9 Pro Max 新年限定幸运红开售：第六代骁龙 8 超级至尊版，售价 8499 元",
+          "url": "https://www.ithome.com/1/046/995.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "IT之家 12 月 24 日消息， 荣耀 Magic9 Pro Max 新年限定幸运红配色（16GB+1TB）今日正式开售， 定价 8,499 元，幸运红摄影大师套装售价 10,999 元 。 京东 荣耀 Magic9 Pro Max 幸运红 新年限定 8499 元 直达链接 硬件配置上，幸运红版本与荣耀 Magic9 Pro Max 现有版本保持一致。荣耀 Magic9 Pro Max 在今年 9 月 28 日发布，是首批搭载高通第六代骁龙 8 超级至尊版芯片的旗舰手机，配备 6.8 英寸新一代至臻黑钻屏；影像系统联合阿莱打造，后置 2 亿像素云台级主摄与 2 亿像素超夜神长焦，双摄均支持 CIPA8.0 高规格防抖。 同时荣耀 "
         },
         {
           "id": "ithome-2bfc421d",
@@ -806,6 +941,15 @@
           "summary": "根据员工和两名独立研究者的新报告, 首家公开交易的人工智能公司 由数万名代理商经营,而人类却在挣扎追赶前沿实验室."
         },
         {
+          "id": "tc-main-893fb4c7",
+          "title": "特斯拉给一个私人客户送了第一个赛博卡布",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "source": "TechCrunch",
+          "layer": "tech-industry",
+          "published": "2026-12-24",
+          "summary": "尽管联邦正在调查这辆车是否安全,但该公司首次出售了缺乏方向盘或踏板的双座机器人。标准。"
+        },
+        {
           "id": "techcrunch-893fb4c7",
           "title": "特斯拉给一个私人客户送了第一个赛博卡布",
           "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
@@ -813,6 +957,42 @@
           "layer": "ai-industry",
           "published": "2026-12-24",
           "summary": "尽管联邦正在调查这辆车是否安全,但该公司首次出售了缺乏方向盘或踏板的双座机器人。标准。"
+        },
+        {
+          "id": "tc-ai-e3406e4f",
+          "title": "Cloudflare在12月的网络攻击响应中,",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "source": "TechCrunch AI",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "人工智能的黑客工具让攻击者,包括民族国家,加速他们的caMPAIgns,并利用被忽略的安全弱点."
+        },
+        {
+          "id": "tc-ai-800bb5dd",
+          "title": "Palo Alto 网络,以获得Terra 安全,应对AI 安全威胁",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "source": "TechCrunch AI",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "Palo Alto Networks表示购买会帮助组织补补安全缺陷,"
+        },
+        {
+          "id": "tc-ai-624ad9a8",
+          "title": "Sam Altman提议建立一个新的联邦机构,他说AI安全`需要联邦政府的注意'。",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "source": "TechCrunch AI",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "\"模型现在在某些重要方面比人们聪明\",阿尔特曼在一篇关于X的文章中写道."
+        },
+        {
+          "id": "tc-ai-e50e1488",
+          "title": "在Anthropic内部,AI 智能体主持节目,人类试图追赶",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "source": "TechCrunch AI",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "根据员工和两名独立研究者的新报告, 首家公开交易的人工智能公司 由数万名代理商经营,而人类却在挣扎追赶前沿实验室."
         },
         {
           "id": "techmeme-c5a1887a",
@@ -885,6 +1065,15 @@
           "layer": "ai-industry",
           "published": "2026-12-24",
           "summary": "没有任何安特罗派雇员在几个月里写出了自己的代码,他说,Samuel Marks是公司的可扩展监督主管。 相反,一支庞大的特工队负责大部分工作。代理商每天互相交流的信息比Reddit得到的评论多,发明自己的术语,执行自制的规则"
+        },
+        {
+          "id": "decoder-3fac8265",
+          "title": "ChatGPT 和 Codex 现在将文本提示转换为分层立体声轨",
+          "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+          "source": "The Decoder",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "ChatGPT和Codex现在可以生成视频,游戏,和动画的立体声轨迹,完整地配有声音效果,环境声音,器乐,以及合成语音.用户可以在提示中控制时间和音量。 歌曲、 歌唱和语音克隆仍然被禁止。 文章 ChatGPT 和 Codex"
         },
         {
           "id": "theverge-497b4176",
@@ -1544,6 +1733,15 @@
           "summary": "追觅现在需要救回来的，早已不是无边界的想象，是把扫地机按时造出来、卖出去、付清货款的基本能力。"
         },
         {
+          "id": "leiphone-30c65e55",
+          "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？",
+          "url": "https://www.leiphone.com/category/transportation/Bw2VTfo6q9BhRPBB.html",
+          "source": "雷锋网",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "作为全球无人驾驶行业的标杆企业之一，截至2026年6月，Waymo的全无人驾驶行驶里程已达到2.713亿英里，而在虚拟世界，其行驶里程超过200亿英里，是前者74倍。 自动驾驶公司利用虚拟场景扩展驾驶经验，让AI反复经历现实中难以采集的长尾事件，并测试不同驾驶决策。这要求虚拟世界不仅能生成场景，还能模拟交通参与者的行为，世界模型由此成为自动驾驶研发的重要基础设施。 今年2月，Waymo发布Waymo World Model，支持场景控制、多传感器数据生成、不同驾驶决策推演及长时间仿真。随后，英伟达发布面向物理AI的世界基础模型Cosmos 3，百度也于11月推出自动驾驶世界模型Apollo World。 从自动驾驶公司到AI科技巨头"
+        },
+        {
           "id": "leiphone-537e3123",
           "title": "专利维权还是流量生意？雷鸟CEO质疑同行恶劣营销",
           "url": "https://www.leiphone.com/category/industrynews/L3DnJeN8q0KbjPhJ.html",
@@ -1589,6 +1787,15 @@
           "summary": "每到年末，互联网总会出现一些集体情绪的出口。最近，一场关于消费人格的“PayTI”测试意外走红，不少年轻人纷纷晒起自己的“消费人格”图卡。有人分享专属标签，有人感叹“还是我花掉的钱最懂我”，也有人第一次从多年消费记录里，看到了自己这些年生活轨迹的变化。钱花在哪，生活就在哪，十年里的瞬间成为戳中网友的情绪闸口。 记者了解到，这场晒卡热潮，源于蚂蚁集团旗下AI助手灵光App近日推出的“PayTI”消费人格测试。和答题式人格测试不同，PayTI的底稿不是问卷，而是用户的真实生活记录。在用户主动授权后，AI可结合其多年的支付宝消费记录，生成专属消费人格卡与人生轨迹总结，让原本冰冷的消费数字，成为观察当代年轻人消费心态与生活方式的一个新切口。"
         },
         {
+          "id": "leiphone-1af12431",
+          "title": "独家丨智加科技研发L2级智驾轻卡，可应用城区道路",
+          "url": "https://www.leiphone.com/category/transportation/KjopqtWfDqZCfKAX.html",
+          "source": "雷锋网",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "《新智驾PhyAI》独家获悉，智加科技正在研发面向L2级智能驾驶轻卡，可在城区道路行驶。 智加科技成立于2016年，早期主要研发L4级自动驾驶重卡，并与一汽解放等商用车企业开展合作。 随着业务开拓，智加科技将业务延伸至L2级辅助驾驶。2025年，智加科技向顺丰速运交付超过100台智能辅助驾驶重卡。同年12月，智加科技与中国重汽进一步深化合作，推动高阶辅助驾驶重卡量产交付，其智加领航系统支持自主变道、智能避让、施工路段通行等功能。 而此次研发L2级智能驾驶轻卡，则意味着智加科技的产品应用场景从干线，拓展至城区道路。 2026年以来，多家此前以重卡为主要业务的自动驾驶公司，开始将产品线拓展至轻卡。 今年4月，小马智行在北京车展上发布与宁"
+        },
+        {
           "id": "leiphone-736290d7",
           "title": "童年玩伴照进现实！元点机器人正式发布会成长的收藏级陪伴机器人 WALL·E 瓦力，迪士尼官方 IP 独家授权",
           "url": "https://www.leiphone.com/category/industrynews/NTzPr0aXKpfaujDs.html",
@@ -1619,7 +1826,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 881,
+      "count": 882,
       "items": [
         {
           "id": "aws-ml-06308cae",
@@ -7569,6 +7776,15 @@
           "layer": "ai-industry",
           "published": "2026-12-23",
           "summary": "星期一在犹他州联邦法院提起的诉讼指称,罗布洛克斯误导了父母,使他们无法阻止孩子与成年人和性掠食者发生联系."
+        },
+        {
+          "id": "tc-main-6a21f002",
+          "title": "在Lucid的工厂里 奢侈的EV和机器人轴同时诞生",
+          "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+          "source": "TechCrunch",
+          "layer": "tech-industry",
+          "published": "2026-12-23",
+          "summary": "EV制造者在宣布与Uber和Nuro的合作关系后不到18个月,便将其第一批商用备妥的机器人轴运到了加利福尼亚州."
         },
         {
           "id": "techcrunch-6a21f002",

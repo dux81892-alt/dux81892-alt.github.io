@@ -30,43 +30,43 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 
 ## 世界 AI 与人类科技快照
 
-### AI 前沿（73 条）
+### AI 前沿（67 条）
 策略：权威研究，可引用
 
-- 查看框架背后:从 Sparse 透析视图中分解场景完成, 并带有深度偏移、几何优先注意 — arXiv cs.CV (2026-12-24) https://arxiv.org/abs/2612.39658v1
-- 流源性侵入探测数据集:根源、流行程度和影响 — arXiv cs.LG (2026-12-24) https://arxiv.org/abs/2612.39747v1
-- 描述和优化在芯片GPU上服务的 LLM — arXiv cs.LG (2026-12-24) https://arxiv.org/abs/2612.39729v1
-- 用于评价构建代用模型的编码剂的杠杆 — arXiv cs.LG (2026-12-24) https://arxiv.org/abs/2612.39727v1
-- 轴向知情神经操作器 — arXiv cs.LG (2026-12-24) https://arxiv.org/abs/2612.39725v1
+- SolarWM-Lite: 少是互动世界模式的更多 — arXiv cs.CV (2026-12-24) https://arxiv.org/abs/2612.39765v1
+- ALBUM: 通过统一匹配实现资产本地化 — arXiv cs.CV (2026-12-24) https://arxiv.org/abs/2612.39740v1
+- 机智:一个特工机智,为一切行为服务 — arXiv cs.CV (2026-12-24) https://arxiv.org/abs/2612.39739v1
+- 代码2对象:基准化和调用代理3D代码生成 — arXiv cs.CV (2026-12-24) https://arxiv.org/abs/2612.39734v1
+- TryCycleJEPA:将Skeleton Tokens交给一个经常出现的三山人文国家 — arXiv cs.CV (2026-12-24) https://arxiv.org/abs/2612.39669v1
 
-### AI 产业（62 条）
+### AI 产业（60 条）
 策略：产业动向，供对照
 
-- OpenAI CEO Sam Altman希望美国政府建立联邦机构来监管AI系统. — SiliconANGLE AI (2026-12-24) https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/
-- 42次发射激光蓝 说它比机器学习研究的前沿模型要好 — SiliconANGLE AI (2026-12-24) https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/
-- Anthropic的"Shadow公司" AI 智能体 显示未来工作会有多奇怪 — The Decoder (2026-12-24) https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/
-- Sam Altman提议建立一个新的联邦机构,他说AI安全`需要联邦政府的注意'。 — TechCrunch (2026-12-24) https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
-- 特斯拉给一个私人客户送了第一个赛博卡布 — TechCrunch (2026-12-24) https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
+- AI安全报告披露了有关Anthropic内部毒剂群的新细节 — SiliconANGLE AI (2026-12-24) https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/
+- ChatGPT, Gemini 和 Claude 接受了86%的新AI工具网络访问, OneLittleWeb found — SiliconANGLE AI (2026-12-24) https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/
+- 美国大赦国际的条例,从原则到(缺乏)行动 — Ars Technica AI (2026-12-24) https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/
+- Google发布 Gemini Helium: 1M 背景$1.50.7.50美元. — MarkTechPost (2026-12-24) https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/
+- OpenAI发布GPT-6.2 网络:82.7%在Openit Bench Plus上 — MarkTechPost (2026-12-24) https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/
 
-### 科技产业（45 条）
+### 科技产业（47 条）
 策略：媒体视角，多元参考
 
-- 德意志银行:芯片、硬件和工程公司在9月底时通过数据中心繁荣回购股票,超过4x2023级(Abigail Tobias/Financial Times) — Techmeme (2026-12-24) https://www.techmeme.com/261224/p12#a261224p12
-- 亚马逊如何放弃了人工,它的45M电影批评萨姆·阿尔特曼,在安迪·贾西观看后,和工作室主管迈克·霍普金斯(英语:Mike Hopkins (Wall Street Journal))讨论除掉它. — Techmeme (2026-12-24) https://www.techmeme.com/261224/p11#a261224p11
-- 一名数学教授详细与Anthropic合作,将Lean编程语言中的量子地形学正规化,并构建工具,在规模上测试和审计证明(Anthropic) — Techmeme (2026-12-24) https://www.techmeme.com/261224/p10#a261224p10
-- 微软分析上百个曝光攻击者控制的服务器,以显示黑客如何使用AI 智能体,并估算代理攻击的推论成本(微软安全博客) — Techmeme (2026-12-24) https://www.techmeme.com/261224/p9#a261224p9
-- Anthropic的222 Claude写作的密码学笔记的回顾,详述了10个最糟糕的多报案件,并论证"在Lean中证明的"标签掩盖了重大漏洞(Symbolic Software). — Techmeme (2026-12-24) https://www.techmeme.com/261224/p8#a261224p8
+- 特斯拉给一个私人客户送了第一个赛博卡布 — TechCrunch (2026-12-24) https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
+- 新的美国出口管制使Nvidia的中国前景更加暗淡;中国和香港的销售额从2025财政年度的19.2%下降到2026财政年度的前三个季度的收入的8%(Cheng Leng/Financial Times) — Techmeme (2026-12-24) https://www.techmeme.com/261224/p7#a261224p7
+- SpaceX表示, — The Verge (2026-12-24) https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown
+- 特斯拉向私人买家提供第一个无舵赛博卡 — The Verge (2026-12-24) https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
+- Kobo Libra 彩色是一个伟大的 Kindle 替代方案,今天的票价是30美元 — The Verge (2026-12-24) https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale
 
 ### 算力与硬件（30 条）
 策略：产业基础设施信号
 
-- 汤姆圣诞节前的夜晚 2026年 — Tom's Hardware (2026-12-24) https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026
-- 2023年到2026年中国企业签订超过5.12亿元限制Nvidia芯片交易协议. — Tom's Hardware (2026-12-24) https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls
-- AI时代的ADEPT FV:谁检查证明语句?. — Semiconductor Engineering (2026-12-24) https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/
-- Siemens 目标芯片制造者自制的 Breker 交易核查负担 — EE Times (2026-12-24) https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/
+- Keychron的G6HE Ultralight无线游戏鼠标现在可供预订购——仅49克,有8K投票和40KDPI. — Tom's Hardware (2026-12-24) https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi
+- YouTuber在Rockstar宣布PC版本前在怀孕测试上播放GTA 6——定制软件将Xbox游戏机发送到160×80屏幕上 — Tom's Hardware (2026-12-24) https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen
+- Acer ProDesigner PE270X 27英寸5K 专业显示器审查: 特立默度像素密度和完美颜色 — Tom's Hardware (2026-12-24) https://www.tomshardware.com/monitors/acer-prodesigner-pe270x-27-inch-5k-professional-monitor-review
+- Nvidia App据说在单一截图后重写了大约30,000次5. 3MB文件 — Windows在7个星期内记录了近7个字节的叠加文字 — Tom's Hardware (2026-12-24) https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks
 - ASRock Rack VENICED 16-2L+ 母板审查:一个EPYC合作伙伴 — ServeTheHome (2026-12-24) https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/
 
-### 机器人与具身（16 条）
+### 机器人与具身（22 条）
 策略：工程进展，可参考
 
 - 敏捷剂的可区别演变 — arXiv cs.RO (2026-12-24) https://arxiv.org/abs/2612.39717v1
@@ -77,20 +77,20 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 ### 科学突破（63 条）
 策略：研究进展，可引用
 
-- 电子桥连接两个神经网络 让他们同步发射 — Phys.org Technology (2026-12-24) https://techxplore.com/news/2026-12-electronic-bridge-links-neural-networks.html
-- APOD: 2026年12月24日 – X-Rays的圣诞树星团 — NASA (2026-12-24) https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/
-- 好奇心博客, Sols 5111-5124:火星上狂欢的这个假日季节 — NASA (2026-12-24) https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/
-- 美国国家航空航天局的月球月球无人驾驶飞机在JPL拍摄形状 — NASA (2026-12-24) https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/
-- NASA的好奇心火星漫游者成为最长期运行的地表任务 — NASA (2026-12-24) https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/
+- 亚特兰大及以外地区EV充电的新办法 — Phys.org Technology (2026-12-24) https://techxplore.com/news/2026-12-approach-ev-atlanta.html
+- 网络攻击会再次成为现金之王吗? — Phys.org Technology (2026-12-24) https://techxplore.com/news/2026-12-cyberattacks-cash-king.html
+- 固化速度形状铝合金微结构 — Phys.org Technology (2026-12-24) https://techxplore.com/news/2026-12-solidification-aluminum-alloy-microstructures.html
+- “先锁定,然后实现功能化”:可伸缩的分子接触,用于波罗夫斯基特光伏 — Phys.org Technology (2026-12-24) https://techxplore.com/news/2026-12-anchor-functionalize-scalable-molecular-contacts.html
+- 基于色素的压力测试在数小时内暴露出弱的蒸汽流电池膜 — Phys.org Technology (2026-12-24) https://techxplore.com/news/2026-12-based-stress-exposes-weak-vanadium.html
 
 ### 中文科技（54 条）
 策略：中文原发，第一现场
 
-- Claude Code 负责人：我们正在步入“软件奇点”时代 — 开源中国 (2026-12-24) https://www.oschina.net/news/504519/boris-cherny-software-singularity
-- 小猫开源-在线考试系统发布 v6.6.0 版本 — 开源中国 (2026-12-24) https://www.oschina.net/news/504517
-- 腾讯开源 Hy4.1 flash，混元系列迄今性价比最高的多模态模型 — 开源中国 (2026-12-24) https://www.oschina.net/news/504513/hunyuan-hy-4-1-flash
-- 算力和存储，为什么不一定要一起长大？ — 开源中国 (2026-12-24) https://www.oschina.net/news/504512
-- qData 主数据平台（qData-mdm）专业版 v1.0.0 首发上线：12 大核心功能模块全面打造主数据全生命周期管理体系！ — 开源中国 (2026-12-24) https://www.oschina.net/news/504511
+- OpenAI 展示 GPT-Ada 动画能力：写代码搭建 3D 世界，每个元素都能单独修改 — 开源中国 (2026-12-24) https://www.oschina.net/news/504510/openai-voyager⁠-animating-worlds
+- 平台建好了，员工却不会用？企业 AI 落地如何发挥长效价值？ — InfoQ 中文 (2026-12-24) https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&utm_medium=article
+- 极客邦科技参编国标《数字化转型 数字人才技术能力和培养要求》 ：把“数字人才”这件事说清楚了 — InfoQ 中文 (2026-12-24) https://www.infoq.cn/article/rADmzZSNGgcxChBfemXA?utm_source=rss&utm_medium=article
+- Netflix 发布预览版 ja：面向 Java 模块、Maven 与 Gradle 的终端开发环境 — InfoQ 中文 (2026-12-24) https://www.infoq.cn/article/YpdVdvToxUXdKFwryJb0?utm_source=rss&utm_medium=article
+- 企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路 — InfoQ 中文 (2026-12-24) https://www.infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8?utm_source=rss&utm_medium=article
 
 ### 政策与治理（31 条）
 策略：规则与权利信号
@@ -99,14 +99,14 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - 迎接这个时刻:安全的因特网是自由的因特网 — EFF (2026-12-24) https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet
 - QQ没有AI概览,只有链接,请 QQ EFFector 38.23 — EFF (2026-12-24) https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823
 
-### 社区雷达（18 条）
+### 社区雷达（23 条）
 策略：热点雷达，不直接采信
 
-- Show HN: Right to Reign – 一个在浏览器中运行的中世纪RTS — Hacker News · Show HN (2026-12-24) https://righttoreign.com/
-- Derek Lowe:临床试验噩梦 — Hacker News (2026-12-24) https://www.science.org/content/blog-post/clinical-trial-nightmare
-- OneText(YC W23)是聘用工程领导(远程或SF湾区) — Hacker News (2026-12-24) https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c
-- Neutrino-2: Frontier 26B 原因为 4.8 GB — Hacker News (2026-12-24) https://www.fermionresearch.com/research/neutrino-2/
-- OpenAI是否刚刚禁止 Codex 通过代码来编曲音乐? — Hacker News (2026-12-24) https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/
+- 火炮对GVisor 代表AI 智能体沙盒 — Hacker News · AI 50+ (2026-12-24) https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes
+- 二手GPU市场繁荣是否是AI需求停滞的征兆?. — Hacker News · AI 50+ (2026-12-24) https://gpumart.com/listings
+- 还没有人或人工智能收集到我们的安全赏金 — Hacker News · AI 50+ (2026-12-24) https://blog.okturtles.org/2026/12/chelonia-bounty/
+- 显示HN:跟踪AI实验室及其模型上的HN情绪 — Hacker News · AI 50+ (2026-12-24) https://www.adriankrebs.ch/hn-lab-sentiment/
+- 显示 HN: 共享您的 AI 工程 — Hacker News · Show HN (2026-12-24) https://megachef.ai
 
 ## 立场对齐
 
