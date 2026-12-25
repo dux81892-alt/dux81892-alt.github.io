@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-26T06:34:36+08:00",
-  "total": 3266,
+  "generated_at": "2026-12-26T07:35:30+08:00",
+  "total": 3286,
   "days": [
     {
       "date": "2026-12-26",
-      "count": 76,
+      "count": 94,
       "items": [
         {
           "id": "eff-868f2cfb",
@@ -98,6 +98,15 @@
           "summary": "伊朗威胁美国AI的基础设施,如果战争复发的话。 关乎什么呢? 半岛电视台"
         },
         {
+          "id": "gnews-en-ai-3c1e6a4c",
+          "title": "信仰领袖警告AI人格会伤害社会 - NPR.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-26",
+          "summary": "信仰领袖警告AI人格会伤害社会 NPR"
+        },
+        {
           "id": "gnews-en-ai-f0bd0b8a",
           "title": "教宗利奥十四世在圣诞日致辞中再次警告大赦国际-滚石",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOEpZNkRkWlFVWk5oeko2V2dyenRaNUszOERIblJWckVEYXBCNGt3SkZ2N1NMcG5sLTByNFdKb1BMa0RzQUlLLV9yV2JrZGRaazBSQXM1cm1PSDR3T2o0d0duQlRLdkZvM3BMQXVJTkkxV1VrcmFOaVVUVi1kQ0R1bjBHRENXSkNPVE9Vd2dZTjh5bVpGLVIwemVia2U3THdSRE53YUdCVE1lNWM?oc=5",
@@ -123,6 +132,15 @@
           "layer": "robotics",
           "published": "2026-12-26",
           "summary": "FT说,中国的5万-机器人人造品市场闪光灯泡标志,30家公司自2025年AI周刊以来关闭."
+        },
+        {
+          "id": "gnews-zh-ai-474c2191",
+          "title": "AI办公的效率悖论：干活越来越快，下班却未必更早 - 凤凰网财经",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEVmx6Y2FETk1jUlFieVA2ejU1NWVRMmV3OWJxYmk5UDFOZU4wR2xBeGVNVkxHSFplQk1GTHhUOXpOMGNjWXdRLWJmeE5aQXhq?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "AI办公的效率悖论：干活越来越快，下班却未必更早 凤凰网财经"
         },
         {
           "id": "gnews-zh-ai-19d8fa29",
@@ -197,6 +215,15 @@
           "summary": "马斯克：到2027年，AI将全方面超越人类，人类实际上已经进入AI奇点时代 新浪财经_金融信息服务商"
         },
         {
+          "id": "gnews-zh-llm-19d8fa29",
+          "title": "“AI数学家”袭来，人类数学家何为（瞰前沿） --经济·科技 - 人民网财经",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hcGx0Vi1pbGtjME5fQlBhcVI2ZjY2aG0wdlJHeDNqWnQyWTFXUG9TSm1kdzBjczNjeHhCVlUwU1FhMTdqQ1NySkIxcWV0bmJ3Ql9ESXlEeDdhZFpwS0k0NnBLSkNpMjRQcWplNmdn?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "“AI数学家”袭来，人类数学家何为（瞰前沿） --经济·科技 人民网财经"
+        },
+        {
           "id": "gnews-zh-chip-915242ed",
           "title": "特朗普表示将签署芯片出口管制法案，中国发出报复威胁 - 美国之音",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeDNFeDN1OHpuZ2tKc3o2NjBBZEVyZ2tFdWlidW15c0pzb1NjWDlmNXkyRVFFeEp4cHJnUlgtWGs2OWpfSTRLdTZodWt3RmJVdEt0M2JJbGl4Nzg5U2hHOHRqRl9ZQUJYWWgxMlV5Zk9fczdEX091bUF2Zk1QMjNYT0htdWFQd3drTVAzWmZuRnlDcVZvcDZERWtEMGdhejBQX2JtNWVraTF4elVhUnJNVlhid0QyTkRPQ1B4SEpGUGc2X0hG0gHHAUFVX3lxTFBEVVdpYnZWZ1FVQk15Rm45aHloc0ZKSnllR3VfdmZ1MFFIWDJuMnlqdVQ5X0M1d3hjZVpRVzZVNW44U3otYW8tVmdxckJCamZRV2hETUVwaEFZZkN3LTNONXVqTFFhZTRCSW9RQWM0LWU5aXExTWZGZjBvaW5vX2xuOElEbjNDZU1EM3VwNWRUcEwycEQycHhHd1RWX25sWURXczMzZm5iSnQ3WTJfdkdraUJfMGJIZkQwSkE1ajBJSFZtaGIwTnM?oc=5",
@@ -267,6 +294,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "我注意到HN上的数字是交替的 红绿的,是吗?评论 URL: https://news.ycombinator.com/roble?id=51050983 评论点:19#评论点:10"
+        },
+        {
+          "id": "hacker-news-c767112e",
+          "title": "大纪元结束",
+          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era 评论 URL:https://news.ycombinator.com/item?id=51054158 要点:15#评论:1"
         },
         {
           "id": "hacker-news-f3ef74f3",
@@ -341,6 +377,15 @@
           "summary": "文章 URL:https://www.oreilly.com/tim/herbert/ch07.html 评论 URL:https://news.ycombinator.com/item?id=51053047 要点:11# 评论:1 评论 评论:"
         },
         {
+          "id": "hn-ai-f5634314",
+          "title": "AI是一种反工具",
+          "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+          "source": "Hacker News · AI 50+",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://jairajdevadiga.com/ai-is-an-anti-tool/评论 URL:https://news.ycombinator.com/item?id=51050975 要点:53#评论:36"
+        },
+        {
           "id": "hn-show-2d403b78",
           "title": "(原始内容存档于2018-03-21). Show HN:我用AI在Rust重制了Rust Legacy(2015) 互联网档案馆的存檔,存档日期2013-03-02.",
           "url": "https://rustinrust.com/",
@@ -357,6 +402,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "~30个令牌/s,128K上下文,持续执行持续小时的任务(例如.重构代码,建造简单的棋盘引擎等) - 使用M3+上的统一内存的~10GB 我今年一直在尝试本地模型,试图让他们在\"典型\"的笔记本电脑上在实际任务上做得好 - 并使用.已定量的 Quen4- 35B- A3B"
+        },
+        {
+          "id": "hn-show-9ebf8d02",
+          "title": "在48GB Mac上显示 HN: Mistral 5 Nano(58tok/s)和闪光(8.7tok/s)",
+          "url": "https://github.com/blaneart/chatporteur",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "Hi HN, 推论引擎的热门, 我决定建立一个完全专门研究Mistral模型的引擎。 它运行着纳诺( 95B) 和 Flash( 422B), 支持图像并使用 Voxtral 进行语音识别。 我也非常喜欢使用LORA适配器 专门为特定域设计模型"
         },
         {
           "id": "hn-show-ad62af86",
@@ -402,6 +456,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "嗨,我叫安迪,我写了罗斯和冰块图书馆 已经好几年了,但这是我第一次有机会 出版一个简短的,甜美的,有希望有用的应用 与其他人分享。迪斯科德宣布需要年龄验证时,我开始回写卡纳德。"
+        },
+        {
+          "id": "hn-show-c65c940d",
+          "title": "显示 HN: Flynote – iPhone, iPad 和 Mac 的端到端加密注释",
+          "url": "https://flynote.io/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "试飞链接:https://testFlight.apple.com/join/MQUMHZF6 你好,我是尤金. 我一直在为iPhone、iPad和Mac制作Flynote的本地笔记应用程序, 并使用iCloud同步, 今天我通过TestFlight 打开它供公众测试。它需要iOS 27、iPadOS 27或macOS 27。 我造了Flynote,因为我有T"
         },
         {
           "id": "hn-show-e5ca7b00",
@@ -494,6 +557,24 @@
           "summary": "TL; DR: * 1M维基百科文章存储在device上 *苹果基金会模型或Gemma 4 上-device AI *代理可以全线访问device wikipedia搜索工程,没有账户创建,没有跟踪,没有内应用买东西,大家好!几天前,我想知道 iPhone i 本地模型的目前状况"
         },
         {
+          "id": "hn-show-4c3dbc76",
+          "title": "显示 HN: 头拍制作者 – 将任何绘画或照片动画成节拍视频",
+          "url": "https://headbop-maker.net/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL: https://headbop-maker.net/ 评论 URL: https://news.ycombinator.com/item?id=51054556 要点:1#评论:0"
+        },
+        {
+          "id": "hn-show-80331388",
+          "title": "显示 HN: 尾风 CSS HDR",
+          "url": "https://github.com/LQkkeN/tailwindcss-hdr",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "如果你能看透《人类发展报告》的所有营销, 剩下的是一个真正有用的功能, 现在终于找到它的方式,进入网络开发。评论 URL: https://news.ycombinator.com/roble?id=51054363 点:3# 评论:0"
+        },
+        {
           "id": "hn-show-cd5ba363",
           "title": "显示 HN: 微喷射器 – 带有 Godot/ stager 导出和 MCP 的像素艺术编辑器",
           "url": "https://microsprite.com/",
@@ -519,6 +600,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "文章 URL:https://swaptryon.com/ 评论 URL:https://news.ycombinator.com/item?id=51051442 点:3# 评论:1"
+        },
+        {
+          "id": "hn-show-c0265b44",
+          "title": "显示 HN: 漏出 – 在银行 CSV 中查找重复收费, 在浏览器中解析",
+          "url": "https://leaksweep.stunlist.com/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://leaksweep.stunlist.com/ 评论 URL:https://news.ycombinator.com/item?id=51054494 要点:1#评论:0"
         },
         {
           "id": "hn-show-584da270",
@@ -564,6 +654,60 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "summary": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。 如果你一开始没能成功…… 那就，再死一次。 每一次新循环都是改写过去的良机。从每次过往经历中汲取知识并灵活改变你的玩法，决定究竟该悄无声息地安然通关，还是该肆无忌惮地持枪冲锋陷阵。在每次循环中，你将会发现新秘密、发掘关于目标和黑礁岛的"
+        },
+        {
+          "id": "ithome-ee853e30",
+          "title": "Take-Two 注册 SixM 商标，有望暗示《GTA 6 Online》功能朝向 RP 角色扮演化发展",
+          "url": "https://www.ithome.com/1/047/766.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，据消息源 Tex2 透露，Take-Two 现已在英美注册“SixM”商标，其中英国方面的商标申请于当地时间 12 月 21 日提交，美国方面的文件则于 12 月 23 日出现。 目前，业界基于非官方《GTA 6》PC 移植版本已经打造多个名为 SixM 的角色扮演模组，该公司可能希望获得 SixM 名称的相关权利，之后借助商标权等法律手段，配合 DMCA《数字千年版权法》，进一步阻止这些多人游戏项目。 当然， Take-Two 申请文件中对相关服务的描述，也可能透露下一代《GTA 6 Online》的部分功能方向 。 参考专利描述文件，其中提到用户可以修改和自定义游戏，并使用专门的软件管理服务器。"
+        },
+        {
+          "id": "ithome-971a808a",
+          "title": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
+          "url": "https://www.ithome.com/1/047/765.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，消息源 Mohammed Khatri 于 12 月 24 日在 X 平台发布推文，分享了一组渲染图， 从多个角度展示了三星 Galaxy Fit4 健身手环。 此前曝光的图片已显示，Galaxy Fit 4 将提供黑色、绿色和白色三种配色，但画面仅限于正面，此次新图补充了更多视角。 规格方面，IT之家此前报道，阿塞拜疆零售商已上线该产品页面，Galaxy Fit 4 配备 1.7 英寸 AMOLED 显示屏，机身尺寸为 43.5×28.4×9.9 毫米，重量 17.4 克。内存为 32MB，支持蓝牙，不支持 Wi-Fi。表带为硅胶材质，防水等级 5 ATM，保修期 1 年。 电池容量为 237mA"
+        },
+        {
+          "id": "ithome-5a0ba2fa",
+          "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+          "url": "https://www.ithome.com/1/047/770.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验， 每天必须稳定运行 16 小时 。 Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子。Humanoid 首席产品官索蒂里奥斯 · 斯塔西诺普洛斯告诉路透社：“大多数客户都跟我们说，机器人其实不用长腿。” 这款机器人的不少技术由其他企业提供。英伟达芯片负责 AI 计算，舍弗勒供应驱动机器人关节的执行器，博世负责代工。 Humanoid CEO 阿尔乔姆 · 索科洛夫曾表态：“谁的硬件最便宜，谁拿到的投资最多，并不能决定谁能"
+        },
+        {
+          "id": "ithome-3f2aff7c",
+          "title": "第三方开发者攻破索尼 PlayStation Portal 串流掌机最新 8.0.0 系统，成功获取 Root 权限",
+          "url": "https://www.ithome.com/1/047/769.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，第三方开发者 scanf 发文，称已攻破索尼 PlayStation Portal 串流掌机最新的 8.0.0 版本系统，成功获得设备 Root 权限。 参考 scanf 分享的照片，他已为自己的 PlayStation Portal 安装 Chrome、Steam Link 和 Moonlight 等应用，另一张照片则展示了设备运行系统软件 8.0.0 的版本信息。 在后续回复中，scanf 表示 Steam Link 已经可以正常在 PlayStation Portal 上运行，用户也能够安装任意 Android 应用，不过目前这些修改无法在设备重启后保留。根据其说法，目前能够持续保留的是 AD"
+        },
+        {
+          "id": "ithome-99b78eae",
+          "title": "粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道",
+          "url": "https://www.ithome.com/1/047/768.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，第三方开发者 Navigator Sharp 联合原游戏制作者，为《乐高赛车（Lego Racers）》开发了一款重制版作品《Step On It》，并为其带来了 4 条全新赛道。 公开信息显示，原版《Lego Racers》于 1999 年推出，《Lego Racers》由曾开发《Hunter: The Reckoning》的 High Voltage Software 打造，将玩家带入充满塑料积木质感与奇幻色彩的乐高世界。 游戏中的 13 条赛道和竞争对手均取材于乐高经典主题，虽然其难以与同期的《马力欧赛车》《古惑狼赛车》或《Diddy Kong Racing》竞争，但鲜明的角色设计，以及玩家可"
+        },
+        {
+          "id": "ithome-09272e8d",
+          "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+          "url": "https://www.ithome.com/1/047/767.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天， 就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。 IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。 此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数据，预估会在 20 天内完成。 围绕着 3.6T 循环模型，马斯克补充说明称 SpaceX 目前使用约 22 万块 GB300，训练一个 3.6T 参数、循环"
         },
         {
           "id": "infoq-cn-122a3557",
@@ -629,6 +773,15 @@
           "summary": "点击查看原文>"
         },
         {
+          "id": "lobsters-498e7381",
+          "title": "这周末你在做什么?",
+          "url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+          "source": "Lobsters",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "说说周末计划做什么,甚至要求帮助或反馈。 请记住,不要做任何事情都行。"
+        },
+        {
           "id": "solidot-d21393af",
           "title": "好奇号漫游车创造火星表面运行时长记录",
           "url": "https://www.solidot.org/story?sid=86259",
@@ -645,6 +798,15 @@
           "layer": "tech-industry",
           "published": "2026-12-26",
           "summary": "Lawrence Abrams / Bleeping Computer: Google在Linux的功能Anacron中找到一个年长的后门,让当地攻击者获得根部访问权;谷歌安全研究者发现了一年前在Debian的 Anacron 软件包里 植入的后门 可以让威胁Ac"
+        },
+        {
+          "id": "techmeme-5583f5f4",
+          "title": "一位研究人员说,Opus在开发蛋白质推理模型的同时,默默地从突变的SFT数据中移除蛋白质序列,显然是出于对生物安全的担忧(Fang Wu/@wufang40615703).",
+          "url": "https://www.techmeme.com/261225/p14#a261225p14",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-26",
+          "summary": "Fang Wu / @wufang40615703:一位研究人员说,Opus悄悄地从变异的SFT数据中移除蛋白质序列,同时开发一个蛋白质推理模型,显然是出于生物安全的考虑——对于任何人来说都是严重的警告.使用Claude Opus进行科学数据准备:Proteo-R2(蛋白质推理基础m)期间"
         },
         {
           "id": "techmeme-bf69d2ab",
@@ -695,7 +857,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 547,
+      "count": 549,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -1094,6 +1256,15 @@
           "summary": "伊利亚·萨特斯克韦尔的\"安全超级情报\"正在为商业发射CTech打下基础."
         },
         {
+          "id": "gnews-en-ai-09cb0d34",
+          "title": "伊朗无人机和美国政治 测试海湾的意向 - 纽约时报",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmZZdW9CWTZJQmsyVHd3QkxBVXJpWlhuWVR3bm9ITms3Q2NYeXJzekNsb0ljSEttcGFDR2xpd3pqZGdXSXBPREN5Y1ZSLW8wcW93YUtJQ2g0UEtuM0dWT3ZhdkNkTkkyWXkxRVRONmxnNGc0RlVtTWZVTTJMeHE1WHg4aGs4RjA?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "伊朗无人机和美国政治 测试海湾的A. I. 野心 纽约时报"
+        },
+        {
           "id": "gnews-en-ai-28d1d1dd",
           "title": "圣诞快乐! 享受这个AI-Proof Analog 代码广播的Livestress-Gizmodo",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaEhCTG5JX3NCOE0tOXE3Umh5SXRwQ2M0M0gwcHphTXBnRjF6ZVpzUHFGVlFQdVYySlIwMXBxazJwcXJOYUFHUlk1eFpaV05Rc2pnbDYtTDMxVVBJbFVXcnpoZFdfcG5ZQXlIRTNlcTMwSXpiNEMwVUpjX3NDN1lGT2NjSFhKQVpvcXBXQVNpNkF1ak1UeC0yb1FZLXBaQkg5OHNPcnVzRjA?oc=5",
@@ -1299,6 +1470,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "从“看起来很惊喜”到“好用” 医疗AI如何跨越“最后一公里” 央视网"
+        },
+        {
+          "id": "gnews-zh-ai-007f672e",
+          "title": "从“通用”到“人人可用”，人工智能要走多远？ - 中国日报网",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xSjNKRmZ0RFBwdmY1aFo3dU5PUFlRcjRqWWJlMmxCZG1jWjl3S1pvd1FWaklYcG9LRnNIdU1zZTdkWl81VVVlYlc3czFlMzRLSUY4N01zRXhBWXcxb19kQXY3ZjByVFMyd2xNWjJYTFpQcmJBU1dzbm9RSm4?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "从“通用”到“人人可用”，人工智能要走多远？ 中国日报网"
         },
         {
           "id": "gnews-zh-ai-bfc6d149",
