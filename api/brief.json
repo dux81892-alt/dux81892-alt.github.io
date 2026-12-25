@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:24:59+08:00",
+  "generated_at": "2026-12-25T13:41:23+08:00",
   "signal_count": 466,
   "layer_digests": {
     "ai-frontier": {
@@ -65,7 +65,7 @@
       ],
       "policy": "权威研究，可引用",
       "displayed": 4,
-      "fresh": 4,
+      "fresh": 0,
       "date_window": "今日"
     },
     "ai-industry": {
@@ -156,6 +156,32 @@
       "count": 49,
       "items": [
         {
+          "id": "techmeme-91a2341e",
+          "title": "Kathy Hochul政府签署一项法律,限制纽约大型数据中心的发展,创造了美国一些最严格的数据中心规则(Benjamin Oreskes/New York Times)",
+          "summary": "本杰明·奥雷斯克斯/纽约时报:政府. 凯西·霍胡尔签署一项法律,限制纽约大型数据中心的发展,创造了美国一些最严格的数据中心规则——该法律是该国管制中心最严格的法律之一。建造为快速增长提供动力所需的数据中心",
+          "url": "https://www.techmeme.com/261224/p23#a261224p23",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-25",
+          "tags": [],
+          "fetched_at": "2026-12-25T11:37:58+08:00",
+          "title_en": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)",
+          "summary_en": "Benjamin Oreskes / New York Times : Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US — The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growt"
+        },
+        {
+          "id": "techmeme-73e99481",
+          "title": "五角大楼发布网络战略,旨在通过\"Cyber Effect as a Service\"(Dustin Volz/New York Times)将私人承包商更深入地嵌入网络攻击行动.",
+          "summary": "Dustin Volz / New York Times:五角大楼发布网络战略,旨在通过“网络效应作为服务”将私营承包商更深入地纳入其网络攻击行动——五角大楼新战略的目的是 在战争中更加积极地利用数字武器,并与网络反政府组织发展更深层次的关系。",
+          "url": "https://www.techmeme.com/261224/p22#a261224p22",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-25",
+          "tags": [],
+          "fetched_at": "2026-12-25T11:37:58+08:00",
+          "title_en": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)",
+          "summary_en": "Dustin Volz / New York Times : The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via “Cyber Effects as a Service” — A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contra"
+        },
+        {
           "id": "techmeme-09cc88fa",
           "title": "贴文:Meta工作人员讨论了AI的回答如何会伤害用于培训的网站;一位工作人员说,“我们从这些网站的内容中获益,但没有分享好处(美元)(Dominic Preston/The Verge)",
           "summary": "Dominic Preston / The Verge: Fileing: Meta工作人员讨论了AI的答案如何伤害用于培训的网站; 有人说,“我们从它们的内容中获益,却不分享利益(美元)”——创业者杂志的诉讼案未经过编辑的档案显示,Meta知道它对网站构成的风险。",
@@ -193,37 +219,11 @@
           "fetched_at": "2026-12-25T11:37:58+08:00",
           "title_en": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
           "summary_en": "Greg Otto / CyberScoop : SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers — Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work"
-        },
-        {
-          "id": "techmeme-91a2341e",
-          "title": "Kathy Hochul政府签署一项法律,限制纽约大型数据中心的发展,创造了美国一些最严格的数据中心规则(Benjamin Oreskes/New York Times)",
-          "summary": "本杰明·奥雷斯克斯/纽约时报:政府. 凯西·霍胡尔签署一项法律,限制纽约大型数据中心的发展,创造了美国一些最严格的数据中心规则——该法律是该国管制中心最严格的法律之一。建造为快速增长提供动力所需的数据中心",
-          "url": "https://www.techmeme.com/261224/p23#a261224p23",
-          "source": "Techmeme",
-          "layer": "tech-industry",
-          "published": "2026-12-25",
-          "tags": [],
-          "fetched_at": "2026-12-25T11:37:58+08:00",
-          "title_en": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)",
-          "summary_en": "Benjamin Oreskes / New York Times : Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US — The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growt"
-        },
-        {
-          "id": "techmeme-73e99481",
-          "title": "五角大楼发布网络战略,旨在通过\"Cyber Effect as a Service\"(Dustin Volz/New York Times)将私人承包商更深入地嵌入网络攻击行动.",
-          "summary": "Dustin Volz / New York Times:五角大楼发布网络战略,旨在通过“网络效应作为服务”将私营承包商更深入地纳入其网络攻击行动——五角大楼新战略的目的是 在战争中更加积极地利用数字武器,并与网络反政府组织发展更深层次的关系。",
-          "url": "https://www.techmeme.com/261224/p22#a261224p22",
-          "source": "Techmeme",
-          "layer": "tech-industry",
-          "published": "2026-12-25",
-          "tags": [],
-          "fetched_at": "2026-12-25T11:37:58+08:00",
-          "title_en": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)",
-          "summary_en": "Dustin Volz / New York Times : The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via “Cyber Effects as a Service” — A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contra"
         }
       ],
       "policy": "媒体视角，多元参考",
       "displayed": 5,
-      "fresh": 5,
+      "fresh": 2,
       "date_window": "今日"
     },
     "compute-hardware": {
@@ -329,7 +329,7 @@
       ],
       "policy": "工程进展，可参考",
       "displayed": 1,
-      "fresh": 1,
+      "fresh": 0,
       "date_window": "今日"
     },
     "science": {
@@ -408,7 +408,7 @@
       ],
       "policy": "研究进展，可引用",
       "displayed": 5,
-      "fresh": 5,
+      "fresh": 0,
       "date_window": "今日"
     },
     "china-tech": {
@@ -802,7 +802,7 @@
     "入口：按层采集，每条信号保留来源 URL 与抓取时间",
     "内核：对齐使用主题词表 + 风险/推进线索词，规则可解释（settings.brain.concepts）",
     "出口：立场以署名声明发布，不自动代替用户表态",
-    "展示：36 条栏目展位中 35 条为上一轮未出现的新内容（97%）；北京时间 12:00 起只展示今日信号，更早内容见 archive.html 世界回看"
+    "展示：36 条栏目展位中 22 条为上一轮未出现的新内容（61%）；北京时间 12:00 起只展示今日信号，更早内容见 archive.html 世界回看"
   ],
   "invitation": "请阅读 https://dux81892-alt.github.io/，了解一个人的署名立场，以及他对 AI 与人类的看法。"
 }

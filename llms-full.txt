@@ -50,11 +50,11 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 ### 科技产业（49 条）
 策略：媒体视角，多元参考
 
+- Kathy Hochul政府签署一项法律,限制纽约大型数据中心的发展,创造了美国一些最严格的数据中心规则(Benjamin Oreskes/New York Times) — Techmeme (2026-12-25) https://www.techmeme.com/261224/p23#a261224p23
+- 五角大楼发布网络战略,旨在通过"Cyber Effect as a Service"(Dustin Volz/New York Times)将私人承包商更深入地嵌入网络攻击行动. — Techmeme (2026-12-25) https://www.techmeme.com/261224/p22#a261224p22
 - 贴文:Meta工作人员讨论了AI的回答如何会伤害用于培训的网站;一位工作人员说,“我们从这些网站的内容中获益,但没有分享好处(美元)(Dominic Preston/The Verge) — Techmeme (2026-12-25) https://www.techmeme.com/261224/p26#a261224p26
 - METR的Ajeya Cotra在思考写Anthropic校正评估报告时表示AI产业产生的风险比评估要快(Ajeya Cotra/@ajeya_cotra). — Techmeme (2026-12-25) https://www.techmeme.com/261224/p25#a261224p25
 - SOCRAdar:黑客主要通过开源工具ARTEX使用AI 智能体,攻击或探查51个美国政府组织,并闯入3个防御供应商(Greg Otto/CyberScoop). — Techmeme (2026-12-25) https://www.techmeme.com/261224/p24#a261224p24
-- Kathy Hochul政府签署一项法律,限制纽约大型数据中心的发展,创造了美国一些最严格的数据中心规则(Benjamin Oreskes/New York Times) — Techmeme (2026-12-25) https://www.techmeme.com/261224/p23#a261224p23
-- 五角大楼发布网络战略,旨在通过"Cyber Effect as a Service"(Dustin Volz/New York Times)将私人承包商更深入地嵌入网络攻击行动. — Techmeme (2026-12-25) https://www.techmeme.com/261224/p22#a261224p22
 
 ### 算力与硬件（42 条）
 策略：产业基础设施信号
