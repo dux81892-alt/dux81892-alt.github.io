@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-25T16:14:55+08:00",
-  "total": 3011,
+  "generated_at": "2026-12-25T16:46:14+08:00",
+  "total": 3026,
   "days": [
     {
       "date": "2026-12-26",
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "id": "infoq-cn-6410b8ed",
@@ -15,12 +15,21 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "summary": "点击查看原文>"
+        },
+        {
+          "id": "infoq-cn-8b74bf7d",
+          "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+          "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "点击查看原文>"
         }
       ]
     },
     {
       "date": "2026-12-25",
-      "count": 379,
+      "count": 393,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -365,6 +374,15 @@
           "summary": "“世界科先声”编译|当AI遇上东亚考试社会：我们的孩子靠什么谋生？ 观察者网"
         },
         {
+          "id": "gnews-zh-ai-379ef61d",
+          "title": "《“冀”高一筹》河北省人工智能＋交管职业技能创新大赛作战单元赛道第二场精彩来袭 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MX1M0emhjWlVwOTZSdVZ5d3VRaTRlSzl5U3I2UUNGX2RxT3VJTG5pbjFvT0RWQXhqWGlnTVhLcTBFVWcyT1BqR0ZnakI?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "《“冀”高一筹》河北省人工智能＋交管职业技能创新大赛作战单元赛道第二场精彩来袭 凤凰网"
+        },
+        {
           "id": "gnews-zh-ai-ae102200",
           "title": "上海试水用AI挖潜服务消费 - 新浪网",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QTk5ORWdrX0tLZFlVWlNOUjNSRnlIRFFJWXEwQ1ViNHVKSDlrZlA4eVE3bnpPM1FEVkZGOVdla01hb1NBaGJCeGlvc1JRVFNDV0NuZnpVTzI5QzdWXzhkbUsxUnVvZE82dGlfZ1V1aUlYdWZBYWtibG1uNFI2X00?oc=5",
@@ -446,6 +464,15 @@
           "summary": "招聘信息显示OpenAI筹建“人工智能转型学院” 新浪网"
         },
         {
+          "id": "gnews-zh-ai-47281cb8",
+          "title": "海淀·上新｜一园启，一域兴！众智园让AI自主创新从这里加速—— - 北京市投资促进服务中心",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xN0pHbng3bjZlTjFvdkVpUWF5SjlUZFRaUVlpYm5SMFB3X0pNc0htQ19GTFlxdUxCOEJYbFA4MHpqNnJTOVNCc3RtQ0VRcnJxdmV5SmNFRURLVkIwSjN4ZndOUlRPM01GdzhUMlByS1NUSlJ1YjNIMHBGTQ?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "海淀·上新｜一园启，一域兴！众智园让AI自主创新从这里加速—— 北京市投资促进服务中心"
+        },
+        {
           "id": "gnews-zh-ai-955f017d",
           "title": "碎纸拼得回，密码猜得到，当AI开始看见被隐藏的信息- 中国日报网 - China Daily",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNek9Kb01uWFZHUEROWkMwcTlqV21TS3ZDVGozc2ZSbTl6OEtRTTEwQ3ZWY29vNWFiLU9QYmdVZWx4WGlFODZDdDIxVUpITnIxNUkzTUJqQm4tODNMNFExUDlObjI0UEVBMnF1ZFNWc0ZId1BXX2k4R0NvNnZ4Skw3SHFxNA?oc=5",
@@ -453,6 +480,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "碎纸拼得回，密码猜得到，当AI开始看见被隐藏的信息- 中国日报网 China Daily"
+        },
+        {
+          "id": "gnews-zh-ai-866792d6",
+          "title": "积极推动AI治理从共识走向行动 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HTk96amhtYTZJSDRVWWltTXVSWk9nOHl4eE9ULUU4djdhVm16UlpOOU9mVVRMLU9KcnlUV3NSVkhNb1UxNm1kRWNzbTUySGhIaE9UWHNjcGh6Xy1URnl3QjRVaWduRWJhSTNxZ0JMMV9udw?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "积极推动AI治理从共识走向行动 新浪网"
         },
         {
           "id": "gnews-zh-ai-23ae6f46",
@@ -525,6 +561,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "AI改写网络攻防格局！专家警告：2027年全球将面临更大网络安全危机 财联社"
+        },
+        {
+          "id": "gnews-zh-llm-e2245f04",
+          "title": "AI时代的创作，“人味”何以珍贵 - 中国科技网",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40bXhYUnRJNS1rZEtDUEI5V1Z6X2lJQkVkdlRhak1MNUZlNE5JV2xpSDRXVjNYMExhUVZ3LTc0c2tYSjF5T0FXRWV0VzVMeGVOSlgyX2NsYUZYNzdPN2tqa3hST2thOVFzUldVRmI5N0o?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "AI时代的创作，“人味”何以珍贵 中国科技网"
         },
         {
           "id": "gnews-zh-llm-88a4ba46",
@@ -615,6 +660,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "新华网：专访南开大学张海宁：AI时代要主动拥抱AI工具-媒体南开 南开大学新闻"
+        },
+        {
+          "id": "gnews-zh-llm-c4b6b65e",
+          "title": "海淀·上新｜百年京张AI创新带再添新引擎！众智园启航—— - 北京市投资促进服务中心",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4bHZ6dll5MHhCU3QtMjU3dGo4amRfQnBENUZKMVNUS0lnWDdYVlZnNlloQktfaHNaaDVmUW5YQWJJNy1qRU1qWFhzY2ZiN0h6U25sWHpfZngwXzFGSlhiQXJPT09JSDF0d1NFSzF2WjBYZlh1SldrMldNNA?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "海淀·上新｜百年京张AI创新带再添新引擎！众智园启航—— 北京市投资促进服务中心"
         },
         {
           "id": "gnews-zh-llm-550a88ba",
@@ -1166,6 +1220,15 @@
           "summary": "文章 URL:https://hissingkitty.com/ leaders 评论 URL:https://news.ycombinator.com/item?id=51044033 点:1# 评论:0"
         },
         {
+          "id": "hn-show-7a7ffea4",
+          "title": "显示 HN: BaZi 图表引擎, 太阳值到分钟, 1901–2099",
+          "url": "https://bazipattern.com",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://bazipattern.com 评论 URL:https://news.ycombinator.com/item?id=51047305 点:2#评论:0"
+        },
+        {
           "id": "hn-show-5abce26d",
           "title": "显示 HN: Callix – 一个在 Rust 中构建的多块码图",
           "url": "https://github.com/Callix-Tools/callix",
@@ -1319,6 +1382,15 @@
           "summary": "文章 URL:https://krshs90.github.io/rattle-guard/ 评论 URL:https://news.ycombinator.com/item?id=51046027 要点:1#评论:0"
         },
         {
+          "id": "hn-show-10a6c7bf",
+          "title": "显示 HN: Ravens - 在一个AI中启动任务, 在另一个AI中捡起它",
+          "url": "https://ravens.run/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "我建造了乌鸦跑 因为我一直把克劳德密码 密码 反重力 和摩斯之间切换这使得AI很容易将你的工作内容信息发送给ravens.run,然后可以在别处被不同的AI(\"发送一只乌鸦\",\"运行乌鸦4\")获取."
+        },
+        {
           "id": "hn-show-48e188b7",
           "title": "显示 HN: Ru-re2 – RE2 兼容 Rust, Python, C++ 的 Regex 库",
           "url": "https://github.com/curioswitch/ru-re2",
@@ -1344,6 +1416,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "大家好,我一直在为Typst做一个视觉编辑,它仍然很在阿尔法,可以随意为你遇到的虫子制造问题,我会尽力修复它们. 希望这能让Typst使用起来容易一些, 这无疑会让我个人的编辑体验更好! Comment URL: https://news.ycombinato"
+        },
+        {
+          "id": "hn-show-fe3a9e34",
+          "title": "显示 HN: Unicode CDC 、 OOM 溢出、 SIGKILL 恢复、 S3 和 p99 上的6种语言",
+          "url": "https://firatcelik.tech/writing/six-languages-one-messy-pipeline-part-2-grand-finale",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://firatcelik.tech/writing/six-languages-one-messy-pipeline-part-2-grand-finale 评论 URL:https://news.ycombinator.com/item?id=51047481 要点:1#评论:0"
         },
         {
           "id": "hn-show-ab6cc3df",
@@ -1715,6 +1796,15 @@
           "summary": "IT之家 12 月 25 日消息，@比亚迪 官微今天（25 日）上午宣布，“闪充中国”战略迎来又一重大里程碑：比亚迪第 3000 座闪充高速站落成仪式将于 12 月 26 日在吉林省松原市查干湖服务区举行。 就在本月早些时候，比亚迪漠河闪充站 —— 中国最北的闪充站 正式投入运营 。同时，比亚迪闪充冬季极寒测试也在漠河站进行，参与测试的车型均实现 12 分钟充饱。 据IT之家了解，比亚迪闪充技术于 2026 年 3 月 5 日发布，配套单枪峰值功率 1500kW 的闪充桩，配合第二代刀片电池，常温下电量从 10% 充至 97% 用时 9 分钟，零下 30℃ 环境下从 20% 充至 97% 约需 12 分钟。 按照比亚迪“闪充中国”战"
         },
         {
+          "id": "ithome-f5dfa0c3",
+          "title": "华为注册多个星芒 OSTA 子商标，涵盖耳机、笔记本、平板、手表",
+          "url": "https://www.ithome.com/1/047/571.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，国家知识产权局商标局最新信息显示，华为技术有限公司于 12 月 11 日申请注册 OSTAWatch、OSTABuds、OSTAPad、OSTABook 等多个商标，目前处于“等待实质审查”阶段。 据IT之家此前报道，11 月 20 日，在鸿蒙智行享界 V8 及星芒品牌发布会上， 华为全新子品牌星芒 OSTA 正式登场 。 华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东表示，华为星芒将主打原创（Original）、智能（Smart）、科技（Technology）和触手可及（Accesible）等特性。 余承东表示，华为 OSTA 星芒目标是成为 AI 时代消费者喜爱的先锋科技品牌。 "
+        },
+        {
           "id": "ithome-0f6337b9",
           "title": "华盛顿大学研发微型直升机：硬币大小、仅重 1 克，载荷却是自重 4 倍",
           "url": "https://www.ithome.com/1/047/455.htm",
@@ -1731,6 +1821,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，@棋士柯洁 昨日（12 月 24 日）发布微博， 分享了 AI 时代的一些思考，并称“时代可以一日千里，生活还得一天天过”。 在长微博中，柯洁表示，近期不少人因 AI 发展速度而焦虑，自己作为较早经历 AI 冲击的人，对此十分理解。 柯洁回顾称，AlphaGo 出现后，职业棋手十几年甚至几十年积累的理论和经验，大部分在短时间内价值趋近于零，此后更重要的是学习和运用 AI 的能力。 但多年过去，围棋比赛并未因 AI 而更加精彩，技术天翻地覆，生产关系和分配关系却没有根本改变。 对于现阶段的 AI 发展，他给出几点建议： 减少长期消耗时间和精力的不平等关系，珍惜真实、平等的人际关系； 在留足储蓄的前提下"
+        },
+        {
+          "id": "ithome-f48177ce",
+          "title": "国内首例，“微光一号”16 米全碳纤维一级甲烷贮箱主体结构下线",
+          "url": "https://www.ithome.com/1/047/568.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，微光启航今日宣布，“微光一号”16 米中型液体可重复使用运载火箭一级甲烷贮箱主体结构顺利成型下线。经检验，产品尺寸精度与无损检测结果均满足设计要求。 贮箱是火箭的“油箱”，承担着推进剂储存与承载任务。对于可重复使用火箭而言，贮箱既要极致的轻，又要极致的稳，还得足够“扛造”。然而在减重和刚度之间，金属贮箱很难两全， 碳纤维复合材料成为更优解 。 ▲ “微光一号”16 米中型液体可重复使用运载火箭一级甲烷贮箱主体结构成型下线 据介绍，传统贮箱制造做法是将结构分段制造，再通过二次胶接连接，但接缝处天生就是最脆弱的短板，一旦承受巨大载荷与温差冲击，极易埋下隐患。微光启航团队靠自主工艺创新，选择了一条更具挑战"
         },
         {
           "id": "ithome-ae26f351",
@@ -1812,6 +1911,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，开发者 dodoflump 宣布推出《杀戮地带 2（Killzone 2）》非官方移植项目 K2XPC，旨在将 PS3 独占游戏《杀戮地带 2》搬上 Windows / macOS / Linux 平台，允许 Steam Deck 玩家直接在掌机上原生运行本作，IT之家附项目地址（ https://github.com/dodoflump/K2XPC ）。 dodoflump 表示，K2XPC 对 Steam Deck 的 GPU 时钟频率进行了优化，任务期间 GPU 频率会维持在 1000 MHz，以提升帧率效果，在 LCD 屏幕版 Steam Deck 上以 1280 × 800 分辨率运行时，"
+        },
+        {
+          "id": "ithome-9fdeda05",
+          "title": "开源视频编码器 SVT-AV2 v0.1 正式发布，支持 x86-64 和 ARM64",
+          "url": "https://www.ithome.com/1/047/567.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，开源视频编码器 SVT-AV2 首个正式版本 v0.1 已于当地时间 12 月 24 日发布。 这款面向 AV2 视频编码格式的软件由开放媒体联盟（AOMedia）软件实现工作组（SIWG）开发，英特尔等机构参与，旨在通过 CPU 提供高性能 AV2 视频编码能力，降低新一代视频编码标准的应用门槛。 IT之家此前报道，SVT-AV2 已在 GitHub 开放源代码，首个正式版本发布前已经提供 v0.1-rc2 候选版本。 据 AOMedia 官方介绍，SVT-AV2 基于可扩展视频技术（SVT）架构开发，继承了 SVT-AV1 的多线程编码流程、图像分析、运动估计、多阶段模式决策以及码率控制等技术。"
         },
         {
           "id": "ithome-b1f73695",
@@ -1949,6 +2057,15 @@
           "summary": "IT之家 12 月 25 日消息，今天（25 日）上午，比亚迪汽车官微宣布，比亚迪智能化发布会将于 12 月 27 日 19 时正式举行，届时将带来“智能化技术的焕新与进化”，更将“超越期待”。 目前，官方暂未披露此次发布会的具体内容和将会登场的技术，IT之家将持续关注并带来详细报道。 今年 11 月， 比亚迪乘用车累计销售 493,087 辆 ，同比增长 3.8%；全年累计销量 4,054,756 辆。数据显示，比亚迪本年累计产量 4,127,279 辆，去年同期 4,117,552 辆，累计同比增长 0.24%； 累计销量 4,121,914 辆 ，去年同期 4,182,038 辆 ，累计同比下降 1.44%。"
         },
         {
+          "id": "ithome-08ae09ee",
+          "title": "沃尔玛计划 2027 年初完成 Apple Pay、Google Pay 线上支付推广，包含山姆会员商店",
+          "url": "https://www.ithome.com/1/047/570.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，美国零售巨头沃尔玛计划于 2027 年初完成 Apple Pay 和 Google Pay 在线支付功能的全面推广，届时消费者可在沃尔玛网站及手机应用中使用这两种数字钱包付款。 沃尔玛于当地时间 12 月 4 日更新了今年 8 月的公告，确认沃尔玛和山姆会员商店（Sam's Club）已经开始为线上及应用内购物逐步开放 Apple Pay 和 Google Pay 支持，预计 2027 年初完成推广。 这项计划分为线上和线下两个阶段。线下方面，沃尔玛从 2026 年 8 月 24 日开始，在部分美国沃尔玛门店及山姆会员商店引入 Tap to Pay（轻点支付）功能，计划于 2026 年底覆盖美国所有"
+        },
+        {
           "id": "ithome-0c94ab40",
           "title": "消息称华为 nova 17 View 阔直板手机首批规模预计为 100 万至 200 万台",
           "url": "https://www.ithome.com/1/047/457.htm",
@@ -2019,6 +2136,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，Notebookcheck 昨日报道称，索尼新款 PS5 DualSense 无线手柄已经出现在了美国联邦通信委员会（FCC）数据库中，型号为 CFI-ZCT3。 相关文件于 2026 年 12 月 21 日提交。不过，索尼尚未公布这款产品的正式名称及具体升级内容。不过这款产品目前在 FCC 文件中仅被标记为“无线控制器”，具体参数尚未明确。 不过，结合索尼此前 DualSense 手柄采用的 CFI-ZCT 系列型号，网友们认为这款新产品可能是现有 PS5 手柄的改进版本。 据俄罗斯媒体《莫斯科 24》（Moskva24）消息，索尼已在日本 UL Japan 实验室对这款手柄进行测试。从公开的认证"
+        },
+        {
+          "id": "ithome-fa934228",
+          "title": "经典游戏《雷电 DX》时隔多年重返家用主机：登陆任天堂 Switch 2 及索尼 PS5",
+          "url": "https://www.ithome.com/1/047/572.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，日本游戏发行商 Hamster 昨日推出了经典游戏《雷电 DX》（RAIDEN DX）的 Nintendo Switch 2 和 PS5 版本，售价为 11.99 美元、1,200 日元 （IT之家注：现汇率约合 49.6 元人民币） 。 新版本收录于 Hamster 推出的 Console Archives 系列，支持自定义按键布局、调整画面设置，以及随时存档和读档。 《雷电 DX》最初由日本开发商 Seibu Kaihatsu 开发，1997 年首次登陆 32 位家用游戏主机。此次重新发行的版本提供「练习」「初级」和「高级」三种不同路线，每种路线均有独立的玩家水平评价机制，关卡中还加入了隐藏要素"
         },
         {
           "id": "ithome-192ec986",
@@ -2118,6 +2244,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，雷神 (THUNDEROBOT) 现已在电商平台上架号称“行业首款 8K 磁轴街机控制器”的 H50 格斗手台。其支持单模有线连接， 优惠到手价 499 元 ，12 月 28 日 10:00 开售。 H50 采用无摇杆设计 ， 设有 12+5 个按键 ；以哑光灰色面板搭配透明绿色键帽，辅以利爪暗纹装饰；顶部集成自定义屏幕，侧面集成合金旋钮。 该控制器 PCB 支持轴体热插拔； 原装搭载高特矮磁轴 ，总行程 2.5±0.3mm，触发行程 0.1~2.5 可调，1.4mm 行程对应 45±10gf 压力，使用寿命约 1 亿次。 其支持 8kHz 轮询率，延迟低至 0.104ms， Rapid Trigg"
+        },
+        {
+          "id": "ithome-a708dbcb",
+          "title": "雷鸟创新 CEO 李宏伟：有深圳同行通过公关公司到处找人，试图给雷鸟“扣帽子”",
+          "url": "https://www.ithome.com/1/047/569.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，据新浪科技 12 月 24 日报道，雷鸟创新创始人兼 CEO 李宏伟近日在朋友圈晒出两张聊天截图， 直指有深圳同行通过公关公司四处联系媒体，试图给雷鸟“扣帽子” 。 李宏伟表示：“见过预热新品的，没见过预热诉讼的。”李宏伟透露，近期已收到多位媒体朋友的提醒，有同行正在四处找人，试图通过媒体报道给雷鸟施压。他还晒出了两张聊天截图。 从他公布的聊天截图来看， 一家深圳 AR 眼镜企业计划近期在中国和美国两地对雷鸟提起专利诉讼 ，相关公关公司已经开始提前联系媒体寻求报道，并主动提出可以给予报道“流量支持”。 另一张聊天截图显示，一位媒体人士向雷鸟方面透露：“托了公关公司来找我们媒体写稿，最近投了挺多钱在这"
         },
         {
           "id": "ithome-3ae2ea6c",
