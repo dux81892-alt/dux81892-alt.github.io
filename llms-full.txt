@@ -33,51 +33,51 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 ### AI 前沿（103 条）
 策略：权威研究，可引用
 
-- OpenAI 透露了由AI 智能体组织“婚礼”的详情, — Google News · AI 实验室 (2026-12-25) https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5
-- 重新思考基础模型时代的场景图:从视觉关系到世界-状态摘要 — arXiv cs.CV (2026-12-25) https://arxiv.org/abs/2612.41457v1
-- 统一流化空间理性和重建的本土MLLM — arXiv cs.CV (2026-12-25) https://arxiv.org/abs/2612.41456v1
-- 强曲线梯度的优化最后梯度率 — arXiv cs.LG (2026-12-25) https://arxiv.org/abs/2612.41420v1
-- 微RNA-癌症分类基于距离的特性选择 — arXiv cs.LG (2026-12-25) https://arxiv.org/abs/2612.41404v1
+- OpenAI说,它的模型帮助解决了另一个重大的数学问题——司马福 — Google News · AI 实验室 (2026-12-25) https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHRIb24xWGRKemRSakJfRDBFaTJKQ1BmdzhfT3VBRWdPUE1Sb2llMExKNVNGejhHN2RpMWV1dWFmS2t5T2dUUTU3a0tMU0VyUURLRWg3TnZBXzBUekJUZUx5T2V1YVF1bkNlRkxRSk1JbjNrSUQycXUyeHQzcWdLcHR0WkZLQ2pMOGd0VUktVHNqWFFNNDVyX2hUOENhQ3p3ejdsOGJB?oc=5
+- StreamFork: 超快平行流线视频解说 — arXiv cs.CV (2026-12-25) https://arxiv.org/abs/2612.41453v1
+- RGBX-SR: RGB-Guided 超强分辨率 — arXiv cs.CV (2026-12-25) https://arxiv.org/abs/2612.41449v1
+- MO-GEPA: 反射文本进化中的多目标搜索 — arXiv cs.LG (2026-12-25) https://arxiv.org/abs/2612.41428v1
+- 学习如何与金融世界模式有效地进行贸易 — arXiv cs.LG (2026-12-25) https://arxiv.org/abs/2612.41421v1
 
 ### AI 产业（70 条）
 策略：产业动向，供对照
 
-- OpenAI 启示录 是什么导致其A.I.代理举行虚拟婚礼 - 纽约时报 — Google News · Artificial Intelligence (2026-12-25) https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5
-- AI 智能体接吻、跳舞并重返工作岗位的Bizarre婚礼-WSJ — Google News · Artificial Intelligence (2026-12-25) https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjIyWHFVNXpqeFJQblo5eFd6QXp4UzB1ME1hRkZFZlBSWkVvRzZOd3EyRkZKbGFoUTBRbHIzSlE4Mm9XVlJmQTJsMlFTd0JjdUllVHRVSTdHMk81V0UzajdrbUw3SG1UU2dWbmpWUlNKc3k1bWpkbEJ0NldIRGZOdEk4d29FekRKU1VsRk1NX1p2SDdWc0JrU1ZvTVVuOC1rNnZET0JSVUZnRGM?oc=5
-- 美国芯片破解可以买到A. I. Race with China - The New York Times — Google News · Artificial Intelligence (2026-12-25) https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGJCNFBQbEc2YXJLREJTMVpRLUxLQXJBOU5EWjlPN2RaVG9vYUxwbmp5ZTh4bk9jX3NHbDNvdk1LcnRod0VaTF9qMmVjRjM0VXhmSGNLeHBXcXY3S3hXRHNsOTd0dmh3N3F3cS1rbjRLWExvR2xmNWE1anRFc0pERWtrczZfdFlN?oc=5
-- AI 代理仍然在挣扎着将会话视频变成完成的文件编辑,研究节目 — The Decoder (2026-12-25) https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/
-- 新的文字模型旨在愚弄人工智能探测器 让他们以为是人类写的文字 — The Decoder (2026-12-25) https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/
+- Gen Z与AI的爱情恋情在墙上打响-The Hill — Google News · Artificial Intelligence (2026-12-26) https://news.google.com/rss/articles/CBMif0FVX3lxTE81VTBxbFloQXRnUU5Kc3JFRkZzQzZzLTRORHY5Yi1BWGlOZElZbnlZcFdOZ0ZYd2VBcGdfS0RaNGdNWGxiRFVlbE5weWZHVTVwdTFzeHFFa3Q0MFRxTzBrNVRjUW03UldfT2Q5c20xMmx2NHkxRlpjQTcxaERkaG_SAYQBQVVfeXFMUGJhTklhalU1TWhYMGhlNnJ0aFc5VVpqdDhpa1RqVS12OHpoMl9TQVNZbWRDb1dEcXZjal9kZmtieVppR0xBUE00LS1ONHgxTExJU2RJYWpXM1pNdFpxdVpvNUpLLVNneU9VdGtralJHNnhsbXhsUDBWUGtVaGVLSnY1ZUtC?oc=5
+- 它揭示了OpenAI的特工 正在游荡和创造女儿的故事 是种博洛尼亚 - 未来主义 — Google News · Artificial Intelligence (2026-12-25) https://news.google.com/rss/articles/CBMijwFBVV95cUxPcEdDUFNyMW5FdnF6YTl1STRacDZVMjZjd2hCSG9xdkRtWDM4SGoySlVNYVlWMWZTand2ek9xcWxkUDhmZHZnVENEbTBYVTJMSFB3WjczZ2Q5eXVkR0M3ZVBJLUs5VjNUQVVydlFwZENYZXNHc2g5dkFTWTI3U2JITHVTRjR2Q1BzdDVRMDRRYw?oc=5
+- 」“这是一个紧迫的时刻”:OpenAI首席Sam Altman呼吁加强AI监督-卫报 — Google News · Artificial Intelligence (2026-12-25) https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5
+- 荷蘭法院命令Meta立刻停止出售其AI智能眼镜 — The Decoder (2026-12-25) https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/
+- OpenAI 解释您的个人数据如何塑造 ChatGPT 在网络上找到的东西 — The Decoder (2026-12-25) https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/
 
 ### 科技产业（49 条）
 策略：媒体视角，多元参考
 
-- 我试了亚当·摩瑟里 300 尼格罗尼,但不幸的是,这很好。 — The Verge (2026-12-25) https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
-- 来源:亚马逊正在与OpenAI和Meta的AI 智能体商进行会谈;执行者对于数据共享及其收取佣金的前景(Rafe Rosner-Uddin/Financial Times)对Meta持谨慎态度. — Techmeme (2026-12-25) https://www.techmeme.com/261225/p10#a261225p10
-- 中国威胁"坚决的对策",如果特朗普签署芯片控制法案;特朗普早些时下架风险,称"中国和我的关系很好"(路透社). — Techmeme (2026-12-25) https://www.techmeme.com/261225/p8#a261225p8
-- 资料来源:边疆模范论坛正在协调AI公司遵守特朗普的自愿安全协议,聘请外部顾问来正式开展工作(The Information). — Techmeme (2026-12-25) https://www.techmeme.com/261225/p7#a261225p7
-- AI录制设备制造者Plaud从包括Vertex和Carbide在内的投资者那里筹集了7 300美元系列A,价值为1B美元;它有3M用户和8K商业客户(Aaron Mok/Inc) — Techmeme (2026-12-25) https://www.techmeme.com/261225/p6#a261225p6
+- Coinbase说,一名分析师(Helen Partz/Cointelegraph)在提款时标注了~8000万美元后,袭击者利用窃听器盗取了“少量”公司现金,而不是客户资金。 — Techmeme (2026-12-25) https://www.techmeme.com/261225/p9#a261225p9
+- 韩国海关说,一个疑似人工智能的黑客侵入了在线旅客申报系统,披露了估计860K人的个人数据(路透社). — Techmeme (2026-12-25) https://www.techmeme.com/261225/p5#a261225p5
+- 微小的追踪器正在解锁昆虫的生命 — MIT Technology Review (2026-12-25) https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/
+- 我的烟雾警报像一箱牛奶一样过期了, — Ars Technica (2026-12-25) https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/
+- 庆祝大自然的野生和怪兽 与动物怪球 — Ars Technica (2026-12-25) https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/
 
 ### 算力与硬件（42 条）
 策略：产业基础设施信号
 
-- 特朗普称将签署芯片出口管制法案，中方警告反制，贸易休战稳得住吗？ - DW.com — Google 新闻 · 芯片算力 (2026-12-25) https://news.google.com/rss/articles/CBMi0gJBVV95cUxNYVhFbFZ0cmhwZnIyZlZ4ZzRSb2EzbWF6Q0pLaUxhQnNFYUt1Y2dPdHFweFZzMWN4MVRWaWFNTjRRODZCeHUxN01GMDV1eFI3N3BZbGdJUWlFRlFWMDQydFJiakVJNjkzaVZvQkRRZVZsczdwSVJKWVdYRmVkZTF3WUZZdjhWbkgwR3FaS2Vab3poMFBvVk1tbWVaMWxjZzQ1RHJIa2pXcnZvaHpXYU5OQVI4TllqQm1rOHBHbVhheklaNWI1d1hhQmlJTW5ndU1YbWtHZXE4MHlFMUJaZmdfMDZERlhJTnNGS3I5NU50VFNydi00RnNKUVduVzczaV95dE1YM0x6LWl2dENSX0pGVE93bWFGS3g5NldaRE82UmllLVR3MUZtTlpocUU0b0FyX3dEX2ZDdjY1UGhCOFdZVGxfMmUwRlBuUVBXTThXVXVvZ9IB0gJBVV95cUxNdF90ckFFOTg3VkpiaTZqYkRSS1E1Q2ZESkNzYzExQkQ0UEVNRXRySmNHN0VnOWp0eWVMQlh6el80WVl5Z0wzM1Z3WG5QMExYOXNuZ3lGZ0RVYXZVOXRhcTFtdHJkSWhUTWhPZkRyRkM1VXdMS2p3aTVpOEFJTUVqTDY2QVRpZ2JTREg5Nm5IOTJKSGhjTFVJM0k5UHlUZTdkaDR5c0xpT3h4dXZON3JsdDQ0bXNOQ1o3WTgzWG9kZlM2RkdmeGxGMDlOV0tXSjY1SjlxZ2Y0VkhWTGZPaWlrTHcwRmVXVXRtMFRENTFKVWE4azVoRDFYdkxta1FNWFlkSW9WN291c1VpM0JEenNKUU9tZU9aN3NnWjUySXFWNnZjQ1hBc0RFWjgtSXBhbmhTOUlMUmJESzZYQ0R4RGdMOTVta1hVcDhoY0VkTTBJVVFjQQ?oc=5
-- 给芯片生产“空调”！武汉这家企业爆单了 - 湖北省经济和信息化厅 — Google 新闻 · 芯片算力 (2026-12-25) https://news.google.com/rss/articles/CBMickFVX3lxTE9JQlctVERsZzhtdDYzdE9ZdVo4VWVLcmZGaExta2ZMWVlIVFlGWVp2aVMxekltVmdoZ3I1S1RkaHItTE1CUjZ1dmp5T0RxX1pTOGhXRko4SEozaDU3dDJydkVUc1YteW1iU1l1aXdYdUVJQQ?oc=5
-- 国家算力互联互通科研行业节点建设在四川启动 - 中国科技网 — Google 新闻 · 芯片算力 (2026-12-25) https://news.google.com/rss/articles/CBMicEFVX3lxTE1RWXNHemJvdWZRLV9pT3FxNkg0b3lvNVZxeFgtckxDQ19SY0Q4MzRWd1huV3JZcjU2N3g0THJHUlhNWFBMUmsyR256Q3hueGFCaDQ5Mm9RbXVoQTg1Snkwbk1QcEJ2bzRKelJhNjlSRkk?oc=5
-- 报道：特朗普将签署芯片出口管制法案以使其生效 - 东方财富 — Google 新闻 · 芯片算力 (2026-12-25) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxbXdUM255YkZkaVYtWlZ5Vjh0enptNGF5QVMyTk1TejJINmVaWEU5aHdRVUNyeG90M0RjQjJsNGRhYTlzdm42TmtNY25WWkpkby1weDBTcm9GQjF6elIzSA?oc=5
-- GPT-Ada从零设计CPU？半导体专家泼了盆冷水 - 麻省理工科技评论 — Google 新闻 · 芯片算力 (2026-12-25) https://news.google.com/rss/articles/CBMiV0FVX3lxTE15Vk04NzZwTmNnWGU4dm5HaFBhXzVBSHBKY0hlNk1qUUQ4Z3NOZXJ5WlBBM2hNMjM5N0pGd2pmNThXNHJGZ0FYbEFsQzNZcHZreU1fR0NRSQ?oc=5
+- 让“闲算力”对接“急任务”！全国算力“一张网”再添科研节点，将带来什么？ - 四川新闻 — Google 新闻 · 芯片算力 (2026-12-25) https://news.google.com/rss/articles/CBMiY0FVX3lxTE11YTFkQzZnTHdLRHVMYVV6WEw3SVgwZlRQX29QNWpnck0xZENjTjhmVzg4bktmeVU0VU5NUm9DT2kzMWZvdEVmcTRyR1JYb3lrd3VRa3dXNlVabUJnTlJzNmVXSQ?oc=5
+- 特朗普准备签署法案 寻求AI芯片对中国的遏制:我们所知道的-半岛电视台 — Google News · AI 芯片与算力 (2026-12-25) https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5
+- 特朗普签署法案限制中国获得AI芯片;北京威胁报复-路透社. — Google News · AI 芯片与算力 (2026-12-25) https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5
+- 特朗普表示他将签署芯片出口管制立法 - Bloomberg.com — Google News · AI 芯片与算力 (2026-12-25) https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5
+- 2 交易人工智能(AI) 2027年之前的芯片库存上载 - Nasdaq — Google News · AI 芯片与算力 (2026-12-25) https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVZUVTZDVVhsaXEzVUh2UkVTTmJRRDdOZEVfMS1WT2pyNHpEQ0dhZ0plZlIwT29Pd2tGdzZ3MGRfaE90Qk53YldlUHpYbU8xWWJhakcxNC12dUdHcU52d2hkVVV2d2JEX05NRjF0WHNUYl8yNElzSEhLT0FrYnlOQUQ3cE1uZlRVTWRQajBRU2x5MnVa?oc=5
 
 ### 机器人与具身（21 条）
 策略：工程进展，可参考
 
-- ProDigi:采用代理政策进行通用的Dexterous操纵 — arXiv cs.RO (2026-12-25) https://arxiv.org/abs/2612.41434v1
-- 地面RUA:长视距机器人使用智能体的局部物理地面 — arXiv cs.RO (2026-12-25) https://arxiv.org/abs/2612.41331v1
 - 机器人控制运动世界模式 — arXiv cs.RO (2026-12-25) https://arxiv.org/abs/2612.41448v1
 - 季节性地点:季节性机器人空间理解基准 — arXiv cs.RO (2026-12-25) https://arxiv.org/abs/2612.41439v1
+- ProDigi:采用代理政策进行通用的Dexterous操纵 — arXiv cs.RO (2026-12-25) https://arxiv.org/abs/2612.41434v1
+- 地面RUA:长视距机器人使用智能体的局部物理地面 — arXiv cs.RO (2026-12-25) https://arxiv.org/abs/2612.41331v1
 
 ### 科学突破（47 条）
 策略：研究进展，可引用
 
-- APOD: 2026年12月25日 – 星际形成区 S106: 天际雪天使 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 — NASA (2026-12-25) https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/
+- 在一个单一的工作流程中新建软件调度量子和古典计算任务 — Phys.org Technology (2026-12-25) https://techxplore.com/news/2026-12-software-quantum-classical-tasks-workflow.html
 - 教科文组织警告说,地中海海啸是不可避免的。 — ScienceDaily Top Science (2026-12-25) https://www.sciencedaily.com/releases/2026/12/261221073211.htm
 - 网路依赖无报酬的工作, 这是给黑客的礼物——如何解决问题 — Phys.org Technology (2026-12-25) https://techxplore.com/news/2026-12-internet-unpaid-gift-hackers-problem.html
 - OpenAI的阿尔特曼警告AI已经到了转折点,敦促加强联邦监督. — Phys.org Technology (2026-12-25) https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html
@@ -86,25 +86,26 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 ### 中文科技（59 条）
 策略：中文原发，第一现场
 
-- 当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化 — InfoQ 中文 (2026-12-26) https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article
-- 37 万人每天用 Quick，亚马逊真的变快了吗？ — InfoQ 中文 (2026-12-26) https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB?utm_source=rss&utm_medium=article
-- AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订 — InfoQ 中文 (2026-12-26) https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article
-- 效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践 — InfoQ 中文 (2026-12-26) https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article
-- 腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速 — InfoQ 中文 (2026-12-26) https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article
+- 帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada — InfoQ 中文 (2026-12-26) https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article
+- Steve Jurvetson说,AI是“父母关系比方案拟订更相似” — 钛媒体 (2026-12-26) https://www.tmtpost.com/8253796.html
+- Epic 喜加一：249 元大作《死亡循环》游戏免费领取 — IT之家 (2026-12-26) https://www.ithome.com/1/047/763.htm
+- 好奇号漫游车创造火星表面运行时长记录 — Solidot (2026-12-26) https://www.solidot.org/story?sid=86259
+- 北京机器人产业发展提速 - 北京日报 — Google 新闻 · 大模型与机器人 (2026-12-25) https://news.google.com/rss/articles/CBMirgFBVV95cUxOXy1hNGQ4OUFwcjRlWVUxa01OenpTaW1PT2x4QmRqaHRwSzZRaEJFS3Zkb1NlbFBvMUlZQS1LWjhFcEozOUR3NmhCN05jWnlWaWdqbVBseUNfVjN5OGFzVzk4Nl8tM0YxdUJ4YW8taWtLMzB0UUNYNUFNck04Q2xabE5qbFU0LVp6RTFvZXV2YWhQRFF0RTBHS3FlajNlbXBxbVBsdW5fam41a2pWRkE?oc=5
 
-### 政策与治理（30 条）
+### 政策与治理（32 条）
 策略：规则与权利信号
 
+- 迎接时代:全球为自由互联网而战 — EFF (2026-12-26) https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet
 - 迎接时刻:站立到网上恐吓 — EFF (2026-12-25) https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation
 
-### 社区雷达（24 条）
+### 社区雷达（23 条）
 策略：热点雷达，不直接采信
 
-- 显示 HN: 夜行 — Hacker News · Show HN (2026-12-25) https://github.com/imacul/Nigthstream
-- 显示 HN: A {Claude Code} 将家庭视频转换成音板的技能 — Hacker News · Show HN (2026-12-25) https://github.com/andsmi/soundboard-maker
-- 显示 HN: 对侧面项目的兴趣 — Hacker News · Show HN (2026-12-25) https://hacklab.so
-- 问HN:Anthropic是否使用选择退出的Claude痕迹来构建RL环境?. — Hacker News (2026-12-25) https://news.ycombinator.com/item?id=51050528
-- 格鲁格脑型AI开发者:LLM附录 — Hacker News (2026-12-25) https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a
+- 圣诞HN版? — Hacker News (2026-12-26) https://news.ycombinator.com/item?id=51050983
+- 显示 HN: Rejigged - 来自 Technic 设定的新设计 — Hacker News · Show HN (2026-12-26) https://rejigged.app/
+- 在16GB MacBook上显示 HN: 与本地模型编码(VisualJJ中的Quen4) — Hacker News · Show HN (2026-12-26) https://news.ycombinator.com/item?id=51051134
+- 显示 HN: Canard, 用 Rust 写成的 Zulip 客户端, 带有冰块 — Hacker News · Show HN (2026-12-26) https://canard.airstrike.fyi/
+- 显示 HN: 有线播放 哇 — Hacker News · Show HN (2026-12-26) https://www.twitch.tv/agentwowbench
 
 ## 立场对齐
 

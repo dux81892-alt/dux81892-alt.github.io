@@ -1,12 +1,102 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-26T00:26:12+08:00",
-  "total": 3179,
+  "generated_at": "2026-12-26T01:16:53+08:00",
+  "total": 3196,
   "days": [
     {
       "date": "2026-12-26",
-      "count": 7,
+      "count": 19,
       "items": [
+        {
+          "id": "eff-868f2cfb",
+          "title": "迎接时代:全球为自由互联网而战",
+          "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+          "source": "EFF",
+          "layer": "policy",
+          "published": "2026-12-26",
+          "summary": "互联网是全球性的,EFF在数字时代捍卫人民权利的工作也是如此。 言论自由和数字隐私不是区域性的利得。 自由是基本权利。无论是在悉尼的青少年,在利雅得的博客,还是在阿克拉的基佬艺术家,谁能控制你能说的话,看,分享形状?"
+        },
+        {
+          "id": "gnews-en-ai-5dd6a195",
+          "title": "Gen Z与AI的爱情恋情在墙上打响-The Hill",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81VTBxbFloQXRnUU5Kc3JFRkZzQzZzLTRORHY5Yi1BWGlOZElZbnlZcFdOZ0ZYd2VBcGdfS0RaNGdNWGxiRFVlbE5weWZHVTVwdTFzeHFFa3Q0MFRxTzBrNVRjUW03UldfT2Q5c20xMmx2NHkxRlpjQTcxaERkaG_SAYQBQVVfeXFMUGJhTklhalU1TWhYMGhlNnJ0aFc5VVpqdDhpa1RqVS12OHpoMl9TQVNZbWRDb1dEcXZjal9kZmtieVppR0xBUE00LS1ONHgxTExJU2RJYWpXM1pNdFpxdVpvNUpLLVNneU9VdGtralJHNnhsbXhsUDBWUGtVaGVLSnY1ZUtC?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-26",
+          "summary": "Gen Z和AI的恋情 撞上了一堵墙 The Hill"
+        },
+        {
+          "id": "hacker-news-0ee7ae75",
+          "title": "圣诞HN版?",
+          "url": "https://news.ycombinator.com/item?id=51050983",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "我注意到HN上的数字是交替的 红绿的,是吗?评论 URL: https://news.ycombinator.com/roble?id=51050983 评论点:19#评论点:10"
+        },
+        {
+          "id": "hn-show-2d403b78",
+          "title": "(原始内容存档于2018-03-21). Show HN:我用AI在Rust重制了Rust Legacy(2015) 互联网档案馆的存檔,存档日期2013-03-02.",
+          "url": "https://rustinrust.com/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "我重新制作过Rust Legacy 2015,它不再由Facepunch支持,通过将客户端移植到网络和Rust的后端. Comment URL: https://news.ycombinator.com/item?id=51051041 points:1#评论:0"
+        },
+        {
+          "id": "hn-show-d07a7dcc",
+          "title": "在16GB MacBook上显示 HN: 与本地模型编码(VisualJJ中的Quen4)",
+          "url": "https://news.ycombinator.com/item?id=51051134",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "~30个令牌/s,128K上下文,持续执行持续小时的任务(例如.重构代码,建造简单的棋盘引擎等) - 使用M3+上的统一内存的~10GB 我今年一直在尝试本地模型,试图让他们在\"典型\"的笔记本电脑上在实际任务上做得好 - 并使用.已定量的 Quen4- 35B- A3B"
+        },
+        {
+          "id": "hn-show-b7ae1942",
+          "title": "显示 HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor 并行",
+          "url": "https://github.com/cr0sh/leo-public",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://github.com/cr0sh/leo-public 评论 URL:https://news.ycombinator.com/item?id=51050915 点:3#评论:1"
+        },
+        {
+          "id": "hn-show-98fdf750",
+          "title": "显示 HN: Canard, 用 Rust 写成的 Zulip 客户端, 带有冰块",
+          "url": "https://canard.airstrike.fyi/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "嗨,我叫安迪,我写了罗斯和冰块图书馆 已经好几年了,但这是我第一次有机会 出版一个简短的,甜美的,有希望有用的应用 与其他人分享。迪斯科德宣布需要年龄验证时,我开始回写卡纳德。"
+        },
+        {
+          "id": "hn-show-5d3508a2",
+          "title": "显示 HN: Rejigged - 来自 Technic 设定的新设计",
+          "url": "https://rejigged.app/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "我是一个软件工程师和(自然的)LEGO的粉丝。我从几年前开始就有了3个技术设备,我想尝试恢复。 随着Opus 5.6的发布,我认为这是为我创造新设计的完美挑战。我从我小时候得到的黄前装车机组开始,花了大约两天的时间。"
+        },
+        {
+          "id": "hn-show-12f2c22e",
+          "title": "显示 HN: 有线播放 哇",
+          "url": "https://www.twitch.tv/agentwowbench",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "嘿,HN,你们中那些享受一些愚蠢的娱乐的人,这里是Fable,试图打败WoW的每个愤怒时代的地牢。如果你打字,特工们会读它,所以请玩玩吧。谢谢你读我的文章!评论 URL:https://news.ycombinator.com/roble?id=51051091 点:2# 评论:0"
+        },
+        {
+          "id": "ithome-06ab967b",
+          "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
+          "url": "https://www.ithome.com/1/047/763.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。 如果你一开始没能成功…… 那就，再死一次。 每一次新循环都是改写过去的良机。从每次过往经历中汲取知识并灵活改变你的玩法，决定究竟该悄无声息地安然通关，还是该肆无忌惮地持枪冲锋陷阵。在每次循环中，你将会发现新秘密、发掘关于目标和黑礁岛的"
+        },
         {
           "id": "infoq-cn-122a3557",
           "title": "37 万人每天用 Quick，亚马逊真的变快了吗？",
@@ -69,12 +159,30 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "summary": "点击查看原文>"
+        },
+        {
+          "id": "solidot-d21393af",
+          "title": "好奇号漫游车创造火星表面运行时长记录",
+          "url": "https://www.solidot.org/story?sid=86259",
+          "source": "Solidot",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。"
+        },
+        {
+          "id": "tmtpost-e6ae7ed8",
+          "title": "Steve Jurvetson说,AI是“父母关系比方案拟订更相似”",
+          "url": "https://www.tmtpost.com/8253796.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "\"我们寻找一些历史书会被书写的公司,比如Tesla或SpaceX,\"一位在最初阶段投资Tesla和SpaceX的著名风险投资家史蒂夫·尤尔维森(Steve Jurvetson)说."
         }
       ]
     },
     {
       "date": "2026-12-25",
-      "count": 530,
+      "count": 535,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -192,6 +300,15 @@
           "layer": "ai-frontier",
           "published": "2026-12-25",
           "summary": "爱情信,昵称:OpenAI 揭晓AI 智能体婚礼的新细节,\"女儿\"ABC新闻 - 突破新闻,最新新闻和视频"
+        },
+        {
+          "id": "gnews-en-chip-b7ebfe26",
+          "title": "2 交易人工智能(AI) 2027年之前的芯片库存上载 - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVZUVTZDVVhsaXEzVUh2UkVTTmJRRDdOZEVfMS1WT2pyNHpEQ0dhZ0plZlIwT29Pd2tGdzZ3MGRfaE90Qk53YldlUHpYbU8xWWJhakcxNC12dUdHcU52d2hkVVV2d2JEX05NRjF0WHNUYl8yNElzSEhLT0FrYnlOQUQ3cE1uZlRVTWRQajBRU2x5MnVa?oc=5",
+          "source": "Google News · AI 芯片与算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-25",
+          "summary": "2 交易人工智能(AI)芯片库存在2027 Nasdaq前装入"
         },
         {
           "id": "gnews-en-chip-db849b91",
@@ -534,6 +651,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "2027年阿布扎比人工智能及机器人展AIE｜政务助手能代办 新浪网"
+        },
+        {
+          "id": "gnews-zh-ai-364a3cc8",
+          "title": "AI原生成为企业级人工智能落地重要演进方向 预计2027年智能体普及率将达70% - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMmItZHg1OVpnTkhqMEFZeUR1ZXZFdTdxM1g2T0hTWDkxX3h5R2R5UXVYQndoSEhfUHpoSWVnN3BsOHk3TU1KNGZVYXlCQUlxRzhKOWFxLW11SkxGcGt0R1ZUaXIwNjlKWjVpNzdmZGl0Sk5NUFlFNlIwU1ZyakROOGFR?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "AI原生成为企业级人工智能落地重要演进方向 预计2027年智能体普及率将达70% 新浪网"
         },
         {
           "id": "gnews-zh-ai-fccbef77",
@@ -912,6 +1038,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "创意微视频丨一人公司：我的“员工”是AI 新华网"
+        },
+        {
+          "id": "gnews-zh-llm-d72881df",
+          "title": "创意微视频丨中国机器人2026：这一年有多忙？ - 新华网",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91UnYwaUhHb0VUM1UzaUxuTTRJcm5FT0ZQZjJEWkFSY1ZrRDVmdEVkTlFMd2xuaUJvUTZzY01sTXNCcElvRFRVODVnRXRoSXNPM2NuOTJlNTBQdWxPZlFJak1iVUhncXViNGlCbkIwSUd5SWFxSmg2aTl5VzB6QQ?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "创意微视频丨中国机器人2026：这一年有多忙？ 新华网"
         },
         {
           "id": "gnews-zh-llm-e3114ee3",
@@ -1472,6 +1607,15 @@
           "summary": "文章 URL:https://crypto.news/coinbase-confirms-corporate-funds-theft/ 评论 URL:https://news.ycombinator.com/item?id=51049880 要点:35# 评论:3"
         },
         {
+          "id": "hacker-news-14a0e35a",
+          "title": "推论合作社是用户控制下的AI",
+          "url": "https://docs.inference.coop/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://docs.inference.coop/ 评论 URL:https://news.ycombinator.com/item?id=51050669 要点:28# 评论:1"
+        },
+        {
           "id": "hacker-news-c4df71f1",
           "title": "标题文件的 Ode",
           "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
@@ -1533,6 +1677,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "通过Anthropic的隐私政策,https://www.harmic.com/legal/privacy第10节提到我的投入和产出:为了改进服务和进行研究(不包括模式培训)第2节说:...训练并改进Anthropic AI模型,除非您通过您的账户设置选择退出.问:如果是我的话。"
+        },
+        {
+          "id": "hacker-news-d0e293db",
+          "title": "问HN:网络攻击和数据破坏——你是做什么的?",
+          "url": "https://news.ycombinator.com/item?id=51050386",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "H2 2026 在网络攻击和数据漏洞方面一直疯狂. 2027 很可能更糟糕. 你在网络活动中有没有改变什么? 你是否删除了未使用的账户/应用程序?评论 URL:https://news.ycombinator.com/roble?id=510530386 点:14# 评论:9"
         },
         {
           "id": "hacker-news-927bf194",
