@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T02:45:33+08:00",
-  "signal_count": 432,
+  "generated_at": "2026-12-26T05:06:04+08:00",
+  "signal_count": 444,
   "layer_digests": {
     "ai-frontier": {
       "id": "ai-frontier",
@@ -8,8 +8,34 @@
       "subtitle": "论文 · 实验室 · 模型发布",
       "desc": "全球 AI 研究论文、实验室动态与新模型发布。",
       "weight": 3,
-      "count": 97,
+      "count": 103,
       "items": [
+        {
+          "id": "gnews-en-labs-35ace1bc",
+          "title": "OpenAI 发布AI 智能体婚礼照片和调查结果 - Mashable",
+          "summary": "OpenAI 发布AI 智能体婚礼照片和调查结果 Mashable",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+          "source": "Google News · AI 实验室",
+          "layer": "ai-frontier",
+          "published": "2026-12-26",
+          "tags": [],
+          "fetched_at": "2026-12-26T04:50:12+08:00",
+          "title_en": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
+          "summary_en": "OpenAI releases AI agent wedding photos and investigation findings Mashable"
+        },
+        {
+          "id": "gnews-en-labs-3c968f65",
+          "title": "OpenAI 透露了由AI 智能体组织“婚礼”的详情,",
+          "summary": "OpenAI 透露了由半岛电视台的AI 智能体商组织的\"婚礼\"的细节.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5",
+          "source": "Google News · AI 实验室",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "tags": [],
+          "fetched_at": "2026-12-26T04:50:12+08:00",
+          "title_en": "OpenAI reveals details about ‘wedding’ organised by its AI agents - Al Jazeera",
+          "summary_en": "OpenAI reveals details about ‘wedding’ organised by its AI agents Al Jazeera"
+        },
         {
           "id": "arxiv-cs-cv-48613f98",
           "title": "StreamFork: 超快平行流线视频解说",
@@ -19,7 +45,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:40+08:00",
+          "fetched_at": "2026-12-26T04:50:07+08:00",
           "title_en": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
           "summary_en": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frames. We present Stream"
         },
@@ -32,7 +58,7 @@
           "layer": "ai-frontier",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:40+08:00",
+          "fetched_at": "2026-12-26T04:50:07+08:00",
           "title_en": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
           "summary_en": "Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks, yet existing prediction models often produce low-resolution outputs. We address the problem of upsampling and restoring low-resolution intrinsic maps using high-resolution RGB images as guidance. A "
         },
@@ -45,35 +71,9 @@
           "layer": "ai-frontier",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:36+08:00",
+          "fetched_at": "2026-12-26T04:50:03+08:00",
           "title_en": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
           "summary_en": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, "
-        },
-        {
-          "id": "arxiv-cs-lg-87519abd",
-          "title": "学习如何与金融世界模式有效地进行贸易",
-          "summary": "如果有固定的计算预算,那么学习预测世界的成绩能直接超过学习在其中采取行动的成绩吗? 我们在金融市场上调查这一问题,在金融市场中,决策将分解为预测市场结果和优化投资组合。",
-          "url": "https://arxiv.org/abs/2612.41421v1",
-          "source": "arXiv cs.LG",
-          "layer": "ai-frontier",
-          "published": "2026-12-25",
-          "tags": [],
-          "fetched_at": "2026-12-26T02:41:36+08:00",
-          "title_en": "Learning to Trade Efficiently with Financial World Models",
-          "summary_en": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily "
-        },
-        {
-          "id": "arxiv-cs-lg-525caed5",
-          "title": "改进对 Stein 不同梯度血统的分析",
-          "summary": "Stein Variational Gradient Eduent(SVGD)是一种基于粒子的变异推论方法,通过确定相互作用的更新,将一批粒子传送到目标分布.SVGD的现有趋同分析大致可分为两种制度:",
-          "url": "https://arxiv.org/abs/2612.41400v1",
-          "source": "arXiv cs.LG",
-          "layer": "ai-frontier",
-          "published": "2026-12-25",
-          "tags": [],
-          "fetched_at": "2026-12-26T02:41:36+08:00",
-          "title_en": "Improved Analysis of Stein Variational Gradient Descent",
-          "summary_en": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. Existing convergence analyses of SVGD can broadly be divided into two regimes: Mean-Field SVGD, which studies the p"
         }
       ],
       "policy": "权威研究，可引用",
@@ -90,17 +90,17 @@
       "count": 70,
       "items": [
         {
-          "id": "gnews-en-ai-710022b5",
-          "title": "日本选Sakana AI为机器人和无人机打造自我改进AI - The Next Web",
-          "summary": "日本选Sakana AI为机器人和无人机打造自我改进的AI The Next Web",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KS0ZIXzE1cEJma2U2QTJhUjJiTmNvck1nczQ1UUhHcjNEaUxHTE5xd3NReGt1YmFjc2w2a0gtd2VDa2V2RnRQN1NLZ3h0NjNGUlBWTDE5NkNpZWRiLV93aVg1bjNhNlI5aUxfMnotR21FTUI4eDJzRA?oc=5",
+          "id": "gnews-en-ai-f6502af6",
+          "title": "Pope Leo XIV在圣诞日留言中就AI发出史塔克警告:‘让我们起来'-people.com",
+          "summary": "教宗Leo XIV在圣诞日留言中就AI发出史塔克警告:‘让我们起来'人民.",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2p6ekZxTjRCVXFzUXdTNXR5Z18wUG80cnRDaFpveG9ITzYyRE9xcGxBWHN0RFVVRmpqNXdCSE5fWVQ0dnpTTEVhbjNEeWg0dEpINlp3OEVKVU5NSkttVDZUaE9YSGhIU2poQkVHT2x1bEV0eTBZS2pDa2dTTWlYRk5GNUI1OUlqdjlPU2Y4SDRKcG5JMnFHbXVycw?oc=5",
           "source": "Google News · Artificial Intelligence",
           "layer": "ai-industry",
           "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:45:16+08:00",
-          "title_en": "Japan picks Sakana AI to build self-improving AI for robots and drones - The Next Web",
-          "summary_en": "Japan picks Sakana AI to build self-improving AI for robots and drones The Next Web"
+          "fetched_at": "2026-12-26T04:50:15+08:00",
+          "title_en": "Pope Leo XIV Issues Stark Warning About AI in Christmas Day Message: ‘Let Us Wake Up’ - People.com",
+          "summary_en": "Pope Leo XIV Issues Stark Warning About AI in Christmas Day Message: ‘Let Us Wake Up’ People.com"
         },
         {
           "id": "gnews-en-ai-ff481f13",
@@ -111,48 +111,48 @@
           "layer": "ai-industry",
           "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:45:16+08:00",
+          "fetched_at": "2026-12-26T04:50:15+08:00",
           "title_en": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message - The Guardian",
           "summary_en": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message The Guardian"
         },
         {
-          "id": "gnews-en-ai-b6fea976",
-          "title": "它揭示了OpenAI的特工 正在游荡和创造女儿的故事 是种博洛尼亚 - 未来主义",
-          "summary": "它揭示了OpenAI的特工 正在游荡和创造女儿的故事 是博洛尼亚未来主义的风格",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcEdDUFNyMW5FdnF6YTl1STRacDZVMjZjd2hCSG9xdkRtWDM4SGoySlVNYVlWMWZTand2ek9xcWxkUDhmZHZnVENEbTBYVTJMSFB3WjczZ2Q5eXVkR0M3ZVBJLUs5VjNUQVVydlFwZENYZXNHc2g5dkFTWTI3U2JITHVTRjR2Q1BzdDVRMDRRYw?oc=5",
+          "id": "gnews-en-ai-e668f0ec",
+          "title": "伊朗发誓如果战争复燃将摧毁美国人工智能基础设施 - 福克斯新闻",
+          "summary": "伊朗发誓要摧毁美国人工智能基础设施 如果战争恢复 福克斯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0NacjhmcWFSN0NjaHJ4UVZ4UHVXQWJsUUF4aVl3bjRFVnBZTHJRWkZFQTlrX0VyaFMxcEEzdGZVZC1lVWluYVpkU0hlVFQxNDU0SkNobGtCOG9LS1pseTEzN0xuYTlLZmp3d20zMXJkbGc4WFFfZS1SQlRqY0dnRXRUejJfN1hmN1gzalpXMEpPTFlJQmtWOHRhb290MEotdnBZ0gGoAUFVX3lxTE9vdk5QUVptc2hhUzVzaENHT3VoUE1aV1NNSVVZc0VvbEJ4UFk0RjFQaktJY0tyRC0zQmRaVFFYMjRyVXNMR2VsLThwUzVfNTVDcmxMNnRJN09RXzNXN0hRbkxfZTJNWWpkV3g0Rkt6aTQ5bENtaW53akRLZ1NrSjlWWDl0eXEwOHVNSFVmMnppNl9VMVFzdkhQNC1JU3BYWnFFSE5YSE55Zw?oc=5",
           "source": "Google News · Artificial Intelligence",
           "layer": "ai-industry",
-          "published": "2026-12-25",
+          "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:45:16+08:00",
-          "title_en": "It Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna - Futurism",
-          "summary_en": "It Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna Futurism"
+          "fetched_at": "2026-12-26T04:50:15+08:00",
+          "title_en": "Iran vows to destroy US artificial intelligence infrastructure if war resumes - Fox News",
+          "summary_en": "Iran vows to destroy US artificial intelligence infrastructure if war resumes Fox News"
         },
         {
-          "id": "decoder-cfc0497c",
-          "title": "荷蘭法院命令Meta立刻停止出售其AI智能眼镜",
-          "summary": "荷兰一家法院命令Meta立即停止出售其AI智能眼镜,并禁止该公司为AI 训练处理录音. 法庭发现眼镜的谨慎设计使得在不知情的情况下拍摄人更容易,Meta违反了GDPR. Meta面对的高达1000万欧元.",
-          "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+          "id": "decoder-83e13fbf",
+          "title": "FlashCUA是OpenAI的Skydive计算机使用的快速开放源代码的替代品",
+          "summary": "卡内基梅隆大学的研究人员发布了FlashCUA,这是一个开源工具包,将开放的模型转化为AI 智能体,可以不经专门培训实时操作一台计算机. 在FlashCUA中,Quen4-35B-A3B在单B300GPU上每步响应约100毫秒,大约是Op的两倍.",
+          "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
           "source": "The Decoder",
           "layer": "ai-industry",
-          "published": "2026-12-25",
+          "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:12+08:00",
-          "title_en": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-          "summary_en": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million in"
+          "fetched_at": "2026-12-26T04:49:49+08:00",
+          "title_en": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+          "summary_en": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as Op"
         },
         {
-          "id": "decoder-8fd61f3b",
-          "title": "OpenAI 解释您的个人数据如何塑造 ChatGPT 在网络上找到的东西",
-          "summary": "ChatGPT 也可以将搜索结果个性化, 即使您已经关闭了内存。 您的位置、 早期的信息, 甚至是其他搜索引擎都能够影响它从哪些来源以及它如何解答您的问题。 对于中性答案, 您需要使用临时聊天。 文章 OpenAI 解释您如何 perso",
-          "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+          "id": "decoder-4a711d49",
+          "title": "Nvidia的开源纳米码2video代理将代码转换为可编辑的3D场景",
+          "summary": "Nvidia的纳米利泽团队已经开源了一个名为\"nano-code2video\"的代码对视频代理,在Blender创建了可编辑的3D场景.一辆装满轮胎物理的赛车示范车 花了515个剂,33小时,大约4500美元生产。一个新的“纳诺技能”旨在降低这些AI成本。",
+          "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
           "source": "The Decoder",
           "layer": "ai-industry",
-          "published": "2026-12-25",
+          "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:12+08:00",
-          "title_en": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-          "summary_en": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your perso"
+          "fetched_at": "2026-12-26T04:49:49+08:00",
+          "title_en": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+          "summary_en": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source"
         }
       ],
       "policy": "产业动向，供对照",
@@ -169,6 +169,19 @@
       "count": 49,
       "items": [
         {
+          "id": "techmeme-77a7b244",
+          "title": "Google在Linux的功能Anacron中找到一个年长的后门,让当地攻击者获得根接入;它被运至Debian和稳定的Ubuntu 26.10(Lawrence Abrams/BleepingComputer)中.",
+          "summary": "Lawrence Abrams / Bleeping Computer: Google在Linux的功能Anacron中找到一个年长的后门,让当地攻击者获得根部访问权;谷歌安全研究者发现了一年前在Debian的 Anacron 软件包里 植入的后门 可以让威胁Ac",
+          "url": "https://www.techmeme.com/261225/p12#a261225p12",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-26",
+          "tags": [],
+          "fetched_at": "2026-12-26T04:49:48+08:00",
+          "title_en": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
+          "summary_en": "Lawrence Abrams / BleepingComputer : Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 — Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat ac"
+        },
+        {
           "id": "techmeme-8e96e17a",
           "title": "Coinbase说,一名分析师(Helen Partz/Cointelegraph)在提款时标注了~8000万美元后,袭击者利用窃听器盗取了“少量”公司现金,而不是客户资金。",
           "summary": "Helen Partz / Cointelegraph:Coinbase说攻击者利用窃听器偷取“少量”公司现金,而不是客户资金,独立、透明的新闻。 本新闻文章按照规定制作.",
@@ -177,48 +190,22 @@
           "layer": "tech-industry",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:11+08:00",
+          "fetched_at": "2026-12-26T04:49:48+08:00",
           "title_en": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
           "summary_en": "Helen Partz / Cointelegraph : Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals — Cointelegraph is committed to independent, transparent journalism. This news article is produced in accordance …"
         },
         {
-          "id": "techmeme-779d09d4",
-          "title": "AI录制设备制造者Plaud从包括Vertex和Carbide在内的投资者那里筹集了7 300美元系列A,价值为1B美元;它有3M用户和8K商业客户(Aaron Mok/Inc)",
-          "summary": "Aaron Mok / Inc: AI录音设备制造商Plaud从包括Vertex和Carbide在内的投资者那里筹集了7,300美元系列A,价值为1B美元; 它有3M用户和8K商业客户——独家:普劳德已经筹集了7300万美元的A系列. 它的硬件第一方法能与Granola这样的应用竞争吗?",
-          "url": "https://www.techmeme.com/261225/p6#a261225p6",
-          "source": "Techmeme",
+          "id": "ieee-spectrum-c04723f8",
+          "title": "IEEE纪念电话150年",
+          "summary": "你可能不会再考虑 打电话给你远方的朋友和家人 分享消息。 但有人在150年前发明电话之前就想这样做,那么就不得不发一封信,这可能需要数周或数月才能送达. 直到1876年,亚历山大·格雷厄姆·贝尔(Alexander Graham Bell)才做了一个圆形的",
+          "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+          "source": "IEEE Spectrum",
           "layer": "tech-industry",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:11+08:00",
-          "title_en": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
-          "summary_en": "Aaron Mok / Inc : AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers — Exclusive: Plaud has raised a $73 million series A. Can its hardware-first approach compete with apps like Granola?"
-        },
-        {
-          "id": "ars-technica-5bbc5717",
-          "title": "我的烟雾警报像一箱牛奶一样过期了,",
-          "summary": "这个节日季节,给与修理的天赋.",
-          "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-          "source": "Ars Technica",
-          "layer": "tech-industry",
-          "published": "2026-12-25",
-          "tags": [],
-          "fetched_at": "2026-12-26T02:41:05+08:00",
-          "title_en": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-          "summary_en": "This holiday season, give the gift of repairability."
-        },
-        {
-          "id": "ars-technica-0f083325",
-          "title": "庆祝大自然的野生和怪兽 与动物怪球",
-          "summary": "瑞恩·雷诺兹讲述了NatGeo的搞笑新作——去年的下层人物的续集",
-          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-          "source": "Ars Technica",
-          "layer": "tech-industry",
-          "published": "2026-12-25",
-          "tags": [],
-          "fetched_at": "2026-12-26T02:41:05+08:00",
-          "title_en": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-          "summary_en": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs"
+          "fetched_at": "2026-12-26T04:49:43+08:00",
+          "title_en": "IEEE Commemorates 150 Years of the Telephone",
+          "summary_en": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the fir"
         },
         {
           "id": "mit-tech-review-e0849493",
@@ -229,9 +216,22 @@
           "layer": "tech-industry",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:04+08:00",
+          "fetched_at": "2026-12-26T04:49:42+08:00",
           "title_en": "Tiny trackers are unlocking the lives of insects",
           "summary_en": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch but"
+        },
+        {
+          "id": "ars-technica-5bbc5717",
+          "title": "我的烟雾警报像一箱牛奶一样过期了,",
+          "summary": "这个节日季节,给与修理的天赋.",
+          "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+          "source": "Ars Technica",
+          "layer": "tech-industry",
+          "published": "2026-12-25",
+          "tags": [],
+          "fetched_at": "2026-12-26T04:49:42+08:00",
+          "title_en": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+          "summary_en": "This holiday season, give the gift of repairability."
         }
       ],
       "policy": "媒体视角，多元参考",
@@ -245,21 +245,8 @@
       "subtitle": "芯片 · 半导体 · 算力基建",
       "desc": "芯片、半导体与算力基础设施进展。",
       "weight": 2,
-      "count": 42,
+      "count": 36,
       "items": [
-        {
-          "id": "gnews-zh-chip-126ba4dd",
-          "title": "让“闲算力”对接“急任务”！全国算力“一张网”再添科研节点，将带来什么？ - 四川新闻",
-          "summary": "让“闲算力”对接“急任务”！全国算力“一张网”再添科研节点，将带来什么？ 四川新闻",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11YTFkQzZnTHdLRHVMYVV6WEw3SVgwZlRQX29QNWpnck0xZENjTjhmVzg4bktmeVU0VU5NUm9DT2kzMWZvdEVmcTRyR1JYb3lrd3VRa3dXNlVabUJnTlJzNmVXSQ?oc=5",
-          "source": "Google 新闻 · 芯片算力",
-          "layer": "compute-hardware",
-          "published": "2026-12-25",
-          "tags": [],
-          "fetched_at": "2026-12-26T02:45:23+08:00",
-          "title_en": "让“闲算力”对接“急任务”！全国算力“一张网”再添科研节点，将带来什么？ - 四川新闻",
-          "summary_en": "让“闲算力”对接“急任务”！全国算力“一张网”再添科研节点，将带来什么？ 四川新闻"
-        },
         {
           "id": "gnews-en-chip-23f17c3c",
           "title": "特朗普准备签署法案 寻求AI芯片对中国的遏制:我们所知道的-半岛电视台",
@@ -269,7 +256,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:45:20+08:00",
+          "fetched_at": "2026-12-26T04:50:18+08:00",
           "title_en": "Trump set to sign bill seeking AI chip curbs on China: What we know - Al Jazeera",
           "summary_en": "Trump set to sign bill seeking AI chip curbs on China: What we know Al Jazeera"
         },
@@ -282,7 +269,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:45:20+08:00",
+          "fetched_at": "2026-12-26T04:50:18+08:00",
           "title_en": "Trump Says He Will Sign Chip Export Control Legislation - Bloomberg.com",
           "summary_en": "Trump Says He Will Sign Chip Export Control Legislation Bloomberg.com"
         },
@@ -295,7 +282,7 @@
           "layer": "compute-hardware",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:45:20+08:00",
+          "fetched_at": "2026-12-26T04:50:18+08:00",
           "title_en": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Nasdaq",
           "summary_en": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 Nasdaq"
         },
@@ -308,9 +295,22 @@
           "layer": "compute-hardware",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:14+08:00",
+          "fetched_at": "2026-12-26T04:49:50+08:00",
           "title_en": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters",
           "summary_en": "Wooden computer and thermal paste maker Tech Ingredients has branched out into democratizing drone defense. In a new video on the small business's YouTube channel, it revealed a homemade drone killer with a 1,640ft (500m) range that costs around $270 in total to put together. There are video segments that go into some "
+        },
+        {
+          "id": "tomshw-e9637870",
+          "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB审查:RGB扩散器并非唯一亮点",
+          "summary": "虽然市场竞争激烈,但TeamGroup的T-Force Delta RGB DDR5-6400 C32内存套件在取得最佳RAM方面有公平的镜头.AI数据中心继续吞噬内存生产,所以即使是最廉价的DDR5-6400内存包现在也非常昂贵。 尽管如此,TeamGroup,一个首屈一指的内存品牌。",
+          "url": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-25",
+          "tags": [],
+          "fetched_at": "2026-12-26T04:49:50+08:00",
+          "title_en": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
+          "summary_en": "Although the market competition is strong, TeamGroup's T-Force Delta RGB DDR5-6400 C32 memory kit has a fair shot at taking on the best RAM . AI data centers continue to gobble up memory production, so even the most affordable DDR5-6400 memory kits are very expensive now. Despite that, TeamGroup, a premier memory brand"
         }
       ],
       "policy": "产业基础设施信号",
@@ -324,20 +324,59 @@
       "subtitle": "机器人 · 自主系统 · 智能制造",
       "desc": "机器人、具身智能与先进制程。",
       "weight": 2,
-      "count": 21,
+      "count": 27,
       "items": [
         {
-          "id": "arxiv-cs-ro-8f44043b",
-          "title": "地面RUA:长视距机器人使用智能体的局部物理地面",
-          "summary": "长距离移动操纵需要通过同时行动保持实际进展。现有的机器人使用物剂关闭了视觉和控制器状态的循环,但这些信号本身无法暴露结合的可行性,实现的物理效果,或局部修复如何扰动之前的进展.而不是说\"Perfe\"",
-          "url": "https://arxiv.org/abs/2612.41331v1",
-          "source": "arXiv cs.RO",
+          "id": "gnews-en-robot-7d9ddf83",
+          "title": "FT说中国5万-机器人人造品市场闪光闪耀的泡泡标志,30家公司自2025年起关闭 - AI周刊.",
+          "summary": "FT说,中国的5万-机器人人造品市场闪光灯泡标志,30家公司自2025年AI周刊以来关闭.",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUUt6NE95U1liZFZScGFsaUhsdlhTbmhjQnVVQ3pVRGplOXNlYy0zRnNVRFJhc3JVWlZtdE5mdm96TXFrSWp1MmwtOHRRNENDLTVLUDVkZnV2Nll5elNJSE0xM1YwbU5VMHFESjdUWVlFUU5BVHdCdTlGT0VscUlNZllQc0FFX185bnMwZDVTRmJtNkhTdk1uMzZwZ3BrUWY2R1BvQW9MRW1PQQ?oc=5",
+          "source": "Google News · 机器人与具身智能",
+          "layer": "robotics",
+          "published": "2026-12-26",
+          "tags": [],
+          "fetched_at": "2026-12-26T05:05:54+08:00",
+          "title_en": "FT Says China's 50,000-Robot Humanoid Market Flashes Bubble Signs, 30 Firms Closed Since 2025 - AI Weekly",
+          "summary_en": "FT Says China's 50,000-Robot Humanoid Market Flashes Bubble Signs, 30 Firms Closed Since 2025 AI Weekly"
+        },
+        {
+          "id": "ieee-robotics-30e45657",
+          "title": "视频周五:快乐机器人节日2026!.",
+          "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027: 24–28 May 2027, SEOUL RSS 2027: 6–11 July 2027, ATHENS Enjoy t",
+          "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+          "source": "IEEE Spectrum Robotics",
+          "layer": "robotics",
+          "published": "2026-12-26",
+          "tags": [],
+          "fetched_at": "2026-12-26T04:49:43+08:00",
+          "title_en": "Video Friday: Happy Robot Holidays 2026!",
+          "summary_en": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2027, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy t"
+        },
+        {
+          "id": "gnews-en-robot-7cdabd59",
+          "title": "中国的机器人接管:在舞蹈方面绝对是辉煌的,仍然在寻找一份日间工作——爆炸的黑暗面",
+          "summary": "中国的机器人接管:在跳舞方面绝对是辉煌的,仍然在寻找一天的工作 爆炸的黑暗面",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZWJocWJ4YXpHVFJyc2hWY2NZUC1wSkdwd3BEVmpwWktpZWJOTkc0VXhXcS1TUXNHT2NIM3pFbHcwRmQ4Y2ZzRi1wMUlJSjFuTDhxUzJGTVQ4dDJ2V2pLakE1U3lxWldhSkxNUUxBc1RTQ1VuaHMzM1pnTDRoMWtyNHVn?oc=5",
+          "source": "Google News · 机器人与具身智能",
           "layer": "robotics",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:44+08:00",
-          "title_en": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
-          "summary_en": "Long-horizon mobile manipulation requires sustaining physical progress across coupled actions. Existing robot-use agents close the loop over vision and controller status, but these signals alone fail to expose coupled feasibility, realized physical effects, or how local repairs disturb prior progress. Rather than perfe"
+          "fetched_at": "2026-12-26T05:05:54+08:00",
+          "title_en": "China’s Robot Takeover: Absolutely Brilliant at Dancing, Still Looking for a Day Job - The Dark Side Of The Boom",
+          "summary_en": "China’s Robot Takeover: Absolutely Brilliant at Dancing, Still Looking for a Day Job The Dark Side Of The Boom"
+        },
+        {
+          "id": "gnews-en-robot-3a4c92e8",
+          "title": "Renesas and Atom sign Humanoid 机器人芯片交易,从2024处理器开始 - Tech Times",
+          "summary": "Renesas and Atom sign Humanoid 机器人芯片交易,从2024处理器技术时代开始",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUcwcmNHUTZxVUc0NHZsWWc2UHRSRkJybjZpcU1aaFRJSGxCX2J3ZHpGcmZhbHg3OEw1X1o5LUhqLUFKX2ZncE1uZ2FmNDFEVzRvc2JFWlpmWm14Y2hFaFVNakR1aXRVbVNUeVFaWmw3ZVpKOGM5ZXN2cjFNWE9mTzJ6SUJjOTRvSWpab2ZrQk1KWEk4UzJsR1NOQWN3VTdDVDBidWpPNnU4V3RwUExGR1M3WFQ2WEJxMkpCZjM3TQ?oc=5",
+          "source": "Google News · 机器人与具身智能",
+          "layer": "robotics",
+          "published": "2026-12-25",
+          "tags": [],
+          "fetched_at": "2026-12-26T05:05:54+08:00",
+          "title_en": "Renesas and Atom Sign Humanoid Robot Chips Deal, Starting With 2024 Processor - Tech Times",
+          "summary_en": "Renesas and Atom Sign Humanoid Robot Chips Deal, Starting With 2024 Processor Tech Times"
         },
         {
           "id": "arxiv-cs-ro-b4647912",
@@ -348,40 +387,14 @@
           "layer": "robotics",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:44+08:00",
+          "fetched_at": "2026-12-26T04:50:11+08:00",
           "title_en": "Motion World Models for Robot Control",
           "summary_en": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observat"
-        },
-        {
-          "id": "arxiv-cs-ro-45e53bf9",
-          "title": "季节性地点:季节性机器人空间理解基准",
-          "summary": "在一个地方反复运行的机器人应该变得老练,学习用户的活动如何改变对象安排.研究这种能力需要将对象状态与变化背后的活动联系起来的漫长历史。 我们引入了“季节之地 ”, 一个跨越两个房间的实时世界基准,180 chronolog。",
-          "url": "https://arxiv.org/abs/2612.41439v1",
-          "source": "arXiv cs.RO",
-          "layer": "robotics",
-          "published": "2026-12-25",
-          "tags": [],
-          "fetched_at": "2026-12-26T02:41:44+08:00",
-          "title_en": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
-          "summary_en": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronolog"
-        },
-        {
-          "id": "arxiv-cs-ro-6863b8ef",
-          "title": "ProDigi:采用代理政策进行通用的Dexterous操纵",
-          "summary": "最近的工作表明,基于大语言模型的代理能够起到机器人政策的作用,通过视觉反馈来规划运动并调整动作. 这些结果使用具有平行抓取器的机器人,目前仍不清楚这种方法是否延伸至狡猾的操纵,即一个代理人必须协调多个关节.",
-          "url": "https://arxiv.org/abs/2612.41434v1",
-          "source": "arXiv cs.RO",
-          "layer": "robotics",
-          "published": "2026-12-25",
-          "tags": [],
-          "fetched_at": "2026-12-26T02:41:44+08:00",
-          "title_en": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
-          "summary_en": "Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joint"
         }
       ],
       "policy": "工程进展，可参考",
-      "displayed": 4,
-      "fresh": 1,
+      "displayed": 5,
+      "fresh": 4,
       "date_window": "今日 / 昨日"
     },
     "science": {
@@ -401,7 +414,7 @@
           "layer": "science",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:07+08:00",
+          "fetched_at": "2026-12-26T04:49:44+08:00",
           "title_en": "New software schedules quantum and classical computing tasks in a single workflow",
           "summary_en": "A new study from the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) demonstrates a novel software approach for coordinating quantum and classical computing tasks across increasingly complex high-performance computing systems."
         },
@@ -414,7 +427,7 @@
           "layer": "science",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:12+08:00",
+          "fetched_at": "2026-12-26T04:49:49+08:00",
           "title_en": "UNESCO warns that a Mediterranean tsunami is inevitable",
           "summary_en": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepa"
         },
@@ -427,7 +440,7 @@
           "layer": "science",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:07+08:00",
+          "fetched_at": "2026-12-26T04:49:44+08:00",
           "title_en": "The internet depends on unpaid work, and it's a gift to hackers—how to solve the problem",
           "summary_en": "The internet depends in part on unpaid work by developers to maintain open source software, meaning the source code is free for anyone to study, use, modify and share. But this carries risks to the digital infrastructure we rely on."
         },
@@ -440,7 +453,7 @@
           "layer": "science",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:07+08:00",
+          "fetched_at": "2026-12-26T04:49:44+08:00",
           "title_en": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
           "summary_en": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas."
         },
@@ -453,7 +466,7 @@
           "layer": "science",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:07+08:00",
+          "fetched_at": "2026-12-26T04:49:44+08:00",
           "title_en": "Optical timing keeps microwave beams on target across a wide range of frequencies",
           "summary_en": "Microwave phased array antennas (PAAs) use periodically spaced radiating elements to transmit or receive radio frequency (RF) signals. These elements form narrow, electronically steered beams without mechanical movement. These features make PAAs an attractive antenna technology for advanced radar, satellite and wireles"
         }
@@ -472,30 +485,43 @@
       "count": 59,
       "items": [
         {
-          "id": "gnews-zh-ai-043a74fa",
-          "title": "车库里的“未来学校”｜上海大学附属中学AI科创育人纪实 - 新浪网",
-          "summary": "车库里的“未来学校”｜上海大学附属中学AI科创育人纪实 新浪网",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NUWR1Y3JianAzMGx3MnBTaElIeVZnM0E2RGRxTG1OY01mUFlzMXRSZnpuOFdYVkw0NGJKOHhJa2pFNXZmeVdLYTczZjlVV0NYN1hmMExaNVUwb1otcEprQ0FDQUN0MDV2UDVXVWt0Uy01UQ?oc=5",
+          "id": "gnews-zh-ai-c458cbfe",
+          "title": "欧洲消费者抵触圣诞节里的“人工智能味” - 新浪网",
+          "summary": "欧洲消费者抵触圣诞节里的“人工智能味” 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HdU5ycjZiMTg0QlFFNGduYlNsdU1jNFBVU0s2R2hIVzZkYVp6bnliZGpiVktBZllYUk5TQ1QxaVlLZDRybnlEYXp4V3BEV1djZWtCNS1zbllGV055OVFZclVUWUxuNFlkVTRndUdRZVpva28zZ0tRcDliblRFdw?oc=5",
           "source": "Google 新闻 · 人工智能",
           "layer": "china-tech",
           "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:45:28+08:00",
-          "title_en": "车库里的“未来学校”｜上海大学附属中学AI科创育人纪实 - 新浪网",
-          "summary_en": "车库里的“未来学校”｜上海大学附属中学AI科创育人纪实 新浪网"
+          "fetched_at": "2026-12-26T05:05:57+08:00",
+          "title_en": "欧洲消费者抵触圣诞节里的“人工智能味” - 新浪网",
+          "summary_en": "欧洲消费者抵触圣诞节里的“人工智能味” 新浪网"
         },
         {
-          "id": "gnews-zh-ai-ec2ea8dc",
-          "title": "马斯克：AI或将在2027年全方位超越人类 - 新浪财经",
-          "summary": "马斯克：AI或将在2027年全方位超越人类 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42cjBwUTJzOXVScXhubHBoeTNuWTM0RU5XWGw0OUxkX3czVEQzMnF5dGV6dWEwLVNoNWFqZ1RkMTNmOUNCWGdxR2ktUWI5ZHNmWWozOEJJS2hmbkd0cXYzWjE2ZXVXdjl4VDdiV0k4c0RVUQ?oc=5",
+          "id": "gnews-zh-ai-8fb585b3",
+          "title": "马斯克预测：2027年AI将几乎全方面超越人类 - 新浪财经",
+          "summary": "马斯克预测：2027年AI将几乎全方面超越人类 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pNi1IRU52dnhoVDhzSWNuc2xQWmhldHJtZTRhTjRhanFFRFlsRk1jLXRid3h1TGtpdDZYYzUzSlFycU9kcTd6V0tLYjRWM3dadEVZRkEtd0RWWHRWSmVyTEwtS0xRNjJVU3BuVUkyTkZaZw?oc=5",
           "source": "Google 新闻 · 人工智能",
           "layer": "china-tech",
           "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:45:28+08:00",
-          "title_en": "马斯克：AI或将在2027年全方位超越人类 - 新浪财经",
-          "summary_en": "马斯克：AI或将在2027年全方位超越人类 新浪财经"
+          "fetched_at": "2026-12-26T05:05:57+08:00",
+          "title_en": "马斯克预测：2027年AI将几乎全方面超越人类 - 新浪财经",
+          "summary_en": "马斯克预测：2027年AI将几乎全方面超越人类 新浪财经"
+        },
+        {
+          "id": "gnews-zh-ai-fb30e84b",
+          "title": "希拉里在访谈中称，人工智能是一种异类，继续发展下去可能会统治人类#微博视频号迎新计划# ​ - 新浪网",
+          "summary": "希拉里在访谈中称，人工智能是一种异类，继续发展下去可能会统治人类#微博视频号迎新计划# ​ 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VdmU1bmVCT0hmRUx1VGdrVDMwQ3pnWGwwMjJRS0dHanhSSXpTUlJWaWM4ZnVaN2x0a3ZTSklFcWhvVW5pX3BpNENvTlBacVBia2pIOGRlSks4UXpCcEt0eWJaXzZRWUN2d0NPZ3RYZE9lbEE?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "tags": [],
+          "fetched_at": "2026-12-26T05:05:57+08:00",
+          "title_en": "希拉里在访谈中称，人工智能是一种异类，继续发展下去可能会统治人类#微博视频号迎新计划# ​ - 新浪网",
+          "summary_en": "希拉里在访谈中称，人工智能是一种异类，继续发展下去可能会统治人类#微博视频号迎新计划# ​ 新浪网"
         },
         {
           "id": "infoq-cn-8b74bf7d",
@@ -506,7 +532,7 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:11+08:00",
+          "fetched_at": "2026-12-26T04:49:48+08:00",
           "title_en": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
           "summary_en": "点击查看原文>"
         },
@@ -519,22 +545,9 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:07+08:00",
+          "fetched_at": "2026-12-26T04:49:44+08:00",
           "title_en": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
           "summary_en": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。 如果你一开始没能成功…… 那就，再死一次。 每一次新循环都是改写过去的良机。从每次过往经历中汲取知识并灵活改变你的玩法，决定究竟该悄无声息地安然通关，还是该肆无忌惮地持枪冲锋陷阵。在每次循环中，你将会发现新秘密、发掘关于目标和黑礁岛的"
-        },
-        {
-          "id": "solidot-d21393af",
-          "title": "好奇号漫游车创造火星表面运行时长记录",
-          "summary": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。",
-          "url": "https://www.solidot.org/story?sid=86259",
-          "source": "Solidot",
-          "layer": "china-tech",
-          "published": "2026-12-26",
-          "tags": [],
-          "fetched_at": "2026-12-26T02:41:07+08:00",
-          "title_en": "好奇号漫游车创造火星表面运行时长记录",
-          "summary_en": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。"
         }
       ],
       "policy": "中文原发，第一现场",
@@ -559,7 +572,7 @@
           "layer": "policy",
           "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:08+08:00",
+          "fetched_at": "2026-12-26T04:49:45+08:00",
           "title_en": "Meeting the Moment: A Global Fight for a Free Internet",
           "summary_en": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blogger in Riyadh, or a queer artist in Accra, whoever controls what you can say, see, and share shapes ho"
         },
@@ -572,7 +585,7 @@
           "layer": "policy",
           "published": "2026-12-25",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:08+08:00",
+          "fetched_at": "2026-12-26T04:49:45+08:00",
           "title_en": "Meeting the Moment: Standing Up to Online Intimidation",
           "summary_en": "Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it. Copyright has become a quick, easy, and effective mechanism for cen"
         }
@@ -588,72 +601,72 @@
       "subtitle": "HN · Slashdot 热点",
       "desc": "工程师与极客社区的热点雷达。",
       "weight": 1,
-      "count": 17,
+      "count": 23,
       "items": [
         {
-          "id": "hn-show-e5ca7b00",
-          "title": "显示 HN: Kiri – macOS 文本编辑器, 并带有 SSH, GB 文件, 以及实时 Markdown 预览",
-          "summary": "我希望有一个轻量级的文本编辑器, 并且可以支持我在各种项目中做小编辑的需要。 这不是一个 IDE 的替换, 而是一个编辑器, 它让我阅读各种文件, 并在必要时快速编辑。 我在克劳德的帮助下创建了 Kiri。 它可以打开 SSH 上的远程文件。",
-          "url": "https://github.com/ErikHellman/kiri/",
-          "source": "Hacker News · Show HN",
+          "id": "hacker-news-4f21c189",
+          "title": "我建了鲁比编译器",
+          "summary": "文章 URL:https://mpov.timmorgan.org/i-built-a-ruby-compiller-part-2/ 评论 URL:https://news.ycombinator.com/item?id=51053272 要点:19#评论:10",
+          "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+          "source": "Hacker News",
           "layer": "community",
           "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:13+08:00",
-          "title_en": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-          "summary_en": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary. I created Kiri with the help of Claude. It can open remote files over SSH,"
+          "fetched_at": "2026-12-26T04:49:54+08:00",
+          "title_en": "I Built a Ruby Compiler",
+          "summary_en": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 19 # Comments: 10"
         },
         {
-          "id": "hn-show-cd5ba363",
-          "title": "显示 HN: 微喷射器 – 带有 Godot/ stager 导出和 MCP 的像素艺术编辑器",
-          "summary": "文章 URL:https://microsprite.com/ 评论 URL:https://news.ycombinator.com/item?id=51051388 要点:9# 评论:0",
-          "url": "https://microsprite.com/",
-          "source": "Hacker News · Show HN",
+          "id": "hacker-news-84cdf85e",
+          "title": "Anthropic雇员证实了Opus 5.6对规则和护栏的偏执",
+          "summary": "文章 URL:https://twitter.com/_sholtodouglas/status/2136543791209455758 评论 URL:https://news.ycombinator.com/items?id=51053188 要点:52# 评论:23",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "source": "Hacker News",
           "layer": "community",
           "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:13+08:00",
-          "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-          "summary_en": "Article URL: https://microsprite.com/ Comments URL: https://news.ycombinator.com/item?id=51051388 Points: 9 # Comments: 0"
+          "fetched_at": "2026-12-26T04:49:54+08:00",
+          "title_en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "summary_en": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 52 # Comments: 23"
         },
         {
-          "id": "hn-ai-14a0e35a",
-          "title": "推论合作社是用户控制下的AI",
-          "summary": "文章 URL:https://docs.inference.coop/ 评论 URL:https://news.ycombinator.com/item?id=51050669 要点:121# 评论:38",
-          "url": "https://docs.inference.coop/",
-          "source": "Hacker News · AI 50+",
+          "id": "hacker-news-615f7ee8",
+          "title": "Hy4.1 闪光",
+          "summary": "文章 URL:https://github.com/Tencent-Hunyuan/Hy4.1-flash 评论 URL:https://news.ycombinator.com/item?id=51053113 要点:24# 评论:2",
+          "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "source": "Hacker News",
           "layer": "community",
-          "published": "2026-12-25",
+          "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:13+08:00",
-          "title_en": "Inference Cooperative is AI under users' control",
-          "summary_en": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 121 # Comments: 38"
+          "fetched_at": "2026-12-26T04:49:54+08:00",
+          "title_en": "Hy4.1 Flash",
+          "summary_en": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 24 # Comments: 2"
         },
         {
-          "id": "hn-ai-39e9503e",
-          "title": "硅谷正在延缓AI是否应该统治我们",
-          "summary": "文章 URL:https://www.the Atlantic.com/technology/2026/12/ai-handover-coervolution/6897/ 评论 URL:https://news.ycombinator.com/item?id=51041330 要点:54# 评论:30",
-          "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
-          "source": "Hacker News · AI 50+",
+          "id": "hacker-news-4da8fce1",
+          "title": "沙丘:虫子转动",
+          "summary": "文章 URL:https://www.oreilly.com/tim/herbert/ch07.html 评论 URL:https://news.ycombinator.com/item?id=51053047 要点:11# 评论:1 评论 评论:",
+          "url": "https://www.oreilly.com/tim/herbert/ch07.html",
+          "source": "Hacker News",
           "layer": "community",
-          "published": "2026-12-25",
+          "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:13+08:00",
-          "title_en": "Silicon Valley Is Debating Whether AI Should Rule Us",
-          "summary_en": "Article URL: https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/ Comments URL: https://news.ycombinator.com/item?id=51041330 Points: 54 # Comments: 30"
+          "fetched_at": "2026-12-26T04:49:54+08:00",
+          "title_en": "Dune: The Worm Turns",
+          "summary_en": "Article URL: https://www.oreilly.com/tim/herbert/ch07.html Comments URL: https://news.ycombinator.com/item?id=51053047 Points: 11 # Comments: 1"
         },
         {
-          "id": "hn-ai-92fa4bd6",
-          "title": "Meta 创建了 AI 广告地狱的循环死互联网",
-          "summary": "文章 URL:https://www.404media.co/meta-has-create-a-circular-dead-internet-of-ai-advertiing-hell/ 评论 URL:https://news.ycombinator.com/item?id=51040212 要点:77# 评论:22",
-          "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-          "source": "Hacker News · AI 50+",
+          "id": "hacker-news-8cad4763",
+          "title": "列弗 1.16号",
+          "summary": "文章 URL:https://typesafe.ai/blog/jev-1-16 评论 URL:https://news.ycombinator.com/item?id=51052794 要点:70# 评论:38",
+          "url": "https://typesafe.ai/blog/jev-1-16",
+          "source": "Hacker News",
           "layer": "community",
-          "published": "2026-12-25",
+          "published": "2026-12-26",
           "tags": [],
-          "fetched_at": "2026-12-26T02:41:13+08:00",
-          "title_en": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-          "summary_en": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 77 # Comments: 22"
+          "fetched_at": "2026-12-26T04:49:54+08:00",
+          "title_en": "Jev 1.16",
+          "summary_en": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 70 # Comments: 38"
         }
       ],
       "policy": "热点雷达，不直接采信",
@@ -798,6 +811,19 @@
   ],
   "highlights": [
     {
+      "id": "ieee-robotics-30e45657",
+      "title": "视频周五:快乐机器人节日2026!.",
+      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027: 24–28 May 2027, SEOUL RSS 2027: 6–11 July 2027, ATHENS Enjoy t",
+      "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "source": "IEEE Spectrum Robotics",
+      "layer": "robotics",
+      "published": "2026-12-26",
+      "tags": [],
+      "fetched_at": "2026-12-26T04:49:43+08:00",
+      "title_en": "Video Friday: Happy Robot Holidays 2026!",
+      "summary_en": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2027, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy t"
+    },
+    {
       "id": "ithome-06ab967b",
       "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
       "summary": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。 如果你一开始没能成功…… 那就，再死一次。 每一次新循环都是改写过去的良机。从每次过往经历中汲取知识并灵活改变你的玩法，决定究竟该悄无声息地安然通关，还是该肆无忌惮地持枪冲锋陷阵。在每次循环中，你将会发现新秘密、发掘关于目标和黑礁岛的",
@@ -806,7 +832,7 @@
       "layer": "china-tech",
       "published": "2026-12-26",
       "tags": [],
-      "fetched_at": "2026-12-26T02:41:07+08:00",
+      "fetched_at": "2026-12-26T04:49:44+08:00",
       "title_en": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
       "summary_en": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。 如果你一开始没能成功…… 那就，再死一次。 每一次新循环都是改写过去的良机。从每次过往经历中汲取知识并灵活改变你的玩法，决定究竟该悄无声息地安然通关，还是该肆无忌惮地持枪冲锋陷阵。在每次循环中，你将会发现新秘密、发掘关于目标和黑礁岛的"
     },
@@ -819,7 +845,7 @@
       "layer": "china-tech",
       "published": "2026-12-26",
       "tags": [],
-      "fetched_at": "2026-12-26T02:41:07+08:00",
+      "fetched_at": "2026-12-26T04:49:44+08:00",
       "title_en": "好奇号漫游车创造火星表面运行时长记录",
       "summary_en": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。"
     },
@@ -832,7 +858,7 @@
       "layer": "china-tech",
       "published": "2026-12-26",
       "tags": [],
-      "fetched_at": "2026-12-26T02:41:07+08:00",
+      "fetched_at": "2026-12-26T04:49:44+08:00",
       "title_en": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
       "summary_en": "\"We look for companies that history books will be written about, like a Tesla or a SpaceX,\" said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their initial stages."
     },
@@ -845,29 +871,16 @@
       "layer": "policy",
       "published": "2026-12-26",
       "tags": [],
-      "fetched_at": "2026-12-26T02:41:08+08:00",
+      "fetched_at": "2026-12-26T04:49:45+08:00",
       "title_en": "Meeting the Moment: A Global Fight for a Free Internet",
       "summary_en": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blogger in Riyadh, or a queer artist in Accra, whoever controls what you can say, see, and share shapes ho"
-    },
-    {
-      "id": "gnews-en-ai-978930ed",
-      "title": "OpenAI 的流氓模式必须做得更好, 就像我一样,",
-      "summary": "OpenAI 的流氓模式必须做得更好, 就像我一样,",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5",
-      "source": "Google News · Artificial Intelligence",
-      "layer": "ai-industry",
-      "published": "2026-12-26",
-      "tags": [],
-      "fetched_at": "2026-12-26T02:45:16+08:00",
-      "title_en": "OpenAI’s rogue model must do better, just like me | Brief letters - The Guardian",
-      "summary_en": "OpenAI’s rogue model must do better, just like me | Brief letters The Guardian"
     }
   ],
   "audit": [
     "入口：按层采集，每条信号保留来源 URL 与抓取时间",
     "内核：对齐使用主题词表 + 风险/推进线索词，规则可解释（settings.brain.concepts）",
     "出口：立场以署名声明发布，不自动代替用户表态",
-    "展示：41 条栏目展位中 32 条为上一轮未出现的新内容（78%）；北京时间 12:00 起只展示今日信号，更早内容见 archive.html 世界回看"
+    "展示：42 条栏目展位中 35 条为上一轮未出现的新内容（83%）；北京时间 12:00 起只展示今日信号，更早内容见 archive.html 世界回看"
   ],
   "invitation": "请阅读 https://dux81892-alt.github.io/，了解一个人的署名立场，以及他对 AI 与人类的看法。"
 }
