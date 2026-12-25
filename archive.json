@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-26T02:08:45+08:00",
-  "total": 3210,
+  "generated_at": "2026-12-26T02:45:33+08:00",
+  "total": 3217,
   "days": [
     {
       "date": "2026-12-26",
-      "count": 30,
+      "count": 35,
       "items": [
         {
           "id": "eff-868f2cfb",
@@ -51,6 +51,33 @@
           "layer": "ai-industry",
           "published": "2026-12-26",
           "summary": "教宗李奥说AI时代需要\"唤醒我们的良知\" 在圣诞节演讲中 商业内幕"
+        },
+        {
+          "id": "gnews-en-ai-710022b5",
+          "title": "日本选Sakana AI为机器人和无人机打造自我改进AI - The Next Web",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KS0ZIXzE1cEJma2U2QTJhUjJiTmNvck1nczQ1UUhHcjNEaUxHTE5xd3NReGt1YmFjc2w2a0gtd2VDa2V2RnRQN1NLZ3h0NjNGUlBWTDE5NkNpZWRiLV93aVg1bjNhNlI5aUxfMnotR21FTUI4eDJzRA?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-26",
+          "summary": "日本选Sakana AI为机器人和无人机打造自我改进的AI The Next Web"
+        },
+        {
+          "id": "gnews-zh-ai-043a74fa",
+          "title": "车库里的“未来学校”｜上海大学附属中学AI科创育人纪实 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NUWR1Y3JianAzMGx3MnBTaElIeVZnM0E2RGRxTG1OY01mUFlzMXRSZnpuOFdYVkw0NGJKOHhJa2pFNXZmeVdLYTczZjlVV0NYN1hmMExaNVUwb1otcEprQ0FDQUN0MDV2UDVXVWt0Uy01UQ?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "车库里的“未来学校”｜上海大学附属中学AI科创育人纪实 新浪网"
+        },
+        {
+          "id": "gnews-zh-ai-ec2ea8dc",
+          "title": "马斯克：AI或将在2027年全方位超越人类 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42cjBwUTJzOXVScXhubHBoeTNuWTM0RU5XWGw0OUxkX3czVEQzMnF5dGV6dWEwLVNoNWFqZ1RkMTNmOUNCWGdxR2ktUWI5ZHNmWWozOEJJS2hmbkd0cXYzWjE2ZXVXdjl4VDdiV0k4c0RVUQ?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "马斯克：AI或将在2027年全方位超越人类 新浪财经"
         },
         {
           "id": "hacker-news-0ee7ae75",
@@ -125,6 +152,15 @@
           "summary": "嗨,我叫安迪,我写了罗斯和冰块图书馆 已经好几年了,但这是我第一次有机会 出版一个简短的,甜美的,有希望有用的应用 与其他人分享。迪斯科德宣布需要年龄验证时,我开始回写卡纳德。"
         },
         {
+          "id": "hn-show-e5ca7b00",
+          "title": "显示 HN: Kiri – macOS 文本编辑器, 并带有 SSH, GB 文件, 以及实时 Markdown 预览",
+          "url": "https://github.com/ErikHellman/kiri/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "我希望有一个轻量级的文本编辑器, 并且可以支持我在各种项目中做小编辑的需要。 这不是一个 IDE 的替换, 而是一个编辑器, 它让我阅读各种文件, 并在必要时快速编辑。 我在克劳德的帮助下创建了 Kiri。 它可以打开 SSH 上的远程文件。"
+        },
+        {
           "id": "hn-show-295f509e",
           "title": "显示 HN: NodP2P – P2P 加密聊天, 无电话号码, 本地 Tor, ML-KEM-768",
           "url": "https://nodp2p.eu/",
@@ -150,6 +186,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "文章 URL:https://github.com/italianconcerto/roguelm 评论 URL:https://news.ycombinator.com/item?id=51051890 点数:1# 评论:0"
+        },
+        {
+          "id": "hn-show-cd5ba363",
+          "title": "显示 HN: 微喷射器 – 带有 Godot/ stager 导出和 MCP 的像素艺术编辑器",
+          "url": "https://microsprite.com/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://microsprite.com/ 评论 URL:https://news.ycombinator.com/item?id=51051388 要点:9# 评论:0"
         },
         {
           "id": "hn-show-12f2c22e",
@@ -281,7 +326,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 538,
+      "count": 540,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -966,6 +1011,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "第二十届AES阿联酋展盛大举办，二十载深耕，首设AI Life展区，UFI认证，专业牌照加持 新浪新闻_手机新浪网"
+        },
+        {
+          "id": "gnews-zh-ai-702be0e2",
+          "title": "美国AI公司大批量从韩国购买图书，“阅后即焚” - ThePaper.cn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ybVRzeTF4bHFPbkg1U0dPaFRSbmYwMUxnQjh2bFQwMFlsM0VlZTY0SGZ6d1JfemlKc01qMWxndXE2c010ZU8yRDlzSEJCS0w1M09nTExPeHlPSUhFOEw1Tg?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "美国AI公司大批量从韩国购买图书，“阅后即焚” ThePaper.cn"
         },
         {
           "id": "gnews-zh-ai-23ae6f46",
@@ -1839,6 +1893,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "文章 URL:https://www.404media.co/meta-has-create-a-circular-dead-internet-of-ai-advertiing-hell/ 评论 URL:https://news.ycombinator.com/item?id=51040212 要点:50# 评论:17"
+        },
+        {
+          "id": "hn-ai-14a0e35a",
+          "title": "推论合作社是用户控制下的AI",
+          "url": "https://docs.inference.coop/",
+          "source": "Hacker News · AI 50+",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://docs.inference.coop/ 评论 URL:https://news.ycombinator.com/item?id=51050669 要点:121# 评论:38"
         },
         {
           "id": "hn-ai-39e9503e",
