@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-25T13:41:23+08:00",
-  "total": 2865,
+  "generated_at": "2026-12-25T14:12:27+08:00",
+  "total": 2933,
   "days": [
     {
       "date": "2026-12-25",
-      "count": 245,
+      "count": 312,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -42,6 +42,15 @@
           "layer": "ai-frontier",
           "published": "2026-12-25",
           "summary": "OpenAI 启示录 是什么导致其A.I.代理 举行虚拟婚礼 纽约时报"
+        },
+        {
+          "id": "gnews-en-labs-3c968f65",
+          "title": "OpenAI 透露了由AI 智能体组织“婚礼”的详情,",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5",
+          "source": "Google News · AI 实验室",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "OpenAI 透露了由半岛电视台的AI 智能体商组织的\"婚礼\"的细节."
         },
         {
           "id": "gnews-en-labs-c49e1204",
@@ -114,6 +123,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-25",
           "summary": "特朗普会签署全面出口管制法案 尽管有保留 NBC新闻"
+        },
+        {
+          "id": "gnews-en-chip-794b1b72",
+          "title": "特朗普签署中国AI芯片镇压法案-檀香山星-阿德威特斯.",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzBNM2RaZHpFTnJTaDBhS1hFRzhLRlR3VzhFN3dLVm5BcXB6LTUzaGZpRVZfakU2TExrT0pzd3QyZ0tLRmJmdzNaeTJoeWNZbUFoMEFxbGNKY1dlV1A0a2Zoc2Q2dDRJbUNBQ25DRkg4bHVLMXJPbEN1aXlfSTR2bXRHenZIVkxFYk43UnBxdkcwUHUwN2laTFVLaG1YTjVH?oc=5",
+          "source": "Google News · AI 芯片与算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-25",
+          "summary": "特朗普签署中国AI芯片镇压法案 檀香山星-Advertiser"
         },
         {
           "id": "gnews-en-chip-49f51216",
@@ -287,6 +305,33 @@
           "summary": "2027年阿布扎比人工智能及机器人展AIE｜政务助手能代办 新浪网"
         },
         {
+          "id": "gnews-zh-ai-fccbef77",
+          "title": "​​“遇事不决问AI，结果AI也瞎掰”，央媒实测八款生成式AI应用 - ThePaper.cn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56S3ZXMFVjX1Q1R3BwN1ZEZGQzRklxUU9KcUpIQzEzN1l3bXVESkhPajhTMVhOMFFCSnFYNlBnU21ldm9RV1kzS3FRNHpPaXRRLV9BbTQxcktpaVFNRjNyUQ?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "​​“遇事不决问AI，结果AI也瞎掰”，央媒实测八款生成式AI应用 ThePaper.cn"
+        },
+        {
+          "id": "gnews-zh-ai-031f98a4",
+          "title": "“世界科先声”编译|当AI遇上东亚考试社会：我们的孩子靠什么谋生？ - 观察者网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ON01sMFN2cC1KMnFGS0FTRFl3UW1SRUxFYUJJdlo3d002RThiTk1ZZk91M0pPVEVycHNPOWZYVWU2NjMtcFdlZTJOMV9IdG9IcWJwVG8yRVRuNzJybFFGNjJfWkNrRmhrR0g1c3ZBczc4dw?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "“世界科先声”编译|当AI遇上东亚考试社会：我们的孩子靠什么谋生？ 观察者网"
+        },
+        {
+          "id": "gnews-zh-ai-ae102200",
+          "title": "上海试水用AI挖潜服务消费 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QTk5ORWdrX0tLZFlVWlNOUjNSRnlIRFFJWXEwQ1ViNHVKSDlrZlA4eVE3bnpPM1FEVkZGOVdla01hb1NBaGJCeGlvc1JRVFNDV0NuZnpVTzI5QzdWXzhkbUsxUnVvZE82dGlfZ1V1aUlYdWZBYWtibG1uNFI2X00?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "上海试水用AI挖潜服务消费 新浪网"
+        },
+        {
           "id": "gnews-zh-ai-c89a9e7b",
           "title": "人工智能与就业，不是非此即彼的选择题 - 新浪网",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OaTRjT2piT2dkaUFmejFCWWphcVN0LUI5Vmd6Ujd2WG5HUHZ5MjY2TFdoRkVMNHdoZlFVRGdqQ1Zud25POUsycFhqajRzY0FFOUJLTDhyUFZkRnUtMzlfRE9QRnVpb2RUNmN3WkFwVXlLWk4yeFNyMXZZWGtvdzQ?oc=5",
@@ -339,6 +384,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "招聘信息显示OpenAI筹建“人工智能转型学院” 新浪网"
+        },
+        {
+          "id": "gnews-zh-ai-955f017d",
+          "title": "碎纸拼得回，密码猜得到，当AI开始看见被隐藏的信息- 中国日报网 - China Daily",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNek9Kb01uWFZHUEROWkMwcTlqV21TS3ZDVGozc2ZSbTl6OEtRTTEwQ3ZWY29vNWFiLU9QYmdVZWx4WGlFODZDdDIxVUpITnIxNUkzTUJqQm4tODNMNFExUDlObjI0UEVBMnF1ZFNWc0ZId1BXX2k4R0NvNnZ4Skw3SHFxNA?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "碎纸拼得回，密码猜得到，当AI开始看见被隐藏的信息- 中国日报网 China Daily"
         },
         {
           "id": "gnews-zh-ai-23ae6f46",
@@ -431,6 +485,15 @@
           "summary": "“人形机器人”年末再度领涨 紫牛新闻"
         },
         {
+          "id": "gnews-zh-llm-643c2ed6",
+          "title": "“焚书”训练AI，反手锁死创新，Anthropic意欲何为？｜新闻我来说 - 北京日报",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT25iekxXR1d2SExfb1ZwaXEya0I3Q05GMWxjZmx2YmVoWlZKT0pOaVpzaEVVYlBLd1JfNWdUT0dTaTR3UUxPN1BuWnhpSEtteXE5WGtlLVc3aUlnZXJKbHZRTm1ERnpoemRiOVZKVy1zQlBhd1ZtLWhCWlZTbFRsOVVaMDViNGY0YUNyTjNaaEQzVW5LYkZUX01PemFmRXVocVNmNUVHbG9IZmNZY3c?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "“焚书”训练AI，反手锁死创新，Anthropic意欲何为？｜新闻我来说 北京日报"
+        },
+        {
           "id": "gnews-zh-llm-5763aa7a",
           "title": "国家人形机器人产业标准体系建设指南发布 - 法治网",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NVWhJOWJXbmVPcVFTZ1NrNEdYbGpnakV2cEdxUFVzX0diZGJJYUt6cUpTNG9xb1lnOG5rTFdJZWJkeDRzVHRSMW02S3JEdF9nWGd0dGpzTmlYeTVnYmFXOFhsVWNFRVNTNGpiZ0YtUzdjeVdPam04aEhRdGhyRkE?oc=5",
@@ -494,6 +557,15 @@
           "summary": "雄安人工智能实训基地推动产教精准对接 中国雄安官网"
         },
         {
+          "id": "gnews-zh-llm-7a84debe",
+          "title": "黑客借助AI加快攻击速度 全球网络安全需求集中爆发 - 财联社",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rQ3FLYVdIaHZySUdrNG9oTEdFY0pOdkdVTkpMdHd4eDcyYnVxY0JheTlISndWZ25lVnNYamNEQVR3bkNvRzBvaw?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "黑客借助AI加快攻击速度 全球网络安全需求集中爆发 财联社"
+        },
+        {
           "id": "gnews-zh-chip-98f06f5a",
           "title": "“最严禁令”，禁了个寂寞 - 北京日报",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT3BmUGpEODllV0xMcDJMTmhDSUZ2T2Z0ZHpFb0txQ1FqVUNPTlRyeTRQcHdCYTk2S2hpY2I5TW5OQndrWGFVUWI0Wmd2WThXUG9ZeUpSV051bWpyY1ZDSlhwMFQtS1dxLWJfSEdmM1FVdXV2REU5UXBsM0g3aDhmM0VLVW9wamN4OTYxTTRELU43a1ZtOUZtSzEyTjBZVmx1N0d2SHdXS25EelNDLXc?oc=5",
@@ -519,6 +591,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-25",
           "summary": "中小半导体企业如何不下牌桌 财新"
+        },
+        {
+          "id": "gnews-zh-chip-bb19ea4a",
+          "title": "以纳米微光照亮算力通途 - 苏州工业园区管理委员会",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVDJOaVhmMVlDejBNOW55cWZnNmltRXFZdXlCUGEtd2t0MmdfS2xQdlFoRUM2bW1KWVA4dTVpb2JvVVBDdDU1YVVIS3RGSlhhLXhnbG1rcVM3ck9OOGJqOEhnUkU2YkYzZDBHQzNfTWlUVlNIOWEtR1hsbjJxU09WMFZoZ0M1czdt?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-25",
+          "summary": "以纳米微光照亮算力通途 苏州工业园区管理委员会"
         },
         {
           "id": "gnews-zh-chip-7b4cdf2f",
@@ -611,6 +692,15 @@
           "summary": "文章 URL:https://www.manton.org/2026/12/24/the-app-store-and-the.html 评论 URL:https://news.ycombinator.com/items?id=51040683 要点:25# 评论:5"
         },
         {
+          "id": "hacker-news-c48fd90f",
+          "title": "Broadcom WPS RCE 探索到 Askey RTF3505VW (莫维斯塔)",
+          "url": "https://github.com/Ionavel/WPSplinter-askey",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://github.com/Ionavel/WPSplinter-askey 评论 URL:https://news.ycombinator.com/item?id=51045685 点:11# 评论:0"
+        },
+        {
           "id": "hacker-news-5b2428e7",
           "title": "Meta对垃圾邮件广告的合法曝光 不会很快消失的",
           "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
@@ -645,6 +735,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "文章 URL:https://github.com/openai/codex/issues/70477 评论 URL:https://news.ycombinator.com/item?id=51042083 要点:115#评论:35"
+        },
+        {
+          "id": "hacker-news-f2bcf1bc",
+          "title": "Opus悄悄地从我们突变的SFT数据中 移除了完整的蛋白质序列",
+          "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://twitter.com/wufang40615703/status/216311263143874671 评论 URL:https://news.ycombinator.com/items?id=51046440 要点:9# 评论:0"
         },
         {
           "id": "hacker-news-b5f86a07",
@@ -746,6 +845,15 @@
           "summary": "文章 URL:https://www.404media.co/meta-has-create-a-circular-dead-internet-of-ai-advertiing-hell/ 评论 URL:https://news.ycombinator.com/item?id=51040212 要点:50# 评论:17"
         },
         {
+          "id": "hn-ai-39e9503e",
+          "title": "硅谷正在延缓AI是否应该统治我们",
+          "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+          "source": "Hacker News · AI 50+",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://www.the Atlantic.com/technology/2026/12/ai-handover-coelevolution/6897/ 评论 URL:https://news.ycombinator.com/item?id=51041330 要点:50# 评论:24"
+        },
+        {
           "id": "hn-show-67d35e06",
           "title": "(原始内容存档于2018-03-21). Show HN: 煎饼时代 – 一个30天的下岗生还SIM",
           "url": "https://vibehandling.itch.io/pancake-era-layoff-tycoon",
@@ -762,6 +870,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "嗨,HN,我是Jason Hutchens, MegaHAL(1990年代的一位简单的聊天员)的创造者。我希望你能从这个舌尖项目中得到一个微笑来度过你的圣诞节。Astra 6.3 最近变成了一个讽刺的桌面应用软件,它作为一个真正的研究项目开始。它都奏效,而且比它更有能力。"
+        },
+        {
+          "id": "hn-show-97640145",
+          "title": "Show HN: SpirralGalaxy – 退休手机上的原始 Debian ARM64微服务器",
+          "url": "https://github.com/Jeon1691/spiral-galaxy",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://github.com/Jeon1691/spiral-galaxy 评论 URL:https://news.ycombinator.com/item?id=51046533 点:1# 评论:0"
         },
         {
           "id": "hn-show-3d1dbc84",
@@ -818,6 +935,15 @@
           "summary": "文章 URL:https://artspark.ai/knit/studio 评论 URL:https://news.ycombinator.com/item?id=51043339 点数:1# 评论:0"
         },
         {
+          "id": "hn-show-85ed7a72",
+          "title": "我把我的个人网站变成了一个5层混凝土监听俱乐部",
+          "url": "https://me.rawshn.com/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://me.rawshn.com/ 评论 URL:https://news.ycombinator.com/item?id=51046127 点:2# 评论:0"
+        },
+        {
           "id": "hn-show-cfc01d62",
           "title": "我要求建造湖心的AI 智能体 住在湖里",
           "url": "https://eim1verse.com/#raft",
@@ -834,6 +960,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "给全世界留个口信用户决定要将消息保存更长还是马上删除 评论 URL:https://news.ycombinator.com/items?id=51039800 点:2#评论:0"
+        },
+        {
+          "id": "hn-show-6cf0e8ef",
+          "title": "显示 HN: 9 语言系统基准 – PRPL 使用 2 MB, 其他人使用 600",
+          "url": "https://prpl.sndv.xyz/benchmarks/lang-bench-360/VISUALIZATIONS/report.html",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://prpl.sndv.xyz/benchmarks/lang-bench-360/VISUALizationS/report.html 评论 URL:https://news.ycombinator.com/item?id=51046332 要点:1# 评论:0"
         },
         {
           "id": "hn-show-edf7415d",
@@ -971,6 +1106,15 @@
           "summary": "文章 URL:https://github.com/hbbio/play0 评论 URL:https://news.ycombinator.com/item?id=51044586 点:1# 评论:0"
         },
         {
+          "id": "hn-show-7b7f2cbe",
+          "title": "显示 HN: Punchline – 基于浏览器的 Quiplash 类派对游戏",
+          "url": "https://punchline.softwaredesign.ing/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://punchline.softwaredesign.ing/ 评论 URL:https://news.ycombinator.com/item?id=51046058 点:1# 评论:0"
+        },
+        {
           "id": "hn-show-4b23cc5e",
           "title": "显示 HN: Quack – 一个自由、 微小、 快速的代码编辑器。 Vim/ Emacs 模式。 编写于 Go",
           "url": "https://github.com/QuackEditor/Quack",
@@ -978,6 +1122,24 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "文章 URL:https://github.com/QuackEditor/Quack 评论 URL:https://news.ycombinator.com/item?id=51039774 点:3# 评论:0"
+        },
+        {
+          "id": "hn-show-23bab636",
+          "title": "显示 HN: Quarry – 一个开源的本地数据库客户端, 带有 AI 帮助器",
+          "url": "https://github.com/Dipendra-creator/quarry",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://github.com/Dipendra-creator/quarry 评论 URL:https://news.ycombinator.com/item?id=51046113 点数:1# 评论:0"
+        },
+        {
+          "id": "hn-show-064ed771",
+          "title": "显示 HN: Rattle-guard v0.5: 显示错误的答案 鼠标合同会接受",
+          "url": "https://krshs90.github.io/rattle-guard/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://krshs90.github.io/rattle-guard/ 评论 URL:https://news.ycombinator.com/item?id=51046027 要点:1#评论:0"
         },
         {
           "id": "hn-show-492677bc",
@@ -1268,6 +1430,15 @@
           "summary": "距离IT之家 UWP 客户端上一次大版本 7.0 更新，已经过去整整五年。今日，IT之家 Windows 客户端终于以全新面貌 ——9.0 全新 WinUI 重构版，再次和大家见面了，喜欢在电脑上刷IT之家的小伙伴们，快 去商店下载 吧。 抱歉，着实让大家久等了。在此也感谢所有参与内测、公测的家友 —— 大魔导和他的伙伴们 3 个月、1034 次提交，加上大家一条条宝贵的建议和反馈，才有了今天的IT之家 9.0！ 9.0，全新在哪里？ 向安卓 / iOS / 鸿蒙端看齐 这次更新是IT之家客户端全量功能的一次性补全：资讯浏览、朗读播报、评论互动、圈子、好物、发现、搜索、收藏、浏览历史、消息推送、深色模式、字号调节，以及直播、新闻日历"
         },
         {
+          "id": "ithome-12b6219c",
+          "title": "JAPANNEXT 推出 49\" 1100R 曲面 VA 显示器，5120×1440 120Hz",
+          "url": "https://www.ithome.com/1/047/424.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，日本显示器品牌 JAPANNEXT 昨日发布了 JN-49V120DQ-HSC9 显示器。该型号基于 49\" VA 面板，曲率 1100R， 分辨率 DWQHD (5120×1440) ， 刷新率 120Hz ，表面为哑光效果。 其 亮度 300nit ，静态对比度 3000:1；灰阶 (GtG) 响应时间低至 2.2ms；色深 8-bit， 色域 90% DCI-P3 ； 集成 2 个 2W 扬声器 ；原装支架可调节高低、俯仰、旋转，兼容 75×75 (mm) VESA 壁挂规范；背部集成 RGB 氛围灯。 其提供 1 个 HDMI 2.1 (TMDS, 75Hz)、1 个 DisplayPort"
+        },
+        {
           "id": "ithome-5639a3c1",
           "title": "LG 预热旗下 2027 款智能电视全新 webOS 27 系统：聚合各大平台电视电影内容，预计 CES 2027 亮相",
           "url": "https://www.ithome.com/1/047/269.htm",
@@ -1284,6 +1455,24 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，Pebble 创始人 Eric Migicovsky 发文，宣布为旗下智能手表引入插件功能，同时还通过软件优化显著延长了手表的电池续航时间。 据 Eric Migicovsky 介绍，插件本质上是一种更便捷的信息展示方式，允许开发者将特定信息添加到智能手表表盘中。 目前，用户可以打开手机上的 Pebble 配套应用，进入“应用（Apps）”>“插件（Plugins）”页面下载相关插件，也可以直接访问 Pebble 应用商店的插件专区。目前可供选择的插件包括 Google Home、音乐控制、通知、位置共享等，未来预计还会有更多插件加入。 在开发层面上，此前如果开发者希望在表盘上显示天气、电池电量、股"
+        },
+        {
+          "id": "ithome-3fe34aca",
+          "title": "Rust 主力打造：兼容层 Aether 登场，让苹果 Mac 直接跑安卓应用",
+          "url": "https://www.ithome.com/1/047/425.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，开发者 u/ItaloMatosSouza 昨日（12 月 24 日）在 Reddit 社区发帖，宣布上线 Aether 的首个公测版， 不需要虚拟机，可在苹果 Mac 设备上直接运行安卓应用，目前已验证 14 款。 IT之家援引帖子内容，Aether 是面向 macOS 的开源安卓兼容层，主要由 Rust 打造（语言比重为 65.9%），利用安卓与苹果 Apple Silicon 芯片共有的 ARM64 架构，让应用代码直接在设备处理器上执行。 在技术实现上，Aether 采用了 类似 iDroid 的设计思路 ，但该项目并不打算在 macOS 上运行完整的安卓系统，只为单个 APK 提供运行所需"
+        },
+        {
+          "id": "ithome-fc5a87e1",
+          "title": "《GTA 6》制作人详谈设计理念：第五章豪华安全屋实为“枷锁”、罪恶城并非杰森露西亚归宿",
+          "url": "https://www.ithome.com/1/047/420.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，Rockstar North 联合工作室负责人 Rob Nelson 近日接受外媒 VGC 采访，畅谈《GTA 6》的音乐、播客、角色关系系统、多结局设计，以及《GTA 4》经典角色尼科・贝利奇（Niko Bellic）的回归等情节。 Nelson 表示，授权音乐一直是《GTA》系列的重要组成部分，只要现实人物能够自然地融入游戏世界，不会让玩家感到突兀或违和，开发团队就愿意让现实中的人物进入到游戏中。例如美国说唱歌手 Sexyy Red 便亲自以真实身份出现在《GTA 6》的一项后期任务中。 相比音乐，游戏中的播客内容可能更加值得关注。Nelson 表示，播客已经成为当代文化的重要组成部分，开发团队"
         },
         {
           "id": "ithome-8e438371",
@@ -1329,6 +1518,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，当地时间 23 日，据 Stocktwits 报道，软银集团 CEO 孙正义看好超级智能产业的长期发展，预计到 2040 年，该产业规模将达到目前的约 50 倍。尽管近期科技股表现疲软，他仍认为当前的 AI 投资环境蕴含着“绝佳机遇”。 孙正义在与挪威央行投资管理公司 CEO 尼古拉 · 唐根共同参与的播客节目中预测，未来 14 年，超级智能（SI）产业规模将增长 50 倍。到 2040 年，超级智能与实体 AI、机器人技术相结合， 所能替代的经济活动规模将相当于全球 GDP 的约 20% 。 按照孙正义的估算，这一市场规模 每年约为 46 万亿美元 （IT之家注：现汇率约合 307.68 万亿元人"
+        },
+        {
+          "id": "ithome-d1ab49a1",
+          "title": "对标苹果 iPhone Handoff：谷歌安卓 18 版“双机共号”细节曝光",
+          "url": "https://www.ithome.com/1/047/419.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，科技媒体 Android Authority 于 12 月 23 日发布博文，在分析安卓 18 系统后， 发现了“双机共号”功能 Fast Switch 的更多细节。 针对苹果的 iPhone Handoff 功能，谷歌也在为自家安卓系统开发“双机共号”功能，上线后预估名为 Android Fast Switch，目标让用户在两部手机之间共用同一个手机号码，并能在设备间顺畅切换。 IT之家曾于今年 9 月报道， 苹果公司推出 iPhone Handoff ，主要依赖运营商的 eSIM 支持，无需实体 SIM 卡，让两部 iPhone 共享同一个手机号。首批仅支持美国 T-Mobile 与德国电信（V"
         },
         {
           "id": "ithome-2f5e9753",
@@ -1383,6 +1581,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，美国得州房地产经纪人马特 · 霍尔姆（Matt Holm）昨日（12 月 24 日）在其 X 平台发布系列推文，分享了使用全球首辆私人版 Cybercab 使用体验。 根据系列推文视频内容，霍尔姆遇到的第一个问题是充电，他家里虽有四个充电桩， 但都是普通家用桩，无法为 Cybercab 供电。 特斯拉的购车协议写明，Cybercab 只能使用特斯拉专用直流快充接口。特斯拉建议，需要充电时让车自动驾驶前往有工作人员的超级充电站，由工作人员代为充电后再送回家。 IT之家查询海外媒体报道，Cybercab 没有车载充电器（把交流电转换成电池可存储的直流电的部件），因此它不能用墙插、Tesla Wall C"
+        },
+        {
+          "id": "ithome-3ff474a8",
+          "title": "日本政府数字厅系统遭黑客非法访问，约 30 万人个人信息面临泄露风险",
+          "url": "https://www.ithome.com/1/047/422.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，据《朝日新闻》报道，日本数字大臣古川俊治 25 日在内阁会议后的记者会上通报，该国行政服务线上平台“Mynaportal”及其关联系统遭到黑客非法访问，约 30 万人的个人信息也将存在泄露风险，其中部分信息 包含个人编号（IT之家注：My Number，功能与国内身份证号码类似） 。 此次遭到攻击的系统包括 Mynaportal 提供的电子服务，以及“法人设立等一站式服务”。泄露信息涉及约 30 万人，包括 姓名、住址等 ；其中，1.1 万人的金融机构账户信息和 9000 人的个人编号也有遭到泄露的可能。 日本数字厅将逐一确认可能受到影响的人员，并陆续发出通知。目前尚未发现二次损害。 日本数字厅曾于"
         },
         {
           "id": "ithome-1b87df46",
@@ -1473,6 +1680,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，联想 (Lenovo) 来酷 (Lecoo) 近日推出了 GT16 独显全能笔记本电脑的新配置，从酷睿 5 205H + RTX 3050 (128bit 4GB) 调整为酷睿 i5-13420H + RTX 3050 (96bit 6GB)。 两款配置的处理器均为 4P+4E 的 8 核心 12 线程， i5-13420H 频率稍低 但有核显；独立显卡方面，移动端的 RTX 3050 (96bit 6GB) 拥有更多的 CUDA 核心 ， 更大的显存容量也更适合现代游戏 。 来酷 GT16 新配置依旧采用 2 热管 2 风扇散热，支持 140W 整机性能释放，其中独立显卡支持 95W 满功耗；原装"
+        },
+        {
+          "id": "ithome-768f5e24",
+          "title": "腾讯 QQ 闪传功能新增“共享模式”，支持多人通过同一条链接上传 / 分享照片视频",
+          "url": "https://www.ithome.com/1/047/423.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，腾讯宣布为 QQ 闪传功能新增“共享模式”，支持多人通过同一条链接上传、分享照片和视频，可提升多人共享照片效率。 据 QQ 介绍，用户创建闪传文件并开启共享模式后，将链接分享至群聊，同行好友即可上传各自拍摄的照片和视频，无需逐一发送。用户还可以按上传者筛选照片，快速找到好友拍摄的内容。 公开信息显示，QQ 闪传是腾讯 QQ 推出的一款跨平台文件传输工具，支持通过链接、二维码等方式分享文件，双方无需互加好友。该功能支持单个文件最大 10GB、照片视频原画质传输，同时支持手机、电脑等多端互传。此前，QQ 闪传还上线了微信小程序，用户可以直接在微信内接收、下载大文件，无需额外安装应用。"
         },
         {
           "id": "ithome-a49a6908",
@@ -1592,6 +1808,42 @@
           "summary": "IT之家 12 月 25 日消息，卡巴斯基安全团队（GReAT）披露，两款原本多用于针对高价值目标的 iPhone 漏洞利用工具包 Coruna 和 DarkSword， 已被以牟利为目的的攻击者用来攻击普通 iPhone 用户。 IT之家援引博文介绍，Coruna 和 DarkSword 两款工具原本是为情报机构打造的网络间谍工具，后来流入普通网络犯罪团伙手中，用于劫持用户的 Telegram 和 Instagram 账号。其中，Coruna 覆盖 iOS 13 至 17，DarkSword 覆盖 iOS 18。 攻击门槛上，用户无需安装软件、授予权限，甚至不用点击链接，只要加载含恶意代码的网页就可能中招。攻击者利用苹果浏览器引擎"
         },
         {
+          "id": "infoq-cn-46dd3e9a",
+          "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+          "url": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "点击查看原文>"
+        },
+        {
+          "id": "infoq-cn-5e1413fa",
+          "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+          "url": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "点击查看原文>"
+        },
+        {
+          "id": "infoq-cn-d0257de8",
+          "title": "FDE 不是招进来的，是“长”出来的：17 项能力、4 步路径和 3 个真实项目",
+          "url": "https://www.infoq.cn/article/6Mzl1WVZZyjtRujYVJNS?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "点击查看原文>"
+        },
+        {
+          "id": "infoq-cn-ab110c85",
+          "title": "GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
+          "url": "https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "点击查看原文>"
+        },
+        {
           "id": "infoq-cn-ba93112a",
           "title": "MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡",
           "url": "https://www.infoq.cn/article/pivjDEOI7Md80TJMqav0?utm_source=rss&utm_medium=article",
@@ -1646,6 +1898,15 @@
           "summary": "点击查看原文>"
         },
         {
+          "id": "infoq-cn-59d87c75",
+          "title": "使用 Maestro 和 MCP 构建移动测试自动化框架",
+          "url": "https://www.infoq.cn/article/F05WfoPxYJfCPiIcBcHB?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "点击查看原文>"
+        },
+        {
           "id": "infoq-cn-5a244d3c",
           "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
           "url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
@@ -1667,6 +1928,15 @@
           "id": "infoq-cn-824e1d11",
           "title": "如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案",
           "url": "https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "点击查看原文>"
+        },
+        {
+          "id": "infoq-cn-6bb9ebbf",
+          "title": "学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台",
+          "url": "https://www.infoq.cn/article/cRymTMRoB52avJ3T8l2R?utm_source=rss&utm_medium=article",
           "source": "InfoQ 中文",
           "layer": "china-tech",
           "published": "2026-12-25",
@@ -1754,6 +2024,15 @@
           "summary": "评论"
         },
         {
+          "id": "lobsters-f5b2acf9",
+          "title": "罗克是圣雄",
+          "url": "https://arjunbajaj.com/roc-is-sans-io/",
+          "source": "Lobsters",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "评论"
+        },
+        {
           "id": "lobsters-1368fc9f",
           "title": "自2025年12月以来在上游的后门",
           "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
@@ -1761,6 +2040,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "评论"
+        },
+        {
+          "id": "nasa-1761cc44",
+          "title": "APOD: 2026年12月25日 – 星际形成区 S106: 天际雪天使 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "source": "NASA",
+          "layer": "science",
+          "published": "2026-12-25",
+          "summary": "APOD Science APOD APOD APOD: 2026年12月25日 – –. 今天的APOD Archive Research APOD Calendar RSS 教育关于讨论APOD 天文图片 日间发现宇宙!每天都有不同的形象或照片 呈现出我们迷人的宇宙 以及一位专业人士写的简短解释"
         },
         {
           "id": "phys-tech-df780c2a",
@@ -1934,6 +2222,15 @@
           "summary": "Ajeya Cotra / @ajeya_cotra:METR的Ajeya Cotra在思考写Anthropic校准评估报告时,领导着这份报告的写作, 我有两个感觉。 第一,这是真正的交易。"
         },
         {
+          "id": "techmeme-d0b27309",
+          "title": "Nvidia最年长和最大的客户之一Supermicro如何成为美国最大的责任之一,被美国指责为便利中国芯片走私(纽约时报).",
+          "url": "https://www.techmeme.com/261225/p1#a261225p1",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-25",
+          "summary": "纽约时报:Nvidia最老、最大的客户之一Supermicro如何成为美国最大的责任之一, 在硅谷里 并肩而至——黄延森于1993年4月创立了恩维迪亚."
+        },
+        {
           "id": "techmeme-21717af0",
           "title": "OpenAI分享了团体婚礼的细节和画面,",
           "url": "https://www.techmeme.com/261224/p19#a261224p19",
@@ -1959,6 +2256,15 @@
           "layer": "tech-industry",
           "published": "2026-12-25",
           "summary": "Dustin Volz / New York Times:五角大楼发布网络战略,旨在通过“网络效应作为服务”将私营承包商更深入地纳入其网络攻击行动——五角大楼新战略的目的是 在战争中更加积极地利用数字武器,并与网络反政府组织发展更深层次的关系。"
+        },
+        {
+          "id": "techmeme-f510f01f",
+          "title": "来源:SoftBank暂停了列出SB Energy的计划;高管们正在探索备份计划,以防SB Energy的500B俄亥俄数据中心落后于计划(Bloomberg).",
+          "url": "https://www.techmeme.com/261224/p27#a261224p27",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-25",
+          "summary": "Bloomberg:来源:SoftBank暂停了列出SB能源的计划;高管们正在探索备份计划,以防SB Energy500B俄亥俄数据中心落后于计划——STORT SB Energy上市使得对俄亥俄数据中心项目的银行化复杂化. –SoftBank Group Corp.创始人马绍雄子......"
         },
         {
           "id": "techmeme-c2cf0025",
@@ -2033,6 +2339,222 @@
           "summary": "一个Redditor打开了一张二手的MSI GeForce GTX 1650 Ventus图形卡,以取代其热糊,并在VRAM上发现了双面磁带,称它为“百万件中的1 件 ”。 共享的照片显示条纹内存芯片触摸的热水池上的磁带 它们似乎就在热电场上方"
         },
         {
+          "id": "arxiv-cs-ai-227f2c1d",
+          "title": "RUA-R1:加强机器人使用智能体人异质模拟器的强化学习",
+          "url": "https://arxiv.org/abs/2612.41437v1",
+          "source": "arXiv cs.AI",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "最近机器人使用智能体(RUAs)的进步表明,视觉语言模型可以通过在线强化学习(RL)学习操纵,而无需花费高昂的教师演示. 然而,在一个模拟器内进行任务调整仍然共享一个物理模型;模拟器之间的培训引入了外观变化, dy"
+        },
+        {
+          "id": "arxiv-cs-ai-4547e2d0",
+          "title": "WAM 在受控比较中战胜大多数任务的VLA",
+          "url": "https://arxiv.org/abs/2612.41454v1",
+          "source": "arXiv cs.AI",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "远景-语言-行动模型(VLAs)与世界行动模型(WAMS)的比较通常会将预先训练的骨干,行动专家,以及培训数据的差异混为一谈. 我们提出一个控制比较,其基础是两个经过预先训练的具有可比较规模的骨干:Qune3-VL-8B和Wan2.2-TI2V-5B及其冷冻的5.7B。"
+        },
+        {
+          "id": "arxiv-cs-ai-733bc8fd",
+          "title": "WorldShop:互动世界模型训练-自由场景编辑",
+          "url": "https://arxiv.org/abs/2612.41455v1",
+          "source": "arXiv cs.AI",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "自动回转的世界模型将单一的参考图像变成一个可扩展的环境,在用户导航时逐块生成不可见的内容块. 然而,虽然这些模式允许用户控制如何探索世界,但修订已经形成的内容仍然具有挑战性。"
+        },
+        {
+          "id": "arxiv-cs-ai-4c900657",
+          "title": "强烈语言-儿童原因世界模式",
+          "url": "https://arxiv.org/abs/2612.41447v1",
+          "source": "arXiv cs.AI",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "世界模型预测一个场景如何推进给定的行动,指示,或目标.大部分的这种进步可以有效地在文本中建模,然而今天的视频世界模型大多使用语言作为浅浅的即时语言或者每段片段写一次的计划. 我们按照两个维度来定义语言中心性: 语言颗粒性"
+        },
+        {
+          "id": "arxiv-cs-ai-887415b4",
+          "title": "循环加权空间编程:长算法的 LLM-Written 变形器",
+          "url": "https://arxiv.org/abs/2612.41432v1",
+          "source": "arXiv cs.AI",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "大型语言模型(LLMs)能够比在文本中自己执行要更好地解释一个算法. 相反,我们要求 LLM 将算法的单步写入块的重量,一个循环变压器重复块的次数是输入需要的次数。我们称这个循环的重空程序"
+        },
+        {
+          "id": "arxiv-cs-ai-4924c595",
+          "title": "拉穆卢斯:持续研究的多代理系统,从第一思想到关闭",
+          "url": "https://arxiv.org/abs/2612.41435v1",
+          "source": "arXiv cs.AI",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "从长远来看,硬性研究问题得到了解决。 一个问题被提出,部分结果会累积多年,而研究线只有在问题解决后才结束。以大语言模型为基础的代理现在可以证明研究层面的定理,但一个代理只覆盖了这种线条的一小部分:它的judgme"
+        },
+        {
+          "id": "arxiv-cs-cl-1f6e1f1b",
+          "title": "RSI Bench:AI 智能体商能改善他们自己的机率吗?",
+          "url": "https://arxiv.org/abs/2612.41450v1",
+          "source": "arXiv cs.CL",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "递归自我改进(RSI)基于一个简单的循环:一个AI系统可以自我改进,每个更新的版本都会重复这个过程. 随着代理人日益掌握语言模型如何使用背景、工具和反馈,这些工具的发展提供了实现这一循环的近时可行方法。 但今天的应用是可行的。"
+        },
+        {
+          "id": "arxiv-cs-cl-222a589b",
+          "title": "《医学认识边缘:异常病例预测和透视基准》",
+          "url": "https://arxiv.org/abs/2612.41423v1",
+          "source": "arXiv cs.CL",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "每年,医生发表数千份病例报告,记录了扩大目前对疾病、诊断和治疗的了解的临床异常情况。 这些关于非典型患者的社区检测信号可用于提高AI系统检测异常病例、预测严重结果和基因的能力。"
+        },
+        {
+          "id": "arxiv-cs-cl-78533fbe",
+          "title": "上一个地点的内存: 存储的编码代理记录, 并带有有约束性净损失",
+          "url": "https://arxiv.org/abs/2612.41406v1",
+          "source": "arXiv cs.CL",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "大型语言模型( LLM) 编码代理检索早期问题的记录作为内存。 不适当的记录会让代理失败任务单独解决。 对于有内存的代理商,已知的保证在预期中或概率很高,而不是在每一次运行中。在本研究中,最后位置的内存规则带有预付额l"
+        },
+        {
+          "id": "arxiv-cs-cl-fc1f4e03",
+          "title": "裁决模式中的LLM-as-a-Judge Bisases审计",
+          "url": "https://arxiv.org/abs/2612.41429v1",
+          "source": "arXiv cs.CL",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "最近的判定模型, 即System One模型, 被训练来判断 LLMS, 直接返回每个选项的概率。 当概率超过一个阈值时, 系统会起作用, 所以移动它的提示会改变结果。传统法学硕士法官赞成对其立场、多数、权威或自我授权做出答复;"
+        },
+        {
+          "id": "arxiv-cs-cl-1904a782",
+          "title": "跨载体构成攻击:可插LLM剂水管中的小行星攻击表面",
+          "url": "https://arxiv.org/abs/2612.41397v1",
+          "source": "arXiv cs.CL",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "一种可插接的LLM剂控制器将其能力与来自不同载体的第三方组件,即技能、内存和MCP工具相扩展。先前的工作已经为这些部件提出了防御,但大多数适用于单一的航母。 在本文中,我们揭示了跨载体成分攻击,一种新的威胁类别i。"
+        },
+        {
+          "id": "arxiv-cs-cv-f5007c6e",
+          "title": "RGBX-SR: RGB-Guided 超强分辨率",
+          "url": "https://arxiv.org/abs/2612.41449v1",
+          "source": "arXiv cs.CV",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "深度,表面常态,反照率,辐照度等内在性质支持了一系列的视觉和图形任务,然而现有的预测模型往往产生低分辨率的输出. 我们利用高分辨率的RGB图像作为指导,处理更新和恢复低分辨率内在地图的问题。"
+        },
+        {
+          "id": "arxiv-cs-cv-48613f98",
+          "title": "StreamFork: 超快平行流线视频解说",
+          "url": "https://arxiv.org/abs/2612.41453v1",
+          "source": "arXiv cs.CV",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "流媒体助理在每次更新时都会决定是保持沉默,还是录音还是回复,但回复很少,因此其成本主要是等待.常见的主动设计将每个等待决定的答题生成器调用,同时请求的单独显示器则重新编码相同的帧。 我们呈现 Stream"
+        },
+        {
+          "id": "arxiv-cs-cv-d44fa904",
+          "title": "统一流化空间理性和重建的本土MLLM",
+          "url": "https://arxiv.org/abs/2612.41456v1",
+          "source": "arXiv cs.CV",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "回答关于视频流的空间问题需要了解其几何学,恢复深度和相机的姿势使这种理解变得明确. 然而,三维重建模型只恢复几何学而不进行推理,而多模态大语言模型(MLLMs)则输出不或仅部分几何学,或依赖"
+        },
+        {
+          "id": "arxiv-cs-cv-ce987643",
+          "title": "重新思考基础模型时代的场景图:从视觉关系到世界-状态摘要",
+          "url": "https://arxiv.org/abs/2612.41457v1",
+          "source": "arXiv cs.CV",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "采用了场景图来描述图像中的物体以及它们之间的关系.研究人员从那时起将其扩展到从许多角度观察的环境、随着时间而变化的场景、以及代表代理人计划和行动的状态。 对多模态基础模型进行了培训,以回答问题"
+        },
+        {
+          "id": "arxiv-cs-lg-5fbe8787",
+          "title": "MO-GEPA: 反射文本进化中的多目标搜索",
+          "url": "https://arxiv.org/abs/2612.41428v1",
+          "source": "arXiv cs.LG",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "大型语言模型对即时设计高度敏感,激发了将即时改进自动化的反射优化方法.近期的方法如GEPA利用自然语言的反思来诊断失败并提出迅速的突变。 但是,实际优化往往涉及相互竞争的目标,"
+        },
+        {
+          "id": "arxiv-cs-lg-87519abd",
+          "title": "学习如何与金融世界模式有效地进行贸易",
+          "url": "https://arxiv.org/abs/2612.41421v1",
+          "source": "arXiv cs.LG",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "如果有固定的计算预算,那么学习预测世界的成绩能直接超过学习在其中采取行动的成绩吗? 我们在金融市场上调查这一问题,在金融市场中,决策将分解为预测市场结果和优化投资组合。"
+        },
+        {
+          "id": "arxiv-cs-lg-3f365580",
+          "title": "强曲线梯度的优化最后梯度率",
+          "url": "https://arxiv.org/abs/2612.41420v1",
+          "source": "arXiv cs.LG",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "我们研究具有预先确定的阶梯大小的非粘度强的凸起函数上一个斜度梯度下降的任何时候最佳趋同率。 我们证明,对于决定性次元和有条理次元来说,最佳的无尺寸速率是$(\\log t)/t$。"
+        },
+        {
+          "id": "arxiv-cs-lg-98c295e9",
+          "title": "微RNA-癌症分类基于距离的特性选择",
+          "url": "https://arxiv.org/abs/2612.41404v1",
+          "source": "arXiv cs.LG",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "微RNA(miRNA)表达剖面作为潜在的癌症生物标志物是值得注意的,但大量测量的miRNA以及需要考虑各种特征的组合,使得信息化的面板选择具有挑战性. 我们开发了一个几何驱动的特征选择框架,可以用来找到 miRNA 的子集"
+        },
+        {
+          "id": "arxiv-cs-lg-525caed5",
+          "title": "改进对 Stein 不同梯度血统的分析",
+          "url": "https://arxiv.org/abs/2612.41400v1",
+          "source": "arXiv cs.LG",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "Stein Variational Gradient Eduent(SVGD)是一种基于粒子的变异推论方法,通过确定相互作用的更新,将一批粒子传送到目标分布.SVGD的现有趋同分析大致可分为两种制度:"
+        },
+        {
+          "id": "arxiv-cs-ro-6863b8ef",
+          "title": "ProDigi:采用代理政策进行通用的Dexterous操纵",
+          "url": "https://arxiv.org/abs/2612.41434v1",
+          "source": "arXiv cs.RO",
+          "layer": "robotics",
+          "published": "2026-12-25",
+          "summary": "最近的工作表明,基于大语言模型的代理能够起到机器人政策的作用,通过视觉反馈来规划运动并调整动作. 这些结果使用具有平行抓取器的机器人,目前仍不清楚这种方法是否延伸至狡猾的操纵,即一个代理人必须协调多个关节."
+        },
+        {
+          "id": "arxiv-cs-ro-8f44043b",
+          "title": "地面RUA:长视距机器人使用智能体的局部物理地面",
+          "url": "https://arxiv.org/abs/2612.41331v1",
+          "source": "arXiv cs.RO",
+          "layer": "robotics",
+          "published": "2026-12-25",
+          "summary": "长距离移动操纵需要通过同时行动保持实际进展。现有的机器人使用物剂关闭了视觉和控制器状态的循环,但这些信号本身无法暴露结合的可行性,实现的物理效果,或局部修复如何扰动之前的进展.而不是说\"Perfe\""
+        },
+        {
+          "id": "arxiv-cs-ro-45e53bf9",
+          "title": "季节性地点:季节性机器人空间理解基准",
+          "url": "https://arxiv.org/abs/2612.41439v1",
+          "source": "arXiv cs.RO",
+          "layer": "robotics",
+          "published": "2026-12-25",
+          "summary": "在一个地方反复运行的机器人应该变得老练,学习用户的活动如何改变对象安排.研究这种能力需要将对象状态与变化背后的活动联系起来的漫长历史。 我们引入了“季节之地 ”, 一个跨越两个房间的实时世界基准,180 chronolog。"
+        },
+        {
+          "id": "arxiv-cs-ro-b4647912",
+          "title": "机器人控制运动世界模式",
+          "url": "https://arxiv.org/abs/2612.41448v1",
+          "source": "arXiv cs.RO",
+          "layer": "robotics",
+          "published": "2026-12-25",
+          "summary": "我们引入了 Motion World Models(MWMs),这是语言条件机器人控制的一个框架,它共同预测未来的RGB帧,密集的像素运动,以及相对深度的只有RGB的视觉调制.MWMs 将预选的图像文本到视频传播模型修改为 Motion Dreamer。 考虑到当前的 RGB 观察器"
+        },
+        {
           "id": "sspai-9eb8e1e2",
           "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
           "url": "https://sspai.com/post/119962",
@@ -2096,6 +2618,24 @@
           "summary": "近日，Frost & Sullivan发布《Frost Radar™：AI Security Operations Centers, 2026》，从全球60+家合格参与者中遴选出23家增长与创新代表，绿盟科技（NSFOCUS）成为唯一入选的中国厂商。报告围绕全生命周期平台、开放集成与跨域编排、自主工作流、可信治理、可衡量结果与行业化交付等维度评估AI SOC厂商。绿盟ASOC以智..."
         },
         {
+          "id": "oschina-8356b88c",
+          "title": "🔥ApiGo 接口发布平台 v5.6.3 发布",
+          "url": "https://www.oschina.net/news/504547",
+          "source": "开源中国",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "ApiGo（apigo.cn）是企业数据安全访问层，sql2Api等。采用多数据库插件化架构设计，支持接入（mysql、oracle、postgresql、达梦、TiDB、DuckDB、StarRocks）等SQL或/NoSQL数据源。 可通过 MC P接入WorkBuddy、千问办公、ChatGPT等AI 智能体，实现对话开发 API接口和生成 API 文档。 支持数据脱敏、数据转换、数据加密、协..."
+        },
+        {
+          "id": "ifanr-72a12031",
+          "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+          "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+        },
+        {
           "id": "ifanr-17c3ddf9",
           "title": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
           "url": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -2112,6 +2652,33 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "17个Agent，自己把婚结了、娃养了"
+        },
+        {
+          "id": "qbitai-de87152e",
+          "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+          "url": "https://www.qbitai.com/2026/12/519396.html",
+          "source": "量子位",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1"
+        },
+        {
+          "id": "qbitai-f3a3f004",
+          "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+          "url": "https://www.qbitai.com/2026/12/519374.html",
+          "source": "量子位",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "方言也没问题"
+        },
+        {
+          "id": "tmtpost-41031606",
+          "title": "AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会",
+          "url": "https://www.tmtpost.com/8249428.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "大会围绕“周期之问”“价值主张”“产业扎根”“未来趋势”“创业真相”五大篇章展开，层层递进，从穿越周期需要什么底层能力，到AI叠加全球化如何成就品牌高度，再到AI商业价值如何兑现、资本押注AI到底在投什么，直至年轻创业者如何落地、如何搭建体系，层层递进。"
         },
         {
           "id": "tmtpost-bd09a295",
@@ -2150,6 +2717,15 @@
           "summary": "阿里HappyShrimp 2.0即将上线，音乐生成从“抽卡”转向可编辑｜独家；宏胜多部门降薪，娃哈哈新的董事会已在筹备；Kimi 组建团队探索具身智能，舞肌前算法研究员加盟；英特尔CEO陈立武与儿子成立创投机构，募资规模据称突破8000万美元；金融法草案拟提请三审，进一步加强金融消费者、投资者保护；商务部：明年将会同相关部门优化“以旧换新”实施机制，更好发挥政策效能；上交所年报预约披露时间出炉，璞源材料拔得头筹"
         },
         {
+          "id": "tmtpost-e4a8b536",
+          "title": "中国消费，正在重估合肥",
+          "url": "https://www.tmtpost.com/8252298.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "一座长期重科教、重产业的城市，在十多年间积累的新人口、新城市空间、新消费需求正在释放。与此同时，品牌和零售商也在寻找新增量。"
+        },
+        {
           "id": "tmtpost-31223a3d",
           "title": "具身大脑之争，中联重科把模型装进挖掘机",
           "url": "https://www.tmtpost.com/8249409.html",
@@ -2166,6 +2742,24 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "经营层面，行业规模高速扩容，悦普数智的业绩却陷入停滞，同时毛利率下滑、客户数量持续流失，2025年账面盈利但经营现金流由正转负，盈利质量偏弱，成长性与造血能力均需要进一步说明。"
+        },
+        {
+          "id": "tmtpost-a1a67abd",
+          "title": "拉面说“疑似倒闭”",
+          "url": "https://www.tmtpost.com/8252179.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "拉面说清空线上店铺：高价、短保与低周转层层传导，拉面说销售失速与经营风险集中暴露始末。"
+        },
+        {
+          "id": "tmtpost-e88cca3b",
+          "title": "核电十年大扩张，两大千亿巨头为何一增一降？",
+          "url": "https://www.tmtpost.com/8252514.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "两大核电巨头的分野。"
         },
         {
           "id": "tmtpost-b447ed5f",
@@ -2195,6 +2789,15 @@
           "summary": "一场 AI 生产力实测以及背后的思考。"
         },
         {
+          "id": "tmtpost-694110a2",
+          "title": "美团、红杉6.5折卖股，普渡科技估值却涨了20亿",
+          "url": "https://www.tmtpost.com/8252296.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "百亿机器人独角兽，老股打了6.5折。"
+        },
+        {
           "id": "tmtpost-7822378e",
           "title": "豪特节能：增收不增利，应收账款激增，亿元级坏账拨备高悬",
           "url": "https://www.tmtpost.com/8249952.html",
@@ -2216,7 +2819,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 516,
+      "count": 517,
       "items": [
         {
           "id": "aws-ml-7f35274b",
@@ -2685,6 +3288,15 @@
           "layer": "ai-industry",
           "published": "2026-12-24",
           "summary": "纽约市官方对AI加油的网络攻击发出警报 ABC新闻 - 突发新闻,最新新闻和视频"
+        },
+        {
+          "id": "gnews-en-ai-0c47257b",
+          "title": "边疆AI能力平均在11.2个月内达到48GB笔记本电脑——MacBook Pro在2027年中前可以运行和克劳德5号一样的AI能力——汤姆的硬件",
+          "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPZWtwenZQSjFaejlkd2MyRWdWVWpSWTN4ajZ0TGE3OXBSdHEtc19pbEhoMmpJNTNzWXlZVFVJbW8tZDVqVTVUQUlxeV81dDdibVdiLUJTSG5JVURZa0JKVTIyOUNXTldhbzJlRDRPRUh5X3BVUlhLSV9KSGkzVi1vZVJ1UF9Qa2E2cHM0eDhMWnVfNzZJX0RQVVV1eUJjZ2ZGay11TFVTWTctVHNYeWhDSzlkMjd1dXY3eDNPMXo2YTFVaEE3dl81cEZrNTJWZGYwT29zVWNWa19YZFNPSjVQaU5weFNGOWJ6ZXd0bDVpbkpNS1JVS3VHeEhYV0JKaFpYa0pUcjhxMzVORmZRLWRkWkZvN3ktNkJMd01ISXFMNHpwUEhEYnhYUm5zRm9lWVMtWGJSOC03M2pKaGNYb0l2aVZIRjk4c3BYYlVSek5nbWFhUmt3TXZDamlnR1ZNS0ZWY2FxY2hJdw?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "Frontier AI能力平均在11.2个月内达到48GB笔记本电脑——MacBook Pro在2027年中前可以运行和克劳德·福尔5一样的AI能力."
         },
         {
           "id": "gnews-en-ai-af998241",
