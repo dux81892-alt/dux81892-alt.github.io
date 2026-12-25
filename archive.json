@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-26T05:06:04+08:00",
-  "total": 3242,
+  "generated_at": "2026-12-26T05:54:36+08:00",
+  "total": 3254,
   "days": [
     {
       "date": "2026-12-26",
-      "count": 58,
+      "count": 66,
       "items": [
         {
           "id": "eff-868f2cfb",
@@ -24,6 +24,15 @@
           "layer": "ai-frontier",
           "published": "2026-12-26",
           "summary": "OpenAI 发布AI 智能体婚礼照片和调查结果 Mashable"
+        },
+        {
+          "id": "gnews-en-chip-3c91c55f",
+          "title": "3 AI Chip stocks to Watch after 250,000亿恩维迪亚需求报告 - 雅虎金融",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5",
+          "source": "Google News · AI 芯片与算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-26",
+          "summary": "3 AI芯片股票在250亿Nvidia需求报告雅虎金融之后观看"
         },
         {
           "id": "gnews-en-ai-5dd6a195",
@@ -78,6 +87,15 @@
           "layer": "ai-industry",
           "published": "2026-12-26",
           "summary": "伊朗发誓要摧毁美国人工智能基础设施 如果战争恢复 福克斯新闻"
+        },
+        {
+          "id": "gnews-en-ai-f0bd0b8a",
+          "title": "教宗利奥十四世在圣诞日致辞中再次警告大赦国际-滚石",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOEpZNkRkWlFVWk5oeko2V2dyenRaNUszOERIblJWckVEYXBCNGt3SkZ2N1NMcG5sLTByNFdKb1BMa0RzQUlLLV9yV2JrZGRaazBSQXM1cm1PSDR3T2o0d0duQlRLdkZvM3BMQXVJTkkxV1VrcmFOaVVUVi1kQ0R1bjBHRENXSkNPVE9Vd2dZTjh5bVpGLVIwemVia2U3THdSRE53YUdCVE1lNWM?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-26",
+          "summary": "教宗利奥十四世在圣诞日致辞滚石时再次警告大赦国际"
         },
         {
           "id": "gnews-en-ai-710022b5",
@@ -143,6 +161,24 @@
           "summary": "马斯克：AI或将在2027年全方位超越人类 新浪财经"
         },
         {
+          "id": "gnews-zh-ai-39dbd635",
+          "title": "马斯克：到2027年，AI将全方面超越人类，人类实际上已经进入AI奇点时代 - 新浪财经_金融信息服务商",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fdFcySG96Uzc3RG94ZjhjQW1rNXlDT1BmOGRSeGRPN3VERGU3c1JhLUV5dzBwY3BjdE9ZaFE0YkVKTGJPZnR4OWVGNXhmSGFxbGwwakxLajFIZ0diQXlvY1lyY0xVT0ktblFWRmstZUJYZw?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "马斯克：到2027年，AI将全方面超越人类，人类实际上已经进入AI奇点时代 新浪财经_金融信息服务商"
+        },
+        {
+          "id": "gnews-zh-chip-915242ed",
+          "title": "特朗普表示将签署芯片出口管制法案，中国发出报复威胁 - 美国之音",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeDNFeDN1OHpuZ2tKc3o2NjBBZEVyZ2tFdWlidW15c0pzb1NjWDlmNXkyRVFFeEp4cHJnUlgtWGs2OWpfSTRLdTZodWt3RmJVdEt0M2JJbGl4Nzg5U2hHOHRqRl9ZQUJYWWgxMlV5Zk9fczdEX091bUF2Zk1QMjNYT0htdWFQd3drTVAzWmZuRnlDcVZvcDZERWtEMGdhejBQX2JtNWVraTF4elVhUnJNVlhid0QyTkRPQ1B4SEpGUGc2X0hG0gHHAUFVX3lxTFBEVVdpYnZWZ1FVQk15Rm45aHloc0ZKSnllR3VfdmZ1MFFIWDJuMnlqdVQ5X0M1d3hjZVpRVzZVNW44U3otYW8tVmdxckJCamZRV2hETUVwaEFZZkN3LTNONXVqTFFhZTRCSW9RQWM0LWU5aXExTWZGZjBvaW5vX2xuOElEbjNDZU1EM3VwNWRUcEwycEQycHhHd1RWX25sWURXczMzZm5iSnQ3WTJfdkdraUJfMGJIZkQwSkE1ajBJSFZtaGIwTnM?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-26",
+          "summary": "特朗普表示将签署芯片出口管制法案，中国发出报复威胁 美国之音"
+        },
+        {
           "id": "hacker-news-84cdf85e",
           "title": "Anthropic雇员证实了Opus 5.6对规则和护栏的偏执",
           "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
@@ -152,6 +188,15 @@
           "summary": "文章 URL:https://twitter.com/_sholtodouglas/status/2136543791209455758 评论 URL:https://news.ycombinator.com/items?id=51053188 要点:52# 评论:23"
         },
         {
+          "id": "hacker-news-13acd559",
+          "title": "Daedlock/ hyperbox: 超快电子邮件客户端. Linux, macOS 和 Windows",
+          "url": "https://github.com/daedlock/hyperbox",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://github.com/daedlock/hyperbox 评论 URL:https://news.ycombinator.com/item?id=51053511 点:9# 评论:0"
+        },
+        {
           "id": "hacker-news-615f7ee8",
           "title": "Hy4.1 闪光",
           "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
@@ -159,6 +204,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "文章 URL:https://github.com/Tencent-Hunyuan/Hy4.1-flash 评论 URL:https://news.ycombinator.com/item?id=51053113 要点:24# 评论:2"
+        },
+        {
+          "id": "hacker-news-9bb3d547",
+          "title": "为什么英格兰有绿带?",
+          "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://worksinprogress.co/issues/why-does-england-have-green-belts/ 评论 URL:https://news.ycombinator.com/item?id=51052555 要点:6# 评论:0"
         },
         {
           "id": "hacker-news-8cad4763",
@@ -177,6 +231,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "我注意到HN上的数字是交替的 红绿的,是吗?评论 URL: https://news.ycombinator.com/roble?id=51050983 评论点:19#评论点:10"
+        },
+        {
+          "id": "hacker-news-f3ef74f3",
+          "title": "娱乐EIM-1婚礼配对事件.",
+          "url": "https://heartofthelake.art/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://heartofthelake.art/ 评论 URL:https://news.ycombinator.com/item?id=51053701 要点:5# 评论:0"
         },
         {
           "id": "hacker-news-5c1c26bf",
@@ -503,6 +566,15 @@
           "summary": "金融时报:预计2026年运送50K+机器人的中国人造机器人产业出现泡沫迹象;.近30家公司在过去两年中关闭——中国快速增长的人类类机器人队伍从2026年开始高架,拳击和反冲进入亿万.."
         },
         {
+          "id": "techmeme-39ad44e3",
+          "title": "新的美国芯片出口控制可能延缓习近平通过技术产业至上来控制世界的战略,降低台湾入侵的风险(Noah Smith/Noahpinion).",
+          "url": "https://www.techmeme.com/261225/p13#a261225p13",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-26",
+          "summary": "诺亚·史密斯/诺亚皮尼昂:美国新芯片出口管制可能拖延习近平通过技术产业至上控制世界的战略,降低台湾入侵的风险——你很少看到国会通过任何东西.全体一致, 但众议院和参议院都通过了新的出口管制措施."
+        },
+        {
           "id": "decoder-83e13fbf",
           "title": "FlashCUA是OpenAI的Skydive计算机使用的快速开放源代码的替代品",
           "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
@@ -533,7 +605,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 542,
+      "count": 545,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -570,6 +642,15 @@
           "layer": "policy",
           "published": "2026-12-25",
           "summary": "知识产权应该通过允许艺术家和发明家利用对其作品的有限时间独占权赚钱来激励创造力和创新。 如今,版权尤其被用于限制表达而不是促进表达。 版权已成为cen的快速、简单和有效的机制。"
+        },
+        {
+          "id": "gnews-en-labs-eb1b260e",
+          "title": "AI安全团体面临招聘紧缩,甚至工资为687,000美元,",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUJ0NEo1anZWMVpfZnNhTERrSy1aNWFOdzRmSjdBUlJpWWZaU1oydGFoR2RhVjdtQ1Y1SDJLbUhqbjl4bWNrUTF3X2c5OWF1djFMTHFHT0NRMU9GV2FBLWJ1c25HWVBNcW5lZXdjUTdJcnhXdXZGRmo3clNQTFdzektsU0ZCcHdYeTZDemthcXNiM3dtdFJBaXBn?oc=5",
+          "source": "Google News · AI 实验室",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "AI安全团体面临招聘紧缩,甚至工资为687,000美元,"
         },
         {
           "id": "gnews-en-labs-48d19ac1",
@@ -777,6 +858,24 @@
           "layer": "ai-industry",
           "published": "2026-12-25",
           "summary": "\" 人工 \" 提供真正的戏剧"
+        },
+        {
+          "id": "gnews-en-ai-dc48f730",
+          "title": "2 交易人工智能(AI) 芯片股票在2027年之前上载 - 雅虎金融",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMm4ySnpMeEZnVGtWRGJjeFhibXN0SjI0b183b0U5a0JhaDFzTk44c2RyRVRTWENQTndYWGlVMXoycWIwdEZUWENDR3REbVVmZF9lc2syd3RsWHBVREVIU0FPY2dwcXAwTUJDcGdMdVU3dk1ianZsRk5fS0xydmVwTzRkZUJWemhnaVNHUnNRbnVDbHl0Q29fd2pHQnJsbXA0UWc?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "2 交易人工智能(AI) 芯片股票在2027年前上载 雅虎金融"
+        },
+        {
+          "id": "gnews-en-ai-54cc6579",
+          "title": "2 人工智能(AI)股票,超过50%的上边,根据华尔街 - Motley愚人公司",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWs3RDBiTmpCU09qSzM2UVhKcEtoeWRydWRpVlZYTkt3VzJIdHM3c3BjRGNpUXBiMFJwYWV6a3VFcDVDNXpXVVNwLV9BXzV4bV9vQVY2MGNKSXdWTmdBb1NKQkh3VjFzY0xlUVduaV9Rb0MxRW52RVpLQUJUR3dSSjJlOTF4TWc3TWhSdEtsd0pxbEFVTVE0dDF0OC02ZDNRR3VqTFNkOElwTGRZY3VSQ2hMY3RIZw?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "2 人工智能(AI)股票,超过50%,根据华尔街的Motley傻瓜"
         },
         {
           "id": "gnews-en-ai-9e5bea5a",
@@ -10211,7 +10310,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 888,
+      "count": 889,
       "items": [
         {
           "id": "aws-ml-06308cae",
@@ -10698,6 +10797,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-23",
           "summary": "限制AI芯片出口的新法案对美国和中国PBS意味着什么?."
+        },
+        {
+          "id": "gnews-en-ai-e2536870",
+          "title": "5 人工智能ETFs 2026年突破纳斯达克-100 - 扎克斯投资研究",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEVzcGFSeGdSYnlQUnN0UGVNMWdUNlZxUVRnNW1XR2RGTmdCdENud1JldzdrMi1zUjZPbEgwbWdHR19McDhYY1p5cjluUDNROTJRUHRHVkxfYXp0OXJKczhPaFdHbWFGZVJXLWRIR1FBbnY5VDdMRmxZWFZRR1FSSzdXdXVVSEpqaFlwR0ZJVlRLVDF3d3R2RE1tZlhXN3NQbFVqRTNhRG43UHIxOG5z?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-23",
+          "summary": "5 人工智能 ETFs 在2026年的扎克斯投资研究中突破了 Nasdaq-100"
         },
         {
           "id": "gnews-en-ai-5467e26b",
