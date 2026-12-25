@@ -1,11 +1,26 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-25T15:43:33+08:00",
-  "total": 2987,
+  "generated_at": "2026-12-25T16:14:55+08:00",
+  "total": 3011,
   "days": [
     {
+      "date": "2026-12-26",
+      "count": 1,
+      "items": [
+        {
+          "id": "infoq-cn-6410b8ed",
+          "title": "场景挖出来了，下一步怎么变成能用的软件？ | 从一句业务想法到跑通一个工作台（下）",
+          "url": "https://www.infoq.cn/article/ajBMz1T3rioIG2FgqMZv?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "点击查看原文>"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
-      "count": 356,
+      "count": 379,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -521,6 +536,15 @@
           "summary": "AI正在“接管”你的购物车 品牌开始讨好算法 中国经营网"
         },
         {
+          "id": "gnews-zh-llm-dbe7808d",
+          "title": "AI武器化风险升温！知名科技投资人：网络安全是2027年头号投资主题 - 财联社",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54d0ZtazZkaU9rRDlrNDA0RHhLYWhTbVdtNy1vSkR5aE1VTHBNQUQ5S3RrX055QmdKSlZoeWFWVmkzS2lJVlFYdw?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "AI武器化风险升温！知名科技投资人：网络安全是2027年头号投资主题 财联社"
+        },
+        {
           "id": "gnews-zh-llm-b547fcce",
           "title": "“人形机器人”年末再度领涨 - 紫牛新闻",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mLUc0SF85OUxVeTZkOGdING50RjRZcVV1SjdDTm1BV0FsV3lYdWVKWGswenBLelhjSk44NEp6Z1BramQ5czFkdzFhcTE3TmlobXdlVXJmNmE3MVkxaS1XZVZKSkhVZmhZ?oc=5",
@@ -555,6 +579,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "创意微视频丨中国机器人2026：这一年有多忙？ 新华网"
+        },
+        {
+          "id": "gnews-zh-llm-3636b644",
+          "title": "创意微视频｜中国机器人2026：这一年有多忙？ - 新华网",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sYmlsNzZJbUhhTk1STEZaaXRLLWN1Z1NyYWpTWENmcEFhS19ELUZCODNlTUhUclRDSlc3WUl1a2EyV0VUMl9MXzRzd0twbzdTNWhYNkw3N2xZQW51d0JwVWc5TVowMHZHLTZLd2hKYi1lUjIxS3hROVBtam8?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "创意微视频｜中国机器人2026：这一年有多忙？ 新华网"
         },
         {
           "id": "gnews-zh-llm-5763aa7a",
@@ -728,6 +761,15 @@
           "summary": "特朗普表示将签署芯片出口管制法案，美中贸易休战延后的“稳定性”恐添变数 美国之音"
         },
         {
+          "id": "gnews-zh-chip-cac474ad",
+          "title": "特朗普表示称将会签署芯片出口管制法案，但还想卖低端芯片 - 国际金融报",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iNVo1Qy1POEtrSVRrTVJSY0NUSjlrbHA2OEdHODFVRFNrTjlWNDlrNy04X1o4NElrWDVCMEJWenNUTEpxMjVnUlhMRGxELXZoeDdlX2JNYnh4OEo1dVhPekxrSQ?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-25",
+          "summary": "特朗普表示称将会签署芯片出口管制法案，但还想卖低端芯片 国际金融报"
+        },
+        {
           "id": "gnews-zh-chip-d2df2aac",
           "title": "美国收紧芯片出口管制后 二级GPU市场迎来供应冲击 - 财联社",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOMG9Db3p1bUdfWUpSZHp5ZzhqaEI3VmNxWkxZTnRYNlRobXByd1F5T0tPNTBJVFFZSWFfLUxDWU4tQnR1UGRBaQ?oc=5",
@@ -825,6 +867,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "文章 URL:https://twitter.com/wufang40615703/status/216311263143874671 评论 URL:https://news.ycombinator.com/items?id=51046440 要点:9# 评论:0"
+        },
+        {
+          "id": "hacker-news-42f2288e",
+          "title": "Regolith: Debian 和 Ubuntu Linux 的生产力焦点桌面环境",
+          "url": "https://regolith-desktop.com/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://regolith-desktop.com/ 评论 URL:https://news.ycombinator.com/item?id=51046821 要点:9# 评论:0"
         },
         {
           "id": "hacker-news-0825ed05",
@@ -1014,6 +1065,24 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "文章 URL:https://2026inheadlines.online/ 评论 URL:https://news.ycombinator.com/item?id=51041369 要点:2# 评论:0"
+        },
+        {
+          "id": "hn-show-5cbb8c28",
+          "title": "在浏览器P2P Homeworld Inspired MMO中显示 HN:圣诞快乐 HN",
+          "url": "https://comalice.github.io/sector-drift/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "亲爱的朋友们,我在《黑客新闻》上读了八年了? 我个人经历了一些困难的时期,我的思想试图将我所做的每一件工作都转化为某种赚钱的方法,而不是跟着我的恐惧的内幕."
+        },
+        {
+          "id": "hn-show-545b7e3b",
+          "title": "展示HN:Aryansaxena.fyi – 制作自己的相机,玩各种想法.",
+          "url": "https://aryansaxena.fyi/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "我是雅利安·萨克森纳,有些问题得到了解决,有些问题得到了接受。我研究那些我们所接受的。普通的组合网站是空洞的,而不是互动的,我只知道他们说什么。我放弃了一般信息。 我最骄傲的梦想和与纳扎尔一起演奏。纳扎尔是一个相机,让你点击旧效果的照片。"
         },
         {
           "id": "hn-show-81c7727a",
@@ -1248,6 +1317,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "文章 URL:https://krshs90.github.io/rattle-guard/ 评论 URL:https://news.ycombinator.com/item?id=51046027 要点:1#评论:0"
+        },
+        {
+          "id": "hn-show-48e188b7",
+          "title": "显示 HN: Ru-re2 – RE2 兼容 Rust, Python, C++ 的 Regex 库",
+          "url": "https://github.com/curioswitch/ru-re2",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "我需要RE2的兼容性 在Rust执行Protovalidate。 虽然出色的regex 箱子支持非常相似的语法,但如果直接通过RE2模式到它,则有足够的差异,有可能使用户产生绊脚石.ru-re2 翻译图案,并将实际匹配值留给 regex。我相信有"
         },
         {
           "id": "hn-show-492677bc",
@@ -1538,6 +1616,15 @@
           "summary": "IT之家 12 月 25 日消息，据外媒 Techspot 报道，一名 YouTube 博主 Morph 展示自己将 XBOX Series X 输出的《GTA 6》实时游戏画面串流至一款经过改装的 Clearblue 电子验孕棒屏幕上显示。 Morph 强调，《GTA 6》实际上并非运行在验孕棒本身，而是由 XBOX Series X 负责运行。他介绍称，自己通过采集卡将主机画面传输至笔记本电脑，再利用自行开发的 MicroStream 软件压缩高清画面，并通过 Wi-Fi 将视频串流至 Clearblue 显示屏。 在初期阶段，验孕棒帧率只有 0.5 FPS。Morph 表示，自己花了两天时间优化软件，才进一步改善运行表现。此外"
         },
         {
+          "id": "ithome-a60359f2",
+          "title": "215 天！朱杨柱刷新中国航天员连续在轨时长纪录，继续一年期在轨驻留",
+          "url": "https://www.ithome.com/1/047/563.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，据央视新闻今日报道，截至 12 月 25 日， 航天员朱杨柱在太空的连续驻留时间已达 215 天 ，打破了此前由神舟二十一号乘组保持的中国航天员连续 210 天在轨时长纪录， 继续一年期在轨驻留试验 。 今年 5 月 24 日，搭载神舟二十三号载人飞船的长征二号 F 遥二十三运载火箭在酒泉卫星发射中心点火发射，朱杨柱作为神舟二十三号载人飞行任务的指令长，与航天驾驶员张志远、载荷专家黎家盈飞赴中国空间站。 据IT之家此前报道，11 月 30 日，在轨驻留 189 天的张志远、黎家盈，与在轨驻留 5 天的齐尚 · 阿里一同 搭乘神舟二十三号载人飞船返回东风着陆场 ，朱杨柱继续留轨并加入汤洪波、武毅所在的"
+        },
+        {
           "id": "ithome-3706464e",
           "title": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领",
           "url": "https://www.ithome.com/1/047/238.htm",
@@ -1572,6 +1659,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，LG 宣布，将为 2027 款智能电视重新设计 webOS 主屏幕（也就是 webOS 27 大版本），将重点转向“内容发现和个性化推荐”，相应产品预计将于 CES 2027 亮相。 具体来看，webOS 27 将内容划分为“For You”（为你推荐）、“Sports”（体育）、“Gaming”（游戏）和“Apps”（应用）四个板块，直接聚合了不同平台电影、电视内容，用户无需打开各个流媒体应用，就能直接浏览各种剧集。 其中，“For You”专门用于展示个性化内容推荐（需要登录 LG 账号）及用户最近使用的输入源，并提供了“Top Picks For You”（为你精选）轮播区域，集中推荐各类流媒"
+        },
+        {
+          "id": "ithome-41ed73fa",
+          "title": "Nuphy 推出《间谍过家家》阿尼亚主题 Kick75 三模矮轴机械键盘，699 元",
+          "url": "https://www.ithome.com/1/047/560.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，Nuphy 今日推出了《间谍过家家》角色阿尼亚主题联名款 Kick75 键盘。这一版本搭载矮款机械轴体，支持三模连接， 售价 699 元 。 该联名款 Kick75 拥有粉色透明外壳，粉白主题键帽搭配以薄荷绿十字旋钮，整体风格清新又俏皮； 键帽设计融入阿尼亚“颜艺”表情和奇美拉玩偶形象 ；背面则有邦德专属形象贴饰。 IT之家了解到，Kick75 键盘支持 1kHz 回报率。其内部采用 Gasket 固定 + PC 定位板 + 多层填充结构，集成 2500mAh 电池，倾斜角度可在 6° 和 11° 间切换。"
         },
         {
           "id": "ithome-ddda7486",
@@ -1691,6 +1787,15 @@
           "summary": "IT之家 12 月 25 日消息，小米集团大家电部总经理单联瑜宣布为小米米家 App 中的米家冰箱插件进行全新升级，带来界面设计、日常操控、食材管理及能源管理等多项改进。 据介绍，新版插件引入下拉“沉浸模式”，实现各间室温度与状态可视化呈现，用户点击任意间室即可快捷调温调档；首页同步重构为“基础控制、制冰室、健康保鲜、节能性能”四大分区，查找功能更高效。 针对不同食材的储存需求，新版插件对变温空间的管理体验进行了升级，支持果蔬、冰鲜、母婴、零度及低温甜品、低温发酵、低温冷萃、低温泡发等多档位调节（含倒计时提示）；制冰室整合立即制冰开关、预约用冰与清洁入口，操作收敛。 新版插件还优化了食材管理功能，健康保鲜板块按全部、过期、临期、新鲜"
         },
         {
+          "id": "ithome-3e0e0699",
+          "title": "小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购",
+          "url": "https://www.ithome.com/1/047/551.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，美国证券交易委员会（SEC）文件显示，小鹏汽车副董事长兼联席总裁 顾宏地于 12 月 21 日在港股市场出售了 200 万股小鹏汽车 A 类普通股 ，套现约 7,930 万港元 （IT之家注：现汇率约合 6,767.3 万元人民币） 。 小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日在微博上就此事进行回应，他表示，此次高管减持 200 万股港股， 所得资金用于其个人参与小鹏机器人业务相关股份认购 。正常的财务安排，相关认购事项此前已经公开披露过，很容易查询。 据IT之家此前报道， 小鹏目前正推进机器人的岗位能力建设与量产准备 。按照规划， 预计 2027 年 1 月小鹏高阶通用人形机器人将进入硬"
+        },
+        {
           "id": "ithome-092104b6",
           "title": "平安夜美剧“大清洗”：Apple TV / Netflix / Hulu 等流媒体平台同日集中取消多部剧集计划，苹果砍 4 部居首",
           "url": "https://www.ithome.com/1/047/248.htm",
@@ -1707,6 +1812,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，开发者 dodoflump 宣布推出《杀戮地带 2（Killzone 2）》非官方移植项目 K2XPC，旨在将 PS3 独占游戏《杀戮地带 2》搬上 Windows / macOS / Linux 平台，允许 Steam Deck 玩家直接在掌机上原生运行本作，IT之家附项目地址（ https://github.com/dodoflump/K2XPC ）。 dodoflump 表示，K2XPC 对 Steam Deck 的 GPU 时钟频率进行了优化，任务期间 GPU 频率会维持在 1000 MHz，以提升帧率效果，在 LCD 屏幕版 Steam Deck 上以 1280 × 800 分辨率运行时，"
+        },
+        {
+          "id": "ithome-b1f73695",
+          "title": "恋爱模拟恐怖游戏《米塔》官宣 2027 年 1 月 6 日登陆苹果 iOS 及安卓平台，Steam 好评率 97%",
+          "url": "https://www.ithome.com/1/047/559.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，恋爱模拟恐怖冒险游戏《米塔》官方宣布将于 2027 年 1 月 6 日推出 iOS 和 Android 版本。 目前游戏已在苹果 App Store 和 Google Play 开启预注册。根据苹果 App Store 页面，游戏已确认支持 iPhone 和 iPad。 《米塔》由 AIHASTO 开发、IndieArk 发行。游戏最初以恋爱模拟游戏的形式呈现，玩家可以与女主角米塔互动，帮她处理家务、做饭并赠送礼物。不过，随着剧情推进，玩家会意外进入米塔所在的游戏世界，原本温馨的日常逐渐转变为心理恐怖冒险。 为了寻找离开游戏世界的方法，玩家需要探索不同场景，在游戏的不同版本之间穿梭，并通过解谜和调查"
         },
         {
           "id": "ithome-517fbff2",
@@ -1770,6 +1884,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，据路透社报道，当地时间 24 日，荷兰法院下令 Meta 立即停止在当地销售智能眼镜，成为全球迄今对摄像头智能眼镜采取的影响范围最广的限制措施之一。 随着 Meta 旗下 Ray-Ban 智能眼镜走向普及，各国政府、法院和监管机构开始审视其隐私风险。监管机构担心，佩戴者可能利用智能眼镜 在他人毫不知情的情况下拍照、录像或录音 。 Meta 则为产品辩护，称智能眼镜能够 为社会带来益处 ，并强调拍摄内容由用户自行决定，滥用产品的责任也应由用户承担。 路透社列出了各国及地区围绕智能眼镜隐私与安全问题采取的主要行动，IT之家汇总如下。 澳大利亚 澳大利亚联邦政府 9 月表示，考虑 禁止在政府办公场所使用 "
+        },
+        {
+          "id": "ithome-b4e80b64",
+          "title": "曝 TikTok 海外短剧业务并入红果",
+          "url": "https://www.ithome.com/1/047/562.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，据大厂日爆 12 月 14 日报道，红果组织架构近期迎来调整， TikTok 海外短剧业务合并到了国内红果 ，相关负责人也改为汇报张超。 据 Tech 星球 2025 年 1 月报道， 字节跳动成立海外短剧业务团队 ，并招聘多个短剧海外相关的职位，如海外短剧用户产品经理、欧美文案策划等，Base 地在北京、上海等地。此外，字节在海外上线了一款名为“Melolo”的短剧 App，主打免费模式，这也是字节首个出海的短剧产品。 据《Business Insider》今年 1 月报道， TikTok 加大对“微短剧”领域的投入 。该公司在美国和巴西悄然上线一款名为 PineDrama 的独立应用，专门用于播"
         },
         {
           "id": "ithome-175c6693",
@@ -2013,6 +2136,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，科技媒体 Business Insider 昨日（12 月 24 日）发布博文，报道称全球首富埃隆 · 马斯克（Elon Musk）正在全美加速铺开 AI 算力版图， 但遭到当地居民的强烈反对，对数据中心的质疑声浪日益高涨。 根据马斯克的规划，其 SpaceX 公司计划投资 1,640 亿美元 （IT之家注：现汇率约合 1.1 万亿元人民币） 在美国建设 4 个超大规模数据中心，承诺会创造 10,500 个建筑和承包商岗位。SpaceX 还称，数据中心不会推高当地电费，并将保护野生动物、听取社区意见。 但钱砸得越多，质疑声也越响。在亚利桑那州科奇斯县，SpaceX 计划兴建一座 500 亿美元 （现"
+        },
+        {
+          "id": "ithome-33568540",
+          "title": "马斯克称明年数字超级智能将全方面超越人类",
+          "url": "https://www.ithome.com/1/047/561.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，特斯拉及 SpaceX 首席执行官马斯克 25 日在 X 转发网友帖文并评论称，到 2027 年数字超级智能将在几乎所有方面（甚至可能是所有方面）超越人类。 据帖文内容，被转发原帖由网友 @0xginshi 于 12 月 19 日发布，转述 MIT 物理学家马克斯・泰格马克（Max Tegmark）的说法：其接触的 AI 公司内部人士中，很多人认为人类将在 2027 年失去对 AI 的控制；AI 在数学和编程方面已经超越人类。 IT之家注意到，奇点、机器人数量与全民高收入等判断，出自马斯克 12 月 6 日参与的《Tim Pool Show》播客访谈。 马斯克在访谈中表示， 人类已经身处奇点之中 ，"
         },
         {
           "id": "ithome-e08c7188",
@@ -2465,6 +2597,15 @@
           "summary": "根据《科学》上的一项研究，最初能提供合理医疗建议的大语言模型会在患者提出反驳时放弃原有建议，这可能让用户面临风险。研究人员对来自 9 家开发商的 13 个人工智能模型进行了测试；结果发现，面对患者的抗拒，每款模型最终都会推翻合理的医疗建议，在涉及医疗急救和自杀行为的场景中也不例外。随着人工智能聊天机器人日益成为医疗信息的常见来源，数以百万计的人正转而求助它们，其原因往往是诊疗费用高或可获取的医生诊疗服务有限。患者常常会信任人工智能生成的建议，即便这些建议并不准确，这可能造成严重伤害。多起致命事件——涉及自杀、药物使用和心理健康危机——已被发现与聊天机器人互动有关；即便是专门的健康聊天机器人，也未能持续识别医疗紧急情况。一个核心关切是"
         },
         {
+          "id": "solidot-9b2a53fd",
+          "title": "英国实体媒介销量大幅增长",
+          "url": "https://www.solidot.org/story?sid=86254",
+          "source": "Solidot",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "可能是消费者厌倦了在多个流媒体应用之间反复切换，实体媒介如 CD 和 DVD 的销量在英国出现了显著增长。乐施会（Oxfam）报告，截至 2026 年 12 月初的本财年 CD 销量比 2025/26 财年同期增长了 41%，比 2024/25 财年增长 47%；DVD 销量比去年增长 13%，比两年前增长 32%；磁带销量比去年增长 20%，比两年前增长 21%；黑胶唱片销量比前一年增长 14%，比两年前增长 31%。英国心脏基金会也表示，本财年其慈善商店售出逾 200 万张 CD 和 DVD，比 2025/26 财年增长 10%，比 2024/25 财年增长 14%。"
+        },
+        {
           "id": "tc-main-8ec6c4b2",
           "title": "Maven Pet跟踪你的狗的体征,让你用AI来嚼它们。",
           "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
@@ -2616,6 +2757,15 @@
           "layer": "tech-industry",
           "published": "2026-12-25",
           "summary": "Dominic Preston / The Verge: Fileing: Meta工作人员讨论了AI的答案如何伤害用于培训的网站; 有人说,“我们从它们的内容中获益,却不分享利益(美元)”——创业者杂志的诉讼案未经过编辑的档案显示,Meta知道它对网站构成的风险。"
+        },
+        {
+          "id": "decoder-0e343a28",
+          "title": "连高级AI 智能体都仍然错过了近三分之一的日常任务,新的Google Deepmind基准发现",
+          "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+          "source": "The Decoder",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "Google Deepmind新的MultiVerse基准测试了Gmail,Slack和33个其他服务的复制品中的12个日常任务的AI模型. GPT-6 Astra领先,成功率约70%. 但近30%的尝试都失败了,因为代理商不会要求用户提供缺失信息."
         },
         {
           "id": "theverge-f5ea195e",
@@ -2897,6 +3047,15 @@
           "summary": "我们引入了 Motion World Models(MWMs),这是语言条件机器人控制的一个框架,它共同预测未来的RGB帧,密集的像素运动,以及相对深度的只有RGB的视觉调制.MWMs 将预选的图像文本到视频传播模型修改为 Motion Dreamer。 考虑到当前的 RGB 观察器"
         },
         {
+          "id": "sspai-f92ac9ea",
+          "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+          "url": "https://sspai.com/post/121353",
+          "source": "少数派",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ... 查看全文"
+        },
+        {
           "id": "sspai-9eb8e1e2",
           "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
           "url": "https://sspai.com/post/119962",
@@ -3014,6 +3173,15 @@
           "summary": "17个Agent，自己把婚结了、娃养了"
         },
         {
+          "id": "qbitai-77e9be7e",
+          "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+          "url": "https://www.qbitai.com/2026/12/519486.html",
+          "source": "量子位",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "Adam之父也差点丢饭碗"
+        },
+        {
           "id": "qbitai-a06af5f3",
           "title": "罕见，马斯克刚收购了一家德国公司",
           "url": "https://www.qbitai.com/2026/12/519455.html",
@@ -3032,6 +3200,15 @@
           "summary": "模型、MCP、Agent三大网关合一"
         },
         {
+          "id": "qbitai-8346f0f8",
+          "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+          "url": "https://www.qbitai.com/2026/12/519501.html",
+          "source": "量子位",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": ""
+        },
+        {
           "id": "qbitai-de87152e",
           "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
           "url": "https://www.qbitai.com/2026/12/519396.html",
@@ -3048,6 +3225,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "方言也没问题"
+        },
+        {
+          "id": "qbitai-4df41507",
+          "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+          "url": "https://www.qbitai.com/2026/12/519467.html",
+          "source": "量子位",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "脏数据清洗、网页开发一句话搞定"
         },
         {
           "id": "tmtpost-41031606",
@@ -3095,6 +3281,15 @@
           "summary": "阿里HappyShrimp 2.0即将上线，音乐生成从“抽卡”转向可编辑｜独家；宏胜多部门降薪，娃哈哈新的董事会已在筹备；Kimi 组建团队探索具身智能，舞肌前算法研究员加盟；英特尔CEO陈立武与儿子成立创投机构，募资规模据称突破8000万美元；金融法草案拟提请三审，进一步加强金融消费者、投资者保护；商务部：明年将会同相关部门优化“以旧换新”实施机制，更好发挥政策效能；上交所年报预约披露时间出炉，璞源材料拔得头筹"
         },
         {
+          "id": "tmtpost-598b6bf2",
+          "title": "三线乳企，全国化最后一战",
+          "url": "https://www.tmtpost.com/8252722.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "泛全国化，只能建立弱联系"
+        },
+        {
           "id": "tmtpost-e4a8b536",
           "title": "中国消费，正在重估合肥",
           "url": "https://www.tmtpost.com/8252298.html",
@@ -3104,6 +3299,24 @@
           "summary": "一座长期重科教、重产业的城市，在十多年间积累的新人口、新城市空间、新消费需求正在释放。与此同时，品牌和零售商也在寻找新增量。"
         },
         {
+          "id": "tmtpost-dae3090f",
+          "title": "为什么你学不了巴菲特？",
+          "url": "https://www.tmtpost.com/8252920.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "绝大部分人可能都低估了他的理论的操作难度。"
+        },
+        {
+          "id": "tmtpost-f853b5e3",
+          "title": "公寓“卖身潮”，地产系为何成了“高净值”资产？",
+          "url": "https://www.tmtpost.com/8252728.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "市场的中流砥柱"
+        },
+        {
           "id": "tmtpost-31223a3d",
           "title": "具身大脑之争，中联重科把模型装进挖掘机",
           "url": "https://www.tmtpost.com/8249409.html",
@@ -3111,6 +3324,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "快思考与机器人本体、物理场景绑定，仍需要结合硬件与实际工况开展针对性研发，这也是装备厂商研发人形机器人的价值所在。"
+        },
+        {
+          "id": "tmtpost-ba374743",
+          "title": "几多全卖菜了！刚刚，全国首店开业",
+          "url": "https://www.tmtpost.com/8252969.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "几多全卖菜了！刚刚，全国首店开业"
         },
         {
           "id": "tmtpost-86bc5941",
@@ -25389,372 +25611,6 @@
           "layer": "robotics",
           "published": "2026-12-20",
           "summary": "Visual SLAM is a promising approach for localization and mapping in autonomous driving using cost-effective visual sensors. 如何ever, existing visual SLAM frameworks suffer from substantial cumulative drift in real-world driving scenarios. In this paper, we propose VI-SLAM, a system that leverages distributed intelligen"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "count": 40,
-      "items": [
-        {
-          "id": "raschka-4849a67d",
-          "title": "循环变换器, DGX Spark 上的 Quen4, 和 开放- 重量差距",
-          "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-          "source": "Ahead of AI",
-          "layer": "ai-frontier",
-          "published": "2026-12-19",
-          "summary": "2026年12月 LLM 研究综述"
-        },
-        {
-          "id": "ars-ai-3c125afc",
-          "title": "妈妈告Google说Gemini劝十几岁的女儿逃跑",
-          "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-          "source": "Ars Technica AI",
-          "layer": "ai-industry",
-          "published": "2026-12-19",
-          "summary": "校对:Chatbot称父母是“情感吸血鬼”,"
-        },
-        {
-          "id": "ars-ai-50eea756",
-          "title": "无人机群像海豚一样在打潜艇时 隐藏军事通讯",
-          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-          "source": "Ars Technica AI",
-          "layer": "ai-industry",
-          "published": "2026-12-19",
-          "summary": "欧洲买灰沙克无人机守卫海底网络电缆 地图海军水雷."
-        },
-        {
-          "id": "arstech-policy-cb2ff945",
-          "title": "Trump 人工智能ms to cement lax methane rules for oil and gas",
-          "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-          "source": "Ars Technica Policy",
-          "layer": "policy",
-          "published": "2026-12-19",
-          "summary": "行政当局希望结束关于油田基础设施排放的长期斗争。"
-        },
-        {
-          "id": "arstech-policy-c17a8785",
-          "title": "数十名ICE批评者可能因为法官拒绝阻止数据需求而被揭发",
-          "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-          "source": "Ars Technica Policy",
-          "layer": "policy",
-          "published": "2026-12-19",
-          "summary": "但除非法官同意,"
-        },
-        {
-          "id": "eff-a02f73e0",
-          "title": "属于图书馆的版权办公室,不掌握在总统手中",
-          "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
-          "source": "EFF",
-          "layer": "policy",
-          "published": "2026-12-19",
-          "summary": "国会已经将总统对美国版权局的控制交给了总统,上星期通过的最后一分钟的融资法案中 包括了这个变化 由特朗普总统在12月签署"
-        },
-        {
-          "id": "eff-4e06e9b3",
-          "title": "重新夺回控制权:我们已推出Zine!",
-          "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
-          "source": "EFF",
-          "layer": "policy",
-          "published": "2026-12-19",
-          "summary": "我们启动了一个zine。 这听起来可能像一个时代主义,当时我们所有的基本服务都在上线,但这正是我们这样做的原因。 今年早些时候在伦敦的 \" 隐私指数 \" 展览上首次与LUkmA合作介绍了Zine,该展览跟踪了来自LUkmA的监控。"
-        },
-        {
-          "id": "google-ai-blog-03c64c58",
-          "title": "Google 2026年度回顾：迈入智能体时代的突破性研究",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-          "source": "Google AI Blog",
-          "layer": "ai-frontier",
-          "published": "2026-12-19",
-          "summary": "整理2026研究视觉,包括厨房的机器人,蜂鸟,以及Gemini Neon和Gemma 4."
-        },
-        {
-          "id": "gnews-en-ai-1d12cd0f",
-          "title": "Google AI新闻:谷歌工程师Neel Nanda在杰夫·克林纳离开后因人工智能担忧辞职 - ABC7芝加哥",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjh0NkRBQ2x2aVBrYTF2T2RrNklVMWFSZ0hyY1QxWU45emRzLThjcmY5ME1HbGFZMnpHaUhZUWdqdjN0ajdiaFBaVTFESm1RbFdjQklBajVsX2xXakJpT3VyY2RQU3JPVy14NkNCWHg2ekgzVVJvOWxrLW9CanRiTVJBMUUxczNreVZMOGNPQ2Q1bndXR0lsNjJ6MmZWQUkzRzF0ZEJHU0pjMmxfRXExcVlYdmlfMWJpMjFUV05FWFNHTmxsSEFLM00xYjFrVThUdklPa1dSdWZTa3Z1U1FzNzJWaEdGQjgtcXfSAe8BQVVfeXFMTWc3dkNRUTJ6Ry1PQTZlSk1SR1B4bzJraHdvalpFUHpGdWtZNzFHemtYWFFhOE5hQWJsT2VVZEJJQ3VmcjlKWmMxUzlHTmhSQUZSSVgyemotN2lwY2p3VUlaZHlPdmx3UDRuRFlMV2k2NEU4YlhVclFBNDJRaXNPMkJtVEUxNnprQWZ0SEtkNkF2b0x4WFlaTk8yY1hIM2drME9UVG52cjBmVS1BdWZqdDFGVUZENTliRGdLZ3l0OUZ3R1RWdXcyZmJkeUd5RjdvQzRGdFNtaXRxTHhGNFZzY1VqRDJKeVNDLUpNUnI2OWM?oc=5",
-          "source": "Google News · Artificial Intelligence",
-          "layer": "ai-industry",
-          "published": "2026-12-19",
-          "summary": "Google AI新闻:谷歌工程师Neel Nanda在杰夫·克林纳离职后ABC7芝加哥因人工智能担忧辞职."
-        },
-        {
-          "id": "gnews-en-robot-a20bbeb3",
-          "title": "China may lose the lead in humanoid robot race ag人工智能nst US, industry experts warn - South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWUQzRENvcHFaZDhGRmZXRWdkTHFndnh0N0xvZV9GSmxPYzM3RnkzTDJjaTVXa3VBTmRvOWxwbmxmVmdQeWFnWkV2ZGJtQU9sQUg4RjlMSW15UDMybjJ0UGRCdUllQXZ1M2pTdWpMeTF1QVJINkhXTC01Q2JuZk9LcE1pZW10VXRtb3dFdW0wTHdWVTd3RnB3c1l6QXdaQmU1THA1Yk9OcW9aZ1NRN25VMWdhVG5DcW1mN2hIRWNJVlRwMy1nenF0bGhR0gHKAUFVX3lxTE9UQUY5VTU4UEdXaldoZ3BSS0U4SmZGVUV1NFgzZ3I0SzFKRlpnX09aVENteDVLb1NoaG1paUE3WGt0bjE0bk1OeWVrcnBTaXdlT1ZlUXBtLXFJWXV5LXVpOE0zb3FvaVZOQjZ5aklUM1o2LXJGZG1FXzlYVWE5UUQzQW5kd0RrVTBDcFdiOW1NVG5fZXJTeEFuVlo4eVktZXR0ZFZqR1k2M096dTAwby1pbGx1VzJ0ei1mNk5ONTZqTnQwc0hSSnV6SEE?oc=5",
-          "source": "Google News · 机器人与具身智能",
-          "layer": "robotics",
-          "published": "2026-12-19",
-          "summary": "China may lose the lead in humanoid robot race ag人工智能nst US, industry experts warn South China Morning Post"
-        },
-        {
-          "id": "google-research-77ffdde6",
-          "title": "与 Gemini 一起进行数学证明的发现",
-          "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-          "source": "Google Research",
-          "layer": "ai-frontier",
-          "published": "2026-12-19",
-          "summary": "算法理论( Theory)"
-        },
-        {
-          "id": "google-research-41a9c282",
-          "title": "欧洲的搜索数据共享任务为何会危及用户隐私?",
-          "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-          "source": "Google Research",
-          "layer": "ai-frontier",
-          "published": "2026-12-19",
-          "summary": "机器情报"
-        },
-        {
-          "id": "google-research-1c099c13",
-          "title": "超越瓶颈:快速AI原型与模范专用器",
-          "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-          "source": "Google Research",
-          "layer": "ai-frontier",
-          "published": "2026-12-19",
-          "summary": "卫生和生物科学"
-        },
-        {
-          "id": "gnews-zh-ai-8876c1c9",
-          "title": "为什么说2030年前通用人工智能（AGI）就将实现？ - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ibGFOamxZZXBBOThZcGVxNFMyLUJYbldQVWx4MzVPUXBVYlNnS2EyZ1BsSnllMTJwRF8yYjZFNTdpWXc2UzJ3OEU2UzZhQQ?oc=5",
-          "source": "Google 新闻 · 人工智能",
-          "layer": "china-tech",
-          "published": "2026-12-19",
-          "summary": "为什么说2030年前通用人工智能（AGI）就将实现？ 36Kr"
-        },
-        {
-          "id": "ieee-spectrum-a5a05186",
-          "title": "利用可再生能源推动进步",
-          "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
-          "source": "IEEE Spectrum",
-          "layer": "tech-industry",
-          "published": "2026-12-19",
-          "summary": "我们依靠电力来提供电器、计算机、供暖和冷却系统,以及其他一切。 没有电力,人们就无法过上舒适的生活,也无法像现在那样工作。 因此,魏仁李表示他成为了一名电力工程师。 魏仁李在德克萨斯州立大学阿灵顿分校Electri"
-        },
-        {
-          "id": "ieee-spectrum-a3d944ad",
-          "title": "加州大技术公司 标签媒体公司 深层假象公司",
-          "url": "https://spectrum.ieee.org/california-deepfake-law",
-          "source": "IEEE Spectrum",
-          "layer": "tech-industry",
-          "published": "2026-12-19",
-          "summary": "基因AI导致了全球深层假媒体的衰落。 2025年,社交媒体上的深层假冒视频骗局使消费者和企业损失了约17.3亿美元,网络安全公司Surfshark说。 意大利一家私人银行的董事长错误地将9 500万欧元(1.07亿美元)汇回了银行。"
-        },
-        {
-          "id": "spectrum-ai-a3d944ad",
-          "title": "加州大技术公司 标签媒体公司 深层假象公司",
-          "url": "https://spectrum.ieee.org/california-deepfake-law",
-          "source": "IEEE Spectrum AI",
-          "layer": "ai-industry",
-          "published": "2026-12-19",
-          "summary": "基因AI导致了全球深层假媒体的衰落。 2025年,社交媒体上的深层假冒视频骗局使消费者和企业损失了约17.3亿美元,网络安全公司Surfshark说。 意大利一家私人银行的董事长错误地将9 500万欧元(1.07亿美元)汇回了银行。"
-        },
-        {
-          "id": "ieee-robotics-2f166cfa",
-          "title": "视频 星期五: 全部地面四面体岩石武器",
-          "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
-          "source": "IEEE Spectrum Robotics",
-          "layer": "robotics",
-          "published": "2026-12-19",
-          "summary": "视频周五是你们每周选集的优秀机器人视频, 由你们在IEEE Spectrum机器人公司的朋友收集。我们还张贴了未来几个月的机器人活动周历。 请将您的活动寄给我们,以便列入。 ICRA 2027: 24–28 May 2007, SEOUL RSS 2027: 6–11 July 2027, ATHNS Enjoy t"
-        },
-        {
-          "id": "interconnects-fef55a48",
-          "title": "Anthropic’s guardr人工智能ls ag人工智能nst open science will rapidly increase 人工智能 risk",
-          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-          "source": "Interconnects",
-          "layer": "ai-frontier",
-          "published": "2026-12-19",
-          "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. 安全 is a problem you cannot solve on your own."
-        },
-        {
-          "id": "latentspace-39f74a7e",
-          "title": "[人工智能News] Live Duplex 人工智能 from Open人工智能, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-          "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-          "source": "Latent Space",
-          "layer": "ai-frontier",
-          "published": "2026-12-19",
-          "summary": "December 18, 2026 — Open人工智能, Google and Thinking Machines released three live interaction 模型 in three days."
-        },
-        {
-          "id": "latentspace-d287198b",
-          "title": "为背景层而战:为什么数据砖开源统一本体学",
-          "url": "https://latent.space/p/databricks-unity-ontology/",
-          "source": "Latent Space",
-          "layer": "ai-frontier",
-          "published": "2026-12-19",
-          "summary": "Databricks continues to evolve its ‘Data + 人工智能’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise 智能体."
-        },
-        {
-          "id": "marktechpost-97327336",
-          "title": "Liquid 人工智能’s ParaTTT Tr人工智能ns 7.3× Faster Than TTT-MLP With Stronger Recall",
-          "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
-          "source": "MarkTechPost",
-          "layer": "ai-industry",
-          "published": "2026-12-19",
-          "summary": "Liquid 人工智能 released ParaTTT, a method that parallelizes test-time tr人工智能ning layers with deep MLP memories. Its 340M 模型 tr人工智能ns 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid 人工智能’s ParaTTT Tr人工智能ns 7.3× Faster Than TTT-MLP With Stronger Recall appeared fir"
-        },
-        {
-          "id": "robohub-af43bee0",
-          "title": "恭喜IEEE RAS人类2026奖得主",
-          "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
-          "source": "Robohub",
-          "layer": "robotics",
-          "published": "2026-12-19",
-          "summary": "12月6日至9日在圣克拉拉举行的IEEE RAS Humanoids 2026的主厅,祝贺IEEE-RAS Humanoids 2026的获奖者们!机器人界的创造力和刚性总是令人振奋,今年的获奖者也不例外。 迈克·斯蒂尔曼奖基础研究(Basical Study on a Planar T)"
-        },
-        {
-          "id": "sciencedaily-ai-44115134",
-          "title": "一个72年的发明可以解锁更强大的量子计算机",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
-          "source": "ScienceDaily AI",
-          "layer": "science",
-          "published": "2026-12-19",
-          "summary": "在激光之前发明了一种几乎被遗忘的技术,可以帮助克服量子计算的最大挑战之一。科学家们开发了一种以钻石为基础的微波放大器,它能增强1000倍以上的微弱信号,同时又能增加极少的噪音。"
-        },
-        {
-          "id": "sciencedaily-tech-c20bc035",
-          "title": "人工智能 can predict your risk of death from just one photo of your face",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
-          "source": "ScienceDaily Tech",
-          "layer": "science",
-          "published": "2026-12-19",
-          "summary": "A single facial photograph may cont人工智能n hidden clues that allow 人工智能 to predict a patient’s risk of death more accurately than conventional emergency department assessments. The breakthrough could help doctors identify dangerously ill patients who might otherwise go unnoticed while opening new possibi"
-        },
-        {
-          "id": "sciencedaily-tech-7c09449b",
-          "title": "只要三个简单的食物交换 就能让你的饭更健康 更便宜到34%",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
-          "source": "ScienceDaily Tech",
-          "layer": "science",
-          "published": "2026-12-19",
-          "summary": "Researchers have developed an 人工智能 system that can make everyday meals healthier and more affordable by swapping just one to three ingredients. Computational tests s如何ed that these simple changes could improve nutritional quality by 10% while reducing meal costs by up to 34%."
-        },
-        {
-          "id": "servethehome-474f317a",
-          "title": "ASUS UGen Intel Arc Pro B70 审查: B70 Cranked Up To 11",
-          "url": "https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/",
-          "source": "ServeTheHome",
-          "layer": "compute-hardware",
-          "published": "2026-12-19",
-          "summary": "Today we are taking a look at ASUS's high-end Arc Pro 人工智能 inference card for workstations, the UGen Intel Arc Pro B70. With 32GB of RAM, the card is a highly affordable way to fill out a workstation for local 人工智能 inference The post ASUS UGen Intel Arc Pro B70 审查: B70 Cranked Up To 11 appeared first on ServeTheHome."
-        },
-        {
-          "id": "servethehome-7a6b4a55",
-          "title": "Dynatron A49 4U 热管冷却器,用于AMD AM5 快速外观",
-          "url": "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/",
-          "source": "ServeTheHome",
-          "layer": "compute-hardware",
-          "published": "2026-12-19",
-          "summary": "The Dynatron A49 is a 4U cooler for AMD’s AM5 platform. This is one of those interesting ones because it means you can use it both for an AMD Ryzen system and an AMD EPYC 4004/4005 series platform. We bought one recently, and thought we would at least s如何 it off since Ryzen/ EPYC 4000 […] The post Dynatron A49 4U Heat"
-        },
-        {
-          "id": "verge-policy-a7c752d1",
-          "title": "FTC and DOJ say that reverse acquihires need to go through anti信任 审查",
-          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-          "source": "The Verge Policy",
-          "layer": "policy",
-          "published": "2026-12-19",
-          "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of 人工智能. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals s"
-        },
-        {
-          "id": "wired-business-433dc736",
-          "title": "A Kill Switch for 人工智能 Chips Is a 安全 Nightmare",
-          "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-          "source": "Wired Business",
-          "layer": "tech-industry",
-          "published": "2026-12-19",
-          "summary": "The US government is considering a mandate that would brick 人工智能 chips if they cross 转化为 blacklisted territories. 安全 experts (and Nvidia) hate the idea."
-        },
-        {
-          "id": "wired-business-de5c2e6c",
-          "title": "Landmark Polymarket案的内幕交易指控被宣告无罪的士兵",
-          "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
-          "source": "Wired Business",
-          "layer": "tech-industry",
-          "published": "2026-12-19",
-          "summary": "在审判一名特种部队士兵时, 做出了超过40万美元的赌注,"
-        },
-        {
-          "id": "arxiv-cs-ro-f6521be7",
-          "title": "CadenceKV: Efficient Long-Horizon Robotic World 模型ing via Predictive KV Cache Offloading",
-          "url": "https://arxiv.org/abs/2612.31771v1",
-          "source": "arXiv cs.RO",
-          "layer": "robotics",
-          "published": "2026-12-19",
-          "summary": "Robotic world 模型 support planning by predicting 如何 a scene will change as a robot acts. A longer attention window lets the 模型 use earlier observations to keep its predictions consistent over time. It also requires a larger key-value (KV) cache. Offloading older KV states to host memory saves GPU memory, but fet"
-        },
-        {
-          "id": "arxiv-cs-ro-020d77c0",
-          "title": "Embodied Drone Tracking in the Wild: 基准测试 and Baseline",
-          "url": "https://arxiv.org/abs/2612.31889v1",
-          "source": "arXiv cs.RO",
-          "layer": "robotics",
-          "published": "2026-12-19",
-          "summary": "Embodied drone tracking requires a drone 智能体 to follow a moving target while actively controlling its viewpoint and avoiding obstacles. Drones offer broad views and flexible altitude adjustment, yet target motion and interrupted visibility make this perception-control coupling challenging. Existing 基准测试s provide"
-        },
-        {
-          "id": "arxiv-cs-ro-eac50b55",
-          "title": "MFDI:移动服务机器人基于协议的诊断灵活性简介",
-          "url": "https://arxiv.org/abs/2612.31806v1",
-          "source": "arXiv cs.RO",
-          "layer": "robotics",
-          "published": "2026-12-19",
-          "summary": "Mobile service robots must adapt when physical constr人工智能nts, navigation conditions, task priorities, and communication needs change during deployment. Overall metrics such as mission success and completion time do not reveal which system layer limits the adaptation. This paper introduces a novel multi-dimensional flexib"
-        },
-        {
-          "id": "arxiv-cs-ro-9297e517",
-          "title": "MXI-RoboICL: 几何- 人工智能内文学习",
-          "url": "https://arxiv.org/abs/2612.31854v1",
-          "source": "arXiv cs.RO",
-          "layer": "robotics",
-          "published": "2026-12-19",
-          "summary": "从单一的视觉演示中学习操控,需要将所展示的动作与新场景中的机器人和相机配置联系起来.视角和抓取器的改变使得仅从 RGB 图像中难以推断这种对应。 我们提出了 MXI- RoboICL, 一个包含在文本中的学习框架"
-        },
-        {
-          "id": "arxiv-cs-ro-ff9da172",
-          "title": "Tactile World 模型 for Robotic Grasping and Manipulation",
-          "url": "https://arxiv.org/abs/2612.32297v1",
-          "source": "arXiv cs.RO",
-          "layer": "robotics",
-          "published": "2026-12-19",
-          "summary": "The value of a tactile world 模型 lies in its ability to anticipate the physical consequences of an action while those consequences can still be altered. This 审查 examines action-conditioned contact prediction in robotic grasping and manipulation, relating the prediction problem to mechanical observability, interac"
-        },
-        {
-          "id": "arxiv-cs-ro-add50a7a",
-          "title": "同步学习分配图识别方法,几何适应性控制多旋器",
-          "url": "https://arxiv.org/abs/2612.32302v1",
-          "source": "arXiv cs.RO",
-          "layer": "robotics",
-          "published": "2026-12-19",
-          "summary": "We propose an integral concurrent-learning geometric adaptive law that identifies the unknown allocation map of a fully-actuated multirotor on its natural manifold while the robot tracks a desired SE(3) pose. The law combines tracking and momentum errors with a damped Riemannian Gauss-Newton step computed from records"
-        },
-        {
-          "id": "arxiv-cs-ro-02e128a0",
-          "title": "左臂何时稳定托尔索? 接触- 依赖- 对抗- 完全平衡 人类的 学习休闲政策",
-          "url": "https://arxiv.org/abs/2612.31783v1",
-          "source": "arXiv cs.RO",
-          "layer": "robotics",
-          "published": "2026-12-19",
-          "summary": "When a standing humanoid moves one arm along a prescribed path, the reaction tilts and 将 its torso. We ask when the other arm, used as a counter arm, reduces this sway on a full-size humanoid with a fixed learned locomotion policy. Reducing the robot to a double inverted pendulum with a hip, we s如何 that the counte"
-        },
-        {
-          "id": "arxiv-cs-ro-daa69a61",
-          "title": "横跨WAM2.0:基于契约的机器人政策预测界面",
-          "url": "https://arxiv.org/abs/2612.31402v1",
-          "source": "arXiv cs.RO",
-          "layer": "robotics",
-          "published": "2026-12-19",
-          "summary": "Lower future-feature prediction error does not by itself establish better closed-loop robot decisions. We study this distinction with WAM, which maps VLM-native representations to a fixed $64\\times512$ policy context and optionally predicts frozen spatial features at 0.2 and 0.4 seconds. On LIBERO-10, three tr人工智能ning se"
-        },
-        {
-          "id": "sspai-739a3550",
-          "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
-          "url": "https://sspai.com/post/121048",
-          "source": "少数派",
-          "layer": "china-tech",
-          "published": "2026-12-19",
-          "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文"
         }
       ]
     }
