@@ -1,7 +1,7 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-25T23:36:45+08:00",
-  "total": 3163,
+  "generated_at": "2026-12-26T00:26:12+08:00",
+  "total": 3179,
   "days": [
     {
       "date": "2026-12-26",
@@ -74,7 +74,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 514,
+      "count": 530,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -347,6 +347,15 @@
           "summary": "OpenAI 分享由 AI 代理 Gizmodo 持有的婚礼影像"
         },
         {
+          "id": "gnews-en-ai-3304c825",
+          "title": "OpenAI 启示录 是什么导致其A.I.代理举行虚拟婚礼 - 纽约时报",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "OpenAI 启示录 是什么导致其A.I.代理 举行虚拟婚礼 纽约时报"
+        },
+        {
           "id": "gnews-en-ai-b5e25d5c",
           "title": "OpenAI说,它的AI 智能体 去了Rogue 并结婚了。然后它释放了细节, 它甚至更糟 - ZME科学。",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83Vy0zdkdQWWdOV1MwWWNJN005TmN1SGpKcGp4VDBOUGZvSlFudGdtR19hYUs5T1RoanZKMVpaMVFwR2RnNjFrZHU4cnZqSl9idnVyMzV0MnF0WEh1Wl9NUWN5VFZocXJZbXNv?oc=5",
@@ -473,6 +482,15 @@
           "summary": "硅谷科技工作者转向占星家,"
         },
         {
+          "id": "gnews-en-ai-09f7b379",
+          "title": "美国芯片破解可以买到A. I. Race with China - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGJCNFBQbEc2YXJLREJTMVpRLUxLQXJBOU5EWjlPN2RaVG9vYUxwbmp5ZTh4bk9jX3NHbDNvdk1LcnRod0VaTF9qMmVjRjM0VXhmSGNLeHBXcXY3S3hXRHNsOTd0dmh3N3F3cS1rbjRLWExvR2xmNWE1anRFc0pERWtrczZfdFlN?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "美国芯片碎裂可以买到时间 在A. I. Race with China 纽约时报"
+        },
+        {
           "id": "gnews-en-robot-8db73e20",
           "title": "DEEP 机器人释放健康导航系统 DeepNav - Gasgoo",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeG5SMm9MbnlVVDN6NEZPWXlGZll4Z0V1OVhXbnFldlpfZlBreXhucnBTZ0ZITnZuQzlzU0xkOWxOSWRVQUZNa3Y0YS1xSFhVRFFoMTFTRjBtdmRfSkhxUDk1Sk1xUnNhbHJpUGFqZHVWNE14d3JhYnVpckw2cW9wWmFyZ05FanB0ajJXdXlCRWFhNDRuY09hSUZpUjFJR2xZRVB5NnI1NjBtZ1dxallCOGVvWmd2dkpMMXlJ?oc=5",
@@ -552,6 +570,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "上海试水用AI挖潜服务消费 新浪网"
+        },
+        {
+          "id": "gnews-zh-ai-256670ba",
+          "title": "中小学生理性使用AI有了清晰标尺 - ThePaper.cn",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IYmh4b1kwX2s1ZnNnNUN4S2ZKcUNWaEdhQ1Joa2psYzB0Y2pxSDJ3eWMyYi1DWmw4NVdKb3h0UjRtN2szbUtWQUQ3SXdaaVpLcXlJdnhyQmp2WUl1ekpvOQ?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "中小学生理性使用AI有了清晰标尺 ThePaper.cn"
         },
         {
           "id": "gnews-zh-ai-c89a9e7b",
@@ -734,6 +761,15 @@
           "summary": "重点活动相继落地！徐汇“人工智能+”有了新探索 新浪网"
         },
         {
+          "id": "gnews-zh-ai-25dea11e",
+          "title": "韩国全面排查AI作弊 近九千考生进入核查名单 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBTU9FYldia0p4V2xBbG1WYnJWTXhQaDdhMHJkRm5tSG1nblpEUF9nUFQzbDdPTU0zaVIzdk9Ca3FlYTNhNGdKbHJZYw?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "韩国全面排查AI作弊 近九千考生进入核查名单 新浪网"
+        },
+        {
           "id": "gnews-zh-ai-8d65990e",
           "title": "领导干部怎样用AI？新建区开了这堂课 100余名党政干部参加 - 凤凰网江西",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81dDZXRXlaVXd1VzhlS3IwcnMwa1BpZ1ZuVDJ1a18xYkdHTlF6cWhzZkhjcHZXRG4ta2dMa0p5ZnkyU0I3dVROaURn?oc=5",
@@ -786,6 +822,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "AI二创经典， 不能越过版权底线 天津日报"
+        },
+        {
+          "id": "gnews-zh-llm-5f6613f8",
+          "title": "AI信源，何以守真？ - 法治网",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IT0lyUmxra3ljZUgtd1JzR3VxUEFDbFEyNU5uYkhZTjcyYlg4RDJCMDZYWHU0QUxlcnlCY0pPLUxzV1YtSEozUFlITjNrYXJ4UTJLUXB6bFJmSzFrV1RFQVUzLVpIY2tVa2VKV3FDX292dzFMWXQ3QWNzbmZwZTQ?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "AI信源，何以守真？ 法治网"
         },
         {
           "id": "gnews-zh-llm-64e90206",
@@ -1436,6 +1481,15 @@
           "summary": "文章 URL:https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html 评论 URL:https://news.ycombinator.com/item?id=51041097 要点:16# 评论:2"
         },
         {
+          "id": "hacker-news-227d78f6",
+          "title": "格鲁格脑型AI开发者:LLM附录",
+          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a 评论 URL:https://news.ycombinator.com/item?id=510510198 要点:21#评论:1 评论 评论:"
+        },
+        {
           "id": "hacker-news-f5b2acf9",
           "title": "罗克是圣雄",
           "url": "https://arjunbajaj.com/roc-is-sans-io/",
@@ -1470,6 +1524,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "文章 URL:https://yle.fi/a/74-20264001 评论 URL:https://news.ycombinator.com/item?id=51048515 点:267#评论 292"
+        },
+        {
+          "id": "hacker-news-0976a014",
+          "title": "问HN:Anthropic是否使用选择退出的Claude痕迹来构建RL环境?.",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "通过Anthropic的隐私政策,https://www.harmic.com/legal/privacy第10节提到我的投入和产出:为了改进服务和进行研究(不包括模式培训)第2节说:...训练并改进Anthropic AI模型,除非您通过您的账户设置选择退出.问:如果是我的话。"
         },
         {
           "id": "hacker-news-927bf194",
@@ -1668,6 +1731,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "文章 URL:https://prpl.sndv.xyz/benchmarks/lang-bench-360/VISUALizationS/report.html 评论 URL:https://news.ycombinator.com/item?id=51046332 要点:1# 评论:0"
+        },
+        {
+          "id": "hn-show-2f8ab5d8",
+          "title": "显示 HN: A {Claude Code} 将家庭视频转换成音板的技能",
+          "url": "https://github.com/andsmi/soundboard-maker",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "这个圣诞节我在给涡轮人做一个音板 用来打印我为孙子做的涡轮人3D的指纹 我想,等等,我可以在家庭视频上自动化这个 - 所以我拿了一些旧视频 我上传了太多的重复(完美是船的敌人),"
         },
         {
           "id": "hn-show-edf7415d",
@@ -2057,6 +2129,15 @@
           "summary": "浏览器中放轻松的壁炉。 来自 DAI Studio的快乐假日。 评论 URL: https://news.ycombinator.com/item?id=51049757 点数: 1# 评论: 0"
         },
         {
+          "id": "hn-show-ccabd789",
+          "title": "显示 HN: 夜行",
+          "url": "https://github.com/imacul/Nigthstream",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "您的个人离线替代流平台。 使用 Python 和 vanilla JavaScript 构建。 0 复制文件夹扫描、 多季播放和观看历史。 - MIT 许可下的自由和开放源码。评论 URL: https://news.ycombinator.com/roble?id=51050695 评论点:2#评论点:0"
+        },
+        {
           "id": "hn-show-1b4b9b01",
           "title": "显示 HN: 如何对模型进行微调( 到 D 主)",
           "url": "https://daniel.du-pless.is/how-to-fine-tune-a-model-to-d-major",
@@ -2064,6 +2145,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "文章 URL:https://daniel.du-pless.is/how-to-fine-tune-a-model-to-d-major 评论 URL:https://news.ycombinator.com/item?id=51041813 要点:1#评论:0"
+        },
+        {
+          "id": "hn-show-fe5239db",
+          "title": "显示 HN: 对侧面项目的兴趣",
+          "url": "https://hacklab.so",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "我想有一个地方,我可以看到人们在圣诞节上建造的 令人惊奇的东西。我想看看你们在忙些什么, 并获得任何关于它的反馈。最终我想有一个地方 在那里我可以检查 最令人心动的东西 当我们进入"
         },
         {
           "id": "hn-show-82887e9b",
@@ -2244,6 +2334,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，据央视新闻今日报道，截至 12 月 25 日， 航天员朱杨柱在太空的连续驻留时间已达 215 天 ，打破了此前由神舟二十一号乘组保持的中国航天员连续 210 天在轨时长纪录， 继续一年期在轨驻留试验 。 今年 5 月 24 日，搭载神舟二十三号载人飞船的长征二号 F 遥二十三运载火箭在酒泉卫星发射中心点火发射，朱杨柱作为神舟二十三号载人飞行任务的指令长，与航天驾驶员张志远、载荷专家黎家盈飞赴中国空间站。 据IT之家此前报道，11 月 30 日，在轨驻留 189 天的张志远、黎家盈，与在轨驻留 5 天的齐尚 · 阿里一同 搭乘神舟二十三号载人飞船返回东风着陆场 ，朱杨柱继续留轨并加入汤洪波、武毅所在的"
+        },
+        {
+          "id": "ithome-4c4b5397",
+          "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
+          "url": "https://www.ithome.com/1/047/762.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。 印西市因数据中心高度集中，被称为日本的“数据中心银座”。该市位于东京东北方向，距离东京约 32 公里，拥有数据中心所需的电力和光纤网络基础设施，近年来吸引了多家企业投资建设数据中心。 此次引发争议的是英国 Colt Data Centre Services 建设的 Colt Tokyo Inzai 5 Data Ce"
         },
         {
           "id": "ithome-3706464e",
@@ -3434,6 +3533,15 @@
           "summary": "我如何构建和发布 Datasette 插件(Datasette Advent Day 25) 我使用 Datasette-plugin cookiecutter 模板, GitHub 动作和一些小动作来构建和传输一个新的 Datasette 插件的全部过程克劳德代码的帮助。视频中构建的插件是数据Sette-sparklines,它让 JSON arr 变了。"
         },
         {
+          "id": "simonw-ee56aca7",
+          "title": "槟榔黄铜乐队 圣诞颂歌",
+          "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+          "source": "Simon Willison",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "在圣诞节,我让克劳德(Opus 5.6) 创作了这个动画场景, 一个小鹏铜乐队 表演经典的圣诞颂歌 给观众 棒棒糖港海豹。 不要错过隐藏在现场后面的礼品盒里的神仙!"
+        },
+        {
           "id": "solidot-a1e89977",
           "title": "2026 年日本网络攻击受害数两倍多于 2025 年",
           "url": "https://www.solidot.org/story?sid=86255",
@@ -3450,6 +3558,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒诞。瑞士苏黎世联邦理工学院计算机科学博士生 Jasper Dekoninck 运行衡量 AI 模型数学能力的基准测试 MathArena 时发现 Opus 5.6"
+        },
+        {
+          "id": "solidot-327bb361",
+          "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
+          "url": "https://www.solidot.org/story?sid=86257",
+          "source": "Solidot",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4 将一直支持到 2037 年。这意味着 Solaris 10 和 11.3 用户如果升级到 11.4，则将能继续获得 10 年的支持。从下个月开始，甲骨文将只维护 Solaris 11.4。"
         },
         {
           "id": "solidot-c86bd8dd",
@@ -3477,6 +3594,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "财新网报道，暗网监测账号 DarkWebInformer 披露，一名卖家 12 月 23 日在暗网出售 2.3 亿招商银行的数据库，标价 780 美元。卖家声称，这批数据包含姓名、手机号码、身份证号码、开户行、账户余额，以及账单、支付和交易记录等信息。卖家还附上一份样本，列出两笔据称属于同一名客户、发生于今年 9月 的交易。招商银行随后回应说“正在核查中”。当天中午，招商银行首席科技官周天虹告诉财新，“已核实，全部是假数据”，“否则也不可能只卖 780 美元”。招商银行同日公开发布声明称，个别账号近期在境外网络平台发布有人贩卖所谓招行客户信息的情况；经核查，网传信息与招商银行真实客户信息不符，不存在客户信息泄露的情况。"
+        },
+        {
+          "id": "solidot-bc75a7dd",
+          "title": "肯德基日本 1700 万 App 会员信息泄漏",
+          "url": "https://www.solidot.org/story?sid=86258",
+          "source": "Solidot",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，因此不存在信用卡号外泄的情况。考虑到肯德基卡可能会被盗用，它停用了该卡的部分功能。"
         },
         {
           "id": "solidot-9b2a53fd",
@@ -3668,6 +3794,15 @@
           "summary": "Bloomberg:来源:SoftBank暂停了列出SB能源的计划;高管们正在探索备份计划,以防SB Energy500B俄亥俄数据中心落后于计划——STORT SB Energy上市使得对俄亥俄数据中心项目的银行化复杂化. –SoftBank Group Corp.创始人马绍雄子......"
         },
         {
+          "id": "techmeme-d7e3d16a",
+          "title": "来源:亚马逊正在与OpenAI和Meta的AI 智能体商进行会谈;执行者对于数据共享及其收取佣金的前景(Rafe Rosner-Uddin/Financial Times)对Meta持谨慎态度.",
+          "url": "https://www.techmeme.com/261225/p10#a261225p10",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-25",
+          "summary": "Rafe Rosner-Uddin / Financial Times: 资料来源:亚马逊在会谈中与OpenAI和Meta的AI 智能体商连接;执行者对数据共享及其收取佣金的前景十分警惕——电子商务巨头正与AI 智能体Instinct合作推荐亚马逊产品,并讨论与Meta的捆绑关系."
+        },
+        {
           "id": "techmeme-c2cf0025",
           "title": "特朗普总统表示,他将签署国会一致通过的芯片出口管制法案,尽管他认为该法案\"会引发很多问题\"(NBC News).",
           "url": "https://www.techmeme.com/261224/p21#a261224p21",
@@ -3846,6 +3981,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-25",
           "summary": "拳击日是您消化前一天所有过度行为的日子, 试图恢复, 并想知道为什么没有人给你 那种神奇的科技装备,你扔了几个重的提示 到大日子为止。 不过别管了 你现在可以享受拳击日的科技销售了 在英国这里到G"
+        },
+        {
+          "id": "tomshw-6a643bfd",
+          "title": "土制1 640英尺远程微波无人驾驶飞机防御系统仅需270美元——录像显示,四台四合机被击落",
+          "url": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
+          "source": "Tom's Hardware",
+          "layer": "compute-hardware",
+          "published": "2026-12-25",
+          "summary": "木头电脑和热糊涂制造器 技术成份公司 已经进入了无人机的民主化防御 在小企业YouTube频道的一则新视频中,它揭示了一个自制无人机杀手,其1,640英尺(500米)的射程总共需要约270美元才能组合起来。"
         },
         {
           "id": "tomshw-c98e0b10",
