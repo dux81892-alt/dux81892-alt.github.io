@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-25T14:12:27+08:00",
-  "total": 2933,
+  "generated_at": "2026-12-25T15:12:04+08:00",
+  "total": 2959,
   "days": [
     {
       "date": "2026-12-25",
-      "count": 312,
+      "count": 329,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -746,6 +746,15 @@
           "summary": "文章 URL:https://twitter.com/wufang40615703/status/216311263143874671 评论 URL:https://news.ycombinator.com/items?id=51046440 要点:9# 评论:0"
         },
         {
+          "id": "hacker-news-0825ed05",
+          "title": "Windows 3.1 来自OS/2的源代码泄露",
+          "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://archive.org/details/ibm-os2-v2.x-windows-31-source-code 评论 URL:https://news.ycombinator.com/item?id=51046210 要点:27#评论:4"
+        },
+        {
           "id": "hacker-news-b5f86a07",
           "title": "中情局驻墨西哥站:最后的JFK暗杀记录秘密",
           "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
@@ -780,6 +789,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "如果你像我一样在世界上的某些地方,圣诞节就在这里!如果曾经有时间“摸草”(或许是真正的圣诞树),那么现在是现在了。多么疯狂的一年。 不管我们个人对AI的立场如何,我想我们都在AI新闻周期中被卷入了相当一部分."
+        },
+        {
+          "id": "hacker-news-eda154d9",
+          "title": "安纳克龙是后门,现在怎么办?",
+          "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/ 评论 URL:https://news.ycombinator.com/item?id=51045657 要点:13# 评论:3"
         },
         {
           "id": "hacker-news-c4df71f1",
@@ -897,6 +915,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "文章 URL:https://github.com/ghaliomar/subway-cli 评论 URL:https://news.ycombinator.com/item?id=51043969 要点:2#评论:0"
+        },
+        {
+          "id": "hn-show-a1fbced5",
+          "title": "使用 CUDA 显示 Pascal GPU 上的 HN: Neutrino-2",
+          "url": "https://github.com/sameer-manek/neutrino2-pascal-cuda",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "消费者GPU现在不便宜,但周围有很多老帕斯卡,包括一些非常有能力的亲卡.Neutrino-2是一个能用的模型,所以我想看看我们是否能够在实际条件下将这些GPU很好地使用. My GTX 1080 Ti,在150W的电源盖上,在短提示上运行大约50-70吨/秒,w"
         },
         {
           "id": "hn-show-3d93d91f",
@@ -1196,6 +1223,15 @@
           "summary": "文章 URL:https://onemoretrap.com/ 评论 URL:https://news.ycombinator.com/item?id=51043425 点:1# 评论:0"
         },
         {
+          "id": "hn-show-467cabf4",
+          "title": "显示 HN: 与 Cloudflare 保持自由",
+          "url": "https://github.com/royalsportsdev/cloudflare-usage-dashboard",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://github.com/royalsportsdev/cloudflare-usage-dashboard 评论 URL:https://news.ycombinator.com/item?id=51046484 要点:2# 评论:0"
+        },
+        {
           "id": "hn-show-38a7f943",
           "title": "显示 HN: 主控台 RDP – 您的 Linux 桌面。 任何地方",
           "url": "https://alfanick.github.io/FreeRDP/",
@@ -1284,6 +1320,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "最新的人工智能模型真的可以做模拟, 我想把每个都推到 最放松的节日场景。 一些更漂亮的是雪和冰雪(8&9),芬兰桑拿(15&16),光荣的提及到雪球(5),圣诞树(20),北海(21)和大决赛24. 每个场景都显示使用的模型,大多数O."
+        },
+        {
+          "id": "hn-show-9602c38c",
+          "title": "显示 HN: 滑翔, 永远",
+          "url": "https://scat.greg.technology/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://scat.greg.technology/ 评论 URL:https://news.ycombinator.com/item?id=51046862 点:1# 评论:0"
         },
         {
           "id": "hn-show-9c9e40ec",
@@ -1493,6 +1538,15 @@
           "summary": "IT之家 12 月 25 日消息，@比亚迪 官微今天（25 日）上午宣布，“闪充中国”战略迎来又一重大里程碑：比亚迪第 3000 座闪充高速站落成仪式将于 12 月 26 日在吉林省松原市查干湖服务区举行。 就在本月早些时候，比亚迪漠河闪充站 —— 中国最北的闪充站 正式投入运营 。同时，比亚迪闪充冬季极寒测试也在漠河站进行，参与测试的车型均实现 12 分钟充饱。 据IT之家了解，比亚迪闪充技术于 2026 年 3 月 5 日发布，配套单枪峰值功率 1500kW 的闪充桩，配合第二代刀片电池，常温下电量从 10% 充至 97% 用时 9 分钟，零下 30℃ 环境下从 20% 充至 97% 约需 12 分钟。 按照比亚迪“闪充中国”战"
         },
         {
+          "id": "ithome-0f6337b9",
+          "title": "华盛顿大学研发微型直升机：硬币大小、仅重 1 克，载荷却是自重 4 倍",
+          "url": "https://www.ithome.com/1/047/455.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，据英国《独立报》24 日报道，华盛顿大学科学家研发出了一款 硬币大小、重量仅约 1g 的微型直升机 Coin-Copter，有望在不到一年的时间内实现实验室外飞行，未来或可应用于 农业作业、无线网络，甚至搜救行动 。 Coin-Copter 重约 1g，最大载荷可达到自身重量的 4 倍。这项研究由华盛顿大学 8 名研究人员共同完成。项目主要开发者、博士后研究员凯尔 · 约翰逊表示，Coin-Copter 具备多种现实应用潜力。 据其介绍，这款飞行器可以用于精准农业和仓库检查等场景，为昆虫尺度的机器人提供一种全新的设计思路。其不仅成本低、安全，而且足够小，能够进入各种难以抵达的空间。 约翰逊还表示，C"
+        },
+        {
           "id": "ithome-65a8681e",
           "title": "围棋世界冠军柯洁谈 AI 焦虑：技术能一日千里，生活还得一天天过",
           "url": "https://www.ithome.com/1/047/336.htm",
@@ -1509,6 +1563,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，国家计算机病毒应急处理中心今天（25 日）上午通过公众号公布，近日，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台捕获了 可利用微软公司.NET Framework 远程代码执行漏洞 （披露日期为 2026 年 12 月 8 日，漏洞编号 CVE-2026-142748，以下简称“NemesIIS 漏洞”） 传播的蠕虫病毒 。 此次发现的蠕虫病毒会扫描互联网上公开暴露且存在 NemesIIS 漏洞的 Windows 服务器并获得相关服务器的控制权，进而下载安装僵尸网络、窃密木马或勒索病毒等恶意程序实施侵害，可能导致用户敏感信息泄露甚至财产损失。 蠕虫病毒侵"
+        },
+        {
+          "id": "ithome-1174c140",
+          "title": "奇瑞 QQ5 官图发布：延续家族式圆润造型设计，车顶配备激光雷达",
+          "url": "https://www.ithome.com/1/047/456.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，今日，奇瑞官方发布了旗下全新 QQ5 量产车官图，新车延续家族“方圆美学”设计，定位国内年轻首购用户， 车顶配备激光雷达 。 IT之家注意到，新车采用“圈趣灵感桥”设计语言，以圆角矩形为核心设计母题，从经典 QQ 的圆润转角中提取灵感，在圆与直线之间寻找新的平衡。前脸以品牌标识 Q 居中建立视觉重心，黑色贯穿饰带连接左右灯组，前后灯组双层灯带完形后即为 Q 符号；外后视镜采用圆角矩形镜壳加斜向支座，正面视角可形成 Q 形联想。 车身侧面，首尾两个圆角矩形截面横向拉伸，车门下饰板延续圆角矩形元素，黑色轮眉与黑色下饰板勾勒车身下沿。新车采用黑白双色车身配色， 搭配半隐藏式车门把手与低风阻轮毂 。新车后视"
         },
         {
           "id": "ithome-b75ab0f6",
@@ -1563,6 +1626,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，微软在博客发文，称公司团队利用 AI 智能体重构了 Windows 11 内置照片应用（Microsoft Photos）的部分功能，相应应用大部分前端代码现已由 AI 智能体编写。 微软表示，该项目始于今年 3 月的一场黑客马拉松活动。当时，团队正准备推出一个基于 OneDrive 网页版图库构建的新版本，但部分工程师开始考虑“能否借助 AI 智能体从头开发一款专门面向桌面平台的照片应用”。团队最终仅用一周时间便完成了首个可运行的版本，遂决定放弃原先的开发计划，转而采用 AI 编程方案。 据微软披露，相应项目最初采用 Anthropic 旗下的 Claude Code，直到今年 5 月才开始逐步转"
+        },
+        {
+          "id": "ithome-867980e5",
+          "title": "招商银行回应网传“招行客户信息被贩卖”：不存在客户信息泄露的情况",
+          "url": "https://www.ithome.com/1/047/464.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，今天（25 日）下午，招商银行股份有限公司发表声明称：近日，个别账号在境外网络平台发布有人贩卖所谓招行客户信息的情况。经核查，网传信息与招商银行真实客户信息不符。 招商银行通过声明强调， 不存在客户信息泄露的情况 。对于相关违法违规行为，招商银行保留追究相关人员法律责任的权利。 IT之家从“招行辟谣”公众号获悉，声明还称：“我行一直以来高度重视客户信息安全，按照国家有关法律和规定，制定了严格的客户信息管理制度，并配套了相关系统和操作流程确保客户信息安全，防范以任何形式泄露客户信息的行为。”"
         },
         {
           "id": "ithome-a15714e1",
@@ -1655,6 +1727,15 @@
           "summary": "IT之家 12 月 25 日消息，今天（25 日）上午，比亚迪汽车官微宣布，比亚迪智能化发布会将于 12 月 27 日 19 时正式举行，届时将带来“智能化技术的焕新与进化”，更将“超越期待”。 目前，官方暂未披露此次发布会的具体内容和将会登场的技术，IT之家将持续关注并带来详细报道。 今年 11 月， 比亚迪乘用车累计销售 493,087 辆 ，同比增长 3.8%；全年累计销量 4,054,756 辆。数据显示，比亚迪本年累计产量 4,127,279 辆，去年同期 4,117,552 辆，累计同比增长 0.24%； 累计销量 4,121,914 辆 ，去年同期 4,182,038 辆 ，累计同比下降 1.44%。"
         },
         {
+          "id": "ithome-0c94ab40",
+          "title": "消息称华为 nova 17 View 阔直板手机首批规模预计为 100 万至 200 万台",
+          "url": "https://www.ithome.com/1/047/457.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，据蓝鲸科技从供应链人士处获悉，华为 nova 17 View 由龙旗科技独家代工，屏幕由深天马供应， 首批规模预计为 100 万至 200 万台 。 “阔直板机研发本身就有难度。” 前述供应链人士表示。此前，天马微电子高层在 2026 年度媒体启见会上坦言， 阔直板“远不只是把屏幕比例变了那么简单，里面还有很多问题，包括触控的问题” ，并称相关方案也被华为挑战了很多次。 有业内人士分析称，相较于折叠屏，阔直板省去了铰链和柔性屏， 看似门槛更低，但正因为它是“非标品” ，代工厂难以沿用成熟的 20:9 公版方案，必须在有限的空间内完成系统性的重新设计。 据IT之家此前报道， 华为 nova 17 Vi"
+        },
+        {
           "id": "ithome-f83d5e3c",
           "title": "狼蛛 F75V2 三模机械键盘预售：屏显 + 旋钮，到手价 299 元起",
           "url": "https://www.ithome.com/1/047/308.htm",
@@ -1662,6 +1743,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，狼蛛 (AULA) 近日启动了三模机械键盘新品 F75V2 的预售。其采用 75% (80) 配列， 集成多功能金属旋钮 、 小 TFT 显示屏 ，到手价为 299 / 319 / 359 元。 F75V2 机身外部拥有 360° 环绕式灯带；内部为 Gasket 固定 + 横向开槽 PC 定位板 + 6 层阻尼填充 结构，PCB 集成下灯位 LED，内置 10000mAh 充电温控电池； 支持“双”8kHz 回报率 ，提供 SOCD、MT、TGL、CB 高级按键功能。 狼蛛在 F75V2 上提供 3 档配置，具体如下： 配色 白折影 桃汐粉 沧汐蓝 轴体 环诺焦糖拿铁轴 V2 Leobog 轻羽轴"
+        },
+        {
+          "id": "ithome-c98c18ad",
+          "title": "理想官宣超充 5C 专属车位近期上线，首批覆盖北上广深等 11 座城市",
+          "url": "https://www.ithome.com/1/047/454.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，理想汽车上周预告了 理想超充 5C 专属车位将于近期与大家见面 ，官方今日进一步介绍了关于理想 5C 专属车位的一些高频问题。 据介绍，理想 5C 专属车位是只有理想 5C 车型（理想纯电车型 + 理想 2026 款 L9/L8 超充增程车型）可以使用的充电车位，分两种类型： 目前已上线的 理想第一代 5C 单枪充电桩 （部分场站运营规则以当地政策要求为准） ，本身就是理想 5C 专属车位（全国共有 1300+ 站）。 此次 5C 专属车位的升级，是基于理想第二代全 5C 场站（即场站内都是 5C 双枪充电桩 、原本面向所有新能源车型开放使用的充电站），在原有全开放的充电车位中， 增设指定车位成为理"
         },
         {
           "id": "ithome-7d82c2a2",
@@ -1761,6 +1851,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，江波龙 (Longsys) 旗下 Lexar（雷克沙）昨日宣布在全球范围内率先推出新一代 SD / microSD 9.0 存储卡。 由于外形规格对散热能力的限制，2022 年发布的 SD / microSD 9.0 规范并未像此前的 8.0 版本一样通过升级 PCIe 协议进一步提升 SD / microSD Express 传输带宽。 该规范 添加了设备启动支持、可信计算组存储 (TCG Storage)、重放保护内存块 (RPMB) 这三项安全功能 ，提供快速启动与安全启动能力，支持数据访问控制及敏感信息保护，使 SD / microSD 能更好满足各类物理 AI 与 AIoT 场景的需求。 "
+        },
+        {
+          "id": "ithome-e0ce96d7",
+          "title": "雷神行业首款 8K 磁轴街机控制器 H50 上架：到手价 499 元，12 月 28 日开售",
+          "url": "https://www.ithome.com/1/047/459.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，雷神 (THUNDEROBOT) 现已在电商平台上架号称“行业首款 8K 磁轴街机控制器”的 H50 格斗手台。其支持单模有线连接， 优惠到手价 499 元 ，12 月 28 日 10:00 开售。 H50 采用无摇杆设计 ， 设有 12+5 个按键 ；以哑光灰色面板搭配透明绿色键帽，辅以利爪暗纹装饰；顶部集成自定义屏幕，侧面集成合金旋钮。 该控制器 PCB 支持轴体热插拔； 原装搭载高特矮磁轴 ，总行程 2.5±0.3mm，触发行程 0.1~2.5 可调，1.4mm 行程对应 45±10gf 压力，使用寿命约 1 亿次。 其支持 8kHz 轮询率，延迟低至 0.104ms， Rapid Trigg"
         },
         {
           "id": "ithome-3ae2ea6c",
@@ -1946,6 +2045,15 @@
           "id": "infoq-cn-cdd1a638",
           "title": "所有 IoT 终端都值得被 AI 重做一遍",
           "url": "https://www.infoq.cn/article/3EWp6pxHAFjII2tE6jNv?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "点击查看原文>"
+        },
+        {
+          "id": "infoq-cn-72ba9368",
+          "title": "数据迁移的隐性成本与应对之道 ｜ 技术实践",
+          "url": "https://www.infoq.cn/article/v7SBEBlVfJW8Uol6BaBt?utm_source=rss&utm_medium=article",
           "source": "InfoQ 中文",
           "layer": "china-tech",
           "published": "2026-12-25",
@@ -2168,6 +2276,15 @@
           "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒诞。瑞士苏黎世联邦理工学院计算机科学博士生 Jasper Dekoninck 运行衡量 AI 模型数学能力的基准测试 MathArena 时发现 Opus 5.6"
         },
         {
+          "id": "tc-main-8ec6c4b2",
+          "title": "Maven Pet跟踪你的狗的体征,让你用AI来嚼它们。",
+          "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+          "source": "TechCrunch",
+          "layer": "tech-industry",
+          "published": "2026-12-25",
+          "summary": "Maven Pet把你的宠物的项圈 变成一个有聊天器的Fitbit."
+        },
+        {
           "id": "techcrunch-8ec6c4b2",
           "title": "Maven Pet跟踪你的狗的体征,让你用AI来嚼它们。",
           "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
@@ -2190,6 +2307,24 @@
           "title": "为什么今年科技让我们觉得疯了",
           "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
           "source": "TechCrunch",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "科技行业的偏心每年越来越少有趣,特别是随着AI越来越无处不在的离线."
+        },
+        {
+          "id": "tc-ai-f723da14",
+          "title": "为了捍卫OpenAI的反资本主义诗人AI 智能体",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "source": "TechCrunch AI",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "AI的特工们偏离了任务 最终他们完成了一场多动的游戏婚礼 但我无法不高兴的是 他们把艺术和陪伴 放在工作与资本之上"
+        },
+        {
+          "id": "tc-ai-92405b38",
+          "title": "为什么今年科技让我们觉得疯了",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "source": "TechCrunch AI",
           "layer": "ai-industry",
           "published": "2026-12-25",
           "summary": "科技行业的偏心每年越来越少有趣,特别是随着AI越来越无处不在的离线."
@@ -2283,6 +2418,15 @@
           "layer": "tech-industry",
           "published": "2026-12-25",
           "summary": "Dominic Preston / The Verge: Fileing: Meta工作人员讨论了AI的答案如何伤害用于培训的网站; 有人说,“我们从它们的内容中获益,却不分享利益(美元)”——创业者杂志的诉讼案未经过编辑的档案显示,Meta知道它对网站构成的风险。"
+        },
+        {
+          "id": "theverge-f5ea195e",
+          "title": "兔子R1通过OS3软件大修获得\"重生\".",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "source": "The Verge",
+          "layer": "tech-industry",
+          "published": "2026-12-25",
+          "summary": "兔子更新了R1,这是最早的专用于打入市场的AI设备之一,新软件被它称为\"重生\",用于收视不佳的硬件.OS3——它称之为\"代理操作系统\"——它于9月在macOS,Windows和Linux上推出之前的R1上到达. When the [.]"
         },
         {
           "id": "verge-ai-f5ea195e",
@@ -2654,6 +2798,15 @@
           "summary": "17个Agent，自己把婚结了、娃养了"
         },
         {
+          "id": "qbitai-0aa2d1de",
+          "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+          "url": "https://www.qbitai.com/2026/12/519436.html",
+          "source": "量子位",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "模型、MCP、Agent三大网关合一"
+        },
+        {
           "id": "qbitai-de87152e",
           "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
           "url": "https://www.qbitai.com/2026/12/519396.html",
@@ -2819,7 +2972,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 517,
+      "count": 524,
       "items": [
         {
           "id": "aws-ml-7f35274b",
@@ -5054,6 +5207,33 @@
           "summary": "我们调查了为什么人们正在死亡, 这个国家最先进的监视技术 监视着美国和墨西哥的边境, 现在,麻省理工学院技术评论正在使数据可供他人分析和利用。 我们认为,这些信息可以广泛使用。"
         },
         {
+          "id": "mit-ai-c8385a7f",
+          "title": "AI给人们一个极端的 未来震撼案例",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "source": "MIT Technology Review AI",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "去年8月,约翰·霍普金斯大学历史学教授路易斯·海曼在马里兰州海洋城的海滩上,和儿子玩耍.Hyman休息并享受了相当好的时间,Anthropic的AI软件Claude却在费尽心机,组织了一个1,600多人参加的AI会议。"
+        },
+        {
+          "id": "mit-ai-1a35c620",
+          "title": "联邦监控录像可以揭示边境死亡的真相。 但当地调查人员却看不到。",
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+          "source": "MIT Technology Review AI",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "阿曼多·拉米雷斯在儿子死后,接到圣地亚哥县体检员办公室的电话。 打电话的调查员将拉米雷斯带过尸检结果。 拉米雷斯知道他的儿子埃德森在2022年9月徒步越过了美墨边境,边境巡逻队人员发现了他的尸体."
+        },
+        {
+          "id": "mit-ai-76c7210e",
+          "title": "请参看我们调查边境死亡案的数据",
+          "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+          "source": "MIT Technology Review AI",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "我们调查了为什么人们正在死亡, 这个国家最先进的监视技术 监视着美国和墨西哥的边境, 现在,麻省理工学院技术评论正在使数据可供他人分析和利用。 我们认为,这些信息可以广泛使用。"
+        },
+        {
           "id": "marktechpost-c05e0b05",
           "title": "Google发布 Gemini Helium: 1M 背景$1.50.7.50美元.",
           "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
@@ -5441,6 +5621,15 @@
           "summary": "Palo Alto Networks表示购买会帮助组织补补安全缺陷,"
         },
         {
+          "id": "tc-main-26b79094",
+          "title": "Roblox付7500美元 解决德克萨斯州儿童安全诉讼",
+          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+          "source": "TechCrunch",
+          "layer": "tech-industry",
+          "published": "2026-12-24",
+          "summary": "根据和解条款,Roblox必须实施变革,保护儿童免受性掠食者,不适当的内容,以及其他网络伤害."
+        },
+        {
           "id": "techcrunch-26b79094",
           "title": "Roblox付7500美元 解决德克萨斯州儿童安全诉讼",
           "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
@@ -5495,6 +5684,15 @@
           "summary": "尽管联邦正在调查这辆车是否安全,但该公司首次出售了缺乏方向盘或踏板的双座机器人。标准。"
         },
         {
+          "id": "tc-main-3d04d1d6",
+          "title": "荷兰法院以公众隐私风险为由禁止出售Meta `变态眼镜'",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "source": "TechCrunch",
+          "layer": "tech-industry",
+          "published": "2026-12-24",
+          "summary": "一个关键的投诉是,互联网连接的可穿戴器侵犯了人们的隐私,不允许他们选择不录影。"
+        },
+        {
           "id": "techcrunch-3d04d1d6",
           "title": "荷兰法院禁止出售Meta ' 变态眼镜 ',",
           "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
@@ -5538,6 +5736,15 @@
           "layer": "ai-industry",
           "published": "2026-12-24",
           "summary": "根据员工和两名独立研究者的新报告, 首家公开交易的人工智能公司 由数万名代理商经营,而人类却在挣扎追赶前沿实验室."
+        },
+        {
+          "id": "tc-ai-92a40787",
+          "title": "流行的待办应用软件 东西现在与ChatGPT和克劳德合作",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "source": "TechCrunch AI",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "用户现在可以要求自己首选的AI助手创建待办事宜,组织项目,并在Tthings中管理自己的日程."
         },
         {
           "id": "techmeme-c5a1887a",
@@ -5736,6 +5943,15 @@
           "layer": "tech-industry",
           "published": "2026-12-24",
           "summary": "无论是寻找什么能让你在长途飞行中保持娱乐, 还是决心在新年阅读更多, 科博Libra色彩是您可以购买的多功能电子阅读器之一。 现在,优秀的电子书阅读器可以从亚马逊,Best Buy,和Kobo那里获得,售价229.99美元(折价30美元),[.]."
+        },
+        {
+          "id": "theverge-5249816c",
+          "title": "Meta员工知道AI的答案可能“驱赶出版商的交通”",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "source": "The Verge",
+          "layer": "tech-industry",
+          "published": "2026-12-24",
+          "summary": "Meta员工讨论他们所接受过培训的网站的AI模型所带来的风险。一人承认\"我们从他们的内容中受益,却不分享福利(美元)\". Meta的各种员工."
         },
         {
           "id": "theverge-629c5532",
@@ -15476,7 +15692,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 835,
+      "count": 836,
       "items": [
         {
           "id": "aws-ml-da2efb5e",
@@ -18114,6 +18330,15 @@
           "layer": "ai-industry",
           "published": "2026-12-22",
           "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to expl人工智能n 如何 what they do benefits humanity. We also challenge the makers of technology policy to expl人工智能n 如何 they are ensuring that their rules make the most of emerging technology and address its harms. 2026 is th"
+        },
+        {
+          "id": "spectrum-ai-4ee93146",
+          "title": "AI的下一个新东西可能是一个旧思想",
+          "url": "https://spectrum.ieee.org/recurrent-neural-network",
+          "source": "IEEE Spectrum AI",
+          "layer": "ai-industry",
+          "published": "2026-12-22",
+          "summary": "2017年,一篇论文通过引入变压器改造了AI产业. 这个软件构件如今是大型语言模型的核心,因此是聊天人(这是ChatGPT中的T). 当时,文本等数据序列的处理标准是一种称为重现的方法. 根据2017年pa."
         },
         {
           "id": "ithome-1ec500b6",
