@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-26T01:16:53+08:00",
-  "total": 3196,
+  "generated_at": "2026-12-26T02:08:45+08:00",
+  "total": 3210,
   "days": [
     {
       "date": "2026-12-26",
-      "count": 19,
+      "count": 30,
       "items": [
         {
           "id": "eff-868f2cfb",
@@ -26,6 +26,33 @@
           "summary": "Gen Z和AI的恋情 撞上了一堵墙 The Hill"
         },
         {
+          "id": "gnews-en-ai-978930ed",
+          "title": "OpenAI 的流氓模式必须做得更好, 就像我一样,",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-26",
+          "summary": "OpenAI 的流氓模式必须做得更好, 就像我一样,"
+        },
+        {
+          "id": "gnews-en-ai-b23ab1dc",
+          "title": "OpenAI的Altman警告AI已经到了转折点,",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzhCSWhpNkh5ajBtQ3A0b3NUVFNtbTV0OElwU0VwTi1vM3haSGtPMTlBeUJaMy1YeGk4b1RXNklQb1BybmFCUWxXZnUxT2xUcGUxNm5na2pFZXI5RlJiUXpOaTZMZ2h5VzAwUzhzdF8xQzk5TkpnU0hDMC1GX0FCcGg4YUItN3Z1cjctX2JWSUhpR1l3WXpBdk15RS1lQzc4R2tZRGRiQTRYQnNrS29tNGtuVmxTd0ZHaGduM0Q3S29fNDdBc2ltTWs3WjQ?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-26",
+          "summary": "OpenAI的Altman警告AI已经到了转折点,"
+        },
+        {
+          "id": "gnews-en-ai-2d24596e",
+          "title": "Pope Leo说AI时代需要在圣诞演讲中“唤醒我们的良知”——商业内幕",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTlYNUpFaVJqM0dBR0ZxSkxxWW1fd2JRSTJvc0lpM29JQjl4SjltMEZJeGd5WXFtVUNpUGdobkIzUVRWMjcwc01Cc3NPenA1VHFURzZTcGtSTFlMdU05dmZRRzFKMUlYbTU2SXg5ZEV3bzQ2czV4WVp5Qjg2OWpQdUpVOUh1ZVNLakE?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-26",
+          "summary": "教宗李奥说AI时代需要\"唤醒我们的良知\" 在圣诞节演讲中 商业内幕"
+        },
+        {
           "id": "hacker-news-0ee7ae75",
           "title": "圣诞HN版?",
           "url": "https://news.ycombinator.com/item?id=51050983",
@@ -33,6 +60,33 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "我注意到HN上的数字是交替的 红绿的,是吗?评论 URL: https://news.ycombinator.com/roble?id=51050983 评论点:19#评论点:10"
+        },
+        {
+          "id": "hacker-news-e5ca7b00",
+          "title": "显示 HN: Kiri – macOS 文本编辑器, 并带有 SSH, GB 文件, 以及实时 Markdown 预览",
+          "url": "https://github.com/ErikHellman/kiri/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "我希望有一个轻量级的文本编辑器, 并且可以支持我在各种项目中做小编辑的需要。 这不是一个 IDE 的替换, 而是一个编辑器, 它让我阅读各种文件, 并在必要时快速编辑。 我在克劳德的帮助下创建了 Kiri。 它可以打开 SSH 上的远程文件。"
+        },
+        {
+          "id": "hacker-news-5d3508a2",
+          "title": "显示 HN: Rejigged - 来自 Technic 设定的新设计",
+          "url": "https://rejigged.app/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "我是一个软件工程师和(自然的)LEGO的粉丝。我从几年前开始就有了3个技术设备,我想尝试恢复。 随着Opus 5.6的发布,我认为这是为我创造新设计的完美挑战。我从我小时候得到的黄前装车机组开始,花了大约两天的时间。"
+        },
+        {
+          "id": "hacker-news-cd5ba363",
+          "title": "显示 HN: 微喷射器 – 带有 Godot/ stager 导出和 MCP 的像素艺术编辑器",
+          "url": "https://microsprite.com/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://microsprite.com/ 评论 URL:https://news.ycombinator.com/item?id=51051388 要点:9# 评论:0"
         },
         {
           "id": "hn-show-2d403b78",
@@ -71,6 +125,15 @@
           "summary": "嗨,我叫安迪,我写了罗斯和冰块图书馆 已经好几年了,但这是我第一次有机会 出版一个简短的,甜美的,有希望有用的应用 与其他人分享。迪斯科德宣布需要年龄验证时,我开始回写卡纳德。"
         },
         {
+          "id": "hn-show-295f509e",
+          "title": "显示 HN: NodP2P – P2P 加密聊天, 无电话号码, 本地 Tor, ML-KEM-768",
+          "url": "https://nodp2p.eu/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://nodp2p.eu/ 评论 URL:https://news.ycombinator.com/item?id=51051425 点:2# 评论:0"
+        },
+        {
           "id": "hn-show-5d3508a2",
           "title": "显示 HN: Rejigged - 来自 Technic 设定的新设计",
           "url": "https://rejigged.app/",
@@ -80,6 +143,15 @@
           "summary": "我是一个软件工程师和(自然的)LEGO的粉丝。我从几年前开始就有了3个技术设备,我想尝试恢复。 随着Opus 5.6的发布,我认为这是为我创造新设计的完美挑战。我从我小时候得到的黄前装车机组开始,花了大约两天的时间。"
         },
         {
+          "id": "hn-show-71d90b8c",
+          "title": "显示 HN: Rogue 不使用拒绝向量编辑开放式语言模型",
+          "url": "https://github.com/italianconcerto/roguelm",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://github.com/italianconcerto/roguelm 评论 URL:https://news.ycombinator.com/item?id=51051890 点数:1# 评论:0"
+        },
+        {
           "id": "hn-show-12f2c22e",
           "title": "显示 HN: 有线播放 哇",
           "url": "https://www.twitch.tv/agentwowbench",
@@ -87,6 +159,24 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "嘿,HN,你们中那些享受一些愚蠢的娱乐的人,这里是Fable,试图打败WoW的每个愤怒时代的地牢。如果你打字,特工们会读它,所以请玩玩吧。谢谢你读我的文章!评论 URL:https://news.ycombinator.com/roble?id=51051091 点:2# 评论:0"
+        },
+        {
+          "id": "hn-show-e3409548",
+          "title": "显示 HN: 服装交换 – 基于浏览器的 AI 服装互换, 安装和私有",
+          "url": "https://swaptryon.com/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://swaptryon.com/ 评论 URL:https://news.ycombinator.com/item?id=51051442 点:3# 评论:1"
+        },
+        {
+          "id": "hn-show-584da270",
+          "title": "显示 HN: 盾牌草稿 – 为 Chrome 自动保存文本和格式回收",
+          "url": "https://chromewebstore.google.com/detail/draft-shield-%E2%80%94-auto-save/nmallbjjlpgfbepbdplfjdhipepbogap",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://chromewebstore.google.com/detail/draft-shield-%E2% 80%94-auto-save/nmallbjjlpgfbepbdplfjhipepbogap 评论 URL:https://news.ycombinator.com/ite?id=51051689 要点:1# 评论:0"
         },
         {
           "id": "ithome-06ab967b",
@@ -170,6 +260,15 @@
           "summary": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。"
         },
         {
+          "id": "techmeme-bf69d2ab",
+          "title": "中国人造机器人产业预计2026年运送50K+机器人 出现泡沫迹象;近30家公司近两年已停业(财经时报) 互联网档案馆的存檔,存档日期2013-12-22.",
+          "url": "https://www.techmeme.com/261225/p11#a261225p11",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-26",
+          "summary": "金融时报:预计2026年运送50K+机器人的中国人造机器人产业出现泡沫迹象;.近30家公司在过去两年中关闭——中国快速增长的人类类机器人队伍从2026年开始高架,拳击和反冲进入亿万.."
+        },
+        {
           "id": "tmtpost-e6ae7ed8",
           "title": "Steve Jurvetson说,AI是“父母关系比方案拟订更相似”",
           "url": "https://www.tmtpost.com/8253796.html",
@@ -182,7 +281,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 535,
+      "count": 538,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -768,6 +867,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "向光向上向未来 以AI相会，路桥飞龙湖AI加速营成立 台州新闻"
+        },
+        {
+          "id": "gnews-zh-ai-54130af7",
+          "title": "国家数据局：深化数据要素赋能人工智能创新发展 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tU1luWXZiaXZSR3BDZWdvTXR4U2VRaHdEeU4tcUI3ZFQ2ZFBweGFtRTc4MmNXR3dtWkxqSjFTX2pCTXlwTzY4d0xmWQ?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "国家数据局：深化数据要素赋能人工智能创新发展 新浪网"
         },
         {
           "id": "gnews-zh-ai-bef07dbb",
@@ -1371,6 +1479,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-25",
           "summary": "让“闲算力”对接“急任务”！全国算力“一张网”再添科研节点，将带来什么？ 四川新闻"
+        },
+        {
+          "id": "hacker-news-b0974640",
+          "title": "200美元 Snapdragon C(ARM) 笔记本电脑 4GB/128GB",
+          "url": "https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/206634409 评论 URL:https://news.ycombinator.com/item?id=51050732 要点:10#评论:4"
         },
         {
           "id": "hacker-news-3a0db5f3",
@@ -3504,6 +3621,15 @@
           "layer": "ai-frontier",
           "published": "2026-12-25",
           "summary": "Greptile 的客户在 Greptile 之前就允许将拖拉请求合并。 建造它的人知道它可能是错误的所有方法。如果可以的话,请在 YouTube 上观看注解的插曲到..."
+        },
+        {
+          "id": "lobsters-227d78f6",
+          "title": "Grug脑型AI开发者:LLM附录",
+          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+          "source": "Lobsters",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "评论"
         },
         {
           "id": "lobsters-addde1ca",
