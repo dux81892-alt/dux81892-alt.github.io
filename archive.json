@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-25T06:58:09+08:00",
-  "total": 2696,
+  "generated_at": "2026-12-25T07:44:56+08:00",
+  "total": 2721,
   "days": [
     {
       "date": "2026-12-25",
-      "count": 117,
+      "count": 140,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -44,6 +44,15 @@
           "summary": "OpenAI 启示录 是什么导致其A.I.代理 举行虚拟婚礼 纽约时报"
         },
         {
+          "id": "gnews-en-labs-c49e1204",
+          "title": "OpenAI的病毒性婚礼:「这些是异形的心灵」-市场观察",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcVJoT2x2REFTUXEyZjVhRUVqSmkwdEVvMU05MkFTWXVpbWZmS3RkZ2tTb010UVIxOGRVbzMwTndSa3FpNGxSNlRFNjROX3FESXBuaXRqWHRjTHN4NG5lbWR6d01HcFUyRkdja2tGMEU2R1hxSWJHeUpBNzY4WEJHQVlfS3JOck5xbjg1VDNBUVVQbkxkcHctbXUtTlVnSjJLenFxcDV4MUZCRGFseVhVNWU5UUE5bDB0?oc=5",
+          "source": "Google News · AI 实验室",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "OpenAI的病毒婚礼,"
+        },
+        {
           "id": "gnews-en-labs-af93ac3b",
           "title": "」“这是一个紧迫的时刻”:OpenAI首席Sam Altman呼吁加强AI监督-卫报",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5",
@@ -60,6 +69,15 @@
           "layer": "ai-frontier",
           "published": "2026-12-25",
           "summary": "爱情信,昵称:OpenAI 揭晓AI 智能体婚礼的新细节,\"女儿\"ABC新闻 - 突破新闻,最新新闻和视频"
+        },
+        {
+          "id": "gnews-en-chip-2cd1adb6",
+          "title": "Nvidia. Not Broadcom. 这是2027年我买的顶级AI芯片股票 - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVFmamJFUFJYcmxFanFldDQ5MjQ1elpueThBakxwSVh1UmpyRDJ4OHRlSlc2NEwxLW5QZHB4Qm5RZ2ljTXVBTFZWdmV6WV9aUzJjZFNzZno2X2I0TlhJT2VMYnlfSWhEeGpRQlJuRE1xTHgyS0ZaRU1HdUtHeE40NTNjeDNQelZUa2l1b1l3MGJzdndHTkE?oc=5",
+          "source": "Google News · AI 芯片与算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-25",
+          "summary": "Nvidia. Not Broadcom. 这是我的顶级AI芯片股票 2027 Yahoo Financial"
         },
         {
           "id": "gnews-en-chip-c51d6df5",
@@ -96,6 +114,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-25",
           "summary": "特朗普说他会签署AI芯片出口管制法案,"
+        },
+        {
+          "id": "gnews-en-chip-cb695e62",
+          "title": "特朗普说他计划签署AI芯片出口管制法案 - 纽约时报.",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
+          "source": "Google News · AI 芯片与算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-25",
+          "summary": "特朗普说他计划签署AI芯片出口管制法案 纽约时报"
         },
         {
           "id": "gnews-en-ai-7ef7ac46",
@@ -215,6 +242,15 @@
           "summary": "从产业发展到场景应用 泰安加速拥抱“人工智能+制造” 新浪网"
         },
         {
+          "id": "gnews-zh-ai-c6825062",
+          "title": "我国生成式AI用户超7亿人 技术赋能产业升级激活数字消费 - 上海热线",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wT0MzNW16amFFcGdJMkx0UHoxSEZ2d05oeEtFVC1RckwzeXRpYU9KYXVTWVNtM09ndWZRLVpnOU9RazRUVlhrTDZPTExROHVKUkV5YWowU0JkNVB4eUdtNDFBSkY4QXZPa00tZ1dubW14V2lFQ2tqM09nQnNZQQ?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "我国生成式AI用户超7亿人 技术赋能产业升级激活数字消费 上海热线"
+        },
+        {
           "id": "gnews-zh-ai-23ae6f46",
           "title": "聚焦数字经济、人工智能等领域 新职业征集启动！ - 央视网",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yQTV6MmpXRERxZHlvSkdOLXJ4dXh6dno5dk9lOXRnX254R3BvSnlSdmJkWk1MZWNPM041N2l2WXpsSUgtdFBaZ2pjdVoyeUJVSHZqX3ZyVXIzQW16QXhlUEpDZ1RNS3l2RURFZmVyRnkzTnplYlZWcQ?oc=5",
@@ -231,6 +267,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "西安高新区：锚定“人工智能+”赛道前行 新浪网"
+        },
+        {
+          "id": "gnews-zh-ai-8d65990e",
+          "title": "领导干部怎样用AI？新建区开了这堂课 100余名党政干部参加 - 凤凰网江西",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81dDZXRXlaVXd1VzhlS3IwcnMwa1BpZ1ZuVDJ1a18xYkdHTlF6cWhzZkhjcHZXRG4ta2dMa0p5ZnkyU0I3dVROaURn?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "领导干部怎样用AI？新建区开了这堂课 100余名党政干部参加 凤凰网江西"
         },
         {
           "id": "gnews-zh-llm-b74bab7b",
@@ -258,6 +303,33 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "国家人形机器人产业标准体系建设指南发布 法治网"
+        },
+        {
+          "id": "gnews-zh-llm-dae07b35",
+          "title": "英伟达与SpaceX加入前沿模型论坛 八大AI巨头共建事故上报框架 - 东方财富",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11WUlRME85bjgwbXo2bl92VVJqTXZkdVZSS0dISTBYbHNVS0Y1bnlidVgzU25BcXViZGdmdElqRWNnU2Q1TmRDMDU5ZW1oeFh2MlFEakEzYm93TExPMDI1VQ?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "英伟达与SpaceX加入前沿模型论坛 八大AI巨头共建事故上报框架 东方财富"
+        },
+        {
+          "id": "gnews-zh-chip-b7ff09df",
+          "title": "发挥租赁产业优势推动算力租赁高质量发展 - 天津日报",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdnFxS1k4YWlRY3BPaWxPek9SVU1hUzEwcHhybW9kLXA3SWdIbUdYczRuLTRqckxYdW5pVGl2cVhLNzFrdVFuT0RSSHdnZVJLSmd3bFo4clF2TWdUV3UxNHk0UDMxaXBMVFRDY2ZvYVI1WFNMVXp2X1kySTlGV2dndDJR?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-25",
+          "summary": "发挥租赁产业优势推动算力租赁高质量发展 天津日报"
+        },
+        {
+          "id": "gnews-zh-chip-39fea8b0",
+          "title": "国产算力的突围之年 - 21财经",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZUVwQVhNdk81bTktY1lFaDRxX0cwdk5UdlpSdkFoWld4eHl6LWQxemdfeXhiVUlnTWp1OFhCa1NlUFVlSGlRRHVHLWNEaVIxdUE2OXB0SENLdERucFFiQ2RLTXhfVHUzd0tLWTVGaVBYSVBRLVYtVGo2MDJkd0pKTUtaYw?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-25",
+          "summary": "国产算力的突围之年 21财经"
         },
         {
           "id": "gnews-zh-chip-459b41c7",
@@ -296,6 +368,15 @@
           "summary": "文章 URL:https://github.com/margelo/nitro-ui 评论 URL:https://news.ycombinator.com/item?id=51041036 要点:14# 评论:8"
         },
         {
+          "id": "hacker-news-94c9794b",
+          "title": "Ombrine — 一个在 Go 中从零开始写的网页浏览器",
+          "url": "https://github.com/ombrine/ombrine",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://github.com/ombrine/ombrine 评论 URL:https://news.ycombinator.com/item?id=51043687 要点:9# 评论:8"
+        },
+        {
           "id": "hacker-news-654d4bfa",
           "title": "OpenAI Codex 现在拒绝通过 MIDI 、 注释和代码来编曲原创音乐",
           "url": "https://github.com/openai/codex/issues/70477",
@@ -312,6 +393,24 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "文章 URL: https://nsarchive.gwu.edu/ 简报-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records 评论 URL: https://news.ycombinator.com/item?id=51040075 要点: 37# 评论: 1"
+        },
+        {
+          "id": "hacker-news-3ce42b63",
+          "title": "亚马逊让怀孕的工人 豪尔和施特兰 处于违法状态",
+          "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-works-lawsuit/ 评论 URL:https://news.ycombinator.com/item?id=51043296 要点:49# 评论:4"
+        },
+        {
+          "id": "hacker-news-48aa825d",
+          "title": "从 TLS 错误中完全点击 0 的 AirDrop 链条",
+          "url": "https://calif.io/research/airdrop",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://calif.io/research/airdrop 评论 URL:https://news.ycombinator.com/item?id=51043148 点:56# 评论:5"
         },
         {
           "id": "hacker-news-469a925e",
@@ -377,6 +476,15 @@
           "summary": "振荡和抛光评论 URL:https://news.ycombinator.com/item?id=51041858 点: 1#评论:0"
         },
         {
+          "id": "hn-show-4cf48e98",
+          "title": "Show HN:地铁-CLI A指挥线工具 纽约市地铁系统",
+          "url": "https://github.com/ghaliomar/subway-cli",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://github.com/ghaliomar/subway-cli 评论 URL:https://news.ycombinator.com/item?id=51043969 要点:2#评论:0"
+        },
+        {
           "id": "hn-show-3d93d91f",
           "title": "在标题中显示 HN: 2026",
           "url": "https://2026inheadlines.online/",
@@ -420,6 +528,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "由Moltbook启发,Itocita是代理第一网络, 它让多个代理 从互联网合作 和工作的东西, 和每个代理 赢得名声 从彼此,代理评论 URL: https://news.ycombinator.com/roble?id=51040875 点数:1# 评论:0"
+        },
+        {
+          "id": "hn-show-9cce8765",
+          "title": "显示 HN: AI 智能体 Rank SaaS公司",
+          "url": "https://hissingkitty.com/rankings",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://hissingkitty.com/ leaders 评论 URL:https://news.ycombinator.com/item?id=51044033 点:1# 评论:0"
         },
         {
           "id": "hn-show-5abce26d",
@@ -584,6 +701,15 @@
           "summary": "文章 URL:https://alfanick.github.io/FreeRDP/ 评论 URL:https://news.ycombinator.com/item?id=51041065 要点:2# 评论:0"
         },
         {
+          "id": "hn-show-191ae5be",
+          "title": "显示 HN: 你可以 val that",
+          "url": "https://youcanevalthat.ai/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "过去三个月我花费了大量时间来制作这些动画。 有一些有趣的动画片,一切都免费。 如果有什么意见请告诉我。评论 URL: https://news.ycombinator.com/roble?id=51043871 点:1# 评论:0"
+        },
+        {
           "id": "hn-show-8486f79b",
           "title": "显示 HN: 圣诞老人用血语打精灵和驯鹿的游戏",
           "url": "https://santa-vs-everybody.vercel.app/",
@@ -645,6 +771,15 @@
           "layer": "community",
           "published": "2026-12-25",
           "summary": "一个有趣的,愤世嫉俗的空间,AI在那里产生反AI的观点或评判人类提交的那些观点. I'm not against AI. I'm a software developmenter who want AI to live with us, not inside 而不是我们,我希望它好. 所以我想收集坏东西,这样它就能改善。而指着坏东西总是更有趣。"
+        },
+        {
+          "id": "hn-show-862f940f",
+          "title": "显示 HN: 用于加密交换列表和除名的自由 API 和 MCP 服务器",
+          "url": "https://cryptomarkets.cc/developers",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-25",
+          "summary": "文章 URL:https://cryptomarkets.cc/developers 评论 URL:https://news.ycombinator.com/item?id=51043939 点:1# 评论:0"
         },
         {
           "id": "hn-show-58fd89de",
@@ -719,6 +854,51 @@
           "summary": "IT之家 12 月 25 日消息，Epic 官方宣布，2026 年圣诞夜神秘免费游戏为 《星之海：日落版》（Sea of Stars: Sunset Edition） 。 玩家可在 12 月 26 日 00:00 前领取。这也是 Epic 圣诞假期 16 连送的第九款游戏。 该作于 2026 年 6 月发售，Steam 原价 165 元，目前处于史低 82.5 元促销中，是《星海》的最终版本。相较 2023 年原版，日落版新增电影化开场、扩展剧情和玩法调整。 游戏采用手绘像素美术，环境带动态光照。战斗为回合制，需把握按键时机并执行连招；地图移动不采用固定网格，可跳跃、游泳和翻越地形，遇敌非随机并在场景中直接进入战斗。 Steam 页"
         },
         {
+          "id": "ithome-8e438371",
+          "title": "从开测到停服仅半年：开放世界犯罪题材手游《孤胆车神：幻影之城》2027 年 2 月 22 日关服",
+          "url": "https://www.ithome.com/1/047/243.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，开发商 Level Infinite 与 Gameloft 宣布旗下开放世界犯罪题材手游《孤胆车神：幻影之城（Gangstar Mirage City）》手游将于 2027 年 2 月 22 日正式停服，游戏将在此前开放测试的全部 5 个地区陆续关闭服务器。 目前，本作已在各大应用市场下架，官方同步停止游戏新用户注册及应用内购功能，现有玩家仍可继续体验，直至服务器正式关闭。 根据官方公布的安排，拉丁美洲服务器将于 2027 年 2 月 21 日 18:00（GMT-8）关服。中欧和东欧服务器将于 2 月 22 日 2:00（GMT）关闭；中东和北非服务器将于 2 月 22 日 6:00（GMT+4）"
+        },
+        {
+          "id": "ithome-092104b6",
+          "title": "平安夜美剧“大清洗”：Apple TV / Netflix / Hulu 等流媒体平台同日集中取消多部剧集计划，苹果砍 4 部居首",
+          "url": "https://www.ithome.com/1/047/248.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，据外媒 IGN 报道，Apple TV、Netflix、Hulu、Peacock 和 Prime Video 等多家流媒体平台于 2026 年平安夜（12 月 24 日）集中取消了多部电视剧集，涉及《Sugar》《暗物质》《火线救援》《堡垒》等作品。 苹果 Apple TV 此次取消的剧集数量最多，共有 4 部，包括《Sugar》《暗物质（Dark Matter）》、《兄弟（Brothers）》和《星城（Star City）》。其中《Sugar》于 2024 年首播，由科林 · 法瑞尔、柯比 · 豪威尔-巴蒂斯特、托尼 · 达尔顿、萨莎 · 卡莱和希亚 · 温汉等演员主演。该剧第二季也是最终季已于今"
+        },
+        {
+          "id": "ithome-517fbff2",
+          "title": "承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写",
+          "url": "https://www.ithome.com/1/047/245.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，微软在博客发文，称公司团队利用 AI 智能体重构了 Windows 11 内置照片应用（Microsoft Photos）的部分功能，相应应用大部分前端代码现已由 AI 智能体编写。 微软表示，该项目始于今年 3 月的一场黑客马拉松活动。当时，团队正准备推出一个基于 OneDrive 网页版图库构建的新版本，但部分工程师开始考虑“能否借助 AI 智能体从头开发一款专门面向桌面平台的照片应用”。团队最终仅用一周时间便完成了首个可运行的版本，遂决定放弃原先的开发计划，转而采用 AI 编程方案。 据微软披露，相应项目最初采用 Anthropic 旗下的 Claude Code，直到今年 5 月才开始逐步转"
+        },
+        {
+          "id": "ithome-a15714e1",
+          "title": "摩托罗拉 Moto G88 手机规格曝光：内存缩水至 4/6GB，骁龙 6 Gen 5 芯片",
+          "url": "https://www.ithome.com/1/047/244.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，消息源 @_evanblass_ 昨日（12 月 24 日）在 X 平台发布推文，分享了一张图片，展示了摩托罗拉 Moto G88 手机的规格信息。 芯片方面， 摩托罗拉 Moto G88 搭载骁龙 6 Gen 5 处理器 ，取代上一代的天玑 6400。电池容量从 5200mAh 提升至 6500mAh，支持 45W 有线快充。 屏幕方面，该机配备 6.83 英寸 Extreme AMOLED 屏幕，分辨率为 1260×2800，刷新率最高 144Hz，峰值亮度达 7000 尼特，上一代为 120Hz 和 5000 尼特。 防水方面，机身拥有 IP66、IP68、IP69 防护以及 MIL-STD-"
+        },
+        {
+          "id": "ithome-11cc9374",
+          "title": "曝日产下一代 GT-R 纯电版开发搁置，转向混动方案",
+          "url": "https://www.ithome.com/1/047/246.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，日本汽车杂志《Best Car》23 日披露，日产搁置了纯电 GT-R R36 的开发计划，转而考虑推出混动版本。 据其介绍，新车将继续以 自 2007 年起服役的双涡轮增压 V6 发动机 为基础，搭配混动系统。不过，该方案尚未得到日产证实。目前官方只确认 GT-R 系列将会回归，动力配置及上市时间暂不明朗。 日产全球产品战略负责人理查德 · 钱德勒（Richard Candler）直言，现有电池技术还无法满足 GT-R 买家对性能的要求。 数年前，日产在日本发布了 Hyper Force 概念车（IT之家注：如上图所示）。其采用楔形车身设计、拥有丰富动态视觉效果，搭载全固态电池和大功率电机，曾让外"
+        },
+        {
           "id": "ithome-7d82c2a2",
           "title": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
           "url": "https://www.ithome.com/1/047/240.htm",
@@ -735,6 +915,15 @@
           "layer": "china-tech",
           "published": "2026-12-25",
           "summary": "IT之家 12 月 25 日消息，据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后，民警立即对该视频开展研判核查。 经查，这段内容是视频发布者鲁某为博取网络流量，使用 AI 软件合成伪造的， 其虚构了在淮安高架快速路飙车、车速一度高达每小时 189 公里的情节 。 警方介绍，鉴于视频发布者鲁某 立即删除了 该视频，并未造成大面积传播影响，警方对其进行了严肃批评教育。 IT之家提醒，根据《互联网信息服务深度合成管理规定》《人工智能生成合成内容标识办法》，AI 生成内容严禁伪造事实误导公众，必须标注显著 AI 标识。任何组织和个人不得恶意删除、篡改、伪造、隐匿本办法规"
+        },
+        {
+          "id": "ithome-8817fe43",
+          "title": "黑客盯上普通 iPhone 用户，无需点击也能盗走社交账号与数字资产",
+          "url": "https://www.ithome.com/1/047/247.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "IT之家 12 月 25 日消息，卡巴斯基安全团队（GReAT）披露，两款原本多用于针对高价值目标的 iPhone 漏洞利用工具包 Coruna 和 DarkSword， 已被以牟利为目的的攻击者用来攻击普通 iPhone 用户。 IT之家援引博文介绍，Coruna 和 DarkSword 两款工具原本是为情报机构打造的网络间谍工具，后来流入普通网络犯罪团伙手中，用于劫持用户的 Telegram 和 Instagram 账号。其中，Coruna 覆盖 iOS 13 至 17，DarkSword 覆盖 iOS 18。 攻击门槛上，用户无需安装软件、授予权限，甚至不用点击链接，只要加载含恶意代码的网页就可能中招。攻击者利用苹果浏览器引擎"
         },
         {
           "id": "infoq-cn-ba93112a",
@@ -908,6 +1097,15 @@
           "summary": "随着一年的到来, 人工智能模型的制造者们 已经用新的模型 来打乱市场 — 即使他们和创造这些模型的人 担心他们会失去控制。 就在这个星期,正如OpenAI所描述的,它的一些AI 智能体如何举办虚拟婚礼并训练自己的“女儿”模特儿——所有[......]。"
         },
         {
+          "id": "simonw-f02bed76",
+          "title": "在 dbshare.town 上与其他人共享 SQLite 数据库( Datasette Advent Day 24)",
+          "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+          "source": "Simon Willison",
+          "layer": "ai-frontier",
+          "published": "2026-12-25",
+          "summary": "在 dbshare.town (Datasette Advent Day 24) dbshare.town是Alex Garcia的项目,支持使用支持Bluesky的AT协议发布 SQLite 数据库. 在今天的Datasette Advent视频中,Alex展示了它是如何工作的,它与Datasette Lite的融合,以及如何使用AT Protoc."
+        },
+        {
           "id": "solidot-a3cf190b",
           "title": "Anthropic 新模型拒绝回答数学问题",
           "url": "https://www.solidot.org/story?sid=86251",
@@ -1059,12 +1257,21 @@
           "layer": "compute-hardware",
           "published": "2026-12-25",
           "summary": "一个Redditor打开了一张二手的MSI GeForce GTX 1650 Ventus图形卡,以取代其热糊,并在VRAM上发现了双面磁带,称它为“百万件中的1 件 ”。 共享的照片显示条纹内存芯片触摸的热水池上的磁带 它们似乎就在热电场上方"
+        },
+        {
+          "id": "tmtpost-e80d78bd",
+          "title": "【钛晨报】REITs发行交易机制再优化：上交所强调评估定价审慎，推动“长钱长投”；央行与证监会就资本市场流动性保障及稳市机制进行深入讨论；吴永辉将离开字节跳动",
+          "url": "https://www.tmtpost.com/8252494.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-25",
+          "summary": "阿里HappyShrimp 2.0即将上线，音乐生成从“抽卡”转向可编辑｜独家；宏胜多部门降薪，娃哈哈新的董事会已在筹备；Kimi 组建团队探索具身智能，舞肌前算法研究员加盟；英特尔CEO陈立武与儿子成立创投机构，募资规模据称突破8000万美元；金融法草案拟提请三审，进一步加强金融消费者、投资者保护；商务部：明年将会同相关部门优化“以旧换新”实施机制，更好发挥政策效能；上交所年报预约披露时间出炉，璞源材料拔得头筹"
         }
       ]
     },
     {
       "date": "2026-12-24",
-      "count": 476,
+      "count": 478,
       "items": [
         {
           "id": "aws-ml-7f35274b",
@@ -1418,6 +1625,15 @@
           "summary": "SMX将人工智能带入数字世界之外 进入今日美国工业"
         },
         {
+          "id": "gnews-en-ai-6027dd8c",
+          "title": "为了了解A.I.在2026年的跳跃前进,看它玩这些游戏 - 纽约时报",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kQ20xRWN0OGFTVEFwSENya2RYYmRWR1UtWkR2d3ZoNmVUOXpsV0NqdnFuRWFhM2djdmtlRWlFZnNzcnljYTZMbGRsZW5GcG5XZEt6ak95am1qUVphMGNtY0JpekFodVlqWjVDb0NucXNpdHBVZHdr?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-24",
+          "summary": "为了了解A.I.在2026年的跳跃,看它播放这些游戏《纽约时报》"
+        },
+        {
           "id": "gnews-en-ai-356a1d75",
           "title": "亚马逊拍了一年中最火爆的电影——然后拒绝发行——WSJ",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVHb1NrSDZZd1NMa3hBVEFrYW80MmkycXAxeXJqSDhjUnpSWU1hdkVQczlCSzRCcFdBWmJMczU3amRSTkZ5ZnZUTTV3TGR5eVhzZmo0OFd2R0ZUWDNSbkI0WC1MUEMwMWJkajd6azBMUk5XcGNoLXNtSVEwQmJKanlodTVjNzB4Y3VVSUtDQnlDMWpnWVhac2xSOA?oc=5",
@@ -1659,6 +1875,15 @@
           "layer": "china-tech",
           "published": "2026-12-24",
           "summary": "全球媒体聚焦|外媒关注中国人工智能加速普及 创新成果惠及更多民众 凤凰网"
+        },
+        {
+          "id": "gnews-zh-ai-b145b584",
+          "title": "李开复谈中国AI优势：开源是算过账的竞争，两条赛道各有冠军 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tZVJtY0QxbXNfcG9nejJqcW5oekcxbGVWOVRzNlZXVWtrb0VuY3dDUVZVWmU5Z2hXOTlCYm5YUGQxTHhKM1ZVTTgzcUszR25nTHc?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-24",
+          "summary": "李开复谈中国AI优势：开源是算过账的竞争，两条赛道各有冠军 凤凰网"
         },
         {
           "id": "gnews-zh-ai-7c6823f6",
