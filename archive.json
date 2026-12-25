@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-26T05:54:36+08:00",
-  "total": 3254,
+  "generated_at": "2026-12-26T06:34:36+08:00",
+  "total": 3266,
   "days": [
     {
       "date": "2026-12-26",
-      "count": 66,
+      "count": 76,
       "items": [
         {
           "id": "eff-868f2cfb",
@@ -89,6 +89,15 @@
           "summary": "伊朗发誓要摧毁美国人工智能基础设施 如果战争恢复 福克斯新闻"
         },
         {
+          "id": "gnews-en-ai-57054476",
+          "title": "伊朗威胁美国AI基础设施,如果战争复发,有什么危险?",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-26",
+          "summary": "伊朗威胁美国AI的基础设施,如果战争复发的话。 关乎什么呢? 半岛电视台"
+        },
+        {
           "id": "gnews-en-ai-f0bd0b8a",
           "title": "教宗利奥十四世在圣诞日致辞中再次警告大赦国际-滚石",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOEpZNkRkWlFVWk5oeko2V2dyenRaNUszOERIblJWckVEYXBCNGt3SkZ2N1NMcG5sLTByNFdKb1BMa0RzQUlLLV9yV2JrZGRaazBSQXM1cm1PSDR3T2o0d0duQlRLdkZvM3BMQXVJTkkxV1VrcmFOaVVUVi1kQ0R1bjBHRENXSkNPVE9Vd2dZTjh5bVpGLVIwemVia2U3THdSRE53YUdCVE1lNWM?oc=5",
@@ -114,6 +123,24 @@
           "layer": "robotics",
           "published": "2026-12-26",
           "summary": "FT说,中国的5万-机器人人造品市场闪光灯泡标志,30家公司自2025年AI周刊以来关闭."
+        },
+        {
+          "id": "gnews-zh-ai-19d8fa29",
+          "title": "“AI数学家”袭来，人类数学家何为（瞰前沿） --经济·科技 - 人民网财经",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hcGx0Vi1pbGtjME5fQlBhcVI2ZjY2aG0wdlJHeDNqWnQyWTFXUG9TSm1kdzBjczNjeHhCVlUwU1FhMTdqQ1NySkIxcWV0bmJ3Ql9ESXlEeDdhZFpwS0k0NnBLSkNpMjRQcWplNmdn?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "“AI数学家”袭来，人类数学家何为（瞰前沿） --经济·科技 人民网财经"
+        },
+        {
+          "id": "gnews-zh-ai-47abb8ff",
+          "title": "场景里“练兵” 产业上“结果” - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6Tkx2aHhUOFh4d0d3bWpaOFRHQjBuY0dHZ2NPYV85Unl5UDBTV3FDc3dZZHR6MENxb1loTkgwZTMzNHRsaS16ZGRtaGJfdVJ5QXE1RmxzUlF6M3hBUVhMUG52d2VRRTFOc3M1bXhVa0J2NmljV1UxanIzYTBkSmM?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "场景里“练兵” 产业上“结果” 新浪网"
         },
         {
           "id": "gnews-zh-ai-fb30e84b",
@@ -177,6 +204,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-26",
           "summary": "特朗普表示将签署芯片出口管制法案，中国发出报复威胁 美国之音"
+        },
+        {
+          "id": "hacker-news-093cc815",
+          "title": "/可视化(可视化任何东西的开源技能)",
+          "url": "https://aaryan1524.github.io/Visualize/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://aaryan1524.github.io/Visualize/ 评论 URL:https://news.ycombinator.com/item?id=51053961 要点:31# 评论:5"
         },
         {
           "id": "hacker-news-84cdf85e",
@@ -278,6 +314,15 @@
           "summary": "我是一个软件工程师和(自然的)LEGO的粉丝。我从几年前开始就有了3个技术设备,我想尝试恢复。 随着Opus 5.6的发布,我认为这是为我创造新设计的完美挑战。我从我小时候得到的黄前装车机组开始,花了大约两天的时间。"
         },
         {
+          "id": "hacker-news-58a6f31e",
+          "title": "显示 HN: Zr – 用 Ruby 编写的 Ruby 编译器",
+          "url": "https://github.com/ryanseys/zr",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "以典型的Ruby Christmas精神, 我分享我建造的Ruby编译器(用AI), 您可以直接从 Ruby 创建 Mach- O 二进制, 无需任何 C 编译器。 Zr 正在自宿, 因此 zr 二进制可以自编译 Ru"
+        },
+        {
           "id": "hacker-news-cd5ba363",
           "title": "显示 HN: 微喷射器 – 带有 Godot/ stager 导出和 MCP 的像素艺术编辑器",
           "url": "https://microsprite.com/",
@@ -314,6 +359,24 @@
           "summary": "~30个令牌/s,128K上下文,持续执行持续小时的任务(例如.重构代码,建造简单的棋盘引擎等) - 使用M3+上的统一内存的~10GB 我今年一直在尝试本地模型,试图让他们在\"典型\"的笔记本电脑上在实际任务上做得好 - 并使用.已定量的 Quen4- 35B- A3B"
         },
         {
+          "id": "hn-show-ad62af86",
+          "title": "展示HN:舒适的天气 - 类似感觉的服装和5年的行程包装清单",
+          "url": "https://cozyweather.com/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://cozyweather.com/ 评论 URL:https://news.ycombinator.com/item?id=51054055 点:1# 评论:0"
+        },
+        {
+          "id": "hn-show-26e4b368",
+          "title": "播放HN:比利·雷:用被淘汰的人来评价这部电影",
+          "url": "https://billy.tilt.computer",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "任何电影书呆子只要玩一个小的xmas游戏,新日,新电影就玩得开心! 评论URL:https://news.ycombinator.com/item?id=51053866 点:2#评论:0"
+        },
+        {
           "id": "hn-show-b7ae1942",
           "title": "显示 HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor 并行",
           "url": "https://github.com/cr0sh/leo-public",
@@ -321,6 +384,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "文章 URL:https://github.com/cr0sh/leo-public 评论 URL:https://news.ycombinator.com/item?id=51050915 点:3#评论:1"
+        },
+        {
+          "id": "hn-show-2aa8838f",
+          "title": "显示 HN: B64 – 离线Android JPEG/PNG 元数据断层和 Base64 工具",
+          "url": "https://github.com/mobilenaut/b64",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://github.com/mobilenaut/b64 评论 URL:https://news.ycombinator.com/item?id=51054236 要点:1#评论:0"
         },
         {
           "id": "hn-show-98fdf750",
@@ -368,6 +440,15 @@
           "summary": "圣诞快乐,新编程语言,去年,我和我哥哥一直在研究一种高性能, 校验,系统语言,是它的快。 但语言比快速要多得多,它实际上需要解决真正的问题。作为一个系统程序员,Rust是一个祝福,但也是一种祝福。"
         },
         {
+          "id": "hn-show-8d710a1c",
+          "title": "显示 HN: Oye, 永远",
+          "url": "https://oye.greg.technology/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://oye.greg.technology/ 评论 URL:https://news.ycombinator.com/item?id=51054197 要点:1# 评论:0"
+        },
+        {
           "id": "hn-show-5d3508a2",
           "title": "显示 HN: Rejigged - 来自 Technic 设定的新设计",
           "url": "https://rejigged.app/",
@@ -402,6 +483,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "文章 URL:https://github.com/nullkode/windevui.conf 评论 URL:https://news.ycombinator.com/item?id=51053675 点:1# 评论:0"
+        },
+        {
+          "id": "hn-show-7335bb86",
+          "title": "显示 HN: 地图集:在维基百科和在维基百科上",
+          "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "TL; DR: * 1M维基百科文章存储在device上 *苹果基金会模型或Gemma 4 上-device AI *代理可以全线访问device wikipedia搜索工程,没有账户创建,没有跟踪,没有内应用买东西,大家好!几天前,我想知道 iPhone i 本地模型的目前状况"
         },
         {
           "id": "hn-show-cd5ba363",
@@ -605,7 +695,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 545,
+      "count": 547,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -860,6 +950,15 @@
           "summary": "\" 人工 \" 提供真正的戏剧"
         },
         {
+          "id": "gnews-en-ai-db849b91",
+          "title": "2 交易人工智能(AI) 芯片库存在2027年之前上载 - Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZmg5S3dFMHl0ZDhqdnVCUGs4LXk2M1l3c0lkZzJqREdNa0RxbzhPc19FbFVISTRZQnEwRDlNRlUwTjN2NHoyeVFORjl6dWlNSVIwVWZOSkp6VnhfdVhoUnZiQ290ZUNQcGxtRHA3VXpOY2ZTQmI5SFN6Sm00U2YzUDF2M2NQcG1LbVNWWGVMUlJONFQ1bmg2ZWxEYkpHeGtxUjlYdmJtc2syZWRBRUV2OWo5ZjRENGp5?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "2 交易人工智能(AI) 芯片股票在2027年之前装入 Motley 傻瓜"
+        },
+        {
           "id": "gnews-en-ai-dc48f730",
           "title": "2 交易人工智能(AI) 芯片股票在2027年之前上载 - 雅虎金融",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMm4ySnpMeEZnVGtWRGJjeFhibXN0SjI0b183b0U5a0JhaDFzTk44c2RyRVRTWENQTndYWGlVMXoycWIwdEZUWENDR3REbVVmZF9lc2syd3RsWHBVREVIU0FPY2dwcXAwTUJDcGdMdVU3dk1ianZsRk5fS0xydmVwTzRkZUJWemhnaVNHUnNRbnVDbHl0Q29fd2pHQnJsbXA0UWc?oc=5",
@@ -948,6 +1047,15 @@
           "layer": "ai-industry",
           "published": "2026-12-25",
           "summary": "萨姆·阿尔特曼呼吁建立新的联邦人工智能机构 WCYB"
+        },
+        {
+          "id": "gnews-en-ai-c8c5f5b4",
+          "title": "SpaceX据说从Nvidia购买了250,000亿的人工智能芯片,这就是我不喜欢交易的原因。",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnZZRFNTQkx2THVhTFBiLWprbGNOVGRhbzljVzZEYmZ6Q1NHMjBtemF2d1hsaWt2emY5MUNyNlNXTF8zMXVxQkMxQ0taaUhScW5XNkptb0lQaUlyU0lfcXZzUDJBWEVUQVdMdEkxOHdmUTBadEg5ZFdpX1praEhfUGJvWE1vZC1VM0pPN29BM01LZGZrMEE3UVdpMHBrV1ZIVGc?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-25",
+          "summary": "SpaceX据报从Nvidia购买了价值250亿的人工智能芯片。"
         },
         {
           "id": "gnews-en-ai-af93ac3b",
