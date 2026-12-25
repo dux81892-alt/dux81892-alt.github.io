@@ -37,7 +37,6 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 - 捍卫OpenAI的反资本主义诗人AI的代理人-TechCrunch — Google News · AI 实验室 (2026-12-25) https://news.google.com/rss/articles/CBMikAFBVV95cUxONkw3bVVoVDlLdGxqT0JJN01JWnZ5YXFiZVdoNmZBNVNuS2hzMzBhSTQwOVZNY3ltUGswUXQyX1R3OUkyUm5qOUp2UC1RaHFIckJZeGJHZ1p5UG1sRWZoeTFzZTlTUmJTYS1hNm9SR1o3UVA1VzdvX2JxSXQ4Wnoyb3RfZmUxWFdKeFZKSjJUYWE?oc=5
 - - 《人类法典的死亡评论》? - 格勒普蒂尔CEO Daksh Gupta — Latent Space (2026-12-25) https://latent.space/p/greptile/
 - 在 dbshare.town 上与其他人共享 SQLite 数据库( Datasette Advent Day 24) — Simon Willison (2026-12-25) https://simonwillison.net/2026/Dec/24/dbshare-town/
-- 当对象替换失败时: X- ray 安全图像的 Imaging- Aware 参考编辑 — arXiv cs.CV (2026-12-24) https://arxiv.org/abs/2612.40782v1
 
 ### AI 产业（68 条）
 策略：产业动向，供对照
@@ -70,10 +69,6 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 策略：工程进展，可参考
 
 - Panasonic Bets on Noble Machines' Moby Humanoid Robot 学习工作上的机器人 - 工业设备新闻 — Google News · 机器人与具身智能 (2026-12-25) https://news.google.com/rss/articles/CBMivAFBVV95cUxORy1fZ3VzQ00zRmxNbXlILU9sM1cxV0ZFZ0pCMEhqamdKaUIyeGtTNzlXMFJxUVNfaXpMYXRUZTJQSkdLRmhNZmUzTDRyMm55YmlQVXVaWmsxbzNXdktMWHpMekhzNmZmaVl5RjdvdkswaDFDNDZNbFZxWTRqOE5SSFQtUkp0a2xndUZYTTZEYXR3QklxeGlORlF5bnZRY1phX1doUVZyZnlHQ2pGdkFrUm0tZzhTMEZzTXRlZA?oc=5
-- 圣何塞机器人启动设施 400个人造机器人全天候工作 - 商报 — Google News · 机器人与具身智能 (2026-12-24) https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGdFbVEzczN6ZG9BcGdzVWdDa0o2ZHQ4bWZKcW93MXgtQTlaNk9KVVFkTHd6TlF2TXZhQ0gxcFRXS1FCdlF4blFNX0lCRG1mMVNsOGpYWU5RdjFycXVMeU5FdUx6SU05cUs2dUNiNkQ0czdqWWhWWHlqM0MtSV9ocnF4amtPR3pQWUkxcy1tWHhPYWdUUUE?oc=5
-- 甚高频自动驾驶的极性- 智能互动运行 — arXiv cs.RO (2026-12-24) https://arxiv.org/abs/2612.40282v1
-- 加速循环约束的外形算法与本地约束嵌入 — arXiv cs.RO (2026-12-24) https://arxiv.org/abs/2612.40245v1
-- 具有一般用途代理的机器人的开放式能力扩展 — arXiv cs.RO (2026-12-24) https://arxiv.org/abs/2612.40243v1
 
 ### 科学突破（59 条）
 策略：研究进展，可引用
@@ -97,10 +92,6 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 策略：规则与权利信号
 
 - 迎接时刻:站立到网上恐吓 — EFF (2026-12-25) https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation
-- 公平竞争委员会追溯禁止 " DJI白标签 " 产品。 — The Verge Policy (2026-12-24) https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban
-- SpaceX表示, — The Verge Policy (2026-12-24) https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown
-- 惊喜中的危险 — The Verge Policy (2026-12-24) https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse
-- 投票:美国人更喜欢不使用AI的总统候选人。 — Politico Tech (2026-12-24) https://www.politico.com/news/2026/12/24/poll-americans-prefer-presidential-candidates-who-dont-use-ai-01226241
 
 ### 社区雷达（24 条）
 策略：热点雷达，不直接采信
