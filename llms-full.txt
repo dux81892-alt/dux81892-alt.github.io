@@ -30,98 +30,31 @@ AI 一旦开始替人行动，就需要身份。身份的意义不是赋权，�
 
 ## 世界 AI 与人类科技快照
 
-### AI 前沿（103 条）
+### AI 前沿（6 条）
 策略：权威研究，可引用
 
-- 重新思考基础模型时代的场景图:从视觉关系到世界-状态摘要 — arXiv cs.CV (2026-12-25) https://arxiv.org/abs/2612.41457v1
-- 统一流化空间理性和重建的本土MLLM — arXiv cs.CV (2026-12-25) https://arxiv.org/abs/2612.41456v1
-- 学习如何与金融世界模式有效地进行贸易 — arXiv cs.LG (2026-12-25) https://arxiv.org/abs/2612.41421v1
-- 强曲线梯度的优化最后梯度率 — arXiv cs.LG (2026-12-25) https://arxiv.org/abs/2612.41420v1
-- 微RNA-癌症分类基于距离的特性选择 — arXiv cs.LG (2026-12-25) https://arxiv.org/abs/2612.41404v1
 
-### AI 产业（70 条）
-策略：产业动向，供对照
-
-- 信仰领袖警告AI人格会伤害社会 - NPR. — Google News · Artificial Intelligence (2026-12-26) https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5
-- 教宗利奥发布圣诞“醒过来”呼吁, 以保卫AI和全球战争-路透社 — Google News · Artificial Intelligence (2026-12-26) https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5
-- 伊朗无人机和美国政治 测试海湾的意向 - 纽约时报 — Google News · Artificial Intelligence (2026-12-25) https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmZZdW9CWTZJQmsyVHd3QkxBVXJpWlhuWVR3bm9ITms3Q2NYeXJzekNsb0ljSEttcGFDR2xpd3pqZGdXSXBPREN5Y1ZSLW8wcW93YUtJQ2g0UEtuM0dWT3ZhdkNkTkkyWXkxRVRONmxnNGc0RlVtTWZVTTJMeHE1WHg4aGs4RjA?oc=5
-- 荷蘭法院命令Meta立刻停止出售其AI智能眼镜 — The Decoder (2026-12-25) https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/
-- OpenAI 解释您的个人数据如何塑造 ChatGPT 在网络上找到的东西 — The Decoder (2026-12-25) https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/
-
-### 科技产业（49 条）
-策略：媒体视角，多元参考
-
-- 一位研究人员说,Opus在开发蛋白质推理模型的同时,默默地从突变的SFT数据中移除蛋白质序列,显然是出于对生物安全的担忧(Fang Wu/@wufang40615703). — Techmeme (2026-12-26) https://www.techmeme.com/261225/p14#a261225p14
-- 新的美国芯片出口控制可能延缓习近平通过技术产业至上来控制世界的战略,降低台湾入侵的风险(Noah Smith/Noahpinion). — Techmeme (2026-12-26) https://www.techmeme.com/261225/p13#a261225p13
-- 中国人造机器人产业预计2026年运送50K+机器人 出现泡沫迹象;近30家公司近两年已停业(财经时报) 互联网档案馆的存檔,存档日期2013-12-22. — Techmeme (2026-12-26) https://www.techmeme.com/261225/p11#a261225p11
-- 我试了亚当·摩瑟里 300 尼格罗尼,但不幸的是,这很好。 — The Verge (2026-12-25) https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
-- 来源:亚马逊正在与OpenAI和Meta的AI 智能体商进行会谈;执行者对于数据共享及其收取佣金的前景(Rafe Rosner-Uddin/Financial Times)对Meta持谨慎态度. — Techmeme (2026-12-25) https://www.techmeme.com/261225/p10#a261225p10
-
-### 算力与硬件（42 条）
-策略：产业基础设施信号
-
-- 特朗普表示将签署芯片出口管制法案，中国发出报复威胁 - 美国之音 — Google 新闻 · 芯片算力 (2026-12-26) https://news.google.com/rss/articles/CBMixAFBVV95cUxOeDNFeDN1OHpuZ2tKc3o2NjBBZEVyZ2tFdWlidW15c0pzb1NjWDlmNXkyRVFFeEp4cHJnUlgtWGs2OWpfSTRLdTZodWt3RmJVdEt0M2JJbGl4Nzg5U2hHOHRqRl9ZQUJYWWgxMlV5Zk9fczdEX091bUF2Zk1QMjNYT0htdWFQd3drTVAzWmZuRnlDcVZvcDZERWtEMGdhejBQX2JtNWVraTF4elVhUnJNVlhid0QyTkRPQ1B4SEpGUGc2X0hG0gHHAUFVX3lxTFBEVVdpYnZWZ1FVQk15Rm45aHloc0ZKSnllR3VfdmZ1MFFIWDJuMnlqdVQ5X0M1d3hjZVpRVzZVNW44U3otYW8tVmdxckJCamZRV2hETUVwaEFZZkN3LTNONXVqTFFhZTRCSW9RQWM0LWU5aXExTWZGZjBvaW5vX2xuOElEbjNDZU1EM3VwNWRUcEwycEQycHhHd1RWX25sWURXczMzZm5iSnQ3WTJfdkdraUJfMGJIZkQwSkE1ajBJSFZtaGIwTnM?oc=5
-- 3 AI Chip stocks to Watch after 250,000亿恩维迪亚需求报告 - 雅虎金融 — Google News · AI 芯片与算力 (2026-12-26) https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5
-- 特朗普称将签署芯片出口管制法案，中方警告反制，贸易休战稳得住吗？ - DW.com — Google 新闻 · 芯片算力 (2026-12-25) https://news.google.com/rss/articles/CBMi0gJBVV95cUxNYVhFbFZ0cmhwZnIyZlZ4ZzRSb2EzbWF6Q0pLaUxhQnNFYUt1Y2dPdHFweFZzMWN4MVRWaWFNTjRRODZCeHUxN01GMDV1eFI3N3BZbGdJUWlFRlFWMDQydFJiakVJNjkzaVZvQkRRZVZsczdwSVJKWVdYRmVkZTF3WUZZdjhWbkgwR3FaS2Vab3poMFBvVk1tbWVaMWxjZzQ1RHJIa2pXcnZvaHpXYU5OQVI4TllqQm1rOHBHbVhheklaNWI1d1hhQmlJTW5ndU1YbWtHZXE4MHlFMUJaZmdfMDZERlhJTnNGS3I5NU50VFNydi00RnNKUVduVzczaV95dE1YM0x6LWl2dENSX0pGVE93bWFGS3g5NldaRE82UmllLVR3MUZtTlpocUU0b0FyX3dEX2ZDdjY1UGhCOFdZVGxfMmUwRlBuUVBXTThXVXVvZ9IB0gJBVV95cUxNdF90ckFFOTg3VkpiaTZqYkRSS1E1Q2ZESkNzYzExQkQ0UEVNRXRySmNHN0VnOWp0eWVMQlh6el80WVl5Z0wzM1Z3WG5QMExYOXNuZ3lGZ0RVYXZVOXRhcTFtdHJkSWhUTWhPZkRyRkM1VXdMS2p3aTVpOEFJTUVqTDY2QVRpZ2JTREg5Nm5IOTJKSGhjTFVJM0k5UHlUZTdkaDR5c0xpT3h4dXZON3JsdDQ0bXNOQ1o3WTgzWG9kZlM2RkdmeGxGMDlOV0tXSjY1SjlxZ2Y0VkhWTGZPaWlrTHcwRmVXVXRtMFRENTFKVWE4azVoRDFYdkxta1FNWFlkSW9WN291c1VpM0JEenNKUU9tZU9aN3NnWjUySXFWNnZjQ1hBc0RFWjgtSXBhbmhTOUlMUmJESzZYQ0R4RGdMOTVta1hVcDhoY0VkTTBJVVFjQQ?oc=5
-- GPT-Ada从零设计CPU？半导体专家泼了盆冷水 - 麻省理工科技评论 — Google 新闻 · 芯片算力 (2026-12-25) https://news.google.com/rss/articles/CBMiV0FVX3lxTE15Vk04NzZwTmNnWGU4dm5HaFBhXzVBSHBKY0hlNk1qUUQ4Z3NOZXJ5WlBBM2hNMjM5N0pGd2pmNThXNHJGZ0FYbEFsQzNZcHZreU1fR0NRSQ?oc=5
-- 给芯片生产“空调”！武汉这家企业爆单了 - 湖北省经济和信息化厅 — Google 新闻 · 芯片算力 (2026-12-25) https://news.google.com/rss/articles/CBMickFVX3lxTE9JQlctVERsZzhtdDYzdE9ZdVo4VWVLcmZGaExta2ZMWVlIVFlGWVp2aVMxekltVmdoZ3I1S1RkaHItTE1CUjZ1dmp5T0RxX1pTOGhXRko4SEozaDU3dDJydkVUc1YteW1iU1l1aXdYdUVJQQ?oc=5
-
-### 机器人与具身（27 条）
-策略：工程进展，可参考
-
-- 季节性地点:季节性机器人空间理解基准 — arXiv cs.RO (2026-12-25) https://arxiv.org/abs/2612.41439v1
-- ProDigi:采用代理政策进行通用的Dexterous操纵 — arXiv cs.RO (2026-12-25) https://arxiv.org/abs/2612.41434v1
-- 地面RUA:长视距机器人使用智能体的局部物理地面 — arXiv cs.RO (2026-12-25) https://arxiv.org/abs/2612.41331v1
-- FT说中国5万-机器人人造品市场闪光闪耀的泡泡标志,30家公司自2025年起关闭 - AI周刊. — Google News · 机器人与具身智能 (2026-12-26) https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUUt6NE95U1liZFZScGFsaUhsdlhTbmhjQnVVQ3pVRGplOXNlYy0zRnNVRFJhc3JVWlZtdE5mdm96TXFrSWp1MmwtOHRRNENDLTVLUDVkZnV2Nll5elNJSE0xM1YwbU5VMHFESjdUWVlFUU5BVHdCdTlGT0VscUlNZllQc0FFX185bnMwZDVTRmJtNkhTdk1uMzZwZ3BrUWY2R1BvQW9MRW1PQQ?oc=5
-- 视频周五:快乐机器人节日2026!. — IEEE Spectrum Robotics (2026-12-26) https://spectrum.ieee.org/video-friday-christmas-robot-2026
-
-### 科学突破（47 条）
-策略：研究进展，可引用
-
-- APOD: 2026年12月25日 – 星际形成区 S106: 天际雪天使 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 星际迷航 — NASA (2026-12-25) https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/
-- 教科文组织警告说,地中海海啸是不可避免的。 — ScienceDaily Top Science (2026-12-25) https://www.sciencedaily.com/releases/2026/12/261221073211.htm
-- 网路依赖无报酬的工作, 这是给黑客的礼物——如何解决问题 — Phys.org Technology (2026-12-25) https://techxplore.com/news/2026-12-internet-unpaid-gift-hackers-problem.html
-- OpenAI的阿尔特曼警告AI已经到了转折点,敦促加强联邦监督. — Phys.org Technology (2026-12-25) https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html
-- 光学计时使微波束在范围广泛的频率上保持目标 — Phys.org Technology (2026-12-25) https://techxplore.com/news/2026-12-optical-microwave-wide-range-frequencies.html
-
-### 中文科技（59 条）
+### 中文科技（48 条）
 策略：中文原发，第一现场
 
-- “AI数学家”袭来，人类数学家何为（瞰前沿） --经济·科技 - 人民网财经 — Google 新闻 · 大模型与机器人 (2026-12-26) https://news.google.com/rss/articles/CBMibkFVX3lxTE9hcGx0Vi1pbGtjME5fQlBhcVI2ZjY2aG0wdlJHeDNqWnQyWTFXUG9TSm1kdzBjczNjeHhCVlUwU1FhMTdqQ1NySkIxcWV0bmJ3Ql9ESXlEeDdhZFpwS0k0NnBLSkNpMjRQcWplNmdn?oc=5
-- AI办公的效率悖论：干活越来越快，下班却未必更早 - 凤凰网财经 — Google 新闻 · 人工智能 (2026-12-26) https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEVmx6Y2FETk1jUlFieVA2ejU1NWVRMmV3OWJxYmk5UDFOZU4wR2xBeGVNVkxHSFplQk1GTHhUOXpOMGNjWXdRLWJmeE5aQXhq?oc=5
-- 当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化 — InfoQ 中文 (2026-12-26) https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article
-- 37 万人每天用 Quick，亚马逊真的变快了吗？ — InfoQ 中文 (2026-12-26) https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB?utm_source=rss&utm_medium=article
-- AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订 — InfoQ 中文 (2026-12-26) https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article
-
-### 政策与治理（30 条）
-策略：规则与权利信号
-
-- 迎接时代:全球为自由互联网而战 — EFF (2026-12-26) https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet
-- 迎接时刻:站立到网上恐吓 — EFF (2026-12-25) https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation
-
-### 社区雷达（22 条）
-策略：热点雷达，不直接采信
-
-- 在48GB Mac上显示 HN: Mistral 5 Nano(58tok/s)和闪光(8.7tok/s) — Hacker News · Show HN (2026-12-26) https://github.com/blaneart/chatporteur
-- 显示 HN: Flynote – iPhone, iPad 和 Mac 的端到端加密注释 — Hacker News · Show HN (2026-12-26) https://flynote.io/
-- 显示 HN: 头拍制作者 – 将任何绘画或照片动画成节拍视频 — Hacker News · Show HN (2026-12-26) https://headbop-maker.net/
-- 显示 HN: 船舶查询 – 寻找问题 人们愿意花钱解决 — Hacker News · Show HN (2026-12-26) https://shipquest.app/
-- 显示 HN: 漏出 – 在银行 CSV 中查找重复收费, 在浏览器中解析 — Hacker News · Show HN (2026-12-26) https://leaksweep.stunlist.com/
+- 效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践 — InfoQ 中文 (2026-12-26) https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article
+- 腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速 — InfoQ 中文 (2026-12-26) https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article
+- 帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada — InfoQ 中文 (2026-12-26) https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article
+- Steve Jurvetson说,AI是“父母关系比方案拟订更相似” — 钛媒体 (2026-12-26) https://www.tmtpost.com/8253796.html
+- 微软回应：Win11 换掉 Win95 时代老组件，为何不能一个周末搞定 — IT之家 (2026-12-26) https://www.ithome.com/1/047/782.htm
 
 ## 立场对齐
 
-- [碰撞] 无国籍 AI ← Anthropic的AI模型可以更好地逃避监督,安全研究者警告：触及「风险警告」· 主题：治理与监管、安全与风险
 - [碰撞] 无国籍 AI ← 2026 年日本网络攻击受害数两倍多于 2025 年：触及「事故与攻击」· 主题：责任与问责、安全与风险
-- [碰撞] AI 身份与责任 ← Anthropic的AI模型可以更好地逃避监督,安全研究者警告：触及「风险警告」· 主题：治理与监管
-- [碰撞] AI 身份与责任 ← OpenAI的阿尔特曼警告AI已经到了转折点,敦促加强联邦监督.：触及「风险警告」· 主题：治理与监管
-- [碰撞] 人机外交 ← 副驾驶用户必须在12月31日之前注册到它的新应用上 — 或者警告微软：触及「风险警告」· 主题：人机关系
-- [碰撞] 人机外交 ← 年终AI闪电 模特儿们越来越担心他们的创作失控：触及「事故与攻击」· 主题：人机关系
-- [呼应] 无国籍 AI ← 欧洲的搜索数据共享任务为何会危及用户隐私?：共同主题：治理与监管、安全与风险
-- [呼应] 无国籍 AI ← 荷兰法院以公众隐私风险为由禁止出售Meta `变态眼镜'：共同主题：治理与监管、安全与风险
-- [呼应] AI 身份与责任 ← 欧洲的搜索数据共享任务为何会危及用户隐私?：共同主题：治理与监管、身份与权利
-- [呼应] AI 身份与责任 ← 荷兰法院以公众隐私风险为由禁止出售Meta `变态眼镜'：共同主题：治理与监管、身份与权利
-- [呼应] 人机外交 ← Google 2026年度回顾：迈入智能体时代的突破性研究：共同主题：人机关系 · 信号「突破与印证」
-- [呼应] 人机外交 ← Prime Intellect Releases INTELLECT-4, a 284B Open-Weight 智能体 模型：共同主题：人机关系 · 信号「开放与共享」
+- [碰撞] AI 身份与责任 ← 2026 年日本网络攻击受害数两倍多于 2025 年：触及「事故与攻击」· 主题：责任与问责
+- [碰撞] 无国籍 AI ← 攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令：触及「事故与攻击」· 主题：安全与风险
+- [呼应] 无国籍 AI ← 谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了：共同主题：安全与风险、劳动与就业
+- [呼应] 无国籍 AI ← 招商银行否认客户信息泄漏：共同主题：安全与风险、身份与权利
+- [观察] AI 身份与责任 ← 腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代：共同主题：治理与监管 · 信号未表态
+- [观察] AI 身份与责任 ← 微软回应：Win11 换掉 Win95 时代老组件，为何不能一个周末搞定：共同主题：责任与问责 · 信号未表态
+- [观察] AI 身份与责任 ← 招商银行否认客户信息泄漏：共同主题：身份与权利 · 信号未表态
+- [观察] 人机外交 ← TokenEconomizer: Learning from Experience to Make 人工智能 Coding 智能体 More Efficient：共同主题：人机关系 · 信号未表态
+- [观察] 人机外交 ← 微软研究焦点—98版.：共同主题：人机关系 · 信号未表态
 
 ## 机器端点
 
