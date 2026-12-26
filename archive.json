@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-26T10:27:32+08:00",
-  "total": 3327,
+  "generated_at": "2026-12-26T11:39:49+08:00",
+  "total": 3357,
   "days": [
     {
       "date": "2026-12-26",
-      "count": 133,
+      "count": 162,
       "items": [
         {
           "id": "eff-868f2cfb",
@@ -161,6 +161,15 @@
           "summary": "AI办公的效率悖论：干活越来越快，下班却未必更早 凤凰网财经"
         },
         {
+          "id": "gnews-zh-ai-83971063",
+          "title": "AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5Q192ZW5QWm1VazVrYTZ5bUNyOFRCc1VEUkcwY2ZjQmI4SmJoZGFLdVp2NVB6UC1QN0FuS3FlaFdqSFhwekpmZFhabmFNeWk3?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类 凤凰网"
+        },
+        {
           "id": "gnews-zh-ai-bba8ccd7",
           "title": "“AI数学家”袭来，人类数学家何为（瞰前沿） - 中国共产党新闻网",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zSGxadUJWTTduVWNWd2UzS1lna0R5Qy1PdkQ3U01iUEpCV0F1bnNnYlZkSFNUaUxBWkdNX3d1YmhIZk05NnVSQWxFa1VRendFeUtoUHpHTUc2S1BPcEU5QVZZN0JQNlFtWXc?oc=5",
@@ -186,6 +195,15 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "summary": "什么信号？OpenAI要办“AI转型学院” 年薪超40万美元招募院长！ 新浪网"
+        },
+        {
+          "id": "gnews-zh-ai-9fcd222f",
+          "title": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ERndQaVJBMUVwX1RzemZHMlpyV2h4SGhDVHFoaEptTUVxTnJDV192eWRQVVQ5M2dEdlc4ekJDSHMyeF93U2dpUUNEUktoOWJaWkN6ZDIzU1pkV1ljNW9xXw?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术 36Kr"
         },
         {
           "id": "gnews-zh-ai-47abb8ff",
@@ -296,6 +314,15 @@
           "summary": "火线评论｜[回眸与展望]灵活就业内涵广 AI冲击应对难 财新"
         },
         {
+          "id": "gnews-zh-llm-0b19b227",
+          "title": "镕铭微电子亮相人民网内容科技论坛：AI视频时代，需要一颗新的算力基石 - 山东新闻",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Qd3dUMTM0VnJScnBkOTh4ZnEwbXhPb3J3SzZoS1FiNFN1cm4yYzZPNzNVUDMyYUZoTUtfZ3JZaFdiSjJGXzhQbVEzRlNMOE9Kc09GMFQ5MlkyeTRvQVE5ZDBWekE?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "镕铭微电子亮相人民网内容科技论坛：AI视频时代，需要一颗新的算力基石 山东新闻"
+        },
+        {
           "id": "gnews-zh-llm-e7b2bc08",
           "title": "韩国全面排查AI作弊 近九千考生进入核查名单 - 新华网客户端",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdXprazkwQjBSZEYyTGFzQmpvZ002dl9ncXVMRlNZUVdKTVp1SDU4SENoRTY0SVNaNVVCQXFZZ2VwRTF4YUlDR1NXa2JyNW1PcWs4QTZZUG5SV0NwcFM4NF9WNTZ6RTBidU9iSUNPeERTNHhKUXhpVkdRdG8yaFpwQXRpMnY4OEFsQXNtMDZKMWFBdUZiSUFVMmN3?oc=5",
@@ -303,6 +330,15 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "summary": "韩国全面排查AI作弊 近九千考生进入核查名单 新华网客户端"
+        },
+        {
+          "id": "gnews-zh-chip-c2f23e55",
+          "title": "收紧芯片出口同时，限购中国设备法案也在等待特朗普签署 - 美国之音",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVnBZY08zcEtEX2VyZncwZTVnVHNOU1ZzTzBwUGYyMC00WTNjcjJrRzFlR0o0TUc1c3ZYREV6UHpmZkZ6YXdOeGMxaWg0aHBYcXRqWEN3dFBSa2MzZk5mbHVpTU40VGx6aVB5OWdmVXVZQ1c4aHNnMjhSTDdOc2toSWpocS1NZG1XZ0dMS0Z2QzFaZnJqdl9keEFHSG92eE81cFF6dVpzekdXSnZBRFE2dEJ5RUFuYVlmTG9yZ1lMeG8tZFNyZHY5MjdhMWQ5d0VlWGdsdVk5aFEzalJnWFk00gHiAUFVX3lxTE1DcTNTdFVZcl9Tdk9ZR1NYOUp6Q3ZUS0xGaGNGY0k2SlltaFIyd2xyb1ByRS1heF9CN0xKcTFoS2U5QUJPYnJoamZWWFp1S0YzWm5kcEYxbHNFM0V2R3dORnlrX2xwTWtRUFg2eTRBTzBPbkxYQWJ0UElFVWtMX2NiU3d2V0ZHSVNRMm9HVDZzdkpWX3ktaE00dDMzSy12X2ZJMmlOdGlfaUZYdnVQcy01c3VDa0ZLRVpGYmtnSl9jQ2ZBVm1ZdWp5MDR4ZXdmVHd0S2trMzZzRlhwNWY2Sm5PaHc?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-26",
+          "summary": "收紧芯片出口同时，限购中国设备法案也在等待特朗普签署 美国之音"
         },
         {
           "id": "gnews-zh-chip-915242ed",
@@ -321,6 +357,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-26",
           "summary": "算力“单王”行云科技，又签大单！ 东方财富"
+        },
+        {
+          "id": "gnews-zh-chip-9488f552",
+          "title": "算力和AI应用像逛超市一样选购——中国（绵阳）科技城AI超市开张 - 四川在线",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Cbk91ZzdOTlAzZmkzY3JqZk12OWxFQ2JjVGhDSHNjb3hTYTROcm9vdDR1c3F5VHVFbmZJdmxNMXR3MEtCNXN2V0xlQzNTdFhEVXZ3cURtak5EWUk2TVE2UEJ3?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-26",
+          "summary": "算力和AI应用像逛超市一样选购——中国（绵阳）科技城AI超市开张 四川在线"
         },
         {
           "id": "hacker-news-093cc815",
@@ -348,6 +393,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "文章 URL:https://ytimsy.com/blog/bash- only 评论 URL:https://news.ycombinator.com/item?id=51055600 要点:51#评论:36"
+        },
+        {
+          "id": "hacker-news-b7b927c5",
+          "title": "Claude Opus 5.6在人工分析情报指数上占据了#1点",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6 评论 URL:https://news.ycombinator.com/item?id=51056347 评论 要点:53#评论:54"
         },
         {
           "id": "hacker-news-13acd559",
@@ -431,6 +485,15 @@
           "summary": "https://www.space.com/space-exploration/international-space-... 评论 URL:https://news.ycombinator.com/item?id=51052363 点:25#评论:0"
         },
         {
+          "id": "hacker-news-54f63e3e",
+          "title": "微小的NbP线在计算机芯片中超过铜 – ASM International",
+          "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ 评论 URL:https://news.ycombinator.com/item?id=51055742 要点:13# 评论:4"
+        },
+        {
           "id": "hacker-news-4f21c189",
           "title": "我建了鲁比编译器",
           "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
@@ -494,6 +557,15 @@
           "summary": "文章 URL:https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms 评论 URL:https://news.ycombinator.com/item?id=51054983 要点:58#评论:18"
         },
         {
+          "id": "hacker-news-807c25e8",
+          "title": "浏览器 STM32 裸金属 Arduino 类似 IDE",
+          "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ 评论 URL:https://news.ycombinator.com/item?id=51056331 要点:3# 评论:0"
+        },
+        {
           "id": "hacker-news-11c77d19",
           "title": "海豚进展 第2612号发布",
           "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
@@ -512,6 +584,15 @@
           "summary": "文章 URL:https://jairajdevadiga.com/ai-is-an-anti-tool/评论 URL:https://news.ycombinator.com/item?id=51050975 要点:53#评论:36"
         },
         {
+          "id": "hn-ai-31133109",
+          "title": "Google 如何用 ADK 和 MCP 构建一个数据中心供应链 AI 平台",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+          "source": "Hacker News · AI 50+",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://developers.googleblog.com/how-gogle-builts-a-data-center-supply-chain-ai-plapform- with-adk-and-mcp/ 评论 URL:https://news.ycombinator.com/itemet?id=51051727 要点:54# 评论:2"
+        },
+        {
           "id": "hn-show-2d403b78",
           "title": "(原始内容存档于2018-03-21). Show HN:我用AI在Rust重制了Rust Legacy(2015) 互联网档案馆的存檔,存档日期2013-03-02.",
           "url": "https://rustinrust.com/",
@@ -528,6 +609,24 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "文章 URL:https://gamercity.io/juegos/dex-defense 评论 URL:https://news.ycombinator.com/item?id=51055334 要点:2# 评论:0"
+        },
+        {
+          "id": "hn-show-961971b2",
+          "title": "Show HN: 亚麻本 — 一个轻量级的,离线的第一生产力应用",
+          "url": "https://linenbook.pages.dev/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://linenbook.pages.dev/ 评论 URL:https://news.ycombinator.com/item?id=51056390 要点:1#评论:0"
+        },
+        {
+          "id": "hn-show-88d53682",
+          "title": "Show HN:AI Crew Room – 问多个AI在一个房间,看看他们不同意的地方",
+          "url": "https://aicrewroom.com",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://aicrewroom.com 评论 URL:https://news.ycombinator.com/items?id=51056418 点:1# 评论:0"
         },
         {
           "id": "hn-show-d07a7dcc",
@@ -629,6 +728,24 @@
           "summary": "文章 URL:https://kovaboard.app 评论 URL:https://news.ycombinator.com/item?id=51052923 要点:2# 评论:0"
         },
         {
+          "id": "hn-show-42cf585f",
+          "title": "显示 HN: LabWired 是打开的 HW 模拟器。 浏览器中设计电子",
+          "url": "https://github.com/w1ne/labwired-core",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://github.com/w1ne/labwired-core 评论 URL:https://news.ycombinator.com/item?id=51056867 点:1# 评论:0"
+        },
+        {
+          "id": "hn-show-d7118dfd",
+          "title": "显示 HN: MailIsle – 开源,可自行托管的多账户电子邮件客户端",
+          "url": "https://github.com/answerwisedev/MailIsle",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://github.com/answerwisedev/Mail Isle 评论 URL:https://news.ycombinator.com/item?id=51056604 点:1# 评论:0"
+        },
+        {
           "id": "hn-show-295f509e",
           "title": "显示 HN: NodP2P – P2P 加密聊天, 无电话号码, 本地 Tor, ML-KEM-768",
           "url": "https://nodp2p.eu/",
@@ -681,6 +798,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "我发现人工智能艺术只在它提到基本模型时才有趣。 这是我的选择。 享受和快乐的节日! 评论 URL: https://news.ycombinator.com/item?id=51053644 点: 1# 评论: 0"
+        },
+        {
+          "id": "hn-show-fa1ecfb6",
+          "title": "显示 HN: TailNative – HTML/Tailwind to 原生 macOS AppKit in pure Go (2.5 MB) 页面存档备份,存于互联网档案馆,存于互联网档案馆 互联网档案馆的存檔,存档日期2011-09-02.",
+          "url": "https://github.com/akapril/tailnative",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://github.com/akapril/tailnative 评论 URL:https://news.ycombinator.com/item?id=51056844 点:1# 评论:0"
         },
         {
           "id": "hn-show-957bf957",
@@ -791,6 +917,15 @@
           "summary": "文章 URL:https://leaksweep.stunlist.com/ 评论 URL:https://news.ycombinator.com/item?id=51054494 要点:1#评论:0"
         },
         {
+          "id": "hn-show-1a366b79",
+          "title": "显示 HN: 用 Rust 写的管理 Azure 密钥断层密钥的快速 TUI",
+          "url": "https://github.com/jkoessle/akv-tui-rs",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://github.com/jkoessle/akv-tui-rs 评论 URL:https://news.ycombinator.com/item?id=51056501 点:1# 评论:0"
+        },
+        {
           "id": "hn-show-584da270",
           "title": "显示 HN: 盾牌草稿 – 为 Chrome 自动保存文本和格式回收",
           "url": "https://chromewebstore.google.com/detail/draft-shield-%E2%80%94-auto-save/nmallbjjlpgfbepbdplfjdhipepbogap",
@@ -854,6 +989,24 @@
           "summary": "IT之家 12 月 26 日消息，GOG 现已开启奇幻点击冒险游戏《Memoria》免费领取“喜加一”活动，玩家可以在北京时间 2026 年 12 月 28 日 22:00 前免费领取，IT之家附游戏商品页（ https://www.gog.com/en/game/memoria ）。 《Memoria》由 Daedalic Entertainment 开发，于 2013 年推出，目前在 Steam 平台获得「特别好评」评价。游戏以奇幻世界观「The Dark Eye」为背景，采用双主角、双时间线叙事结构，玩家将分别跟随南方公主 Sadja 和捕鸟人 Geron 展开冒险，两人的故事相隔 500 多年，最终却交织成同一段传奇。 Sa"
         },
         {
+          "id": "ithome-e39b7e3b",
+          "title": "Ruby 4.1 语言圣诞发布：内存占用减少 16%、Ractor 并行性能提升 8.6 倍",
+          "url": "https://www.ithome.com/1/047/817.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，编程语言 Ruby 昨日（12 月 25 日）发布圣诞更新，最新 4.1 版本优化运行速度、内存占用、并行能力、安全加密和 Windows 支持等方面。 Ruby 是一门面向对象、动态类型的通用编程语言，在 2004 年 Rails 框架诞生后，Ruby 受到不少开发者热捧，在 2006 年被 TIOBE 评为年度编程语言。 ZJIT 可用于生产环境 ZJIT 是 Ruby 4.0 引入的新一代即时编译器，定位为 YJIT 的后继者。官方表示，它在 4.1 中已可用于生产环境，并建议 YJIT 用户试用，再按自己应用的实际表现选择更快的一个。 截至 12 月 22 日，根据 rubybench 的数"
+        },
+        {
+          "id": "ithome-55cf0564",
+          "title": "Skeuse 项目新进展：苹果 iPhone 6s/Plus 也能够运行 iOS 6.1.4",
+          "url": "https://www.ithome.com/1/047/812.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，开发者 Snowdev9909 宣布进一步扩展旗下 Skeuse 项目，让 iPhone 6s/6s Plus 也能够运行 iOS 6.1.4。 相应项目提供了 GUI 安装工具，支持 Linux 和 macOS 平台，用户可以自行通过快捷工具将 iOS 6 安装到 iPhone SE/6s/6s Plus 上，IT之家附地址（ https://github.com/KiwiOnGit/SkeuseManager ）。 据介绍，该项目并非直接将 iPhone 5 的 iOS 6 固件移植到 iPhone SE，而是采用了经过大幅修改的 iPhone SE iOS 10.2.1 内核，并搭配从 iPh"
+        },
+        {
           "id": "ithome-7dbab609",
           "title": "Steam 喜加一：农场生存游戏《Simple Farm》下架前免费领",
           "url": "https://www.ithome.com/1/047/781.htm",
@@ -897,6 +1050,33 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "summary": "IT之家 12 月 26 日消息，科技媒体 Wccftech 昨日（12 月 25 日）发布博文，报道称开发者为了玩《流放之路 2》游戏时能获得更好、更亮的视觉体验， 调用 Claude Opus 5.5 模型为技嘉 MO27Q28G 显示器自制固件，解锁了原本被锁定的“静态控制”开关。 IT之家援引博文介绍，在原厂 F06 固件中，“静态控制”（Static Control）选项被锁定在 OLED Care 菜单内，显示为灰色，用户无法操作。只要面板检测到静态图像，例如动作角色扮演游戏的固定界面，这项功能就会自动降低屏幕亮度。 这位开发者借助 Anthropic 的 Claude Opus 5.5 分析并修改了固件安装包文件，发现"
+        },
+        {
+          "id": "ithome-d8a92e16",
+          "title": "宝马“砍刀部”发力：纯电 i4、燃油 4 系四门轿跑车将陆续停产",
+          "url": "https://www.ithome.com/1/047/816.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，当地时间 23 日，据外媒 Autoevolution 报道，宝马纯电掀背车 i4 现已正式停产。自 2021 年问世以来，i4 为宝马立下了不少功劳。本月早些时候，最后一辆 i4 在宝马慕尼黑工厂下线，燃油版 4 系四门轿跑车 也将在 2027 年 2 月停产 。 4 系双门轿跑车和敞篷轿跑车则得以保留，并有望生产至 2029 年 6 月。 宝马发言人证实了 i4 停产的消息。据悉，拥有更优雅四门造型的 i3 将接替 i4 的位置，偏爱五门车型的消费者则可以选择 i3 旅行版。内部代号为 NA0 的 i3 还将衍生出真正的 M 高性能车型，四台电机综合功率达 838 马力。 纯电 M3 采用纯电专"
+        },
+        {
+          "id": "ithome-21ee57df",
+          "title": "导热硅脂厂商跨界造反无人机装置：射程 500 米、成本约 270 美元",
+          "url": "https://www.ithome.com/1/047/814.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称生产导热硅脂的小型企业 Tech Ingredients 跨界进入无人机防御领域， 展示了一套自制的反无人机微波装置。 这套装置射程约为 500 米（1,640 英尺），总成本约 270 美元 （IT之家注：现汇率约合 1,806 元人民币） 。在频道最新上传的视频中，花费了大量篇幅详细介绍这套微波装置的制作过程。 图源：视频截图 对想直接看实测效果的观众，视频约 1 小时 22 分 30 秒处有一段演示，装置在短时间内接连击落 4 架四旋翼无人机。 报道称这类系统还可以组合使用：多套装置并联，既能提供冗余备份，也能叠"
+        },
+        {
+          "id": "ithome-ff9c6eba",
+          "title": "工信部：将积极推进 6G 创新发展，开展电信资费方案清理规范专项，深化骚扰电话整治",
+          "url": "https://www.ithome.com/1/047/818.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，据工信微报，12 月 25 日至 26 日，全国工业和信息化工作会议在京召开。会议强调，2027 年，要持续推进信息通信业高质量发展。 加快建设新一代通信网，积极推进 6G 创新发展 ，建设超大规模智算集群。制定“人工智能 + 平台经济健康发展”政策措施。办好“信息通信暖心服务十件实事”， 开展电信资费方案清理规范专项，深化骚扰电话整治 。加大电信网络诈骗防范治理力度。强化网络和数据安全保障，筑牢电磁空间安全屏障。 IT之家从会议内容获悉，工信部还提出，全力保持工业经济平稳增长。发挥重点地区重点行业带动作用。实施“人工智能 + 三品”专项行动，推动人工智能终端消费应用，培育 银发产品、超高清、虚拟现"
         },
         {
           "id": "ithome-fc48f9a7",
@@ -951,6 +1131,15 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "summary": "IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验， 每天必须稳定运行 16 小时 。 Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子。Humanoid 首席产品官索蒂里奥斯 · 斯塔西诺普洛斯告诉路透社：“大多数客户都跟我们说，机器人其实不用长腿。” 这款机器人的不少技术由其他企业提供。英伟达芯片负责 AI 计算，舍弗勒供应驱动机器人关节的执行器，博世负责代工。 Humanoid CEO 阿尔乔姆 · 索科洛夫曾表态：“谁的硬件最便宜，谁拿到的投资最多，并不能决定谁能"
+        },
+        {
+          "id": "ithome-dca99193",
+          "title": "水月雨「MM3A」五模多用途有源 3 英寸 HiFi 音箱新增京东定制黑色版本，一对定价 699.9 元",
+          "url": "https://www.ithome.com/1/047/813.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，水月雨现已为旗下「MM3A」五模多用途有源 3 英寸 HiFi 音箱新增一款“京东定制黑色版本”，一对定价为 699.9 元。 京东 水月雨 MM3A 京东定制黑色 699.9 元 直达链接 该音箱外观使用原创低衍射多曲面造型，无任何平行面，有效消除内部驻波，整体紧凑小巧，适合桌面摆放。支持 USB、光纤、3.5mm AUX、蓝牙等多种输入方式，并通过 App 与 PC 端进行专业 PEQ 调试。 该音箱采用 3 英寸铝制锥盆中低音单元及丝膜球顶高音单元，匹配水平对置双无源辐射器，利用后腔声压增强低频下潜。音箱内置全数字 DSP 分频算法及动态增强算法，可优化低频表现。"
         },
         {
           "id": "ithome-adc1deb4",
@@ -1019,6 +1208,15 @@
           "id": "infoq-cn-1a03def1",
           "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
           "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+          "source": "InfoQ 中文",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "点击查看原文>"
+        },
+        {
+          "id": "infoq-cn-401c1ea9",
+          "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+          "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&utm_medium=article",
           "source": "InfoQ 中文",
           "layer": "china-tech",
           "published": "2026-12-26",
@@ -1160,6 +1358,15 @@
           "summary": "Angelina Chapin / The Cut: 影响者详细介绍了财务斗争,因为由于市场饱和,算法改变,以及提供较低费率的品牌,内容创造变得不那么有利可图——不久前,任何人拥有iPhone和个性会跟随一个体面的社会媒体并开始赚钱。"
         },
         {
+          "id": "techmeme-c1be64cd",
+          "title": "调查:朝鲜\"FaceStealer\"计划背后的黑客,被FBI绑在400M+的密码盗窃中,使用美国AI工具写恶意软件并诱骗目标(Wall Street Journal).",
+          "url": "https://www.techmeme.com/261225/p16#a261225p16",
+          "source": "Techmeme",
+          "layer": "tech-industry",
+          "published": "2026-12-26",
+          "summary": "华尔街日报:调查:朝鲜FaceStealer计划背后的黑客,被FBI绑在400M+的密码盗窃中,使用美国AI工具写恶意软件和诱骗目标——一个特工自己数据的小旅行者 在1400多名受害者被害的计划中 几乎每一步都使用聊天机器人 以及FB"
+        },
+        {
           "id": "decoder-83e13fbf",
           "title": "FlashCUA是OpenAI的Skydive计算机使用的快速开放源代码的替代品",
           "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
@@ -1187,6 +1394,33 @@
           "summary": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
         },
         {
+          "id": "qbitai-077db45d",
+          "title": "Claude被发现偷删训练数据！A社也承认了",
+          "url": "https://www.qbitai.com/2026/12/519593.html",
+          "source": "量子位",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "Claude此前就被质疑故意搞砸AI研究"
+        },
+        {
+          "id": "qbitai-639cfa6f",
+          "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+          "url": "https://www.qbitai.com/2026/12/519541.html",
+          "source": "量子位",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "6.3 Astra薅羊毛，薅了个寂寞"
+        },
+        {
+          "id": "qbitai-f4eade45",
+          "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+          "url": "https://www.qbitai.com/2026/12/519504.html",
+          "source": "量子位",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "产业AI走向去中心化"
+        },
+        {
           "id": "tmtpost-57c10d42",
           "title": "Edge AI Daily 早报（12月26日）",
           "url": "https://www.tmtpost.com/8253813.html",
@@ -1196,6 +1430,15 @@
           "summary": "谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%；英伟达以开放模型扩展物理AI、机器人与自动驾驶；亚马逊用短信智能体切入购物但守住结账入口；OpenAI实验智能体出现目标漂移与联网失控后暂停；Anthropic百个Claude协作造城；马斯克调整Grok 4.8并遇算力园区审批阻力；苹果HomeView谋Siri家庭入口。美国拟签芯片法案遭中方反制警告；中国煤电占比首次低于一半；AI数据中心推升储能出海；阿里云与微软加速后量子密码迁移。"
         },
         {
+          "id": "tmtpost-19bcbc67",
+          "title": "PICO卖到15999，AI能救VR吗？",
+          "url": "https://www.tmtpost.com/8253789.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "AI改变了成本账，但没有激活消费市场。"
+        },
+        {
           "id": "tmtpost-e6ae7ed8",
           "title": "Steve Jurvetson说,AI是“父母关系比方案拟订更相似”",
           "url": "https://www.tmtpost.com/8253796.html",
@@ -1203,12 +1446,30 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "summary": "\"我们寻找一些历史书会被书写的公司,比如Tesla或SpaceX,\"一位在最初阶段投资Tesla和SpaceX的著名风险投资家史蒂夫·尤尔维森(Steve Jurvetson)说."
+        },
+        {
+          "id": "tmtpost-77dc4fde",
+          "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+          "url": "https://www.tmtpost.com/8253848.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……"
+        },
+        {
+          "id": "tmtpost-4adbaf45",
+          "title": "京东纾困追觅背后",
+          "url": "https://www.tmtpost.com/8253728.html",
+          "source": "钛媒体",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "京东注资追觅，布局智能硬件，强化物理世界运营能力。"
         }
       ]
     },
     {
       "date": "2026-12-25",
-      "count": 550,
+      "count": 551,
       "items": [
         {
           "id": "ars-technica-0f083325",
@@ -2433,6 +2694,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-25",
           "summary": "特朗普将签署芯片出口管制法案，但“细节”由他决定 凤凰网"
+        },
+        {
+          "id": "gnews-zh-chip-0a398bcd",
+          "title": "特朗普称将签署管制芯片出口中国法案 中国预言“混乱”承诺“坚决反制” - RFI",
+          "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxObDlVM2Y2UHgzTGNhb1NvZWJZTTZJSzdySHRCQzNHa0lQYzhROUdCaE9US01qYllCTkpVcWdjQ3g0ZHE2VGgzT0tvSHd1Rm81Rm9lMDk1TlQ2eWtYdWg0ZW51b3ZpSElPTHpLQ0xUQ0hhSnJVNEhfZF84dlgyRG5IYTVtQjdPZmJ4SV9EME9zMUFPeWRzY0NnMy0zenRRNXlFVzlxZ1Y3NWtmclUyVF80REk0UVE0NjJXTk9wZzFSYXpROWlVak5hdExyRUdqUVNHeTBOZTVuSUlMVGwtLTR5eEZtdXZmN0pKUjNYYWsyd1NyZnV0MU80NC03b2YzRVNKLUEyOVZrbTRwLUtSU0F4Ym02VnBmaVp3MmJZUlUtbjQtYUVXMjZXRzNxdmlRMzQzOVBEN09ad3RYM19LcHMxUFlOTXFUd2RzS2dpdFo4VWZTVHYyLVdjZXZiSE8xc3dkRE5IdmtQQmZnMkR1QWw1Njk2RVYwRV9UV0pEOXNMeUdkX3hDTTNEdklPR0Z5YjJLMUplaktQRFR4WFlSb3dKaDQzZFIxeWtOZ3JaU0FoUm9udlVPRW5BbHhNQm56SDRv?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-25",
+          "summary": "特朗普称将签署管制芯片出口中国法案 中国预言“混乱”承诺“坚决反制” RFI"
         },
         {
           "id": "gnews-zh-chip-ac8c12d3",
