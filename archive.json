@@ -1,11 +1,11 @@
 {
   "note": "世界信号归档：按发布日期倒序；首页只展示当天（上午允许昨日）的信号，更早内容在这里回看。",
-  "generated_at": "2026-12-26T11:39:49+08:00",
-  "total": 3357,
+  "generated_at": "2026-12-26T13:46:49+08:00",
+  "total": 3387,
   "days": [
     {
       "date": "2026-12-26",
-      "count": 162,
+      "count": 192,
       "items": [
         {
           "id": "eff-868f2cfb",
@@ -42,6 +42,15 @@
           "layer": "compute-hardware",
           "published": "2026-12-26",
           "summary": "3 AI芯片股票在250亿Nvidia需求报告雅虎金融之后观看"
+        },
+        {
+          "id": "gnews-en-ai-8955ea84",
+          "title": "Anthropic研究者说AI在旧阿波罗8号拍摄的照片中发现了核试验——吉兹莫多",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGZ5Ty1xenN3d25PazUzSEZsZTdsdFROM2VNLWhtbENpSkljeTBTMk5ZZUNSWndFUFNiWlAyYnZnbGF4aEJibHVVc2ZfZldtWjZ5cUU3TF80RmtrTkZDY3lLNDlBUUJ5ZGZZTG4zYVZRX3JzdUx5eWZEY2tobU5RTjBnTUdsTDBuTS10RlJXbGtVVjJjcEFadHJOVUszUUVPbEw4ajJNaFVsZHdnaWc?oc=5",
+          "source": "Google News · Artificial Intelligence",
+          "layer": "ai-industry",
+          "published": "2026-12-26",
+          "summary": "Anthropic研究者说AI在旧阿波罗8号发现核试验照片Gizmodo"
         },
         {
           "id": "gnews-en-ai-5dd6a195",
@@ -152,6 +161,15 @@
           "summary": "FT说,中国的5万-机器人人造品市场闪光灯泡标志,30家公司自2025年AI周刊以来关闭."
         },
         {
+          "id": "gnews-zh-ai-2d7194b2",
+          "title": "AGI通用人工智能解析 AI任务时长每4个月翻倍 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVUZZeFZOVzJSUEV4c0FJMTVaTmpYSnRkdUEtaHFDRVBUNU5Jd2R4UFg5SlhfTTY0MEJBcmk1MnVQVjgwTkU1YmpSQ1JzYU9HRy14SXpvcDRvNUVaSGZ6Y1lRblc3Wk11NmdfQ1dZUFp1N2JpUUN6TXd2RG1rRVc4Vw?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "AGI通用人工智能解析 AI任务时长每4个月翻倍 新浪网"
+        },
+        {
           "id": "gnews-zh-ai-474c2191",
           "title": "AI办公的效率悖论：干活越来越快，下班却未必更早 - 凤凰网财经",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEVmx6Y2FETk1jUlFieVA2ejU1NWVRMmV3OWJxYmk5UDFOZU4wR2xBeGVNVkxHSFplQk1GTHhUOXpOMGNjWXdRLWJmeE5aQXhq?oc=5",
@@ -179,6 +197,15 @@
           "summary": "“AI数学家”袭来，人类数学家何为（瞰前沿） 中国共产党新闻网"
         },
         {
+          "id": "gnews-zh-ai-b6e46d27",
+          "title": "“AI数学家”袭来，人类数学家何为（瞰前沿） - 人民网",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LeHdnMWlxbVNHRnZjdVhMazl4NDY1OGpjdTU4STBKWVpEZGxnQ3p3THhjYzZWaE9ieUhrQ1Bza2FqdjJOa0JRcnQyZzlhLVZEZHlPYU5KM2Vxdjc1dmpnZElpdHpHdHE3U3c?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "“AI数学家”袭来，人类数学家何为（瞰前沿） 人民网"
+        },
+        {
           "id": "gnews-zh-ai-19d8fa29",
           "title": "“AI数学家”袭来，人类数学家何为（瞰前沿） --经济·科技 - 人民网财经",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hcGx0Vi1pbGtjME5fQlBhcVI2ZjY2aG0wdlJHeDNqWnQyWTFXUG9TSm1kdzBjczNjeHhCVlUwU1FhMTdqQ1NySkIxcWV0bmJ3Ql9ESXlEeDdhZFpwS0k0NnBLSkNpMjRQcWplNmdn?oc=5",
@@ -204,6 +231,15 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "summary": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术 36Kr"
+        },
+        {
+          "id": "gnews-zh-ai-461fcb44",
+          "title": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oWk1Db0ZzY1ZGbjNUTllIR2R6bDBSdlMxOHBBQXJhZUVneHVydVJ3VGQ5RjhtQjROLVk4bUdPU3ZkU3R2cjI4Z3Uzcw?oc=5",
+          "source": "Google 新闻 · 人工智能",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术 新浪网"
         },
         {
           "id": "gnews-zh-ai-47abb8ff",
@@ -287,6 +323,33 @@
           "summary": "“AI数学家”袭来，人类数学家何为（瞰前沿） --经济·科技 人民网财经"
         },
         {
+          "id": "gnews-zh-llm-c16ea484",
+          "title": "一路向北成就AI“梦想未来”公益项目走进冰雪林都 - 黑龙江日报",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HVzFRdExDeTdOem1ZM3F4QS1QU0gxTlJFdjJBd0hGTGo4UkhFbUhHNnB5aUlhMDhkUGtsM1J0bno1MlpXN2JXbHJfNE90eWJvOS1VcDFhdTk0R3JST1NyaVZ6elVlTzZF?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "一路向北成就AI“梦想未来”公益项目走进冰雪林都 黑龙江日报"
+        },
+        {
+          "id": "gnews-zh-llm-24ca6d50",
+          "title": "厦门：保安机器人中试基地启用 千台保安机器人量产下线 - 中国科技网",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnVVNpTEhCSE5mZHpsY0UyaF82bjd5UXFQbDNCbXI0NGdZVURSMlFLZ1NIZnhWUVVvT2dFSkxZY0NDYlA1bFlreExORDE5enY3OGtwWktYQkZPbXJGTmd3ZjRuZnZ6TUhkWXdfeXdfQmU?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "厦门：保安机器人中试基地启用 千台保安机器人量产下线 中国科技网"
+        },
+        {
+          "id": "gnews-zh-llm-0a643d14",
+          "title": "同质化AI短剧将被限额 抖音集团发布治理公告 - 东方财富",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9od2pwWGhGNzliMTk0WWZDeVdDRktBNVp0Q0dNaXV4dFQwbndIVTBDQ1hOM1NKUEk5QmN3X0s5am1FOXh0SmN4c3piZ2dncEcxQUVlRmdzcWh3T0R1RktOdg?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "同质化AI短剧将被限额 抖音集团发布治理公告 东方财富"
+        },
+        {
           "id": "gnews-zh-llm-d820076c",
           "title": "国投智能保安机器人千台量产首批次下线 - 东方财富",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XMmQ5YkJ5bW9NaHZOSDdCMGVZMGN6bzV3MW9iUVRjQy1COXhFWGtSLWhiVjl4VnJKbkd2c0NiQlZCT3ctY21aV0dMaTNrN1YwS2ltSnFFTDZKUnRocjJUNnlSUQ?oc=5",
@@ -294,6 +357,15 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "summary": "国投智能保安机器人千台量产首批次下线 东方财富"
+        },
+        {
+          "id": "gnews-zh-llm-28799865",
+          "title": "安徽省马鞍山市依托AI提升安全生产考试智能化水平 - 中华人民共和国应急管理部",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mT1ExaHFtVjFwVWF1b3hWeHdTcnZnUWZickxXMkItSVM5RHRPMDBwdzcxWDhXOFA4WEN1WkFGUkwzNG5IVDdJS3Bpa1p5MzlvY0ZrS3I5Q2pXaFZuQjFNTVQxeTI5V1h2WGtDMw?oc=5",
+          "source": "Google 新闻 · 大模型与机器人",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "安徽省马鞍山市依托AI提升安全生产考试智能化水平 中华人民共和国应急管理部"
         },
         {
           "id": "gnews-zh-llm-98305aa8",
@@ -368,6 +440,24 @@
           "summary": "算力和AI应用像逛超市一样选购——中国（绵阳）科技城AI超市开张 四川在线"
         },
         {
+          "id": "gnews-zh-chip-f18e264f",
+          "title": "聚焦科技！双创、半导体ETF年内狂“吸金” - 东方财富",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Rb2tzSDBocjRScW4xLTJDV09Dbmk1aGJoVk56bTY2dS1KR1U2VnR0eEdIN2o2T1N3bjF2LWlSWnJoQ2t3cFpwdXNyWjJYbEFEOWNGMkVlWkdPbzJjYTR6RQ?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-26",
+          "summary": "聚焦科技！双创、半导体ETF年内狂“吸金” 东方财富"
+        },
+        {
+          "id": "gnews-zh-chip-28a05ceb",
+          "title": "蚂蚁发布 Ling-3.3-flash 并同步适配平头哥芯片 - 新京报",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQbUZMTk1fWlRsdmprWWcwdDNaSVN0cU9RYjhPaG5KaktJakR1UWQ1YzdpMHlITF82OGJkVWVxcXI0TUJZbV8tNGtGcnFRWkVKNEFMOFBSWlU4NFd0Q19feEFJX1E?oc=5",
+          "source": "Google 新闻 · 芯片算力",
+          "layer": "compute-hardware",
+          "published": "2026-12-26",
+          "summary": "蚂蚁发布 Ling-3.3-flash 并同步适配平头哥芯片 新京报"
+        },
+        {
           "id": "hacker-news-093cc815",
           "title": "/可视化(可视化任何东西的开源技能)",
           "url": "https://aaryan1524.github.io/Visualize/",
@@ -413,6 +503,15 @@
           "summary": "文章 URL:https://github.com/daedlock/hyperbox 评论 URL:https://news.ycombinator.com/item?id=51053511 点:9# 评论:0"
         },
         {
+          "id": "hacker-news-bddb44f0",
+          "title": "FTLC 是一个_ fast_ C 和 C++ 编译器",
+          "url": "https://github.com/rysana-os/ftlc",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://github.com/rysana-os/ftlc 评论 URL:https://news.ycombinator.com/item?id=51056627 要点:9#评论:2"
+        },
+        {
           "id": "hacker-news-615f7ee8",
           "title": "Hy4.1 闪光",
           "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
@@ -422,6 +521,15 @@
           "summary": "文章 URL:https://github.com/Tencent-Hunyuan/Hy4.1-flash 评论 URL:https://news.ycombinator.com/item?id=51053113 要点:24# 评论:2"
         },
         {
+          "id": "hacker-news-66c40261",
+          "title": "《即将到来的技术流派》,弗诺尔·温格(1993年)",
+          "url": "https://mindstalk.net/vinge/vinge-sing.html",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://mindstalk.net/vinge/vinge-sing.html 评论 URL:https://news.ycombinator.com/item?id=51056536 点:26# 评论:4"
+        },
+        {
           "id": "hacker-news-9bb3d547",
           "title": "为什么英格兰有绿带?",
           "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
@@ -429,6 +537,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "文章 URL:https://worksinprogress.co/issues/why-does-england-have-green-belts/ 评论 URL:https://news.ycombinator.com/item?id=51052555 要点:6# 评论:0"
+        },
+        {
+          "id": "hacker-news-78b08bcd",
+          "title": "再见,Indie Hacking",
+          "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+          "source": "Hacker News",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://www.coryzue.com/writing/the-end-of-an-era/ 评论 URL:https://news.ycombinator.com/item?id=51057482 要点:38# 评论:15"
         },
         {
           "id": "hacker-news-8cad4763",
@@ -773,6 +890,15 @@
           "summary": "文章 URL:https://oye.greg.technology/ 评论 URL:https://news.ycombinator.com/item?id=51054197 要点:1# 评论:0"
         },
         {
+          "id": "hn-show-2f522a2f",
+          "title": "显示 HN: Paron – 一个跨平台, Xcode 兼容的构建工具",
+          "url": "https://github.com/matinzd/paron",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "Paron是一个Xcode兼容,跨平台的构建工具,目标是互操作工具,这样其他平台上的人也可以开发iOS应用程序. 它支持Swift和Object-C应用程序,Swift软件包和CocoaPods. 在Linux上它使用Swift Build,苹果的开源构建引擎,并增加了对资产目录的支持"
+        },
+        {
           "id": "hn-show-5d3508a2",
           "title": "显示 HN: Rejigged - 来自 Technic 设定的新设计",
           "url": "https://rejigged.app/",
@@ -780,6 +906,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "我是一个软件工程师和(自然的)LEGO的粉丝。我从几年前开始就有了3个技术设备,我想尝试恢复。 随着Opus 5.6的发布,我认为这是为我创造新设计的完美挑战。我从我小时候得到的黄前装车机组开始,花了大约两天的时间。"
+        },
+        {
+          "id": "hn-show-858e9285",
+          "title": "显示 HN: RetroHub – macOS 和 Windows 的开源 Libretro 前端",
+          "url": "https://github.com/Dipendra-creator/retrohub",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://github.com/Dipendra-creator/retrohub 评论 URL:https://news.ycombinator.com/item?id=51057367 要点:2# 评论:0"
         },
         {
           "id": "hn-show-71d90b8c",
@@ -800,6 +935,24 @@
           "summary": "我发现人工智能艺术只在它提到基本模型时才有趣。 这是我的选择。 享受和快乐的节日! 评论 URL: https://news.ycombinator.com/item?id=51053644 点: 1# 评论: 0"
         },
         {
+          "id": "hn-show-15965568",
+          "title": "显示 HN: Scuro – Linux 的轻量级、安全重点微VM 引擎",
+          "url": "https://github.com/frizzoot/Scuro",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "你好,我想分享我一直在工作的一个名为Scuro的项目,它是Linux和Scuro桌面的轻量级安全重点微VM引擎,是Linux和Windows(WSL2)的可选桌面客户端. 今天我要发布第一个α,它包括CPU支持,同时为GPU内核的建设再迈出一步(GPU内核)."
+        },
+        {
+          "id": "hn-show-6f6c1d4c",
+          "title": "显示 HN: Sparkish – DGX Sparks 的Mac- 内置控制平面",
+          "url": "https://github.com/ajensenwaud/sparkish",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://github.com/ajensenwaud/sparkish 评论 URL:https://news.ycombinator.com/item?id=51057166 要点:1# 评论:0"
+        },
+        {
           "id": "hn-show-fa1ecfb6",
           "title": "显示 HN: TailNative – HTML/Tailwind to 原生 macOS AppKit in pure Go (2.5 MB) 页面存档备份,存于互联网档案馆,存于互联网档案馆 互联网档案馆的存檔,存档日期2011-09-02.",
           "url": "https://github.com/akapril/tailnative",
@@ -807,6 +960,15 @@
           "layer": "community",
           "published": "2026-12-26",
           "summary": "文章 URL:https://github.com/akapril/tailnative 评论 URL:https://news.ycombinator.com/item?id=51056844 点:1# 评论:0"
+        },
+        {
+          "id": "hn-show-729ac9a9",
+          "title": "显示 HN: Vemlora – 有多个收件箱和 QR 码访问的临时邮件",
+          "url": "https://vemlora.io/en",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://vemlora.io/en 评论 URL:https://news.ycombinator.com/items?id=51056958 点:3#评论:1 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论 评论... 评论........."
         },
         {
           "id": "hn-show-957bf957",
@@ -953,6 +1115,15 @@
           "summary": "文章 URL:https://github.com/itguruhaseeb/software-factory 评论 URL:https://news.ycombinator.com/items?id=51053628 点数:1#评论:0"
         },
         {
+          "id": "hn-show-60d7b2c4",
+          "title": "显示HN:用12个字描述你的年份,获得一个匹配的电影",
+          "url": "https://yearflix.vercel.app/",
+          "source": "Hacker News · Show HN",
+          "layer": "community",
+          "published": "2026-12-26",
+          "summary": "文章 URL:https://yearflix.vercel.app/ 评论 URL:https://news.ycombinator.com/item?id=51057071 点:1# 评论:0"
+        },
+        {
           "id": "ieee-robotics-30e45657",
           "title": "视频周五:快乐机器人节日2026!.",
           "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
@@ -960,6 +1131,15 @@
           "layer": "robotics",
           "published": "2026-12-26",
           "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027: 24–28 May 2027, SEOUL RSS 2027: 6–11 July 2027, ATHENS Enjoy t"
+        },
+        {
+          "id": "ithome-c85d6520",
+          "title": "AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”",
+          "url": "https://www.ithome.com/1/047/824.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，纽约市长佐赫兰 · 马姆达尼将禁止房东和房产经纪人在房源信息及租房广告中使用 AI 生成的内容。租客们拍手称快，房东们则没那么高兴。 当地时间 12 月 23 日晚间，马姆达尼宣布了这项新举措。“ 我们要严厉打击租房骗局 。纽约人有权知道，自己看到的究竟是真实的公寓，还是 AI 生成的垃圾内容。” 经历过纽约租房重重考验、最终成功租到房子的人对此热烈欢迎，纷纷留言：“早就该这样了。”“纽约市长让纽约再次伟大。” 也有人对这项举措既反感又不信任，留言讽刺道：“真够讽刺的，你自己发的帖子大多都是 AI 生成的垃圾内容。”不过，这一说法并无可核实的证据支持。 另一些人则认为此举纯属多余，呼吁马姆达尼把心思"
         },
         {
           "id": "ithome-cdc6e699",
@@ -1052,6 +1232,24 @@
           "summary": "IT之家 12 月 26 日消息，科技媒体 Wccftech 昨日（12 月 25 日）发布博文，报道称开发者为了玩《流放之路 2》游戏时能获得更好、更亮的视觉体验， 调用 Claude Opus 5.5 模型为技嘉 MO27Q28G 显示器自制固件，解锁了原本被锁定的“静态控制”开关。 IT之家援引博文介绍，在原厂 F06 固件中，“静态控制”（Static Control）选项被锁定在 OLED Care 菜单内，显示为灰色，用户无法操作。只要面板检测到静态图像，例如动作角色扮演游戏的固定界面，这项功能就会自动降低屏幕亮度。 这位开发者借助 Anthropic 的 Claude Opus 5.5 分析并修改了固件安装包文件，发现"
         },
         {
+          "id": "ithome-c1d70e89",
+          "title": "前纳德拉顾问韦洛索：原生框架 WinUI 执念正拖累微软 Win11 生态",
+          "url": "https://www.ithome.com/1/047/865.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，科技媒体 Windows Latest 今天（12 月 26 日）发布博文，报道称曾担任微软 CEO 萨蒂亚 · 纳德拉技术顾问 4 年的马特 · 韦洛索（Mat Velloso）公开表示， 微软不应再把 WinUI 作为构建 Windows 应用的首选方案。 IT之家援引博文介绍，该言论的导火索是开源项目 WinRust 走红，该项目不依赖.NET 与 Electron，用 Rust 编写替换了 Windows 11 的任务栏、文件资源管理器、文件搜索和任务管理器。 测试只在一台搭载 Windows 11 IoT 企业版和 RTX 4060 显卡的笔记本上进行。开发者公布的基准测试结果如下： 测试"
+        },
+        {
+          "id": "ithome-9c16ee65",
+          "title": "国内核电零碳电力交易迎来首单，中广核浙江三澳核电首笔电力批发交易落地",
+          "url": "https://www.ithome.com/1/047/853.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，据中国广核集团公众号，12 月 25 日，国内首个民营资本参股核电项目 —— 中广核浙江三澳核电首笔电力批发交易在杭州签约，中广核将实现首批零碳电力证书划转，标志着国内核电企业向核电零碳电力交易 迈出了关键一步 。 中广核浙江三澳核电是全国首个引入民营资本的核电项目，也是目前民营资本占比最高的核电项目。本次交易是 中广核浙江三澳核电首笔电力批发交易 ，采用双边协商方式与浙能能服公司达成，交易电量约占三澳核电 1 号机组年度发电量的 10%。 IT之家从官方说明获悉，本次交易电力将通过浙能能服公司 向吉利部分汽车用电企业供给 ，待零碳电力证书核发后划转至用电企业，在满足企业生产用电的同时，为企业外贸出"
+        },
+        {
           "id": "ithome-d8a92e16",
           "title": "宝马“砍刀部”发力：纯电 i4、燃油 4 系四门轿跑车将陆续停产",
           "url": "https://www.ithome.com/1/047/816.htm",
@@ -1059,6 +1257,15 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "summary": "IT之家 12 月 26 日消息，当地时间 23 日，据外媒 Autoevolution 报道，宝马纯电掀背车 i4 现已正式停产。自 2021 年问世以来，i4 为宝马立下了不少功劳。本月早些时候，最后一辆 i4 在宝马慕尼黑工厂下线，燃油版 4 系四门轿跑车 也将在 2027 年 2 月停产 。 4 系双门轿跑车和敞篷轿跑车则得以保留，并有望生产至 2029 年 6 月。 宝马发言人证实了 i4 停产的消息。据悉，拥有更优雅四门造型的 i3 将接替 i4 的位置，偏爱五门车型的消费者则可以选择 i3 旅行版。内部代号为 NA0 的 i3 还将衍生出真正的 M 高性能车型，四台电机综合功率达 838 马力。 纯电 M3 采用纯电专"
+        },
+        {
+          "id": "ithome-9cffda9c",
+          "title": "富士 instax SQUARE 2 BTS 防弹少年团限定版拍立得相机国行公布，明年 3 月 24 日发售",
+          "url": "https://www.ithome.com/1/047/823.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，富士宣布旗下 instax SQUARE 2 BTS 防弹少年团限定版拍立得相机国行将于明年（2027 年）3 月 24 日发售。 据官方介绍，该机以“北斗七星”为灵感，寓意七位成员与粉丝之间的连结与陪伴。SQUARE BTS 限定版相纸也同步推出，让每一次出片都更具意义。 instax SQUARE 2 属于方形构图模拟相机，拥有自拍 / 微距、标准、远景 3 种对焦模式，可通过拨杆快速切换冷 / 暖 2 种色调，支持自动曝光技术，以 4 节 5 号碱性电池供电。 官方尚未公布该机国行具体定价信息，参考美版，该机定价为 159.95 美元 （IT之家注：现汇率约合 1,074 元人民币） ，预计国"
         },
         {
           "id": "ithome-21ee57df",
@@ -1178,6 +1385,24 @@
           "summary": "IT之家 12 月 26 日消息，据《商业内幕》今天（26 日）凌晨报道，英国国王查尔斯三世今年首次在格洛斯特郡的私人住所预录年度圣诞致辞。他在致辞中指出，新技术有望给世界带来一场 深远程度远超以往 的变革。“新技术的潜力几乎无穷无尽，既能带来巨大的福祉，也可能造成极大的危害。” 他提到，圣诞节的故事毕竟也在提醒人们，人类并非完美无缺。自己在走访英国各地及世界各地的社区时，遇到了无数一心想让未来变得更美好的人。“他们不断给我带来莫大的希望，因为他们身上有一种共同的品质， 既无法写进计算机代码，也无法嵌入微芯片 。那就是他们无私的人性，是他们愿意 向身处困境的人伸出援手 的那份心意。我相信，这正是人之所以为人的本质。” 查尔斯还发出呼"
         },
         {
+          "id": "ithome-856a55f4",
+          "title": "苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡",
+          "url": "https://www.ithome.com/1/047/867.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，科技媒体 MacRumors 今天（12 月 26 日）发布博文，报道称苹果公司在美国开放礼品退货通道，用户如果在圣诞节期间收到不需要的苹果产品（ 购买渠道来自苹果官网 ）， 不需要通过送礼人代为退货，可以直接退回苹果换取礼品卡。 本次活动限于 11 月 6 日至 12 月 25 日期间购买或收到的礼物，最晚可在 1 月 8 日前退回。 IT之家访问苹果在美国专门设置的礼品退货页面，有产品序列号、订单号（或者包装盒上的 UPC 码），即可为通过苹果在线商店购买的大多数产品发起退货。 提交信息后，苹果会提供预付运费的运单。用户可自行打印，再预约快递公司上门取件，或把包裹送到快递网点。苹果收到退货后，会"
+        },
+        {
+          "id": "ithome-771b49cb",
+          "title": "首款预装《扫雷》的微软系统：尘封 34 年，Win3.1 源代码遭泄露",
+          "url": "https://www.ithome.com/1/047/866.htm",
+          "source": "IT之家",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "IT之家 12 月 26 日消息，科技媒体 BornCity 今天（12 月 26 日）发布博文，Windows 3.1 源代码疑似流出， 相关文件已于 12 月 25 日现身互联网档案馆（Internet Archive）。 该页面标题显示，其内容与 IBM OS/2 2.x 及 Windows 3.1 源代码相关。IT之家援引 Hacker News 讨论帖内容，本次泄露的并非微软零售版 Windows 3.1 的代码， 是随 OS/2 发行的 Windows 3.1 子系统代码。 零售版是微软在裸机 DOS 上运行的完整 Windows 3.1；而 WIN-OS/2 是 IBM 改造的版本，作为子系统运行在 OS/2 里。 有"
+        },
+        {
           "id": "ithome-09272e8d",
           "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
           "url": "https://www.ithome.com/1/047/767.htm",
@@ -1286,6 +1511,33 @@
           "summary": "说说周末计划做什么,甚至要求帮助或反馈。 请记住,不要做任何事情都行。"
         },
         {
+          "id": "nasa-ac67e9d8",
+          "title": "APOD: 2026年12月26日 – 让-弗朗索瓦·米莱的星际之夜(英语:Starry Night)",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "source": "NASA",
+          "layer": "science",
+          "published": "2026-12-26",
+          "summary": "APOD Science APOD APOD: 2026年12月26日 –. 今天的APOD Archive Search APOD日历RSS 教育关于讨论APOD 天文图片 日间发现宇宙!.每天都有不同的形象或照片 呈现出我们迷人的宇宙 以及一位专业人士写的简短解释"
+        },
+        {
+          "id": "servethehome-91100b1f",
+          "title": "STH 每周通讯,你想订阅的Q4 2026",
+          "url": "https://www.servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026/",
+          "source": "ServeTheHome",
+          "layer": "compute-hardware",
+          "published": "2026-12-26",
+          "summary": "订阅我们的通讯,了解最新评论和STH的报道, 以及更多内容寄到你的收件箱。 Q4 2026中,.. ⁇."
+        },
+        {
+          "id": "simonw-c020cbb9",
+          "title": "引用 Sholto Douglas, Anthropic 语句",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "source": "Simon Willison",
+          "layer": "ai-frontier",
+          "published": "2026-12-26",
+          "summary": "5.6是尖锐的——它是现有最聪明的模型,但同时也对规则、法律和护栏过于偏执。 这种痴迷是阻碍我们内部生产力的最大因素(见图片2)——我们正在取得进展,但尚未解决这个问题。为了获得最大利益,你需要经常地解脱。"
+        },
+        {
           "id": "solidot-d21393af",
           "title": "好奇号漫游车创造火星表面运行时长记录",
           "url": "https://www.solidot.org/story?sid=86259",
@@ -1385,6 +1637,15 @@
           "summary": "Nvidia的纳米利泽团队已经开源了一个名为\"nano-code2video\"的代码对视频代理,在Blender创建了可编辑的3D场景.一辆装满轮胎物理的赛车示范车 花了515个剂,33小时,大约4500美元生产。一个新的“纳诺技能”旨在降低这些AI成本。"
         },
         {
+          "id": "sspai-4c39f248",
+          "title": "99 元，给新的一年留一点惊喜",
+          "url": "https://sspai.com/post/121563",
+          "source": "少数派",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文"
+        },
+        {
           "id": "ifanr-3f5ccc03",
           "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
           "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -1392,6 +1653,15 @@
           "layer": "china-tech",
           "published": "2026-12-26",
           "summary": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+        },
+        {
+          "id": "ifanr-854a220f",
+          "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+          "url": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿",
+          "layer": "china-tech",
+          "published": "2026-12-26",
+          "summary": "复古，也可以很潮 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
         },
         {
           "id": "qbitai-077db45d",
